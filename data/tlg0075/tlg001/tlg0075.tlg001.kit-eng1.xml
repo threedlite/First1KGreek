@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Anonymi (Arriani, ut fertur) periplus ponti Euxini (development)</title>
+<author>Pseudo-Arrianus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0075.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 5,490 source words in 23 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="5490"/><measure type="passages" quantity="23"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Carolus Müllerus</name>
+                                    <addName xml:lang="deu">Karl Müller</addName>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0075">Pseudo-Arrian</author>
+                            
+
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>
+                            
+                            <biblScope unit="volume">1</biblScope>
+                            
+                        </monogr>
+                        <ref target="https://archive.org/details/geographigraeci00philgoog">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0075.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0075.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b9bf31e6c1b04fc73ca0f1de8e784b58e7e23e105174d9a34615dcb339407d62, fetched 2026-11-11; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                
+                
+                <cRefPattern n="paragraph" matchPattern="(.+).(.+)." replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts paragraphs</p>
+                    
+                </cRefPattern>
+                
+                <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts sections</p>
+
+                </cRefPattern>
+
+
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 55dfddfc587c9664, chunks bc2ff146c8402162, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0075.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:1">
+<head>ANONYMOUS ARRIANUS, AS IT IS REPORTED, PERIPLUS OF THE EUXINE SEA of both continents, both of the places by Asia and of those by Europe, thus: the periplus of Bithynia which is by the Pontus; the periplus of Paphlagonia; the periplus of the two Ponti; the periplus of the parts of the Pontus which are in Europe.</head>
+<head>To Trajan Hadrian Augustus, Arrianus.</head>
+<p>By the Thracian [coast] and the mouth of the Euxine Sea in the right-hand regions of Asia, which are of the Bithynian nation, there lies a place called Hieron, in which there is a temple of Zeus, called Ourios. This place is the starting point for those sailing into the Pontus. When one has sailed into the Pontus, having Asia on the right and sailing around the remaining part of the Bithynian nation lying by the Pontus, the periplus is as follows:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:1">
+<p>The Hieron of Zeus Ourios is distant from Byzantium 400 stadia; these are 16 miles. And at this point the mouth of the Pontus, called so because it flows into the Propontis, is narrowest.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<head>Periplus of Bithynia which is toward the Pontus.</head>
+<p>From the Hieron of Zeus Ourios, sailing to the right toward the river Rhebas, 400 stadia; these are 12 miles. From the river Rhebas to Melanion, the cape now called Kale, 290 stadia, 20 miles. From Kale cape to the river and place Artane, 290 stadia, 20 miles. There a harbor for small ships lies by a sanctuary of Aphrodite, and an island also lies there, which shelters the harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the river Artanus to the river and place Psillida, 290 stadia, 20 miles; and small ships would anchor by the rock that stands not far from the outlets of the river.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the river Psillidos to the harbor and river Kalpe, 410 stadia, 27 miles; this is a trading station of the Heracleots. As for the harbor of Kalpe, what kind of place it is, and what kind of harbor, and that there is in it a spring of cold and pure water, and that there are forests by the sea of ship-building timbers, and that these are inland, these things have been told to Xenophon the Elder.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the harbor of Kalpe to Rhoē, in which there is a harbor for small ships, 200 stadia, 8 ½ miles. From Rhoē to Apollonia, a small island now called Daphne, standing a little distance from the mainland, in which there is a harbor, 200 stadia, 8 ½ miles. This island of Apollonias has in it a city called Thyniada, a colony of the Heracleots. From the island of Apolloniadas, which is also Daphnousias, to Chelas, 200 stadia, 8 ½ miles; these are the ones called Chelae of the Medians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Chelae to Sangarius, a navigable river, 390 stadia, 24 miles. This river, being carried from above the Thynians and Phrygia, exits through Thyniada.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the river Sangarius to the river Hypios, 390 stadia, 24 miles. This river has upon it a city in the middle land called Prusiada.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the Hypios river to the city of Dia, in which there is a harbor for small ships, 60 stadia, 7 miles. And from the city of Dia to the emporium of Lileos, 40 stadia, 5 miles. And from Lileos to the emporium and river of Elaion, 60 stadia, 7 miles. And from Elaion to Caletus, an emporium and river, 140 stadia, 15 miles. And from the river Caletus to the river Lycus, 80 stadia, 10 and 1/2 miles. And from the river Lycus to Heraclea, a Greek city of the Dorians, a colony of the Megarians, 19 stadia, 2 and 1/2 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Heraclea is a foundation of the Boeotians and the Megarians; but within this, the Cyaneans establish [their settlement], having set out from Greece during the times when Cyrus of the Medes held power.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Altogether from the Hieros to Heraclea, 695 stadia, 55 and 1/2 miles; but sailing in a straight line, 740 stadia, 61 miles. And from Heraclea to Apollonia, which is in Europe in the Thracian nation and lies directly opposite, 1,000 stadia; these become 113 and 1/2 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the city of Heraclea to that which is called Metroion, now called Aulia, 80 stadia, 10 and 1/2 miles. And from Metroion to Poseideion, now called the Potistea, 40 stadia, 7 miles. And from Poseideion to Tyndaridas, now called Cyrsaita, 65 stadia, 6 miles. And from Tyndaridas as far as the Nymphaion, 65 stadia, 6 miles. And from the Nymphaion to the Oxianus river, 30 stadia, 4 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the Oxianus to Sandarakhe, in which there is a harbor for small ships, 40 stadia, 5 miles. And from Sandarakhe to Krenidai, in which there is a harbor for small ships, 20 stadia, 2 and 1/2 miles. And from Krenidai to Psyllas, a village, 30 stadia, 4 miles. And from Psyllas to Tion, a Greek city of the Ionians, inhabited on the sea by the Milesians who also colonized this one, 90 stadia, 12 miles. And from Tion to the Billaios river, 20 stadia, 2 and 1/2 miles; this Billaios river, as some say, marks the boundary of Bithynia; and the things that follow belong to Paphlagonia. But some now wish the Parthenios river to be the boundary of Bithynia and Paphlagonia. And from the Billaios river to the Psilidos river, the one now called the Papanion, 60 stadia, 7 miles. And from the Psilidos river, or rather the Papanion, to the Parthenios river, 80 stadia, 9 and 3/4 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This Parthenios is navigable, carrying its current downwards; it is a most peaceful stream; and in it, there is a report of a most distinguished bath of Artemis.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the Parthenios to Amastris, also called Amastrin, a Greek city, having also a river, formerly called Sesamon, 90 stadia, 12 miles. And from Heraclea to Amastrin, 240 stadia, 30 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>These places were first begun by Phineus the Tyrian of Phoenicia; but at later times a fleet of Milesians came down from Ionia, and founded these cities, which later Amastris brought together into Amastrin, having founded a city of the same name upon the sites; Amastris is reported to be the daughter of Oxyathrus the Persian, as the story goes, and the wife of Dionysius the tyrant of Heraclea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from Amastris to the bay of Erythini, 90 stadia, 12 miles. And from the bay of Erythini to the village of Kromna, 90 stadia, 12 miles. And from the village of Kromna to Kytoiron, 90 stadia, 12 miles. And from Kytoiron to the village of Aigialos, 60 stadia, 7 miles. And from Aigialos to the village of Klimaka, 50 stadia, 6 and 1/2 miles. And from Klimaka to the village of Timolaion, 40 stadia, 5 and 3/4 miles. And from Timolaion to Thymena, 20 stadia, 2 and 1/2 miles. And from Thymena to Karambin, a high and large promontory, 150 stadia, 16 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Opposite Karambis in Europe lies the greatest promontory, sheer to the sea, a high mountain, the thing called the Forehead of the Ram, being distant from Karambis by a day and night's sail.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from Karambis to the city of Kallistratin, also called Marsillan, 20 stadia, 2 and 1/2 miles. And from Kallistratis to Zephyrian, 40 stadia, 5 and 3/4 miles. And from Zephyrian to the place of Garion, 30 stadia, 4 miles. And from the place of Garion to the wall of Abonos, the thing now called Ionopolis, 150 stadia, 16 miles; there is a harbor not safe for ships, but they might ride at anchor unconcerned, unless a great winter storm should seize them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from Ionopolis to Aigineton, a small town and a river, 150 stadia, 16 miles. And from Aigineton to the village of Kimolin, now called Kinole, 60 stadia, 7 miles. In Kinole ships might ride at anchor in the season of the year, and it also has a harbor toward the thing called Antikinole. And from Kinole to Stephane, a village and a harbor, 190 stadia, 24 miles. And from Stephane to the village of Potamoi, 140 stadia, 20 miles. And from the Potamoi to Syriada Akroulepte, 150 stadia, 16 miles. And from Syriada Akroulepte a gulf receives one; and having sailed into it to Armene, a village and a large harbor, it is 60 stadia, 7 miles, and there is by the harbor a river named Ochthomanes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from Armene to Sinope, a city founded by Milesians, 40 stadia, 5.3 miles. There lies upon the headlands an island which is called Scopelos. It has a passage through for the smaller ships; but the larger must sail around, and thus sail into the city. For those sailing around the island, there are more, namely 40 stadia, 5.3 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Sinope is named after one of the Amazons, near whose place the town is, whom once, being noble, Syrians wedded; after this, as they say, those Greeks who went over to the Amazons, namely Autolycus and Phlogius with Deileon, being Thessalians. Later Habrondas, by birth a Milesian, is thought to have been deposed by Cimmerians; after the Cimmerians Coos, and again Cretines, who became fugitives of the Milesians. These people settled it together when the army of the Cimmerians descended upon Asia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from Sinope to the Euarchus river, now called Euechus, 80 stadia, 10.5 miles. This Euarchus river marks off Paphlagonia and the adjacent Cappadocia; for the ancients wish Cappadocia to extend as far as the Euxine Sea; some called them Leucosyrians; but now, together with Paphlagonia, the lands extending as far as the barbarian borders are called specifically Pontus; and it is divided into two provinces.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the Euarchus river to Carusa, a trading station and a harbor for the westerly winds, first named Polichnion, 150 stadia, 19.3 miles. And from Carusa to Gourzoubanthon 60 stadia, 7 miles. And from Gourzoubanthon to the place Zagoros, now called Kalippos, 190 stadia, 20 miles. And from Zagoros to Zalekon, a river and a coastal village, 90 stadia, 12 miles. And from the Zalekon river to the Halys navigable river 210 stadia, 28 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This Halys river was long ago a border of the kingdom of Croesus and of the Persians, but now it flows under the dominion of the Romans, not from the south, as Herodotus says, but from the setting sun. Where it flows into the Pontus, it delimits the lands of the Sinopeans and Amiseans, and being three hundred stadia distant from Amisus, carried between the Syrians and Paphlonians, it will exit into the Pontus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the Halys river to Naustathmos, in which there is also a lake, 40 stadia, 5.3 miles. From the lake of Naustathmos to the lake of Konopeion 50 stadia, 6.5 miles. From the lake of Konopeion to Eusene, which is also called Dagale, 140 stadia, 16 miles. From Eusene to the city of Amisus 160 stadia, 21.5 miles. Amisus, a Greek city, a colony of the Athenians, is situated on the sea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Lying in the land of the Leucosyrians, it is a colony of the Phocaeans; for having been settled four years before Heracleia, it received an Ionian foundation. Near this city there is almost the narrowest neck of Asia extending toward the Issic Gulf, passing through Alexandroupolis, which was founded by the Macedonian; and the road to Cilicia consists of seven days in total; for the part of Asia is said to be the most isthmus-like where it converges toward the gulf that is around it. Herodotus seems to have been ignorant, saying that from Cilicia a man with a tight belt travels a road of five days to Pontus. The peninsula has fifteen nations in total, three of which are Greek, Aeolian, then Ionian and Dorian, and the rest are barbarians apart from the mixed ones; for thus Cilicians and Lycians and along with these Cares and Mariandyni dwell by the sea, and Paphlonians and Pamphylians; while the Chalybes occupy the inland region, as do the nearby Cappadocians and those inhabiting Pisidia, and Lydians and with these Mysians and Phrygians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Amisus to the Lycaston river is 20 stadia, 2 miles, ½ 6. From the mouth of the Lycaston river to the village and river Chadision is 40 stadia, 5 miles, ½ 6. From Chadision to the harbor of Angonos, into which the Iris also flows, is 100 stadia, 16 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the Iris river to Heracleion, a sanctuary and cape, is 165 stadia, 22 miles. There is a great harbor, the one called Lamyron, a haven for ships and a waterway. From Heracleion to the Thermodon, a navigable river, is 40 stadia, 5 miles, 3. This is the Thermodon, in which the Amazons are said to have dwelt, possessing near its mouths also a city called Themiscyra; and the Thermodon river flows through. From the Thermodon river to the Berin river is 60 stadia, 7 miles. From the Beres river to the Thoarion river is 90 stadia, 12 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the Thoarion river to the Oenion river, in which there is also a landing place for ships, is 30 stadia, 4 miles. From the Oenion river to the Phygamounta river is 40 stadia, 5 miles, ½ 6. From the Phygamounta river to the place Ameleton is 20 stadia, 2 miles, ½ 6. From the place Ameleton to Phadisane or Phadissa is 110 stadia, 17 miles, ½ 6. There is a harbor, and a city nearby, I mean Polemonion. From Phadisane to the city of Polemonion is 50 stadia, 6 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="31" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Polemonion as far as near the Thermodon river, first the Chalybes nation dwelt.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="32" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Polemonion to the cape called Jasonion is 110 stadia, 17 miles, ½ 6. From Jasonion to the island of the Cilicians is 25 stadia, 2 miles. From the island of the Cilicians to the Geneton river is 145 stadia, 7 miles, ½ 6. From the Geneton river to Boona, a cape and a settlement, is 20 stadia, 2 miles, ½ 6. There is a harbor open to all winds, and a haven for ships. From Boona to Cotyworon is 90 stadia, 12 miles. Of this Cotyworon as a city Xenophon made mention, and says it to be a colony of the Sinopeans, but now it is a village, and not even a large one.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="33" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Cotyworon as far as near Polemonion, first the Tibareni dwelt, a nation of the same region, very eager to laugh in every way, having judged this to be happiness.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="34" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Cotyworon a gulf opens. For one sailing into it to the Melanthion river, 60 stadia, 8 miles. From Cotyworon, for one not sailing past the gulf, but crossing the mouth of the gulf in a straight line, to Hermonassan, a place of the Trapezuntines, 40 stadia, 5 miles. From the Melanthion river to the Pharmadon river, 135 stadia, 20 miles. From the Pharmadon river to the pharmacy, or rather that which is called Pharnakia, 150 stadia, 16 miles. This Pharnakia was formerly called Kerasous, and this too is a colony of the Sinopeans; beside it, lying deserted, there is an island called that of Ares.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="35" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Pharnakia, which was also formerly Kerasous, as far as near Cotyworon, first dwelt the nation called the Mossynoikoi, most barbaric in their customs both in laws and works; for they say that all of them dwell in very high wooden towers, and always do everything in the open; and they keep their own king bound, locked up in a tower, having the topmost roof; and those guarding him are careful that he orders everything lawfully; but if he should transgress, they say he receives the greatest punishment, by not being given food.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="36" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Pharnakia to the island of Aretias, which has a harbor for the westerly winds, 30 stadia, 4 miles. From the island of Aretias to the place Zephyrian, 150 stadia, 16 miles; there is a harbor for ships. From the place Zephyrian to Tripolis, 90 stadia, 12 miles. From Tripolis to Argyra, 20 stadia, 2 ½ miles. From the Argyrae to Philokaleia, 90 stadia, 12 miles. From Philokaleia to Koralla, 100 stadia, 13 ⅓ miles. From Koralla to Kerasous, a city and a river, 60 stadia, 7 miles. From Kerasous to the Holy Mountain, in which there is both a city and a harbor, 90 stadia, 12 miles. From the Holy Mountain to the place Kordyle, in which there is also a harbor, 40 stadia, 5 ⅓ miles. From Kordyle to Hermyse, 40 stadia, 5 ⅓ miles. From Hermyse to the city Trapezous, in which there is a harbor called Daphnous, 60 stadia, 7 miles. Trapezous, a Greek city, a colony of the Sinopeans, is settled on the sea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="37" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Therefore, from Trapezous as far as the island of Aretias, and Pharnakia which was also formerly Kerasous, there dwelt first the nation called the Makrones or Macrocephali.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="38" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Trapezous to the harbor Hysson, now called Sousarmia, 190 stadia, 24 miles. From the Sousarmioi to the river Ophious, in which there is a swell for ships of moderate size, 90 stadia, 12 miles. This river Ophious separates the land of the Colchians from that of the Thianni. Therefore, from the river Ophious are the nations of the two Ponti; but those following are of various barbarian nations. From the river Ophious to the river called Psychron, 30 stadia, 4 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="39" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the Psychron river to Kalonpotamos, which is now called Kale embole, 30 stadia, 4 miles. From Kale embole to the river and harbor called Rhizios, 190 stadia, 26 miles. From the Rhizios to the Askournan river, 30 stadia, 4 miles. From the Askourna river to Adineon, already called the Adineon river, 60 stadia, 8 miles; it has a swell proportionate for ships. From the Adineon river to the village of Kordylo, 100 stadia, 13.3 miles. From Kordylo to the village of Athenai, 80 stadia, 10.6 miles. There is a harbor for ships. For there is also in the Euxine Pontus a village called Athenai, in which there is also a Greek sanctuary of Athena, from which it seems to me that the name of this village derives; and there is some neglected fort; and the harbor, depending on the time of year, receives not many ships, and provides shelter for them from the south wind rising and from the current itself; the ships mooring there would be saved also from the north wind, but not from that called the aparktius, or the thras kios in the Pontus, and skiron in Greece.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="40" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Athenai to the Zagatin river, 7 stadia. From Athenai to the Prytantan river, 40 stadia, 5.3 miles; in this one are also the royal estates of Anchialos. From the Prytanus river to the place of Armene, 24 stadia, 3.3 miles. From the Armene place to the Pyxitin river, 66 stadia, 8.6 miles. From the Pyxitus river to the Archabin river, 90 stadia, 12 miles. From the Archabeus river to the Apsarus river, 70 stadia, 7 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="41" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And the place of Apsarus they say was called Apsyrtus in ancient times; for there Apsyrtus is said to have died at the hands of the Medes; and the tomb of Apsyrtus is shown; later the name was corrupted by the surrounding barbarians, just as many other things have been corrupted, as when also the Tyanae which are among the Cappadocians they say were named after Thoas the king of the Taurians, who is said to have come to this country while pursuing Orestes and Pylades, and to have died here of a disease.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="42" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Now from the river Archabeus to the river Ophious, first a people called the Ekcheiriai dwelt, but now the Makhelones and Heniochoi dwell. Skip the distance from the river Ophious as far as the lake of Maeotis.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="43" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>[…] The river Tanais is said to mark the boundary between Asia and Europe; and it begins from the lake of Maeotis, but it flows into the sea of the Euxine Pontus; yet Aeschylus in Prometheus Bound makes the Phasis the boundary of Europe and Asia. Thus the Titans say to Prometheus: "We have come to these your labors, Prometheus, to behold this suffering of the bond." Then they recount how much land they have traversed: "First the twin boundary of the earth, the great Phasis of Europe and Asia [...]" The circuit of the lake of Maeotis in a circle is said to be about 9,000 stadia, 120 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="44" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And the lake Maeotis is said to be half the size of the Pontus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="45" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>As for the river Tanais, which is the boundary of Asia, cutting the continent in two on either side, first the Sarmatians occupy it, extending 2,000 stadia, which are 27 miles. Then after the Sarmatians is a race of the Maeotians called the Iazamatae, as Demetrius has spoken, while Ephorus says the people are called Sauromatae; and they say that the Amazons mixed with the Sauromatae, having come once from the battle that took place around the Thermodon, because of which the Sauromatae were called those ruled by women.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="46" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Then is the city of Phanagorus, the city of Kepoi.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="47" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Next is Hermonassa and also Phanagoria, which they say the Tei once inhabited; and the harbor of Sindicus, having Greek inhabitants who have come from nearby places. These cities are surrounded by the island lying along the Maeotis as far as the Bosporus, taking up a large plain, which in some parts is impassable because of the marshes and the rivers, and the swamps on the far side, while other parts are adjacent to the sea and the lake. At the mouth for those sailing out is the city of Kimmeris, having been named after the barbarian Kimmerians, but being a foundation of the tyrants in the Bosporus, and also Kepos, having been colonized by Milesians. And these things are in the part of Asia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="49" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Of Europe, at that same mouth of the Maeotis lake, Panticapaeum is the furthest, having been named the royal city of the Bosporus. Above these, the Scythian barbarian land borders the uninhabited region and is unknown to all Greeks. Ephorus has said that the Carpidae are first by the Ister; beyond them are the Arotarae, and the Neuri up to a land again desert because of ice; and going toward the east, those Scythians inhabiting the place called Hylaea are by the Borysthenes river, with the Georgi being above these; then again a desert place for a long distance. Beyond this is the nation of Androphagi Scythians. Beyond that again it is said to be desert. Having crossed the Panticapaeum is the nation of the Limniae, and others more numerous not named individually, called Nomadic, very pious; of whom one would never dare to wrong any living thing. They are house-bearing, as he has said, and they feed on milk, by Scythian horse-milking; they live having demonstrated both possession common to all, and the whole fellowship. And he says that the wise Anacharsis was born from among the Nomadic, of those most pious; and that some, having come into Asia, settled there, whom indeed they call Sakae. He says that the race called Sauromatae and Geloni is most distinguished, and third that of the Agathyrsi. From the Maeotae, having taken the name, the Maeotis lake is situated next, into which the Tanais, having taken the current of the Araxes from the river, mixes, as Hecataeus the explorer said; but as Ephorus has recorded, from some lake whose limit is indescribable. It flows out having a two-mouthed stream into the so-called Maeotis and into the Cimmerian Bosporus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="50" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>The mouth of the lake is called Bosporus. From Porthmios place, that is the mouth of the Maeotis lake, to Myrmekion, which is called a city, are 60 stadia, 7 miles. From Myrmekion to Panticapaeum, a distinguished city of the Bosporus, are 25 stadia, 3.3 miles. It has both a great harbor and ship-sheds. Sailing in a straight line from Bosporus to the mouth of the Maeotis lake, that is of the Tanais, are 60 stadia, 7 miles. From Panticapaeum city to Tyristacus city are 60 stadia, 7 miles. From Tyristacus city to Nymphaion city are 25 stadia, 3.3 miles. From Nymphaion to Akras village are 65 stadia, 7.5 miles. From Akras to Cytis city, formerly called Cydeacus, are 30 stadia, 4 miles. Therefore, from the Athenian [settlements] as far as Cytis, Scythians dwell. After these things is the Cimmerian Bosporus. From Cytis to Cimmericus city are 60 stadia, 7 miles; there is a harbor for ships for the winds from the west. Opposite in the sea are two rocky islands, not very large, distant a little from the mainland. Altogether from the mouth of the Maeotis lake to Cimmericus are 90 stadia, 11 miles; and from Panticapaeum city to Cimmericus are 140 stadia, 17 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="51" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Cimmericus to the village of Kazecas, settled on the sea, are 99 stadia, 24 miles. From Kazecas to Theodosia, a deserted city, having also a harbor, are 87 stadia, 10.3 miles; and this was an ancient Greek city, a colony of the Milesians, and memory of it is in many writings. Now Theodosia is said in the Alanic or the Tauric dialect to be Ardabda, that is, seven-god. In this Theodosia it is said that fugitives from the Bosporus once dwelt.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="52" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Theodosia to the harbor of Athenaiōnas, or the deserted harbor of the Skythotauroi, are 400 stadia, 16.5 miles. There is a harbor there sheltered from the waves for ships. From the harbor of Athenaiōnas, or of the Skythotauroi, to Lampada are 200 stadia, 20 miles; there is a harbor there for ships. From Lampada to the forehead of Krios, a promontory of Taurica, a high mountain, are 40 stadia, 23.3 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="53" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>In this region of Taurica some say that Iphigenia, having been kidnapped from Aulis, once arrived. And the Tauroi are numerous among the crowds, having desired a mountain life and a nomadic one, and in their roughness they are both barbarians and murderous, propitiating the divine things for their impieties.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="54" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>The peninsula called Taurica connects with these, having a Greek city, which the Heracleots and the Delioi colonized, a certain oracle having been given to the Heracleots to colonize the peninsula together with the Delioi among those who dwell in Asia within the Kyaneoi.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="55" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the forehead of Krios to the harbor of Symbolou, this also being Tauric, or called of the Symboloi, are 300 stadia, 30 miles; there is a harbor there sheltered from the waves. From the harbor of Symbolou to the city of Chersonesos, or Chersoneson of Taurica, a colony of the Heracleots who are in the Pontus, are 290 stadia, 24 miles. There is a harbor there and good ports.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="56" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>The boundaries of the Tauric Peninsula have a sailing distance from the harbor of Athenaiōnas until the harbor of Kalos, 260 stadia, 36.5 miles. From the village of Porthmitis, which lies at the end of Europe at the mouth of the Maeotis lake, or of the Tanais, until Chersonesos are 266 stadia, 30.3 miles. Likewise from the Bosporus, or Panticapaeum, until the city of Chersonesos are 250 stadia, 25.3 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="57" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Chersonesos to Koronitis, or called Kerkinitis, are 100 stadia, 12 miles. From Koronitis, or Kerkinitis, to the harbor of Kalon of the Scythian Chersonesites are 490 stadia, 57.3 miles. Therefore from the harbor of Kalon as far as the river Ister, or called again Danube, Scythians dwell. And from the harbor of Kalon a gulf is received called Karkinites, extending to Tamyrakhe; and the gulf is 650 stadia, 78 miles. For those not sailing around it, but crossing the isthmus in a straight line, there are 80 stadia, 10 miles. Inside Tamyrakhe there is a lake, not large.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="58" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the cape of Tamyrakhe there lies nearby the Achillean way, which is a very long and narrow strait, extending across the passage for 740 stadia, 89 miles, and having a width of four plethra; and its ends have islands; it is distant from the mainland by 60 stadia, 7 miles. In the middle of its neck an isthmus-like connection joins it to the mainland, extending in length for 40 stadia, 5.3 miles. Therefore, for one sailing from Tamyrakhe past the aforementioned way to the other cape of the Achillean way, which is called the sacred grove of Hekate, there are the aforementioned 740 stadia, 89 miles. From the sacred grove of Hekate to the navigable river Borysthenes, now called Danaprin, are 400 stadia, 48.5 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="59" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This river Borysthenes is the most useful of all, [bringing] large and many fish and the fruits that grow, and pastures for the livestock; they say it flows for a sailing of about forty days; but to the upper places it is unnavigable and not crossable, for it is blocked by snow and ice.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="60" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>At the confluences of the two rivers, according to Hypanis and Borysthenes, there is a city founded, formerly called Olbia, but after this called again Borysthenes by Greeks; this one the Milesians found according to the Median province; and it has an upstream distance from the sea to the river Borysthenes of two hundred and forty stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="61" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the river Borysthenes to a very small island, deserted and unnamed, are 60 stadia, 7 miles. From the very small island, deserted and unnamed, to Odessos are 80 stadia, 10.5 miles. From Odessos to the place called Scopeloi are 169 stadia, 21.3 miles. From Scopeloi to the harbor of the Istrians are 40 stadia, 12 miles. From the harbor of the Istrians to the harbor of the Isiacs are 40 stadia, 12 miles. From the harbor of the Isiacs to the place called Nokonion are 30 stadia, 30 miles. From the place of Nikonion to the navigable river Tyras are 30 stadia, 4 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="62" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This river Tyras, being deep and well-watered for pastures, has a distribution of fish for merchants, and is safe for towed ships to sail upstream. A city called Tyras, a colony of the Milesians, lies bearing the same name as the river.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="63" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Altogether from the river Borysthenes to the river Tyras are 811 stadia, 277 miles; and from Chersonesos to the river Tyras are 411 stadia, 557 miles. Artemidorus the geographer writes that from the city of Chersonesos to the river Tyras, together with the circumnavigation of the Carcinite Gulf, are 520 stadia, 593 miles. From the river Tyras to the Neoptolemoi are 85 stadia, 16 miles. From the Neoptolemoi to the Kremniskoi are 85 stadia, 16 miles. Artemidorus the geographer says that from the river Tyras to the Kremniskoi are 150 stadia, 64 miles. From the Kremniskoi to the Antiphiloi are 35 stadia, 14 miles. From the Antiphiloi to the mouth of the river Ister called Psilon are 30 stadia, 30 miles. These are Thracians and Bastarnae, who are subjects.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="64" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Along this Psilon mouth of the Ister, sailing straight with a north-west wind, there lies an island like the open sea, which some name the island of Achilles, and some the course of Achilles, and some Leukhe because of the color.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="65" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>It has a multitude of birds that are tame to the hand, and a sight that is sacred for those arriving. It is not possible to see land from this [island], although it is distant from the mainland by 20 stadia, as Demetrius writes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="66" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This island is said to have been given by Thetis to her son, and Achilles dwells here. And there is a temple of Achilles on it, and an archaic statue. Now the island is deserted of men; but it is grazed by goats, not many, and those who always arrive are said to dedicate these to Achilles. For indeed many other dedications lie in the temple, bowls, rings, and stones of the most costly kind. All these lie as offerings to Achilles, and inscriptions, some made in Roman [letters], and some in Greek, in various meters, praises of Achilles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="67" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the mouth of the Ister called Psilon to the second mouth are 60 stadia, 7 miles. From the second mouth to the Beautiful mouth are 40 stadia, 5.3 miles. From the Beautiful mouth to Narakon are 60 stadia, 7 miles. From Narakon to the fifth mouth of the Ister called the Sacred are 150 stadia, 16 miles. From here it receives the regions of Thrace bordering on the Pontus, and the boundaries of the Thracians. All the former are barbarian nations.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="68" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This river Ister, also called Danubis, descends from the western places, making its outlet with five mouths, being split by two channels and flowing into the Adriatic. Indeed it is known as far as Celtic territory; for in the summer, throughout the whole duration of time, it diminishes, while in winter it increases, being filled by the falling rains and from the snow, as they say, taking the floods of those that melt, always freezing, and in the summer the current diminishes equally. It also has islands lying within it, many and large in size, according to report; of which the one lying between the sea and the mouths is not smaller than the island of Rhodes, and this is called Peuke because of the multitude of pines it has. It is thus; after it, lying in the open sea, is the aforementioned island of Achilles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="69" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the Sacred mouth of the Ister river to the city of Istron is 450 stadia, 16.5 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="70" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This city, Istron, took its name from the river. And this city was founded by Milesians, when a barbarian army of Scythians crossed into Asia, pursuing the Cimmerians from the Bosporus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="71" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From the city of Istron to the city of Tomei, which has an inner harbor, is 130 stadia, 20 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="72" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>The Tomei became colonists of the Milesians, being surrounded by Scythians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="73" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Tomei to the city of Callatis, in which there is a harbor for ships, is 130 stadia, 20 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="74" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Callatis became a colony of the Heracleots according to an oracle. They founded it when Amyntas took over the rule of the Macedonians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="75" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Callatis to the harbor of Carones is 290 stadia, 44 miles. And the land around the harbor is called Caria. Now however the Cariai are called Karea. From the harbor of Carones to Tetrisiada, or Tiriza as it is called the headland, having also an inner harbor for the westerly winds, and now called Akra, is 250 stadia, 36 miles. From Tetrisiada, or Akra, to the town of Bizone, in a rough sea, is 160 stadia, 24 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="76" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Some say this town is barbarian, and others that it became a colony of Mesembria.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="77" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Bizone to Dionysopolis is 100 stadia, 15.5 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="78" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This Dionysopolis was first named Krunoi because of the freezing of the nearby waters; later it was renamed Matiopolis; afterwards, after a statue of Dionysiac [type] washed up from the sea at these places, they say it was called Dionysopolis again. Lying on the border of the land of the Crobyzans and the Scythians, it has mixed Greek inhabitants.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="79" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Dionysopolis to the city of Odessos, in which there is a harbor for ships, is 600 stadia, 86.5 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="80" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>The Milesians founded Odessos when Astyages ruled Media and had Crobyzan Thracians around it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="81" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Odessos to the foothills of the Haemus, those which face the Pontus, in which there is a harbor for ships, is 660 stadia, 94.5 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="82" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Haemus is the greatest mountain above it, approaching in size the Taurus of Cilicia, and in its extension along the length of the places, for it stretches from the Crobyzans and the Pontic borders as far as the Adriatic borders.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="83" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Haemus to the city of Mesembria is 450 stadia, 12 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="84" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This city of Mesembria, lying by the foothills of the so-called Haemus, borders both Thracian and Getic land. Chalcedonians and Megarians colonized this when Darius was campaigning against the Scythians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="85" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Mesembria to the city of Anchialos, which also has a harbor for the westerly winds, is 500 stadia, 9.3 miles. From Anchialos to the city of Apollonia, now called Sozopolis, which also has two large harbors, is 290 stadia, 24 miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="86" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This city of Apollonia was founded by the Milesians having come to these places fifty years before the kingdom of Cyrus. For they sent the most colonies from Ionia into the Pontus, which previously being called Axenos, because of the attacks of the barbarians, they made the name Euxinus to be.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="87" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>All these cities are Greek colonies settled in Scythia, sailing on the left into the Pontus. From Apollonia, which is also Sozopolis, to Chersonesos, where there is a harbor for ships, is 360 stadia, 7 miles. From Chersonesos to the wall of Aulaios, also called the village of Thera, in which there is also a harbor, is 490 stadia, 13.3 miles. From here it meets the territories of the Byzantines; the former parts belong to Thrace bordering on the Pontus in the European part of the circumnavigation of the Pontus. From the village of Theron or the so-called wall of Aulaios to Thuniada, a cape, where there is also a harbor for ships, is 250 stadia, 16 miles. Thunias is a well-harbored cape belonging to Astic Thrace.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="88" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Thuniada to Salmydessos is 400 stadia, 16.5 miles. Xenophon the Elder makes mention of this place, and he says that the army of the Greeks, which he himself led, came as far as this place, when he campaigned in the final stages together with Seuthes the Thracian; and he wrote much concerning the harborability of the place, that here the ships run aground being forced by winter, and that the Thracians who are nearby fight among themselves over the shipwrecks.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="89" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>This shore of Salmydessos is stretched out for seven hundred stadia, being very sandy and difficult of approach, and entirely without harbor, a place most hostile to ships.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="90" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>From Salmydessos to Phrygia, which is also called Philia, a place and cape of the Byzantines, is some stadia, 23.3 miles. And from Phrygia, which is also Philia, to Cyaneae or Kylas is 120 stadia, 23.5 miles. These are the Cyaneae, which the poets say were long ago wandering, and through whom the Argo first crossed, which led Jason to the Colchians. From Cyaneae to the Sanctuary of Zeus Ourios, in which is the mouth of the Pontus, is 40 stadia, 5.3 miles. From the sanctuary to the harbor of Daphne of the Mainomenes, now called Sosthenes, is 40 stadia, 5.3 miles. From Sosthenes to Byzantion is 80 stadia, 10.5 miles. These and those from the Bosphorus called Cimmerian to the Thracian Bosphorus and Byzantion.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="91" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>Likewise from the sacred mouth of the Ister river, until the Sanctuary of Zeus Ourios, that is, the mouth of the Pontus, are 640 stadia, 120.3 miles. And from the Borysthenes river, which is also called Danapres, until the Sanctuary of Zeus Ourios are 500 stadia, 93.5 miles. And from Chersonesos until the Sanctuary of Zeus Ourios are 780 stadia, 146.5 miles. And from the village of Porthmia, which is at the end of the European parts of the Pontus, lying at the mouth of the Maeotis lake, that is, the Bosphorus called Cimmerian, until the Sanctuary of Zeus Ourios, are 10,200 stadia, 1,925 miles. It is said that the coastal voyage of Europe is equal to the circumnavigation of the Pontic parts of Asia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="92" xml:base="urn:cts:greekLit:tlg0075.tlg001.kit-eng1:2">
+<p>And from the Sanctuary of Zeus Ourios until Amisos are 820 stadia, 153.3 miles. And from Amisos until the Phasis river are 359 stadia, 67 miles. And from the Phasis river until the mouth of the Maeotis lake, that is, the village of Achilleion, are 420 stadia, 78.5 miles. Thus it happens from the Sanctuary of Zeus Ourios until the mouth of the Maeotis are 12,656 stadia, 2,375 miles. Likewise the entire circumnavigation of the Euxine Pontus, both of the right parts of the Pontus by Asia, and of the left parts of the Pontus by Europe from the Sanctuary of Zeus Ourios, is 23,657 stadia, 4,445 miles. And there is also the circumnavigation of the Maeotis lake, 900 stadia, 167 miles.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

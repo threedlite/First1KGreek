@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>22 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg007.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 370,071 source words in 1,476 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="370071"/><measure type="passages" quantity="1476"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Aristotelis Opera</title>
+                        <author>Aristotle</author>
+                        <editor>Immanuel Bekker</editor>
+                        <imprint>
+                            <publisher>Oxford University Press</publisher>
+                            <pubPlace>Oxford</pubPlace>
+                            <biblScope unit="volume">6</biblScope>
+                            <date>1837</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/n9/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg007.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg007.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 66f1e45195feccef799b7a0f1105ca11fa0b68fcda182df0bd18f69acc1a85c9, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+      <p>This pointer pattern extracts chapter and section.</p></cRefPattern>
+      <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"> 
+          <p>This pointer pattern extracts chapter.</p></cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4b7a1be108eea71a, chunks 323452a570369fab, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg007.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>Simple colors are those that follow the elements, such as fire and air and water and earth. For air and water by themselves are white by nature, and fire and the sun are yellow. And earth is also white by nature, but because of the dye it appears multicolored.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>This is evident in the case of ash; for when the moist substance that has produced the dye is burnt away, it becomes white, though not entirely so if it has been dyed black by smoke. Therefore also dust becomes yellow, because the flame-like and black substance coats the water.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>The black color follows the elements when they change into one another. The others are easily perceived from these, occurring through the mixing of being blended with one another. And darkness occurs from the absence of light. For black appears to us in three ways.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>For either that which is entirely unseen is by nature black (for some black light is reflected from all such things), or no light at all is carried from those things toward the eyes; for that which is not seen, when the surrounding place is seen, produces the appearance of black. And all such things also appear black to us, from those from which the light is reflected weakly and slightly.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>Therefore also shadows appear black. Similarly also water, when it is roughened, as in the churning of the sea; for because of the roughness of the surface, since only a few of the rays fall upon it and the light is scattered, the shaded part appears black. And the cloud, when it is very dense, is for this reason.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>According to the same things are also water and air, when the light does not pass through them entirely. For these also seem to be black, having depth, because the rays are reflected entirely weakly; for the intervening particles of their light all seem to be black because of the darkness,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>That darkness is not a color but a privation of light is not difficult to learn from many other things, and most of all from the fact that the size and what kind of shape darkness happens to be is not even perceptible, as is the case with other visible things.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>That light is a color of fire is evident from the fact that no other color than this one is found to exist, and because of this alone it becomes visible by itself, while other things become visible through it. This must be examined, for some things not being fire nor in nature forms of fire seem to produce light.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>If therefore the color of fire is light, it is nevertheless not the case that light is the color of fire alone, but it is possible that this color does not belong to fire alone, although its light is a color. For it happens that the vision of nothing else becomes possible except through light, just as the phantasia of all other bodies happens through the body.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>The black color happens to be produced when air and water are burnt by fire, which is why all things being burnt become black, such as wood and coals after the fire has been extinguished, and the smoke from pottery when the moisture existing in the pottery is secreted and burnt.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>Therefore also the smoke from thick and fatty things, such as oil and pitch and torches, becomes most black, because these things are burnt most and produce a continuity. And these also become black, those things through which water flows, when after having been moistened the moisture is dried up, as also the deposits in walls.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:1">
+<p>Similarly also the stones in water; for these, having been moistened, later becoming dry, become black in color. The simple colors, therefore, are these and so many.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>The others, coming to be from these by mixture and by the more and the less, produce many and varied appearances of colors. According to the more and the less, as the crimson and the iridescent; and according to mixture, as when the white and the black, having been mixed, produce a grey appearance. Therefore the black and dark, when mixed with light, becomes crimson.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>For we always observe the black, when mixed with the light of the sun and with the light from fire, becoming crimson; and all black things, when heated, change in color to crimson; for both the smoky flames and the coals, when they are burnt through, appear to have a crimson color.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>The iridescent becomes bright and brilliant when the weak rays of the sun are mixed with a moderate white and dark. Therefore also around the risings and settings the air is purple-like when it appears, while the sun is at rising and setting; for being weak then, they strike most against the air being dark.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>And the sea also appears purple-like when the waves, being tossed up, are shaded according to their inclination; for the weak rays of the sun, striking against this inclination, make the color appear iridescent. This is also observed happening in the case of feathers; for when they are stretched in a certain way toward the light, they have an iridescent color.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>When less light strikes, it is gloomy, which they call dark-grey; but when mixed much with the first black, it is crimson. Being bright and glistening, it changes into a flame-like color. For according to the mixture toward one another, it is to be taken thus, making the mixture from an underlying observed color, but not making the same generation for all.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>For there are colors that are not simple, yet a certain one of the compound colors has the same relation as the simple ones have toward themselves, because the simple ones have one [relation] toward mixture, and are not uniformly marked in every respect, and are observed to be constructed similarly.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>For when speaking of the mixture of the iridescent or the crimson, it is necessary similarly to describe the generation of those things mixed from these which produce another color, and not to make a similar appearance.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>Therefore, the mixture is to be taken and observed from that which has been previously prepared, for instance, that the wine-dark color comes into being when airy brightnesses are mixed with unmixed black and glistening [black], just as also the streaks of the grape-clusters; for of these also the color appears wine-dark in the process of ripening; for as they become black, the crimson changes into the iridescent.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>And according to the demonstrated method, all the differences of colors are to be observed, taking the similarity from motion according to the phenomenon itself, likening the mixture in each, and being brought to a fantasy and a belief regarding those which, in part, produce something in generation and mixture.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>And the observation of all these things must be made not as painters do when they blend these colors, but by bringing together the reflected brightnesses toward one another from those things mentioned; for in this way most of all could one observe the mixtures of colors according to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>The beliefs and similar things must be [sought] in those where the generation of colors will be apparent. These are most of all the light from the sun and that from fire and the air and the water; for being blended more or less, these most of all produce, as it were, all colors.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:2">
+<p>The similarity is also to be grasped from other colors blended with brightnesses; for coals and smoke and iodine and sulfur and plumage, being blended some with the brightnesses of the sun and some with those of fire, produce many and varied changes of colors. And these are also to be observed by the digestion, occurring in plants and fruits and hair and plumage and all such things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>One must not overlook the manifoldness and the infinity of colors, and through how many things it happens that they are produced. For we shall find it is either because light and shadows are received unequally and irregularly; for both the shadows and the light differ from themselves according to more and less, so that both by themselves and being blended with colors they produce changes of colors, or because those things being mixed differ in number and in powers, or because they do not have the same proportions.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>For the shimmering, and the purplish, and the white, and each of the others have many differences, both according to more and less and according to their mixture with one another and their purity. And it also makes a difference whether that which is blended is brilliant or shining, or the opposite, dull and lusterless.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>The shining is nothing other than a continuity of light and density. For the gold-colored is produced when the yellow and the sun-colored, having been thickened, shines strongly. Therefore also the necks of pigeons and the drops of waters appear gold-colored because of the light being reflected.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And there are things which, being polished, by rubbing and by certain other powers possess different and varied complexions, just as silver when rubbed, and gold and copper and iron.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And some kinds of stones make different complexions, just as [...] for being black they draw white lines, because in all such things the original compositions are from small and dense and black particles, but because of the dye in the generation, all the pores having been colored through which the dye has passed through them, it has had a different appearance of color.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>But that which is rubbed away from them no longer becomes gold-colored nor copper-colored nor possesses any other such complexion, but is entirely black, because the pores of those things being rubbed are broken open, through which the dye had passed, and by nature they are themselves so.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>For when the former color is no longer apparent to us because the dye is being dispersed, we see the color that exists in them by nature; therefore all things appear black. But in the rubbing of each of these against something smooth and polished, just as also against touchstones, while casting off, it receives again the complexion in the joining and continuity, that which of the dye is shining through.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And regarding those things that are caustic and dissolved and melted in the fire, these have the most colors, such as when the smoke is thin and air-like and the colors are shadowy, as that which is from sulfur and from the iodized coppers, and those that are dense and smooth, as silver.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And regarding others, those that have shadowy colors and share in smoothness, as water and clouds and the plumage of birds; for these also, both because of the smoothness and the falling rays, being mixed now one way and now another, produce different colors, just as also the darkness.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>Of the colors we see nothing as pure as it is, but all are mixed in others; for even if not in any of the others, being mixed by the rays of light and the shadows, they appear different, and not as they are.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>Therefore also those things viewed in shadow and in light and sun, and by hard radiance or soft, and according to the inclinations having this or that state, and according to other differences, appear different. And by those [rays] toward the fire and the moon, and by the rays of lamps, which is why the light of each of these has a more different color.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And by the mixing of colors toward one another; for being carried through one another, it is colored. For when the light, having fallen, is colored by some things, and becomes purplish or yellowish, and that which is reflected falls upon some other color, being mixed again by that, it takes some other mixture of the color.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>And this, suffering continuously though not perceptibly, is produced at times toward the sights, having been mixed from many colors, making the sensation of one of those that most prevail. Therefore also through water it appears more water-like, and the things in mirrors have colors similar to those of the mirrors. It is to be thought that it happens similarly concerning the air.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>So there are all colors mixed from three: that of the light, and those through which the light is seen, such as that of water and of air, and thirdly that of the underlying colors, from which the light happens to be reflected.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>But the white and transparent, when it is very thin, appears in color air-like; but upon the dense, a certain mist appears upon everything, just as upon water and glass and the air, when it is thick. For because the rays, owing to the density, are cut off from all sides, we are not able to see accurately the things within them.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>The air, when observed from nearby, seems to have no color (for owing to the thinness it is overpowered by the rays, being separated by them being denser and shining through it), but when observed at a depth, it appears in color nearly cyan-like owing to the thinness.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:3">
+<p>For where the light is lacking, it appears cyan-like, having been seized by darkness in this way. When thickened, just as also the water, it is the whitest of all.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>The things that are dyed take their colors from the things that dye. For many things are dyed by flowers that grow, many by roots, many by barks or woods or leaves or fruits. Still, many by earth, many by alum, and many also by ink. And those also by the juices of animals, just as the bright-red by purple.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>Some by wine, some by smoke, some by dust, some by the sea, like the hair of sea-creatures; for all these become reddish by the sea. And generally, whatever colors it has of its own.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>For always from all of them, while the colors enter into the pores of the things being dyed together with the moist and the warm, when it has been dried, it takes the hues from those things. Therefore also often it is washed out, when the flowers have shrunk from the pores.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>And the astringents also make many differences and mixtures in the dyeing, and the conditions of the things being dyed, just as it was said previously concerning the mixture. And the black of the wools is also dyed, but it does not become bright in the same way in color, because the pores of them are dyed as they enter into the flowers, while the intervening spaces of the hair take no dye.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>These things, being white, and being placed beside others in colors, make all the flowers appear brighter; but the black ones, on the contrary, [make them] shaded and dark. Therefore also that which is called the crocus becomes more flower-bright among the black ones than among the white ones; for thus the flower of them appears more vivid, being blended with the brightnesses of the black.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:4">
+<p>For in itself the intervening space of the pores is not seen because of smallness, just as neither that which has been mixed with copper is more distinct, nor anything else of such things. The colors of the things being dyed are altered because of the mentioned causes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>That the hair-coverings and the feather-coverings and the flowers and the fruits and all plants undergo all the changes of colors simultaneously with the cooking is evident from many things; but what are for each of the growing things the beginnings of the colors, and what changes they undergo from what, and for what reason they suffer these things, and even if some other difficulties happen to follow them, concerning all these things it must be examined from such sources.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>In all plants, indeed, the beginning of the colors is the pale-green; for the shoots and the leaves and the fruits become pale-green in their beginnings. One would see this also in the waters that are raining; wherever the water remains gathered for a longer time, in drying up again it becomes pale-green in color.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>According to reason it happens that this is first constituted in all growing things among the colors. For all waters, when they linger, become first greenish, being mixed with the brightnesses of the sun, and gradually becoming black, being again mixed with the greenish, they become pale-green.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For the moist, as has been said, aging and drying up in itself becomes black, just as also the sediments in the reservoirs; for of these, those which are always in water, all these become black because the moist, being cooled, does not dry up in itself, but as much as is drawn out and is sunned, it becomes pale-green because the yellow is mixed with the black.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Therefore, rather than the moist becoming black, the pale-green becomes strongly deep-green and leek-colored. Wherefore also of all the old shoots are much more black than the new ones; but the newer ones are more yellow because the moist in them has not yet become black.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For their growth becoming slower, and the moisture remaining for a long time, because the moist becomes black by being strongly cooled, it becomes leek-colored by being mixed with the unmixed black.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>In those in which the moist is not mixed with the brightnesses of the sun, the color of these remains white, unless, by remaining for a long time and being dried up, it becomes black beforehand. Therefore also those above the ground are pale-green first of all of those things growing, but those below the ground, stems and roots, are white.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>And the shoots, while being below the ground, are white; but when the earth is removed, from the beginning, as has been mentioned before, they all become pale-yellow because the moisture having filtered through the shoots into them has such a nature of color, and it is quickly consumed for the growth of the fruits; when however they no longer grow because the heat of the flowing-in nourishment no longer prevails, but on the contrary the moist is dissolved by the heat.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>When however all the fruits have been ripened, and the moisture existing in them having been thickened both by the sun and by the heat of the air, each takes on the colors from the plants, just as also those things dyed from flowers.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Therefore they are colored little by little, and especially those of them turned toward the sun and the breeze. So that all their colors change together with the seasons. And this is evident; for those of the pale-yellow color, having already been ripened, change into the color according to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For they become white and black and grey and yellow and blackish and shadowy and purple and wine-colored and saffron-colored and having almost all the differences of colors.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Since most of the colors are made from more colors blended with one another, it is evident that the colors in the plants must have the same mixtures; for the moist filtering through these, and flowing together with itself, takes on all the powers of the colors.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>And this having been thickened around the ripenings of the fruits both by the sun and by the heat of the air, each of the colors is composed according to itself, some more quickly and some more slowly, just as it happens concerning the dyeing of purple.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For when, having cut this, they drain all the moisture from it, and having poured this in, they boil it in pots, at first nothing at all is evident in the dyeing of the colors because each of them, being boiled little by little with the moist and the colors still existing in them mixing with one another, takes on many and varied differences; for it becomes black and white and saffron-colored and airy and then all these things having been boiled, so that because of the mixture nothing of the other colors is any longer evident by itself.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>The same thing happens also in the case of the fruits. For in many, because the cookings of the colors do not all happen at once, but some of them are composed first and others later, they change from others into others, just as the grape-clusters and the dates do.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For some of these at first become date-colored, and when the black is composed in them, they change again into the wine-colored; and finally they become blue-colored, when the date-colored is already mixed with much and unmixed black.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For the colors that come to be later, when they prevail, replace the earlier hues; and this is most evident in the case of the black fruits; for almost most of them, as has been said, while at the beginning changing from the pale, they become slightly date-colored and become reddish, but they quickly shift again from the reddish because of the unmixed black existing in such things.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>It makes it clear; for the twigs and the wools and the leaves of all such things are black because this hue exists most of all in them, since it is evident that even the black fruits participate in both colors; for the juice of all such things becomes wine-colored. And in their origin, the date-colored colors precede the black ones.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>It makes it clear; for the soils under the drippings, and generally wherever it happens that a moderate crystallization of waters occurs in shaded places, it changes everything first from the pale to the date-colored hue, and the soil becomes as if blood had been recently splashed upon this place, according to where the pale of the colors receives the digestion; and finally this too becomes strongly black and cyan-like.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Which also happens in the case of the fruits. That when colors arise later, whenever they prevail, it changes the color of the fruits, and through such things it is easy to perceive this.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For the fruit of the pomegranate and the leaves of the roses are at the beginning white, but the final state, when the juices in them are already being colored by the digestion, takes on a color, and changes again into the hue of the bright-red and the date-colored.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>But some have more colors upon them, as is the case with the pomegranate-apple of the myrtle and the unripe fruit of the olive; for this first becomes white, just as the fruit of the pomegranate does, and having become white it changes color again into the date-colored, and finally, having been mixed with much black, it becomes cyan-like.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Therefore also the leaves of the myrtle have those above being date-colored because their digestion happens more quickly, while those toward the beginnings are black, since this color already prevails in them, just as in the case of the fruit; for finally it becomes black.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>In those of the plants where there exists only one color, such as the white or the black or the date-colored or the bright-red, the fruits of all these always remain having the same nature of color, once they have changed from the pale into another hue.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>In some cases the flowers happen to be of the same color as the fruits, as is the case with the rose; for both its fruit and its flower become date-colored. In some cases, however, they differ greatly in color, as for example with the laurel and the citron; for the flower of both of these is yellow, while the fruit of some is black and of others date-colored.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>It is similarly the case with the apple tree; for of this, the flower is white turning purple, while the fruit is yellow. Of the quince, the flower is date-colored, while the fruit is either black or white, because the digestions of the juices existing in them occur at different times.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>This is easy to perceive from many things; for some of the fruits, as has been said, receive many differences simultaneously with the digestion. Therefore, it happens that the smells and the juices also accompany the flowers and the fruits being very diverse.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Even more so is this evident in the flowers themselves; for of the same leaf, one part is black and another date-colored, and in some, one part is somewhat white and another purple-like. This is not least evident in the iris; for this flower also has many variegations within itself because of the differences of digestion, just as also the grape-clusters, when they happen to be already digested.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Therefore, most of all it happens that the tips of the flowers are scorched, while those toward the beginnings become much less colored. For in some, the moisture is almost as if burnt away before receiving its proper digestion.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Therefore, some flowers remain in color, while the fruits, being scorched, change; for some, because of the smallness of the nourishment, are quickly scorched, while the fruits, because of the abundance of moisture, change into the colors according to nature all at once with the digestion. This is evident, as has been said before, also in the flowers that are dyed.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For those from the beginning, when those dyeing with purple immerse the crimson-flowers, they become dark-red and black and airy; but when the flower has been cooked sufficiently, it becomes bright, blooming, and brilliant.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Thus it is necessary that many of the flowers likewise change in colors to those of the fruits, and some exceed and some fall short of the colors according to nature, because the digestion of some is incomplete and of others it becomes complete.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>The flowers and the fruits, therefore, happen to differ from one another in colors for these reasons; but the leaves of most trees become yellow at the end because, as the nourishment fails, they happen to be dried out before they change into the color according to nature, since also some of the falling fruits become yellow in color because for these too the nourishment fails before the digestion.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>Furthermore, both the wheat and all things that grow; for these too become yellow at the end. For the moisture in them, no longer remaining black because they are dried out quickly, effects the change of the color.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>For while remaining black and being mixed with the pale-green, it becomes, as has been said, whitish; and as the black always becomes weaker, the color changes again little by little into the pale-green, and at the end it becomes yellow, since the leaves of celery and of the mallow and of certain others, when cut, become crimson.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:5">
+<p>However, whatever of these is dried out quickly, these become yellow because for these the nourishment fails before the digestion. The differences of the plants, therefore, most reasonably happen for the reasons that have been mentioned.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And the hair and the feathers and the skins of horses and oxen and sheep and humans and of all other animals become both white and grey and red and black for the same reason: white when the moisture, while still having its proper color under the digestion, is dried out; black, on the contrary, when the moisture around the skin in their generation, as in all other things, becomes black because of the quantity as it grows old and persists. For in all such cases both the skin and the skins become black.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And they are grey and red and yellow and have other colors, those in which the moisture is dried out before it changes completely into the black color within them. To those for whom this happens irregularly, the colors also become such as are variegated.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Therefore everything follows the skins and the color, since even of humans, those who are red-haired also have their hair become reddish-white, and those who are black have it black; and if leukē blooms in some part of the body, they all have the hairs white in this place, just as also the variegated ones of the animals.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>In this way all the hair and the feathers follow the skins, both those in part and those across the whole body. Similarly to these are the hooves and the claws and the beaks and the horns; for these also become black in those who are black, and white in those who are white, because in all these also the nourishment passes through the skin to the outer region.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>That this is the cause is not difficult to perceive from many things. For the heads of all children at the beginning become red because of the scarcity of nourishment. And this is evident; for the hairs first grow upon children for all as being weak and thin and short.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>As age advances, they become black again in those who were red because of the abundance of the nourishment flowing over. Similarly it is regarding the pubic area and the chin, when they first begin to grow pubic hair and a beard; and these become at first red quickly because of the scarcity of the moisture in them being dried up, and when more nourishment is brought to the place, they become black again.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Those on the body remain red for the longest time because of the deficiency of nourishment; since whenever they grow, it happens to these also to become black just as those on the pubic area and the head. This is evident; for whatever length the hairs have, for the most part those toward the body are blacker, and those toward the ends are yellower.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And those of sheep and horses and humans [are so], because the nourishment is brought to these places in the least amount, and is dried up quickly. And the plumage of black birds also becomes, those toward the body blacker than all, and those toward the ends yellower.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>In this same way also those around the neck, and generally whatever receives the nourishment shortly. This is clear; for before the turning white, all the hairs change and become red because the nourishment failing again is dried up quickly.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And the last [stage] is white, before the moisture becomes black, the nourishment being cast out from them. This is most evident in the beasts of burden; for all the hairs become white. For because the places are not able to draw the nourishment in the same way because of the weakness of the heat, the moisture being dried up quickly becomes white.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And those around the temples become white most of all, and generally around the weak and exhausted places. Moreover, in all cases it changes most of all to this color when it alters its own nature.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>For the hare has already become white, and the deer and the bear were once black; and similarly to these are the quail and the partridge and the swallow. For when they grow weak in their generation, all such things, because of the scarcity of nourishment, become white by being cast out before the proper time.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>In this way also those of children immediately keep the heads and the eyelids and the eyebrows white, just as for each of the others, toward old age, this affection happens clearly to all because of weakness and scarcity [of nourishment].</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Therefore also most of the animals that are white are weaker than those that are black; for before their growth is completed, because of the scarcity of nourishment, they become white by being cast out, just as also those of the fruits which happen to be diseased; for these, much more so, are cast out because of weakness.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>But those things that become white, differing greatly from the others, such as horses and dogs, all such change from the color according to nature into white because of good nourishment. For the moisture in such things, not remaining for a long time but being consumed because of growth, does not become black.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>For most of such things are moist and fleshy because of good nourishment. Therefore it does not change the white of the hairs. And this is evident; for the black ones, before the turning white, become red, since the nourishment already fails in them and is more cast out, and the last stage is white.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Yet some suppose that all things become black because their nourishment is cooked by the heat, just as the blood and each of the others, they err. For some of the animals become black immediately at the beginning, such as dogs and goats and oxen, and generally all those whose skins and hairs have nourishment at the beginnings, but less so as the age advances.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>And yet it was not necessary, but rather it was required that all hairs become black at the prime, during whatever time their strength and the heat are greatest, and more so that all become grey at the beginnings. For in all cases the heat becomes much weaker from the start than during the time when their hairs begin to turn white.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>This is also evident in the case of the white ones. For some immediately possess the whitest color, those which have the most nourishment at the beginnings, and in which the moisture is not dried up before the proper time; but as the age advances, they become yellow, because nourishment flowing to them later is less.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Those, however, which at the beginning become yellow, at the prime become whitest, just as the colors of birds change again when the nourishment in them fails. It is evident; for all of them become yellow and around the neck, and generally all those which turn yellow because of the nourishment in them failing.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>It is evident; for just as the red changes into the black and the black again into the red, so also the white into the yellow. This happens also in the case of plants; for some from the later digestion return again to the former. This is most evident especially in the case of the reed.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>For at the start the grains become purplish, and the leaves, because of the smallness of the nourishment being cooked; later they change again into the pale color, because much nourishment flows to them and the digestion is not equally able to prevail; finally, when the nourishment is already cooked, the color becomes purplish again.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Generally speaking, also regarding other hairs and feathers, all undergo changes, in some, as has been said, because of the nourishment in them failing, and in others the opposite, because it is in excess.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>For this reason, at different times of the age, hairs become both whitest and blackest, since even the feathers of ravens at the end change into the yellow color, because of the nourishment in them failing.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>As for hairs, none become of a purplish, or bright yellow, or green, or any other such color, because all such colors come to be from the rays of the sun mixing with them, whereas for all hairs the changes happen within the flesh of the moist, and they receive no mixing.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>This is evident; for even among feathers, nothing becomes of such color from the beginning, but all the variegated ones of birds are, as it were, black, such as the peacock and the dove and the swallow; later it receives all such variegations, since the digestion of them already occurs outside the body, both in the feathers and in the scales; so it happens, just as also with plants, that for these too the digestion of colors occurs outside the body.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg007.kit-eng1:6">
+<p>Therefore also the remaining animals, both the aquatic and the creeping and the shellfish, possess all kinds of forms of colors, since much of the digestion for these also occurs [outside]. Thus, regarding the colors, one would be most able to perceive the theory from the things that have been said.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

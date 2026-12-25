@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Artaxerxis Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0045.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 630 source words in 3 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="630"/><measure type="passages" quantity="3"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/174/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0045.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0045.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0021f7bdb85d22b5786d266cdc2fb685c76daf655b76978a793b06ab5b19ed2f, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 42a5d12354812b5f, chunks 4e4eb9e479ec732e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0045.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0045.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0045.tlg001.kit-eng1">
+<head>α′.</head>
+<p>Great King Artaxerxes writes these things to the governors of the one hundred and twenty-seven satrapies from India to Ethiopia. Having ruled over many nations, and having seized all the inhabited world which I wished, and not having been compelled to sin under my authority either proudly or unjustly toward those who are ruled, but presenting myself as equitable and mild, and having provided for peace and good order for them, I was seeking how it might happen for them to enjoy these things in every respect; and since I, through sobriety and justice, hold the first portion of glory and honor, and after me second, through faith and steadfast goodwill, Amanus, having pointed out to me with care that a hostile nation has been mixed among all men, which is alien to the laws and unsubmissive to kings and deviated in customs and hates the monarchy and is discordant with our affairs, I command all those identified by my second father Amanus, together with wives and children, to be destroyed, having shown no sparing, nor having been persuaded by pity more than by those sent to obey the letters. And I wish this to happen on the fourteenth day of the twelfth month of the current year, so that our enemies from everywhere, being destroyed in one day, may allow the rest to spend their life with us in peace.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0045.tlg001.kit-eng1">
+<head>β′.</head>
+<p>Great King Artaxerxes sends greetings to the governors and to those who are mindful of our affairs. Many, because of the greatness of the benefit and honor which they reaped through the excess of the kindness of those providing them, not only treat their inferiors with insolence, but did not hesitate to wrong the benefactors themselves, removing gratitude from among men, and because of the lack of goods which they had expected, having vented their rage upon the causes, they believe that the divine will forget these things and that the retribution from it will be escaped. And some of these, having been granted the guardianship of affairs by friends, persuaded those in power with false causes and slanders to take anger against those who had wronged in nothing, under which they were endangered to be destroyed. This is not for us to see as known from the more ancient things nor from report, but from those things which have been dared before our eyes; namely, that one should no longer attend to slanders and accusations, nor attempt to be persuaded by others, but judge whatever he himself knows to have been done, and if such things were the case, to punish, and if it were otherwise, to show favor, attaching himself to the deeds themselves but not to those speaking. Thus, Amanes, being a son of Amadathus and of the Amalekite race, being alien to the blood of the Persians, having been welcomed as a guest to us, enjoyed kindness toward all, to such an extent as to be addressed as my second father and to remain venerated and to carry with him among us the second rank of royal honor above all; he did not bear this good fortune, nor did he store up the greatness of the goods with a prudent mind, but he plotted against me for the kingdom and for my soul, to take away the cause of his power, my benefactor and savior Mordecai and Esther, our partner both in life and in rule, wickedly and with deceit, having requested their destruction; for in this manner, having deserted those who were well-disposed toward me, he wished to transfer the rule to others.</p>
+<p>But I, having considered the Jews who were delivered to destruction by the wanderer not as evil, but as conducting themselves in the best manner and adhering to the god who guarded the kingdom for me and for our ancestors, not only release them from the punishment of the letters sent by Aman, which you will do well not to heed, but I also wish them to obtain all honor; and the one who devised these things against them I crucified at the gates which are in Susa together with his generation, the god overseeing all having imposed this justice upon him. And I command you, having displayed the copy of the letter throughout the whole kingdom, to let the Jews live using their own laws in peace, and to assist them so that they may defend themselves against those who wronged them in the times in which they were unfortunate, on the thirteenth day of the twelfth month, which is Adar, on the same day; for the god has made this day a salvation for them instead of destruction. Let it be a good thing for those well-disposed toward us, and a reminder of the punishment of those who plotted. I wish, however, that both every city and every nation, should they disobey any of the things written, know that they shall be spent by fire and by iron. But the things written let them be posted throughout all our subject land, and let preparations be made in every way for the pre-written day, so that they may overcome the enemies.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

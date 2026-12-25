@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Anametresis Pontou (development)</title>
+<author>Anonymous</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:ggm0001.ggm001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 385 source words in 2 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="385"/><measure type="passages" quantity="2"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="deu">Karl Müller</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:ggm0001">Anonymous</author>
+
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>                            
+                            <biblScope unit="volume">1</biblScope>
+                            
+                        </monogr>
+                        <ref target="https://archive.org/details/geographigraeci00philgoog/page/424/mode/2up">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file ggm0001.ggm001.1st1K-grc1.xml, edition urn:cts:greekLit:ggm0001.ggm001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 1eb5357eeaaea5d768add36cb54d2d00526867335d42e695a1ad3257b46bb004, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+                <cRefPattern n="paragraph" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts paragraphs</p>
+
+                </cRefPattern>
+
+                <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts chapters</p>
+                </cRefPattern> 
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units fa2307e96efe77a8, chunks 61e50ce48f4a06fd, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1">
+<div n="urn:cts:greekLit:ggm0001.ggm001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:1">
+<head>ANONYMOUS MEASUREMENT OF THE INHABITED WORLD OR ACCORDING TO A SUMMARY.</head>
+<p>It is necessary to know that the perimeter of all the earth is twenty-five myriad and two thousand stadia; but the length of our inhabited world from the mouth of the Ganges to Gades is eighty-three thousand eight hundred stadia; and the width from the Ethiopian sea to the Tanais river is three hundred and fifty thousand stadia; and the space between the Euphrates and Tigris rivers, which is called Mesopotamia, has a distance of three thousand stadia. This measurement was made by Eratosthenes, the most learned of the ancients.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<head>THE PERIMETER OF THE PONTUS.</head>
+<p>From Byzantion to Sosthenion eighty stadia, ten and a half miles; and from Sosthenion to the Hieron forty stadia, five and a half miles; the total sixteen miles. And from the Hieron of Zeus Ourios, that is, the mouth of the Pontus, to the sacred mouth of the Ister river three thousand six hundred forty stadia, four hundred eighty-five and a half miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>And from the Hieron of Zeus Ourios to the Borysthenes river, which is also called Danapris, fifty thousand six hundred stadia, seven hundred forty-six and a half miles. And from the Hieron of Zeus Ourios to the city of Porthmias, which is at the end of the European parts of the Pontus, at the mouth of the Maeotis lake, that is, the Bosphorus called Cimmerian, eleven thousand one hundred stadia, one thousand four hundred eighty miles. It is said that the circumnavigation of the Pontic Europe is equal to the circumnavigation of the Asian parts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>And from the Hieron of Zeus Ourios to Amisus four thousand six hundred sixty stadia, six hundred twenty and a half miles. And from Amisus to the Phasis river three thousand eight hundred two stadia, five hundred seven miles. And from the Phasis river to the mouth of the Maeotis lake, that is, to the village of Achilleion, four thousand twenty-five stadia, five hundred thirty-six and a half miles, so that there are from the Hieron of Zeus Ourios to the mouth of the Maeotis lake twelve thousand four hundred eighty-seven stadia, one thousand six hundred sixty-five and a half miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>Together the circumnavigation of the Euxine Pontus is made, both of the right parts of the Pontus by Asia and of the left parts of the Pontus by Europe, from the Hieron of Zeus Ourios, twenty-three thousand five hundred eighty-seven stadia, three thousand one hundred forty-five miles. And there is also the circumnavigation of the Maeotis lake nine thousand stadia, one thousand two hundred miles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>Concerning the stadion. The stadion has four hundred cubits, eight hundred feet, one hundred thirty-three and a half fathoms.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>Concerning the mile. The mile has seven and a half stadia, three thousand cubits, six thousand feet.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:ggm0001.ggm001.kit-eng1:2">
+<p>Concerning the year. In total it has eight thousand seven hundred sixty-six hours, three hundred sixty-five and a quarter days.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

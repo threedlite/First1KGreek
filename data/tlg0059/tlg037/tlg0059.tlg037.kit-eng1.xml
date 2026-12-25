@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Definitiones (development)</title>
+<author>Plato</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0059.tlg037.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,726 source words in 6 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1726"/><measure type="passages" quantity="6"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+  <monogr>
+   <author>Plato</author>
+   <title xml:lang="lat">Platonis Opera</title>
+   <editor>John Burnet</editor>                       
+   <imprint>
+    <pubPlace>Oxford</pubPlace>
+    <publisher>Clarendon Press</publisher>
+    <date>1915</date>
+   </imprint>
+   <biblScope unit="volume">5.2</biblScope>
+  </monogr> 
+  <ref target="https://archive.org/details/p2operarecognovitb05platuoft/page/n251/mode/1up?">Internet Archive</ref>
+ </biblStruct> 
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0059.tlg037.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0059.tlg037.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c85d87b50437ad7e43e3ab0962020c65ab87abe19eaf4d2c0d26606e75d01b71, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern n="work" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4108bc9b84d37cef, chunks c781f251e5ca770f, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0059.tlg037.kit-eng1">
+<div n="urn:cts:greekLit:tlg0059.tlg037.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="work" n="1" xml:base="urn:cts:greekLit:tlg0059.tlg037.kit-eng1">
+<head>TERMS</head>
+<p>Eternal is that which is according to all time and having been prior and now not destroyed.</p>
+<p>God is an immortal living being, self-sufficient for happiness; an eternal essence, the cause of the nature of the good.</p>
+<p>Genesis is motion toward essence; the acquisition of essence; a journey toward being.</p>
+<p>The sun is celestial fire; it is the only star visible by day that is to be seen from dawn until evening; the greatest eternal animate living being.</p>
+<p>Time is the motion of the sun, the measure of transport.</p>
+<p>Day is the course of the sun from the easts toward the wests; the light opposite to night.</p>
+<p>Dawn is the beginning of the day; the first light from the sun. Noon is the time in which the shadows of bodies participate in the least length.</p>
+<p>Evening is the end of the day.</p>
+<p>Night is the darkness opposite to day; the deprivation of the sun.</p>
+<p>Chance is transport from the unknown to the unknown, and the cause arising from the automatic of a fortunate action.</p>
+<p>Old age is the wasting away of an animate being coming to be by time.</p>
+<p>Wind is the motion of air around the earth. Air is an element, therefore all motions according to place are according to nature.</p>
+<p>Heaven is a body containing all sensible things except for the highest air itself.</p>
+<p>Soul is that which moves itself; the cause of vital motion in living beings.</p>
+<p>Power is that which is productive in itself.</p>
+<p>Sight is a discriminative habit of bodies.</p>
+<p>Bone is marrow frozen by heat.</p>
+<p>Element is that which brings together and dissolves composites.</p>
+<p>Virtue is the best disposition; a habit of a mortal living being praiseworthy in itself; a habit by which the one possessing it is called good; a just communion of laws; a disposition by which the one possessing it is called completely noble; a productive habit of good order.</p>
+<p>Prudence is a productive power in itself of human happiness; the knowledge of goods and evils; a disposition by which we judge what is to be done and what is not to be done.</p>
+<p>Justice is the concord of the soul with itself, and the good order of the parts of the soul toward one another and concerning one another; a distributive habit of that which is according to merit for each; a habit by which the one possessing it is elective of those things appearing to him as just; a habit obedient to law in life; a social equality; a servant habit of laws.</p>
+<p>Temperance is a moderation of the soul concerning the desires and pleasures that come to be in it according to nature; a harmony and good order of the soul toward the pleasures and pains according to nature; a concord of the soul toward ruling and being ruled; a self-action according to nature; a good order of the soul; a rational discourse of the soul concerning beautiful and shameful things; a habit by which the one possessing it is elective and cautious of those things which are necessary.</p>
+<p>Courage is a habit of the soul unmoved by fear; a military boldness; a science of things according to war; a self-control of the soul toward fearful and terrible things; a boldness servant to prudence; a right-boldness upon the expectation of death; a preservative habit of right reasonings in dangers; a strength counterposed to danger; a persevering strength toward virtue; a tranquility of the soul concerning the terrible and bold things appearing according to right reason; a safety of opinions not evident concerning the terrible things and an experience of war; a habit adhering to law.</p>
+<p>Self-control is a persevering power of pain; a following of right reasoning; a power not overstepping that which has been assumed by right reasoning.</p>
+<p>Self-sufficiency is a perfection of the acquisition of goods; a habit by which those possessing it rule themselves.</p>
+<p>Equity is a lessening of just and advantageous things; a moderation in contracts; a good order of the rational soul toward beautiful and shameful things.</p>
+<p>Endurance is a patience of pain for the sake of the beautiful; a patience of labors for the sake of the beautiful.</p>
+<p>Boldness is an unexpectedness of evil; a non-terrification because of the presence of evil.</p>
+<p>Freedom from pain is a habit by which we are not fallen into pains. Diligence is a productive habit of whatever it has taken up; a voluntary endurance; a habit unshakeable toward labor.</p>
+<p>Modesty is a voluntary withdrawal from boldness justly and toward the best having appeared; a voluntary grasping of the best; a caution of right censure.</p>
+<p>Liberty is a hegemony of life; a self-mastery over everything; an authority of the self in life; a frugality in use and in the acquisition of property.</p>
+<p>Generosity is a habit toward managing wealth as is necessary; an addition and acquisition of property as is necessary.</p>
+<p>Gentleness is a state of movement of that which is under anger; a symmetrical mixture of the soul.</p>
+<p>Orderliness is a voluntary submission to the best having appeared; a good order concerning the movement of the body.</p>
+<p>Happiness is a good composed out of all goods; a self-sufficient power toward living well; a perfection according to virtue; a self-sufficient benefit of a living being.</p>
+<p>Magnificence is a worthiness according to right reasoning, the most august.</p>
+<p>Quick-wittedness is a brilliance of the soul, according to which the one possessing it is perceptive of what is necessary for each thing; a sharpness of mind.</p>
+<p>Kindness is a disposition of character that is uncomplicated along with reasonable; a nobility of character.</p>
+<p>Noble-mindedness is a volitional habit of the best things.</p>
+<p>Magnanimity is a use of wit toward those things that happen; a magnificence of soul along with reason.</p>
+<p>Philanthropy is a habit of a well-conducted character toward the friendship of man; a beneficial habit toward men; a relationship of grace; memory along with benevolence.</p>
+<p>Piety is justice concerning the gods; a voluntary therapeutic power toward the gods; a right conception of the honor of the gods; the science of the honor concerning the gods.</p>
+<p>The good is that which is for its own sake.</p>
+<p>Fearlessness is a habit according to which we are not fallen into fears.</p>
+<p>Apathy is a habit according to which we are not fallen into passions.</p>
+<p>Peace is the stillness upon warlike hostilities.</p>
+<p>Complacency is a laxity of the soul; an apathy of that which is like spirit.</p>
+<p>Dexterity is a disposition according to which the one possessing it is perceptive of his own end.</p>
+<p>Friendship is concord for the sake of beautiful and just things; a choice of the same life; an agreement of opinion concerning choice and action; concord concerning life; a fellowship along with goodwill; a fellowship of doing and receiving good.</p>
+<p>Nobility is the virtue of a noble character; a well-conductedness of soul toward words or actions.</p>
+<p>Choice is a right testing.</p>
+<p>Goodwill [choice] of man toward man is a welcoming.</p>
+<p>Familiarity is a fellowship of the same kind.</p>
+<p>Concord is a fellowship of all existing things; an agreement of thoughts and conceptions.</p>
+<p>Love is a complete acceptance.</p>
+<p>Political science is the science of beautiful and advantageous things; a productive science of justice in a city.</p>
+<p>Companionship is friendship according to habit among those born in the same age.</p>
+<p>Prudence is the virtue of an innate calculation.</p>
+<p>Faith is a right conception of things being as they appear to one; a stability of character.</p>
+<p>Truth is a habit in affirmation and negation; the science of true things.</p>
+<p>Will is a desire along with right reason; a reasonable longing; a longing along with reason according to nature.</p>
+<p>Counsel is an exhortation to another for the sake of action, as to what manner one must act.</p>
+<p>Opportunity is the attainment of a time in which one must undergo something or do something.</p>
+<p>Caution is a guarding against evil; the care of guarding.</p>
+<p>Order is the similarity of all things that are toward one another in work; a symmetry of fellowship; the cause of the symmetry of all things that are toward one another [for the sake of learning].</p>
+<p>Attention is a tuning of the soul toward learning.</p>
+<p>Intelligence is the speed of learning; a good growth of plants; a virtue in nature.</p>
+<p>Teachability is a brilliance of the soul toward the speed of learning.</p>
+<p>Law is a sovereign decision concerning a disputed matter.</p>
+<p>Justice is a dispute concerning whether one does wrong or not.</p>
+<p>Good order is obedience to noble laws.</p>
+<p>Cheerfulness is joy in the works of the temperate man.</p>
+<p>Honor is a giving of goods among those given for the sake of virtue in actions; a worth from virtue; a form of dignity; the preservation of worth.</p>
+<p>Eagerness is the manifestation of practical choice.</p>
+<p>Grace is a voluntary benefit; a return of good assistance in the right time.</p>
+<p>Concord is the agreement of rulers and ruled as to how it is necessary to rule and be ruled.</p>
+<p>Polity is a fellowship of a multitude of humans self-sufficient for the sake of happiness; a lawful fellowship of a multitude.</p>
+<p>Foresight is a preparation for some future thing.</p>
+<p>Counsel is a reflection concerning how future things are advantageous.</p>
+<p>Victory is a controlling power regarding a contest.</p>
+<p>Resourcefulness is a controlling clarity of that which is spoken.</p>
+<p>Gift is an exchange of grace.</p>
+<p>Opportunity is the peak of time toward that which is advantageous; a time cooperating with some good thing.</p>
+<p>Memory is a disposition of the soul guarding the truth existing within it.</p>
+<p>Notion is a tuning of the intellect.</p>
+<p>Understanding is the beginning of science.</p>
+<p>Purity is a caution regarding sins toward the gods; the care of the honor of god according to nature.</p>
+<p>Divination is a science revealing an action without proof.</p>
+<p>Mantic art is a theoretical science of the existing and the future for a mortal living being.</p>
+<p>Wisdom is an unhypothetical science; a science of those things that always exist; a theoretical science of the cause of existing things.</p>
+<p>Philosophy is a longing for the science of those things that always exist; a theoretical habit of the true, how it is true; a care of the soul with right reason.</p>
+<p>Science is an apprehension of the soul unalterable by reason; a power of apprehending some thing or things unalterable by reason; a true reason upon the intellect unalterable.</p>
+<p>Opinion is an apprehension alterable by reason; a calculative perception; an intellect falling into falsehood and truth by reason.</p>
+<p>Sensation is a perception of the soul; a motion of the mind; an import into the realm of humans through the body, from which there becomes an irrational power of the soul for knowing through the body.</p>
+<p>Habit is a disposition of the soul according to which we are said to be certain kinds of people.</p>
+<p>Voice is a flow through the mouth from the intellect.</p>
+<p>Logos is the voice of a letter, expressive of each of existing things; a dialect composed of names and verbs without melody.</p>
+<p>Name is an uncomposed dialect interpreting both that which is predicated according to essence and everything not spoken as being in itself.</p>
+<p>Dialect is the voice of a human being of a letter; and a certain common interpreting sign without melody.</p>
+<p>Syllable is a lettered joint of human voice.</p>
+<p>Term is a logos composed from difference and genus.</p>
+<p>Proof is a demonstration of the invisible.</p>
+<p>Demonstration is a true syllogistic logos; a manifest logos by means of things previously known.</p>
+<p>An element of voice is an uncomposed voice, the cause for other voices to be voices.</p>
+<p>Beneficial is the cause of well-being; the cause of the good.</p>
+<p>Advantageous is that which leads toward the good.</p>
+<p>[Beautiful is the good.]</p>
+<p>Good is the cause of salvation for those who exist; the cause of everything tending toward itself, from which it happens that those things which must be chosen are chosen.</p>
+<p>Prudent is the orderly part of the soul.</p>
+<p>Just is a law's ordinance producing justice.</p>
+<p>Voluntary is that which leads one to it; that which is choosable in itself when it is constituted according to reason.</p>
+<p>Free is that which rules itself.</p>
+<p>Moderate is the mean of excess and deficiency, and that which suffices according to art.</p>
+<p>Measure is the mean of excess and deficiency.</p>
+<p>A prize is a reward of virtue choosable for its own sake.</p>
+<p>Immortality is an animate essence and an eternal abiding.</p>
+<p>Holy is a service of god pleasing to god.</p>
+<p>Festival is a time sacred according to laws.</p>
+<p>Human being is an animal wingless, two-footed, flat-nailed; that alone of existing things which is receptive of the science according to logoi.</p>
+<p>Sacrifice is a gift of a victim to god.</p>
+<p>Prayer is a request by humans for goods or for those things appearing as such from gods.</p>
+<p>King is one ruling according to laws without a superior; a ruler of political organization.</p>
+<p>Rule is the care of the whole.</p>
+<p>Authority is a commission of law.</p>
+<p>Lawgiver is a maker of laws according to which one must live as a citizen.</p>
+<p>Law is a decree of a multitude, political, not limited to a certain time.</p>
+<p>Hypothesis is an unproven principle; a summarization of a logos.</p>
+<p>Decree is a political ordinance limited to a certain time.</p>
+<p>Political is one knowledgeable in the organization of a city.</p>
+<p>City is the dwelling of a multitude of human beings using common decrees; a multitude of human beings being under the same law.</p>
+<p>The virtue of a city is the state of a right polity.</p>
+<p>Warfare is experience of war.</p>
+<p>Alliance is a partnership of war.</p>
+<p>Salvation is an uninjured preservation.</p>
+<p>Tyrant is one ruling a city according to his own reason.</p>
+<p>Sophist is a paid hunter of young, wealthy, and distinguished people.</p>
+<p>Wealth is a possession proportionate to happiness; a property of things contributing to happiness.</p>
+<p>Deposit is a gift with trust.</p>
+<p>Catharsis is the separation of worse things from better things.</p>
+<p>To conquer is to prevail over that which is contested.</p>
+<p>A good man is one such as to perform good things for a human being.</p>
+<p>Prudent is he having moderate desire.</p>
+<p>Self-controlled is he ruling the opposing parts of the soul by right reasoning.</p>
+<p>Noble is he perfectly good; he having his own virtue.</p>
+<p>Intuition is reason with grief without logos.</p>
+<p>Dullness is slowness in learning.</p>
+<p>Despotism is an unaccountable just rule.</p>
+<p>Anti-philosophy is a habit according to which the possessor is a hater of logos.</p>
+<p>Fear is a shock of the soul upon the expectation of evil.</p>
+<p>Spirit is a violent impulse without calculation, the order of an irrational soul.</p>
+<p>Shock is fear upon the expectation of evil.</p>
+<p>Flattery is conversation for the sake of pleasure without the best; a conversational habit for pleasure exceeding the moderate.</p>
+<p>Anger is a summons of the spirited part toward being punished.</p>
+<p>Hubris is injustice leading toward dishonor.</p>
+<p>Incontinence is a violent habit contrary to right calculation toward things seeming to be pleasant.</p>
+<p>Hesitation is flight from pains; a cowardly perception of impulse.</p>
+<p>Principle is the first cause of being.</p>
+<p>Slander is a separation of friends by word.</p>
+<p>Opportunity is that in which each thing is advantageous to suffer or to do.</p>
+<p>Injustice is a habit of contempt for laws.</p>
+<p>Want is a diminution of goods.</p>
+<p>Shame is fear upon the expectation of dishonor.</p>
+<p>Pretension is a habit of feigning a good or goods which do not exist.</p>
+<p>Error is an action contrary to right calculation.</p>
+<p>Envy is grief upon the goods of friends, either existing or having come to be.</p>
+<p>Shamelessness is a habit of the soul enduring dishonor for the sake of gain.</p>
+<p>Rashness is an excess of boldness toward fears which one ought not to have.</p>
+<p>Ambition is a habit of the soul preferring it above all expense without calculation.</p>
+<p>Badness of nature is vice in nature and error according to nature; a disease according to nature.</p>
+<p>Hope is the expectation of good.</p>
+<p>Madness is a habit destructive of true apprehension.</p>
+<p>Talkativeness is an incontinence of irrational speech.</p>
+<p>Contrariety is the greatest separation of those falling under the same genus according to some difference.</p>
+<p>Involuntary is that which is performed contrary to intention.</p>
+<p>Education is a therapeutic power of the soul.</p>
+<p>Instruction is the transmission of education.</p>
+<p>Law-giving is the productive science of a good city.</p>
+<p>Admonition is a corrective discourse from opinion; a discourse for the sake of averting error.</p>
+<p>Help is the prevention of evil being or becoming.</p>
+<p>Punishment is a therapy of the soul upon an error having been committed.</p>
+<p>Power is excellence in action or in word; a habit according to which the possessor is able; strength according to nature.</p>
+<p>To save is to make unharmed.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

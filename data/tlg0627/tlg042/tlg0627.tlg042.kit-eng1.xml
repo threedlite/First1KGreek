@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg042.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+            <author>Hippocrates</author>
+            <editor>Émile Littré</editor>
+            <imprint>
+              <publisher>Baillière</publisher>
+              <pubPlace>Paris</pubPlace>
+              <biblScope unit="volume">8</biblScope>
+              <biblScope unit="pp" from="554" to="574">554-574</biblScope>
+              <date>1853</date>
+            </imprint>
+          </monogr>
+  <ref target="https://hdl.handle.net/2027/ucm.532135213x?urlappend=%3Bseq=604">HathiTrust</ref>
+        </biblStruct>    
+        
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg042.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg042.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c2dc67131bcc4b37c3b74312c1d3702be7b97d4faff7f23c7526c911b411e748, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        
+        <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg042.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<head>ON GLANDS.</head>
+<p>Concerning the glands of the isthmus, it is thus. Their nature is spongy, thin and porous, and they are neither like the flesh of the rest of the body, nor anything else similar to the body, but are soft and have frequent veins; if indeed one cuts through them, the hemorrhage is profuse; the appearance is white and like phlegm, and to the touch like wool; and if one works them with the fingers, having applied much force, the gland releases an oily liquid, and it itself is fragmented much and is destroyed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>They do not ache by themselves, but with the rest of the body, when they ache; either through a specific disease; and for a short time they ache together with the body. The diseases become tumors, and boils break out, and the body has fire; and they suffer these things, when they are filled with the moisture flowing from the rest of the body into them; and it flows from the rest of the body through the veins, because many hollow ones have been stretched through them, so that the liquid follows easily into them whatever they draw; and if the flow is much and diseased, the glands bring the rest of the body to a state of exhaustion; thus fever is ignited, and the glands are swollen and inflamed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>Glands are found in the body more numerous or larger in the cavities themselves and in the joints, and wherever there is moisture in other places, and according to the blood-like regions; some, as they receive that which flows from above into the cavities, draw it upon themselves, and others, so as to receive the moisture becoming again from the pains, erode the abundance wherever the joints are. Thus there is no edema in the body; for if something were to happen immediately, edema would not follow after; for both the much and the little will be absorbed into the glands.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>And in this way the glands, making a profit from the excess of the rest of the body, are nourishment and fellow-nourishers for themselves; so that wherever there are marsh-like areas, there also are glands; the sign is, wherever there is a gland, there also are hairs; for nature makes glands and hairs, both of which take the same necessity, the former for that which flows over, as has also been said before; and the hairs have their timely supply from the glands; they grow and increase, collecting both the excess and that which is squeezed toward the extremities. But where the body is dry, there is neither gland nor hair; but the soft and moving and moist parts have glands in this way and hairs; and there are glands also according to the hollow of the throat here and there on each side according to the slaughtering-veins of the neck, and hairs there on each side; upon the armpits are glands and hairs; the groins and the pubic region are like armpits, glands and hairs. These are hollows in the body and channels for the possession of moisture; for these also move and are stirred most of all those things in the body.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>But the other parts that have glands alone, such as the intestines—for these also have glands for the omentum which are larger—do not have hairs. For in the marshes of the earth and in moist places the seed neither grows nor does it wish to ascend above the earth, but it is washed away and is choked by the excess; for the seed is oppressed. And in the intestines the multitude and the much moisture are also oppressive, and hairs would not grow. The glands there are larger than those in other parts of the body; and the glands in the intestines distribute themselves by compressing the fluid, and the intestines receive the moisture from the organs and settle it upon the omenta; and the omentum is permeated by the glands.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>The kidneys also have glands; for these are provided with much moisture; and these glands are larger than the other glands; for the flowing liquid does not stay in the kidneys, but flows through down to the bladder, so that whatever they profit from the ureters, this they draw toward themselves.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>And there are other glands in the body, small and very many, but I do not wish to deviate from the subject; for the writing is for the timely matters. Now I shall return to the discourse, and I will speak concerning the glands of the neck. The neck has glands in its parts here and there on either side, and these glands are called parotid glands; their use is such: the head lies above, being hollow and circular and full of the moisture from the rest of the body surrounding it; and at the same time the body sends up various vapors upward into the head, which the head again lets back. For the flowing liquid cannot remain not having a seat there, unless it pains the head, then it does not let it go, but holds it there; but when it lets the attraction go into the glands, the flow occurs, and the stream pains nothing, provided that it be little and proportionate and the glands be self-controlling. For if much flows in sharply, if it be sharp and sticky, it becomes inflamed and swells and the neck is stretched, and thus it proceeds to the ear; and if into both parts, each one; but if into one, it pains that one. If however the flow be phlegmatic and much and sluggish, it becomes inflamed also in this way; and the inflammation, the liquid being stagnant, becomes boils; these are the worse diseases of the neck.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>In the armpits it flows by a thin stream also here, but when there is a multitude, sharp and ichorous, then tumors are produced in this way. According to these same things, also in the groin the gland draws the moisture from those lying above; otherwise if it takes a multitude, it becomes inflamed in the groin and is suppurated and becomes inflamed similarly to the armpit and the neck; the same things it seems to provide, both goods and evils. And these are concerning these things.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>The intestines have much fullness from foods and drinks; they also have moisture under the skin; all this is similar to that of the previous part; it does not produce many diseases, just as it happens in the joints; for the glands there are frequent and non-swelling, and not hollow, and they do not seek a great multitude one from another, since because each rather desires to exceed, none then is able to have a multitude, but a little of each flows by a thin stream into the joint, being divided into many; there is equality among themselves.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>The head also has glands, the brain being similar to a gland; for the brain is both white and soft, just as glands are, and it produces for the head the same goods as those for the glands, because of the things mentioned to me, the brain, acting as a regulator, drains away the moisture, and sends the most of that which flows toward the outer extremities. The brain is larger than the other glands, and the hairs are larger than the other hairs; for the brain is larger and lies in a wide space in the head.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>It produces diseases both lesser and greater than the other glands; it produces them when it sends its own excess toward the lower parts of the body. Flows from the head are until the wrist, through the ears according to nature, through the eyes, through the nostrils; these are three; and others through the palate into the pharynx, into the stomach; others through veins toward the spinal cord, into the hips, all being seven.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>These are the waste products of the brain departing; and if they did not depart, it would be a disease for it. So it is also for the rest of the body, if they depart toward the interior and not outward, and there is much distress for them, and it produces ulcers internally; and if the brain should send a sharp flow, it consumes the membranes and produces ulcers; and if that which flows on is a multitude descending, the channel does not endure it, as it is dragged down by the multitude of that which descends; and while sending out that which flows over, and receiving another, it always restores itself to the same state; it draws the fluids and produces diseases. Both in negligence they exhaust nature; and if it suffers, there are two evils; for as for the sufferings of nature, the previously mentioned channels bear the multitude with difficulty, and they will be pained by that which is irrational and not accustomed; and the brain possesses a swelling and itself is not healthy; but if it should be bitten, it possesses much disturbance, and the mind becomes senseless, and the brain is strained and draws the whole man, and sometimes he does not speak and is choked, the suffering being named apoplexy. At other times the flow itself does not make it sharp, but being a multitude that has fallen in, this causes pain, and the judgment is disturbed, and he wanders thinking different things and desiring different things; carrying the character of the disease, he has become corrupted with mocking and strange phantasms.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>Another flow is toward the eyes, ophthalmias, and the visions swell. But if the catarrh is toward the noses, they will be pained in the nostrils, and nothing else severe; for the paths of these are wide and sufficient to punish them; and moreover the departing matter will go straight. But the ears have a winding and narrow passage; and the brain is pressed against them being near them; and suffering this disease, it separates much according to the ear from the thick flow over time, and it is limited, and a foul pus flows. Thus toward the outside the flows are evident to the eye and not entirely deadly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>But if the flow be backward through the upper-neck, the phlegm arriving into the belly, the bellies of these flow indeed, but they do not fall ill; while the phlegm is waiting below, they are distressed. The sufferings are chronic; for others through the upper-neck upon the pharynx, if it flows much and for a long time, the diseases are wasting; for the lungs are eroded by the phlegm, and pus is produced; this eats away the lungs, and those falling ill are not easily recovered; and the opinion of the physician, whether he be good or resourceful, is in many things useless against the pretext. Another disease is through the veins upon the spinal marrow from catarrh of the head; and here it strikes upon the sacred bone, the spinal marrow leading the effluence, and it settles in the sockets of the hips; it causes wasting of the hips, and the man withers hither and thither, and does not wish to live; for it quickly pains the spine, and at the same time both feet and thighs are affected, and they are always completely destroyed over a long time being worn away, and thus he is wretched and will die. These things have been said to me concerning flows from the head.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>And sufferings of the brain are other diseases, delusions and manias, and all are dangerous, and the brain and the other glands are pained; for there is both a tension and another junction here again of the body.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>But also glands in the breasts are called breasts, and they are distinguished by the fact that they produce milk; but those which do not produce milk, do not; for women produce it, but men do not produce it. In women, the nature according to the glands is thin, as is the rest of the body, and they alter the nourishment, which they draw toward themselves, into milk; and from the uterus it comes to the breasts for the nourishment of the child after birth, which it presses out and casts the surplus upward, being constricted by the embryo. In males, both the constriction and the density of the body contribute greatly to the glands not being large; for the male is firm and like thick blood to one who sees and touches; but the female is thin and soft and like wool to one who sees and touches; so that the thin and soft does not reject the moisture; but the male would not receive anything, being both thick and hard, and labor strengthens his body, so that he has no way through which he may take in the surplus. Thus this reasoning necessitates that the chest and breasts and the rest of the body be soft and tender in women, both because of the fluidity and because of the things mentioned before; but for men, the opposite.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0627.tlg042.kit-eng1">
+<p>Breasts also produce tumors and inflammations, wasting away the milk; but they have benefits similar to those mentioned before; they remove the excess of the rest of the body. Evidence is found in women in whom a breast is removed by disease or some other misfortune; and the voice becomes bold, and there is moisture in the stomach, and they spit, and they suffer pain in the head, and from these things they fall ill; for a poison from the uterus and the flowing milk, as it moves forward and upward into the organs, those organs which have no home, happens to encounter the principal organs of the body, the heart and lung, and they are suffocated.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

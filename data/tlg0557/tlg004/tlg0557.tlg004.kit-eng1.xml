@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Gnomologium Epicteteum (e Stobaei libris 1-2) (development)</title>
+<author>Epictetus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0557.tlg004.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,180 source words in 8 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2180"/><measure type="passages" quantity="8"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epicteti Dissertationes ab Arriano Digestae</title>
+            <editor>Heinrich Schenkl</editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1916</date>
+            </imprint>
+          </monogr>
+          <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015065316021&amp;view=2up&amp;seq=596">HathiTrust</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0557.tlg004.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0557.tlg004.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0fbb4b3bbd24adb669f1927144feebc80d96e4c151c27ae027ae31351ae953a2, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts section</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8a215b760cb24309, chunks 3bc11f7d8d88ea96, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<div n="urn:cts:greekLit:tlg0557.tlg004.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Of Epictetus. Honor the gods with a just and measured disposition, but do not flatter them with immoderate gifts; for neither does god rejoice in flattery, nor does the one who flatters honor the divine.</p>
+<p>Sacrifice to the gods not whenever you become wealthy, but whenever you become wise, for to be wealthy is also the lot of the unfortunate, but to be wise is the property of the happy alone.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Do not continuously ask from the gods for health of body, but rather seek sobriety of soul; and you will neither fall ill easily nor, while ill, be dissatisfied.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Do not ask from the gods those things which you desire, but rather seek from the gods that you may be liberated from that desire. Then the gods listen to you, whenever you pray not concerning the pleasant things, but concerning the beautiful things. And then they will give you the beautiful things, whenever you rejoice not in pleasure, but in virtue.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Remember to ask great things from the great; for they would not give small things. Nothing is greater and higher than god; he who prays fervently to the gods asks for divine things, which no fleshy and earthly passion touches.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Of Epictetus. Just as you do not hate the bee because of the sting, but care for it because of the fruit, so let a friend not be turned away because of a reprimand, but be loved because of the goodwill.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Flatterers resemble hornets; for they are both idle and without a sting and consume the labors of others. Envious people resemble wasps; for they are both striking and resourceful and unyielding and useless. Good people resemble bees; for they are both industrious and self-working and domestic and resourceful and gentle and receptive to reprimand and social. Thus, if you wish, being a friend, to spend your time with many friends, imitate the bee; let your swarm be clean of hornets and wasps.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Test those who enter into friendship with you not by what they will give to you, but by what they keep for themselves and grant to themselves and have promised and disposed.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0557.tlg004.kit-eng1">
+<p>Not money is the friend, but the friend is money. And money would never produce friendship, just as god does not produce earth; but friendship could acquire money in other ways, just as god acquires earth.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

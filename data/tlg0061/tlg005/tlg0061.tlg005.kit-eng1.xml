@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Pseudo-Lucian</author>
+<editor role="translator">translate_kit 1.3.0 (bc6093c-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0061.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 15,675 source words in 69 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="15675"/><measure type="passages" quantity="69"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Luciani Samosatensis Opera</title>
+                <author>Lucian</author>
+                <editor>Karl Jacobitz</editor>
+                <imprint>
+                    <publisher>Teubner</publisher>
+                    <pubPlace>Leipzig</pubPlace>
+                    <date>1913</date>
+                </imprint>
+                <biblScope unit="volume">3</biblScope>
+            </monogr>
+            <ref target=" https://archive.org/details/operaexrecogniti03luciuoft/page/454/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0061.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0061.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 8de4320b5cdf270b9585ea5b0a67c3c4f50818bfa184a228d972e7b6811ac3a3, fetched 2026-12-01; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+             <cRefPattern n="line" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:l[@n='$1'])">
+                 <p>This pointer pattern extracts line</p>
+             </cRefPattern>
+         </refsDecl>
+     
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (bc6093c-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (bc6093c-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units d7d759caae02a3a9, chunks 245ac6c95bf26a59, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0061.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0061.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<l n="0">Okypous became the son of Podaleirion and Astasia, excelling in beauty and strength, and not neglecting the gymnasia or the hunting grounds. And many times, observing those who were held by the unyielding Podagra, he mocked them, saying that the passion was nothing at all. The goddess therefore becomes indignant and enters through the feet. And while he is resisting and denying vigorously, the goddess places him entirely on his back. The scene of the drama is situated in Thebes; and the chorus consists of local podagrics. They have exposed Okypous. And the drama is very witty. The characters of the drama are Podagra, Okypous, Nurse, Physician, Ponos, Messenger. Podagra delivers the prologue.</l>
+<l n="1">Ποδάγρα:<lb/>Terrible among mortals and ill-named<lb/>I am called Podagra, a terrible passion for men,<lb/>and I bind the feet with sinewy nooses,<lb/>rushing into the joints unperceived.<lb/>And I laugh at those struck by me * *<lb/>and not speaking of the unluckiness of the misfortune,<lb/>but having practiced a vain pretext.<lb/>For whenever he, lying, plays the rustic,<lb/>as if having shaken or stumbled in his gait,<lb/>he says to friends, not revealing the cause;<lb/>for that which he does not say, as he seems thinking he escapes some,<lb/>time, creeping, reveals it, even if he does not wish it.<lb/>And then having been subdued, having named my name,<lb/>he has become a triumph to all his friends.<lb/>And Ponos is my collaborator in the evils;<lb/>for I am nothing without him alone.<lb/>This therefore gnaws at me and seizes my mind,<lb/>that no one reviles with blasphemies Ponos, the cause of all evils for the wicked,<lb/>but they send ill-omened curses against me<lb/>as hoping to escape my bond.<lb/>Why do I babble these things and say for what reason<lb/>I am present not bearing my bile?<lb/>For the noble, the bold Okypous<lb/>thinks that there is nothing of me against us, saying so.<lb/>I, as a woman consumed by anger,<lb/>struck back this uncured man accurately,<lb/>as it was my habit to hit the joint of the foot.<lb/>Now the terrible Ponos holds a slender place<lb/>and pierces the gait below with throbbings.<lb/>And he, as if having left a trace in races or wrestling,<lb/>bewilders a wretched old pedagogue.<lb/>And placing a stealthy foot that is being tracked,<lb/>miserable himself, he comes from the houses.</l>
+<l n="35">Ὠκύπους:<lb/>From where did this terrible pain of the feet come,</l>
+<l n="36">unwounded, inaccessible, unstable pain?</l>
+<l n="37">But it stretches the sinew as a man an archer,</l>
+<l n="38">sending a missile forward and is forced to groan;</l>
+<l n="39">the last thing of those who suffer follows in time.</l>
+<l n="40">Τροφεύς:<lb/>Lift yourself up, O child, and be silent.</l>
+<l n="41">Lest somehow you, being lame, should cast me down falling.</l>
+<l n="42">Ὠκύπους:<lb/>Look, I hold you without weight and I prevail</l>
+<l n="43">and I place the suffering foot and I endure;</l>
+<l n="44">for it is always a shame among servants for a younger man</l>
+<l n="45">to have a weak grumbling old man as an attendant.</l>
+<l n="46">Τροφεύς:<lb/>Do not do these things, fool, do not mock me,</l>
+<l n="47">do not strike me as a youth, knowing this that</l>
+<l n="48">in necessities every old man is a youth.</l>
+<l n="49">Be persuaded by the one speaking; if I should pull away the end,</l>
+<l n="50">the elder would stand, but you, the youth, fall on the ground.</l>
+<l n="51">Ὠκύπους:<lb/>But you would stumble, you have fallen being an old man without pain.</l>
+<l n="52">For eagerness falls away in old men,</l>
+<l n="53">and action for these is no longer agile.</l>
+<l n="54">Τροφεύς:<lb/>Why do you philosophize for me? And you say in what way</l>
+<l n="55">pain came to the hollow sole of your foot?</l>
+<l n="56">Ὠκύπους:<lb/>Training in races, as I place my foot lightly,</l>
+<l n="57">running I stretched. And I was mixed with pain.</l>
+<l n="58">Τροφεύς:<lb/>Run again, as some one said, who sitting</l>
+<l n="59">plucks the callus of the soles under the ankles.</l>
+<l n="60">Ὠκύπους:<lb/>Was it not as wanting to make an insertion of the ancients</l>
+<l n="61">that I was struck? Believe me in this.</l>
+<l n="62">Τροφεύς:<lb/>What kind of soldier have you become, that having made an insertion</l>
+<l n="63">you are struck? You encircle a false story.</l>
+<l n="64">We ourselves once had the same story</l>
+<l n="65">saying the truth to no friends.</l>
+<l n="66">Now you look at all from [...]</l>
+<l n="67">and the pain, having twisted, twists diligently.</l>
+<l n="68">Ἰατρός:<lb/>Where, where do I treat the noble Okypous, friends,</l>
+<l n="69">the suffering foot and the remaining gait?</l>
+<l n="70">For being a physician I heard from some friend</l>
+<l n="71">this one suffering terrible things by an unstable affliction.</l>
+<l n="72">But this man himself near my eyes</l>
+<l n="73">lies on the bed having been cast on his back.</l>
+<l n="74">I greet you by the gods, and what is this</l>
+<l n="75">your affliction? Speak, Okypous, quickly, so that I may learn,</l>
+<l n="76">for if I should learn, perhaps by chance I shall cure</l>
+<l n="77">the terrible pain, the misfortune of the affliction.</l>
+<l n="78">Ὠκύπους:<lb/>You see me, Soter and again Soteriros,</l>
+<l n="79">having the name of the trumpet itself, Soteriros,</l>
+<l n="80">a terrible pain of the foot bites me badly,</l>
+<l n="81">and a wretched step I do not at all place simply with the foot.</l>
+<l n="82">Ἰατρός:<lb/>From where? Having suffered what? Tell me, or in what manner?</l>
+<l n="83">For a physician, having learned the truth, will surely</l>
+<l n="84">approach better, but he errs if he does not learn.</l>
+<l n="85">Ὠκύπους:<lb/>Practicing some race and gymnastic art,</l>
+<l n="86">I was terribly struck by friends of my own age.</l>
+<l n="87">Ἰατρός:<lb/>How then is it that no inflammation is present</l>
+<l n="88">at the place of it, and you have no swelling?</l>
+<l n="89">Ὠκύπους:<lb/>For I do not endure the bands of the straps,</l>
+<l n="90">a useless beauty which is fair to many.</l>
+<l n="91">Ἰατρός:<lb/>What then seems to you? Shall I lance your foot?</l>
+<l n="92">For if you allow me, it is necessary to know you,</l>
+<l n="93">that by the incisions I may empty out the most of your blood.</l>
+<l n="94">Ὠκύπους:<lb/>Do it if you have found anything new,</l>
+<l n="95">so that you may immediately stop the terrible pain from the feet.</l>
+<l n="96">Ἰατρός:<lb/>Look, I bring a cutting tool of iron and bronze.</l>
+<l n="97">Sharp, bloodthirsty, semi-circular.</l>
+<l n="98">Ὠκύπους:<lb/>Stop, stop.</l>
+<l n="99">Τροφεύς:<lb/>Soter, what are you doing? May you not find salvation.</l>
+<l n="100">Do you dare to apply an iron-sown pain?</l>
+<l n="101">Having seen nothing you bring evil to the foot.</l>
+<l n="102">For you heard false words of those things you have heard.</l>
+<l n="103">For not in wrestling or races, as he says,</l>
+<l n="104">practicing was he struck. Therefore hear this from me.</l>
+<l n="105">He came indeed first healthy into the houses,</l>
+<l n="106">and having eaten much and drunk, the wretched man,</l>
+<l n="107">having fallen over the couch he sleeps alone;</l>
+<l n="108">then having slept through the night he woke up screaming</l>
+<l n="109">as if struck by a demon, and fear seized everyone.</l>
+<l n="110">And he said, Alas, from where do I have bad luck?</l>
+<l n="111">Perhaps some demon is pushing out the foot.</l>
+<l n="112">In addition to these things, sitting up alone at night,</l>
+<l n="113">what a cry was wailing for the foot.</l>
+<l n="114">When the rooster trumpeted the day,</l>
+<l n="115">this one approached, having placed a bitter hand upon me,</l>
+<l n="116">lamenting, burning, walking upon me * * *</l>
+<l n="117">and what he told you before, he lied about everything.</l>
+<l n="118">Hiding the terrible mysteries of the disease.</l>
+<l n="119">Ὠκύπους:<lb/>An old man is always armed with words,</l>
+<l n="120">boasting of all things, while being strong in nothing.</l>
+<l n="121">For he who suffers something and tells lies even to friends</l>
+<l n="122">is like a hungry man tasting a whip as if it were food.</l>
+<l n="123">Ἰατρός:<lb/>You mislead everyone, and you say other things from other things,</l>
+<l n="124">saying that you suffer indeed, but what you suffer you do not yet say.</l>
+<l n="125">Ὠκύπους:<lb/>How then shall I tell you the misfortune of the suffering?</l>
+<l n="126">for suffering, I know nothing, except that I alone am in pain.</l>
+<l n="127">Ἰατρός:<lb/>When someone is in pain in the foot without a cause,</l>
+<l n="128">he fashions empty words for the rest as he wishes,</l>
+<l n="129">knowing the terrible evil to which he is linked.</l>
+<l n="130">And now indeed one [is at its] peak [...]</l>
+<l n="131">but as soon as you should feel pain in the other foot,</l>
+<l n="132">groaning you will weep. One thing however I wish to tell you;</l>
+<l n="133">let this be it, whether you wish it, or whether you do not wish it.</l>
+<l n="134">Ὠκύπους:<lb/>What then is that thing, tell me, and what is it called?</l>
+<l n="135">Τροφεύς:<lb/>It has indeed a name full of misfortune.</l>
+<l n="136">Ὠκύπους:<lb/>Woe is me. What is this? Speak, oh, I beg you, old man.</l>
+<l n="137">Τροφεύς:<lb/>From the place where you are in pain it has its beginning.</l>
+<l n="138">Ὠκύπους:<lb/>It has the beginning of the foot as its name, as you say?</l>
+<l n="139">Τροφεύς:<lb/>To this you added a terrible snare at the end.</l>
+<l n="140">Ὠκύπους:<lb/>And how [will] the wretched me still [...]</l>
+<l n="141">Τροφεύς:<lb/>Being indeed like a guest. For it spares no one.</l>
+<l n="142">Ὠκύπους:<lb/>Savior, what are you saying? What [do] you [...] me?</l>
+<l n="143">Ἰατρός:<lb/>Leave me for a little, I have been distracted for your sake.</l>
+<l n="144">Ὠκύπους:<lb/>What then is the terrible thing or what has happened to me?</l>
+<l n="145">Ἰατρός:<lb/>You have come to a terrible, inseparable pain of the foot.</l>
+<l n="146">Ὠκύπους:<lb/>Do I not then need to exhaust my life prematurely?</l>
+<l n="147">Ἰατρός:<lb/>You may be lame, it is nothing, do not fear.</l>
+<l n="148">Ὠκύπους:<lb/>What then is worse?</l>
+<l n="149">Ἰατρός:<lb/>It remains for you to be joined in foot with both feet.</l>
+<l n="150">Ὠκύπους:<lb/>Woe is me. From where has a new pain entered me</l>
+<l n="151">of the foot through another. And does it happen badly to me?</l>
+<l n="152">Or how have I stood completely wishing to change?</l>
+<l n="153">But I am afraid to move my feet much,</l>
+<l n="154">a foolish man, like a baby suddenly fearing.</l>
+<l n="155">But I adjure you by the gods, Sotiriche,</l>
+<l n="156">if your art is capable of anything, envying nothing,</l>
+<l n="157">cure us, but if not, I am leaving;</l>
+<l n="158">for I suffer invisibly, I am shot through the feet.</l>
+<l n="159">Ἰατρός:<lb/>I, having gone around the wandering words,</l>
+<l n="160">those of the physicians who only talk,</l>
+<l n="161">but knowing nothing of a saving work.</l>
+<l n="162">All things to you suffering I will tell briefly.</l>
+<l n="163">First you have come to an inescapable depth of evils;</l>
+<l n="164">for I did not put on a steel-plated gait,</l>
+<l n="165">which was found as a safeguard for the evildoers.</l>
+<l n="166">And a terrible and hidden evil for all,</l>
+<l n="167">the burden of which human nature would not remove.</l>
+<l n="168">Ὠκύπους:<lb/>Alas alas, woe woe.</l>
+<l n="169">From where does a hidden pain pierce the foot?</l>
+<l n="170">Take my hands before I fall,</l>
+<l n="171">like Bacchic Satyrs under their arms.</l>
+<l n="172">Τροφεύς:<lb/>I am indeed an old man, yet behold, I obey you,</l>
+<l n="173">and being an elder I lead you the youth by the hand.</l>
+</div>
+</body>
+</text>
+</TEI>

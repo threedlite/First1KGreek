@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>7 works (development)</title>
+<author>Scholia in Euripidem</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5023.tlg011.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 332,078 source words in 1,333 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="332078"/><measure type="passages" quantity="1333"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Scholia Graeca in Euripidis tragoedias</title>
+                            <editor>
+                                <persName>
+                                    <name>Wilhelm Dindorf</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg5023" xml:lang="lat">Scholia
+                                Euripidem</author>
+                            <imprint>
+                                <publisher>Oxford University Press</publisher>
+                                <pubPlace>Oxford</pubPlace>
+                                <date>1863</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/scholiagraecaine01dind#page/16/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5023.tlg011.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5023.tlg011.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2644edf7550b6591a2969386b46338fcadc9562c585b71b4ba107c71be0f2f81, fetched 2026-11-14; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 329866a0c9f563a1, chunks 30becfdd1a7937aa, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1">
+<div n="urn:cts:greekLit:tlg5023.tlg011.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:1">
+<head>RHESUS.</head>
+<head>I. ARISTOPHANES' HYPOTHESIS.</head>
+<p>RHESUS was the son of Strymon the river and Terpsichore, one of the Muses, and leading the Thracians he arrives at Ilium by night, while the Trojans are arrayed for war by the ships of the Greeks. Odysseus and Diomedes, being scouts, seize this man, Athena having set him as a goal for them; for there was to be great danger from him. Terpsichore, however, appearing, took away the body of her son. As in the parodos, he also discusses the murder of Dolon. The scene of the drama is in Troy. The chorus consists of Trojan guards, who also provide the prologue. It encompasses the night-watch.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:1">
+<head>II. ARGUMENT OF RHESUS.</head>
+<p>Hector, while lying in wait for the Greeks, having heard that they were lighting fires, feared lest they might flee. Having recognized the strength of the forces to be disarmed, he changed his mind upon the advice of Aeneas to remain quiet, and having sent a scout, to ascertain the truth through him. As for Dolon, being sent out for the purpose that was necessary, […] he assigned to him a place for the ambush. Those around Odysseus, having appeared and having captured Dolon, and having descended upon the tent of Hector, returned again not finding the general. Athena, appearing, stopped them and commanded that they should not seek Hector, but ordered that they should capture Rhesus; for from this man the danger was to be greater for the Greeks, if he should live. Alexander, appearing to these […] [was] to be aware of the presence of enemies. Having been deceived by Athena, as if supposedly by Aphrodite, he returned unsuccessful. Those around Diomedes, having killed Rhesus, separated, and the misfortune of those who were captured reached the whole army. Upon the arrival of Hector, so that he himself might become aware of the things done, the one caring for Rhesus, being wounded, says through him that the murder was committed by Hector. While Hector was defending himself, the mother of Rhesus, the Muse, bringing the dead body, revealed the truth to them. Lamenting and [lamenting] Strymon who was afflicted with her because of the grief for the child and Rhesus born from him, she says that the expedition shall not be tearless even for Achilles, recounting her own sorrow by the common death of the illustrious. Some have considered this drama spurious, not to be of Euripides; for it suggests more a Sophoclean character. However, in the didaskaliai it is written as genuine, and the matter concerning the costumes in it confesses the busyness of Euripides. Two prologues are reported. Thus Dicaearchus, having set forth the argument of Rhesus, writes according to the words thus: "Now the light of the full moon is—" and in some of the copies another prologue is reported, very prose-like and not fitting for Euripides; and perhaps some of the actors may have constructed it. It is thus: "O Pallas, strong offspring of the greatest Zeus, we are present; it was not necessary for us still to intend to diminish the hosts of the Achaians. For now they fare badly in battle, being violently driven by the spear and lance of Hector. For to me there is no more painful burden, since Alexander judged the Cyprian goddess to excel in beauty both my own form and yours, Athana, dearest to me of the gods, unless I shall see the city of Priam dug up, violently rooted out and overturned."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<head>SCHOLIA TO THE RHESUS.</head>
+<p>BATHI toward beds: bathi instead of let us go. bathi toward beds, as they say this having become near to the couches.—the guards in the form of a chorus are stationed beside one another.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>tis of the shield-bearers: the shield-bearer is a specific name, shielding close by the king; for the armor-bearer is common to every soldier.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>those who [keep] the fourth part: because the ancients divide the night into three watches. Homer [says], but when it was the third part of the night, and after the stars had risen. Stesichorus and Simonides however say that the night is supposed to be five-watched. And someone will wonder how [...] "those who [keep] the fourth part of the night's watch," to which it must be said that he does not say it is four-watched in general, but the watch in the present moment, as if the first or second. Crates however shows that according to Euripides he sets out the things spoken by him as five-watched, who was heralded for the first watch, and those following. For he says that the first are those guarding around Coroibos, the second the Paeonians, and the third the Cilicians, whom he also says the Mysians consider to be of the same nation. For the Gulf of Adramyttium is adjacent to the Mysians. And beside the Mysians [he says] to receive the Trojans themselves, and that the fifth he imposes the watch upon the Lycians, so that those guarding the fourth part say at the beginning those who [keep] the fourth part of the night's watch. But Crates easily shows that the Mysians are not the same as the Cilicians; claiming they are. For they are separated from one another, as Homer also says "and the near-fighting and noble Hippemolgians of the Mysians." For Cilicia lies in the forward region of Troy, but Zeus sees the Mysians having turned away. For the tragic poets do not know these Cilicians, but those who dwelt in Taurus. How then was the watch one of the two nations: it is therefore better to understand that Coroibos ruled the Paeonians, who had the first watch and handed over the second to the Cilicians, from whom the Trojans bring forth "the Mysians [said] to us," it is clear that the Mysians had the third watch, after whom the Trojans [had] the fourth. Therefore they say those who [keep] the fourth part of the night's watch, those who wake the Lycians as fifth. Otherwise. Fourth part: the Trojans had the fourth part of the watches. And the whole speech is such: receive from us, he says, the new and recent signal, we who guarding the fourth watch are stationed before: In Homer "and having risen he raised his head upon the edge."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>loosen the eyelids: instead of "be awakened." and gorgopon as the terrifying and startling.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>or the Europes: with Homer, Sarpedon is toward the mountains of Europe. But Hesiod says he is a European, as Hellanicus does, and there are those who genealogize him from Lycastus and Ida of Corybas along with Minos and Rhadamanthys, as Socrates does in the Argolians. And the account holds that one Sarpedon is the one who campaigned against Ilium and another some Thracian, from whom they say the Sarpedonian rock is named. And some record the Europes as double: one an Oceanid, from whom also one part of the inhabited world is called, as Apion in the On Eponyms and Aristotle in the first [book] of the Theogony; others a Phoenician and daughter of Agenor, as Euripides and others relate, who they say was the ancestor of those around Minos. And there are some who say that the continent is named after the same woman, as Callimachus does, and Zenodotus from him. And there are those who have recorded a third, as Hegisippus in the Palleganians writes thus "Cadmus together with Telephassa, the mother of Europe, sailed around Athens and learned that Europe was to be found in Thrace and thus he arrived at the opposite continent and was leading all in this land. Europe, having been left behind by the man, is not the Phoenician, but some local woman, from whom also the whole continent toward the North wind is called Europe."</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>kerodeta: the things bound with horns, those tied by means of horns.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>but the Pan of Cronus: some say that Pan was born of Penelope and Callisto, and two children, from whom is the mountain Cyllene; others say of Apollo and Penelope, as also Euphorion, whom nymphs nourished; therefore also he says that he is nymph-eating […] having been nourished by those. Ariaithos the Tegean genealogizes him from Aether and the nymph Oinoe. And some from the nymph Orsinoe and Hermes. Epimenides says that Pan and Arkadas were born as twins of Callisto and Zeus. Mnaseas reports the things concerning Pan in a more foreign manner, whether that he is the child of Cronus or that he is ancient, being genealogized from Aether, (for they called Cronus and the Cronians the very ancient ones,) or in the manner of ancestors, that he is of Zeus, as Achilles the son of Aiax. Aeschylus says there are two Pans, one of Zeus, whom he also calls a twin, and the other of Cronus. Concerning the sudden fears, they attributed the disturbance to Pan because of the echoes occurring in the mountains, where Pan whistles together with the nymphs, as also Odysseus: "so that around me a female alone flew, a nymph, who has the high heads of the mountains." Otherwise, concerning the movements called Panic, Apollodorus sets forth this cause: "the mountains and the valleys and all the hollows of the mountains are echoic of various and diverse sounds occurring in the mountains both by hunters and by animals tame and wild; and the echoes become imitative of these. whence often some, not seeing the bodies of those sounding, but only the sound itself falling upon them, say that Pan with the nymphs sounds in the caves with flutes and pipes."</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>χ a host burned Argolas: the χ because it is to be read as a composite and because the line is not of Euripides.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>but the cross-spanning of ships: but the ship-sheds are as cross-spanning for the torches. And that which he says is such a thing: the roof-ridges of the ships […] are continuous with the torches, just as from Zeus there is a continuous rain.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>you have come at the right time: you have come accordingly and opportunely, even if you announce fear.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>the night-time signal cheers me: the beacon-fire of the Greeks makes me cheer myself. And beacon-fire is the torch or the carrying of torches and the lighting of torches.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>together, together.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>observing the sacrifices: from the seers who observe the future from the sacrifices.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>simple: brief. The following, a brief story, to arm the hand against enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"would that you were a prudent man": again Sophocles says "would that you were prudent, your deeds equal to your words."</p>
+</div>
+<div type="textpart" subtype="section" n="109" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>you were spurred on: you were winged, you were raised up. The following: whoever, hearing the beacons of fire, was spurred on to flee the Achaeans and went out to enlist in the army.</p>
+</div>
+<div type="textpart" subtype="section" n="158" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>indeed a name-bearing shield: he etymologizes the name.</p>
+</div>
+<div type="textpart" subtype="section" n="165" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and should fix a wage: it is ridiculous to think that he will ask for a kingdom.</p>
+</div>
+<div type="textpart" subtype="section" n="177" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>you wish to receive ransom: ransoms are called apoina. Homer "he released for ransoms." Which then, he says, of the Achaeans, having received the ransom, do you wish to release?</p>
+</div>
+<div type="textpart" subtype="section" n="185" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>for they are unfading: he took the account from Homer. For he says "for they are immortal."</p>
+</div>
+<div type="textpart" subtype="section" n="207" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>arrow: the arrow is sharp-pointed. Herodian.</p>
+</div>
+<div type="textpart" subtype="section" n="210" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and the gait with the hands: it is unbelievable that he should be four-footed like wolves; for not even Homer for this reason places the wolf-skin around him.</p>
+</div>
+<div type="textpart" subtype="section" n="219" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and I shall be saved: the following, I shall be saved and, having killed the head of Odysseus or Diomedes, I shall come leading it.</p>
+</div>
+<div type="textpart" subtype="section" n="224" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Thymbraean and Daliean: the names are from the Trojan lands.</p>
+</div>
+<div type="textpart" subtype="section" n="240" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>them: because it is feminine. Homer "Xanthus and Balion and Poseidawn he drove them." Therefore the chi.</p>
+</div>
+<div type="textpart" subtype="section" n="245" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>the following of the mind: indeed, good things become rare when, as in the open sea, the passage of the setting is difficult and gloomy and the city shakes.</p>
+</div>
+<div type="textpart" subtype="section" n="247" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>there is some one of the Phrygians: since the Phrygians have been mocked as cowardly, he says that one must not completely reject the Phrygians; for there is among them boldness and strength, as Dolon demonstrated.</p>
+</div>
+<div type="textpart" subtype="section" n="248" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"there is boldness in the spear": Philemon in the *Sikelikos* remembers the proverb "the last of the Mysians," that which is said, "I thought I saw the last of the Mysians, seeing the son sailing away." And Menander, "for if you do not marry, consider me the last of the Mysians." And now Euripides has made use of the proverb out of his proper time. Demōn, therefore, explaining concerning it, says that later, after the plague and destruction of the Trojans had borne fruit throughout Greece, those divining about present matters used the Pythia to be for them a cessation of evils at such a time as when some of those having their lineage from Agamemnon, having sailed to Troy, should found cities and take up the honors of the gods, which it happened they had vanished because of the war. Having accepted this prophecy, Orestes happened to leave life. And after Orestes, Tisamenos took the leadership, and after him Kometes. When he who used it asked where it was necessary to sail (for out of caution he returned again and twice and thrice concerning the same things), a prophecy was given by the god to sail to the last of the Mysians. But having become few, those of the many gathered together departed from the prophecy and left Kometes behind, saying that both he and the last of the Mysians were considered small. According to the following generation [...] when Penthilus again assembled the army and the god brought forward the same prophecy, they say that because of the paradox it remained as a proverb for this reason. And there are those who say that this prophecy happened to Telephus; for when he was divining about parents, to what places having wandered he might find his own parents, the god commanded him to come to the last of the Mysians. And having arrived in Teuthrania, for the Mysians possess these lands, he happened upon his mother.</p>
+</div>
+<div type="textpart" subtype="section" n="251" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"who [dishonors] my alliance": He who dishonors the alliance, which is to treat as base, says that toward the Mysians he is, so to speak, the last and worthy of no account, just as the one who dishonors us is a Mysian, the unproven according to the proverb. Or thus: there is extreme boldness even among the Mysians toward those who dishonor my alliance and treat it as base.</p>
+</div>
+<div type="textpart" subtype="section" n="260" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"bad son-in-law": He has not spoken precisely. For Agamemnon is not a son-in-law to Helen.</p>
+</div>
+<div type="textpart" subtype="section" n="274" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>we carry a spear: from the genitive of spear and spear and spear, as missiles missiles.</p>
+</div>
+<div type="textpart" subtype="section" n="282" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>sacred precincts: strictly the sacred places of the gods.</p>
+</div>
+<div type="textpart" subtype="section" n="294" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>before indeed through the ears: before we heard their barbaric voice and knew that they were barbarians.</p>
+</div>
+<div type="textpart" subtype="section" n="303" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>he bound the yoke-bearing neck: some say the yoke; and regarding the middle part, he bound the neck of the horses.</p>
+</div>
+<div type="textpart" subtype="section" n="306" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>as a Gorgon was flashing: as the Gorgon was striking upon the equine foreheads, being fastened together with bells, producing a noise.</p>
+</div>
+<div type="textpart" subtype="section" n="311" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>many ends of peltasts: a pelt is a shield not having a boss, as Aristotle says in the Constitution of the Thessalians writing thus "having divided the city, Aleuas appointed and provided the allotment for each, forty horsemen and eighty hoplites. The pelt was a shield not having a boss nor copper plating, wrapped in goat skin, and all carried a javelin or a small spear, which was called a skedion."</p>
+</div>
+<div type="textpart" subtype="section" n="318" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>he creeps down: he descends […] not wretched […] and easily […] he was saying, not steep nor difficult to pass.</p>
+</div>
+<div type="textpart" subtype="section" n="322" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>when Ares pushed out: from a metaphor of the winds that push the ships; and he speaks thus of the violent [wind]. And some say pushed out instead of sitting before the city.</p>
+</div>
+<div type="textpart" subtype="section" n="329" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and you advise well: since the messenger rightly advised to receive Rhesus into the alliance, the rest will follow.</p>
+</div>
+<div type="textpart" subtype="section" n="342" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Adrasteia indeed: having seen Adrasteia, he says she is a child of Zeus, while others say she is a nurse of Zeus. And there is also in Caria a plain of Adrasteia from King Adrastus, from whom also the daemon [derives her name]. Others say she is a daughter of Melissa the Cretan, sister of Cynosura, a nurse of Zeus. Callimachus "and Adrasteia put you to sleep in a golden cradle." Some say she is one Adrasteia, and others Nemesis; some say she is a daughter of Oceanus, and others of Zeus and Demeter, having been born in Ramnous of Attica. — lest Adrasteia should be envious of the things said about Hector or of the things about to be said, which is better.</p>
+</div>
+<div type="textpart" subtype="section" n="347" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"you have come, O son of the river": he has not said of which Muses Rhesus is a son. Some say he is of Clio, as the younger Marsyas in the Macedonian [works] […] of the bad writers says thus "and there are those who also said this about him: that the goddess Clio, having been married by Strymon from the choir of the Muses, gave birth to Rhesus." and a little later "there is a sanctuary of Clio established in Amphipolis opposite the monument of Rhesus on a certain hill." others however genealogize him from Euterpe, as Heraclitus does. he says: "and seventh is Calliope who found the art of poems, and having lived with Oiagros she gives birth to Orpheus, who became the greatest of all men in the citharodic art, and moreover the most proficient in general education; eighth is Euterpe, who either found fluency in the aulos, or having lived with Strymon gave birth to Rhesus, who is killed by Odysseus and Diomedes." whom Apollodorus also followed writing thus "most people have handed down the Muses as virgins; but it is written that Linus is of Urania, Orpheus of Calliope, Thamyris of Melpomene, Rhesus of Euterpe, the Sirens of Terpsichore, Hymenaios of Clio, and of the remaining ones Palaiphas of Thalia, and Triptolemos from Polymnia; Erato however was loved by Hyacinthus, and after his death no one, not even a son, was born of them."</p>
+</div>
+<div type="textpart" subtype="section" n="351" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"singing Muses": he has not said the name of the Muse, but says that as they were crossing through the Strymon the river made them pregnant. lest perhaps [he should refer] to the history.</p>
+</div>
+<div type="textpart" subtype="section" n="356" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"spotted": he has not used the word in its literal sense now, for they had white ones, as he also said of them above. it can be instead of "swift."</p>
+</div>
+<div type="textpart" subtype="section" n="360" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"will we ever again": will we ever, he says, after the Greeks have returned, spend time with joy and throughout the whole day the city will lead and complete the choruses in the drinking parties with the rivalries of the cups. and he speaks of the preliminary drinks from the joint reception; "wine-wandering" as those who lead the mind astray through wine.</p>
+</div>
+<div type="textpart" subtype="section" n="364" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>"welcoming": hospitable, from the cup. and he speaks of the preliminary drinks from the joint reception. "contesting": rivalries of cups, such as their capacities. "wine-wandering" as those who lead the mind astray through wine.</p>
+</div>
+<div type="textpart" subtype="section" n="372" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>dochmian: tilting the shield obliquely beside its split circumference.</p>
+<p>pedairon: lifting, raising from the ground.</p>
+</div>
+<div type="textpart" subtype="section" n="373" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>schistan par antyga: that which he calls the split path which those performing the pyrrichic dance cross, or that the shield is square having projections.</p>
+</div>
+<div type="textpart" subtype="section" n="379" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>philtaton achthos oisei: for it is sweet for her to suffer the enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="381" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>these things, having turned toward Rhesus, they say "O great king," seeing him.</p>
+<p>the following, beautiful to see adorned with gold.</p>
+</div>
+<div type="textpart" subtype="section" n="384" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>kodonokrotous: for in their garments they had bells.</p>
+</div>
+<div type="textpart" subtype="section" n="393" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>child of the melodic mother: some say Clio, and others Euterpe. Homer however says of Hionine in "and there was Rhesus the king, child of Hionine."</p>
+</div>
+<div type="textpart" subtype="section" n="397" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>toupi s': according to your part.</p>
+</div>
+<div type="textpart" subtype="section" n="405" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Hellesin hemas: as much as you had assigned us and led according to your part. The kata is missing, according to your part.</p>
+</div>
+<div type="textpart" subtype="section" n="417" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>psychran aesin: the winter. That they are well-disposed toward us is proven by their remaining in the city and being buried.</p>
+</div>
+<div type="textpart" subtype="section" n="419" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>amystin: some say a type of cup having an advantage for drinks without sipping, as in Auge with that which is deep and they draw the amystidases densely. Others assign the name to the drawing without breathing, as Cratinus "but however having poured to the god it is necessary to drink without sipping."</p>
+</div>
+<div type="textpart" subtype="section" n="427" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>mellonti noston: that he spoke of nostos simply as the road and the voyage. For he both sailed and yoked, as he will say following, not only the return to the fatherland.</p>
+</div>
+<div type="textpart" subtype="section" n="430" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>enth haimateros: as a cake dried, the blood of the murder. And he has used pelanos incorrectly; he spoke better elsewhere of a frothy pelanos because of the whiteness. For they called pelanoi the cakes because of being flattened, or from papale; for they are constructed from the thinnest; and Homer [speaks of] the whitening as palynai "when snow had palynen the fields."</p>
+<p>as a cake dried, the blood of the murder.</p>
+</div>
+<div type="textpart" subtype="section" n="440" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>physēmata: breaths.</p>
+</div>
+<div type="textpart" subtype="section" n="442" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>porpēmasin: garments.</p>
+</div>
+<div type="textpart" subtype="section" n="446" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>kybeuon: arranging unevenly, from a metaphor of the kybe.</p>
+</div>
+<div type="textpart" subtype="section" n="469" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>apoinasaio: that I might collect, that I might punish.</p>
+</div>
+<div type="textpart" subtype="section" n="474" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>ei tou parontos: I would give many thanks to the gods, if having been delivered from the present evil I might take back the old condition.</p>
+</div>
+<div type="textpart" subtype="section" n="480" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>not these to be the best: in this question this is to be put forward: are not these the best of the Greeks who have come here?</p>
+</div>
+<div type="textpart" subtype="section" n="481" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and we shall not be blamed: and we do not disparage them, but we move everything toward driving them away, so that we drive them out and wage war. But the good explanation is this: and we do not disparage them, but we labor very much and are greatly burdened by the toil of fighting against them; and Homer [says] elsewhere "still I say that I have driven away the evil," which is to be burdened.</p>
+</div>
+<div type="textpart" subtype="section" n="482" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>will they not then having killed: if therefore we shall destroy the best of them, we shall have accomplished everything; for it is easier also to capture Argos with these being destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="483" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>it seems sufficient: instead of avoiding suffering, but not acting. Instead of having gladly and acting, if you had not feared suffering. To whom Hector says "yes I avoid suffering, for I possess a great tyranny," as in that which here is sufficient for me. Otherwise. As in that he avoids suffering, but does not avoid doing something.</p>
+</div>
+<div type="textpart" subtype="section" n="485" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>but whether the line: in what, he says, part of the battle-line it will be possible for you to place the shields, that is, your subordinates.</p>
+</div>
+<div type="textpart" subtype="section" n="494" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>but enraged: enraged. Some say that it cannot be one word "minion" instead of "angry," since the iota extends beyond two syllables for those things which are clearly ending in omega. But there is a contraction of it in Homer: "but he who was enraged having come to the ships." Therefore nothing prevents reading it thus, as the usage possesses.</p>
+</div>
+<div type="textpart" subtype="section" n="499" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Odysseus' cunning: as a combination, a device and sufficiently a bold mind.</p>
+</div>
+<div type="textpart" subtype="section" n="502" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>stealing the image: contrary to the chronology; for later than these things he stole the Palladium; but Homer remembers it to be upon the knees of Athena.</p>
+</div>
+<div type="textpart" subtype="section" n="508" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Thymbraian around the altar: contrary to history. For Dionysodorus in the things mistaken by the tragedians says thus "and Euripides says that the grove of Apollo the Thymbraian is fifty stadia distant from the city near the gates." But it can also be punctuated as "to the altar," or "near the city." For nothing prevents it.</p>
+</div>
+<div type="textpart" subtype="section" n="509" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>with a bad mermeron: perhaps it has been transposed toward the worse from Termeron, so that it may be according to the proverb "Termerian evils," concerning which Philippos in the treatise about Caria says thus: "that Termeron and Lykos were Leleges savage by nature. And this Termeron to have founded a city, which indeed is called Termeron after him. These, they say, were the first to plunder, and not only the things around Caria, but also having made rafts from cliffs to sail out to Kos."</p>
+</div>
+<div type="textpart" subtype="section" n="521" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Phoebus is a sign for us: as a sign of not being strangers and enemies, he gives to him the act of speaking the name of Phoebus.</p>
+<p>protaini: Parmeniskos says the word protaini is Boeotian and without any certainty. It signifies the front.</p>
+</div>
+<div type="textpart" subtype="section" n="529" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>of the scorpion.</p>
+<p>first signs set: Krates says that Euripides is ignorant of the theory concerning the celestial bodies because he was still young when he was teaching the Rhesus. For it is not possible for the eagle to be at the meridian while the Pleiades are setting. For then the Capricorn is below the earth, where the eagle is situated. And furthermore, while the Pleiades are setting, these constellations are above the earth: Taurus, Gemini, Cancer, Leo, Virgo, Libra; but these are below the earth: Scorpio, Sagittarius, Capricorn, Aquarius, Pisces, Aries. And this is what Krates says. But he seems to have been deceived because the phrasing is ambiguous; for he thought Euripides says that both the first signs and the Pleiades are setting. But it is not so, but rather he says that the first signs of the watch are setting, and the Pleiades are rising. For how did he call them celestial while they were setting? So that the time is indicated by the guards from three things: from the setting, the rising, and the meridian. Parmeniskos, however, says that first signs is said to be the first portions of Scorpio because they are thus called by the ancients and because the Bootes begins to set together with these. Thus Cleostratus the Tenedian, an ancient: "but when Scorpio remains for a third day upon eighty, it falls into the sea together with the appearing dawn." Having shown this, Parmeniskos will explain the matter concerning the appearance of the Pleiades; for when, he says, Euripides says "and seven-way Pleiades celestial," they are not then setting, but rather rising again, having ascended from the sub-horizon to the over-bounding. And this is the "and seven-way Pleiades," as if they were reaching the heaven toward us. Having established these things, he admits, he says, the appearances of Euripides. The first signs of the hour have moved toward setting, and the Pleiad is rising, and the eagle has moved toward the middle. Therefore the time of the watch remains: "wake up, what are you intending." And the Pleiad as seven-way, because the Pleiades consist of seven stars. The eagle is that which eats the liver of Prometheus, as some say. Otherwise.</p>
+</div>
+<div type="textpart" subtype="section" n="540" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>of those who say that the sun is in Gemini concerning Menecrates, in which the state of the appearances is set forth as it was. And there are those who say that the sun is then at the final portions of Cancer. For they would not bring together only the moon to be setting toward the east in such a way as they wish. For if long ago the guards were sufficiently alert regarding the moon as in three days this (gr. the preceding things), it would be reasonable. […] (seek what is missing).</p>
+<p>Cilicians Paeonians: some heard the Cilicians and the Paeonians as the same. But Aristarchus [mentions] Coroibos, leader of the Paeonians, and the guard sometimes from the leader and sometimes from the subjects.</p>
+</div>
+<div type="textpart" subtype="section" n="541" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>Mysians us: as Cilicians awaiting Mysians. For after the Paeonians are the Cilicians, then the Mysians, then the Trojans, then fifth the Lycians.</p>
+</div>
+<div type="textpart" subtype="section" n="547" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>murderous beds: because of the things dared upon Itylus; and it omits the "as", as in the case of the Simoenthes he hymns the mixture, I say. It is also written and he laments, and the "epi" and the "as" are taken from outside, as in the case of the Simoenthes, having perched, the nightingale laments the murderous beds.</p>
+</div>
+<div type="textpart" subtype="section" n="550" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>melody-maker nightingale: for it is said that Procne, after having fed on the flesh of her son Itylus, was transformed because of grief into a bird; and Procne was transformed into a nightingale, as also Philomela into a swallow.</p>
+</div>
+<div type="textpart" subtype="section" n="674" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>of the scepter drinking: toward the ship-sheds, a sudden strong thunderbolt having come upon them.</p>
+</div>
+<div type="textpart" subtype="section" n="675" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>ea ea: the chorus says this, having perceived the things that happened.</p>
+</div>
+<div type="textpart" subtype="section" n="631" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>but allies: but it is terrible, he says, to disturb the allies while it is night.</p>
+</div>
+<div type="textpart" subtype="section" n="711" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>hypaphron] hypaphros is the one not apparent, by metaphor from those who are choked by foam, or from the underwater rocks upon which foam blooms; or the one who is struck with terror, the manic.</p>
+</div>
+<div type="textpart" subtype="section" n="715" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>begging for life: begging for nourishment.</p>
+</div>
+<div type="textpart" subtype="section" n="716" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>psapharochroun: the ch because he says it is bald.</p>
+</div>
+<div type="textpart" subtype="section" n="724" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>dysoizon: blaspheming or being angry and reviling.</p>
+</div>
+<div type="textpart" subtype="section" n="741" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>diopon of the army: of the caregivers and overseers.</p>
+</div>
+<div type="textpart" subtype="section" n="766" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>plektra: the whips.</p>
+</div>
+<div type="textpart" subtype="section" n="769" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>phaulōs: simply, as it happened.</p>
+</div>
+<div type="textpart" subtype="section" n="785" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>and they erenchon: they produced a sound making it from the nostrils.</p>
+</div>
+<div type="textpart" subtype="section" n="789" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>mucking of the dead: making a sound and a groan having become with breath.</p>
+</div>
+<div type="textpart" subtype="section" n="790" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>the following, "and a warm temple of the blood of a young master beside the throat of one dying painfully strikes me."</p>
+</div>
+<div type="textpart" subtype="section" n="817" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>maragna] thus Herodian exacerbates in general. it denotes the whip. either by the blows of a whip, or by having the head cut off.</p>
+</div>
+<div type="textpart" subtype="section" n="825" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>ebrixa: to brixai is properly to sleep for a little while after a meal.</p>
+</div>
+<div type="textpart" subtype="section" n="852" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>tis d' an chameunas: the following, "who, coming in the confidence of the enemy, found the belongings of Rhesus on the ground?"</p>
+</div>
+<div type="textpart" subtype="section" n="855" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>ēisan: they knew, they were aware.</p>
+</div>
+<div type="textpart" subtype="section" n="859" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>en soi d' an archoimestha: we have a beginning of being spoken ill of first by you, or you began to speak ill of us first.</p>
+</div>
+<div type="textpart" subtype="section" n="873" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>authenton: of the Trojans; for it seemed that they became the killers of Rhesus.</p>
+</div>
+<div type="textpart" subtype="section" n="895" xml:base="urn:cts:greekLit:tlg5023.tlg011.kit-eng1:2">
+<p>ialemō authigenei: by the lament that came immediately. and Asclepiades in the tragedies says that Calliope had more children than this[...] Calliope, for, having mixed with Apollo, she gave birth to Linus the eldest and three after him, Hymenaeus, Ialemus, Orpheus; and upon the youngest the desire [...] fell upon the blind. and concerning music [...] of all, at least such a passion [...] did not happen. Otherwise. ialemō: they say that ialemon is named by mistake after the honor of Ialemus of Apollo and Calliope, as Pindar says, "there, bearing the children of golden-locked Leto, are fitting songs, paeans; there [...] coming forth [...] crowns from the divine [...] receiving; but he who put to sleep the tr[...] [...] bodies of those who perished, hymns the unclad Linus with a linon song, and Hymenaeus, who is sounded in weddings [...] first took him with the final songs, and Ialemus, the son of strength of Oiaprus, having been struck down by a raw-eating mind."</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Cratetis Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0623.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 3,075 source words in 37 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="3075"/><measure type="passages" quantity="37"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/208/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0623.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0623.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0ea47762181f1964ac7d4e59bb3baaf6052c30d2ec9ddcdf1c61c45327e581fe, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units fec70adf64af2e05, chunks 7a8ab9a75fe8f7f3, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0623.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:1">
+<head>1. To Hipparchia.</head>
+<p>He returned quickly. You are still able to find Diogenes alive (for he is already near the end of life, since yesterday he breathed his last beside so much), so that you may also greet him with the final greeting and knowing how much philosophy is capable of even in the most fearful things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:2">
+<head>β′. To the companions.</head>
+<p>Do not ask all for the necessary things, nor accept the things given from all (for it is not permissible for virtue to be nourished by wickedness), but only and from only those initiated into philosophy, and it will also be possible for you to demand your own things and not seem to be asking for the things of others.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:3">
+<head>3. To the same.</head>
+<p>Care for the soul, and for the body as much as is necessary, and for those things from without not at all; for happiness is not pleasure, for which there is need of external things, but virtue is complete with none of the external things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:4">
+<head>4. To Hermaiscus.</head>
+<p>Whether pain is choosable or escapable, labor, so that you may not suffer; for through not laboring, pain is not escaped, but on the contrary, it is pursued.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:5">
+<head>ε′. To the companions.</head>
+<p>Law is good, but not superior to philosophy; for the one compels not to do wrong, while the other teaches. By as much as it is worse to do something by necessity than voluntarily, by that much law is inferior to philosophy, so that because of these things you should philosophize and not engage in political life. For that by which men are taught to know how to act justly is superior to that by which they are compelled not to do wrong.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:6">
+<head>ϛ′. To the same.</head>
+<p>Philosophize often or breathe (for living well, which philosophy produces, is more desirable than living, which breathing produces), and not as others, but as Antisthenes began and Diogenes completed. If indeed it is difficult to philosophize here, but more brief. And toward happiness, as Diogenes used to say, one must walk even through fire.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:7">
+<head>ζ′. To the rich.</head>
+<p>Get away, for since you have cattle and goats and water and Megarian sandals and you sail and cultivate much land and lend and tyrannize and murder and do whatever other things of that sort there are, it is necessary to be quiet. We, however, lead a complete peace, having become free from every evil under Diogenes of Sinope, and possessing nothing we possess everything, but you, possessing everything, possess nothing because of contentiousness and envy and fear and vainglory.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:8">
+<head>8. To Diogenes.</head>
+<p>From wealth indeed we are already becoming free, but reputation still even now holds us in slavery, although by Hercules we are doing everything in order to be released from it. Otherwise, I shall redeem myself also from this mistress of mine and I shall sail to Athens bringing you a gift in exchange for the freedom, toward which the discourse from you led us, myself being a greater possession than all other possessions.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:9">
+<head>θ′. To Mnaso.</head>
+<p>Do not abstain from the most beautiful adornment, but adorn yourself every day, so that you may be distinguished. And the most beautiful adornment is that which adorns most beautifully, and most beautifully adorns that which makes one most orderly, and orderliness makes one most orderly, by which it seems to me that both Penelope and Alcestis were adorned and still even now are praised and honored for virtue. Therefore, so that you also may become an equal to these women, try to hold fast to these things which are being advised.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:10">
+<head>ι′. To Lysid.</head>
+<p>I have heard, O Lysi, that since the contest in Eretria you are continuously intoxicated. If indeed these things are true, it is fitting for you not to despise those things which Homer the wise says. For he says "wine and the well-curved centaur of Eurytion brought [misfortune]" and [brought it] to the Cyclops beyond man, carrying both size and strength. If therefore it disposes even those stronger and larger than us badly, how do you think it will dispose us? For I think miserably. Lest therefore anything difficult happen from it, I advise you, having learned, to use it advantageously.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:10">
+<p>How absurd it is that one should think it necessary to yield to the plectrum, which does not remove those using it from their senses nor cast them into madness, but to think it necessary to yield to wine and use it; or [that wine] surpasses the plectrum by so much and its practice must be undertaken. Try therefore to learn to use it temperately while conversing with temperate men, so that the gift of the god, not being dishonored, may not become a disaster for you, but for one honoring it, unregrettable pleasures and benefits may be yours from it, when in every other way, being practiced with temperance, it makes you live decently and justly, with nothing indecent nor trivial being performed in life, but saying and doing all just things.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:10">
+<p>In the presence of which men are said to become thrice-blessed, three kinds of goods increasing for them in life; for those for whom both the things concerning the soul are disposed temperately, and the things concerning the body healthily, and the things concerning possessions sufficiently, how could they not be thrice-blessed? Lest therefore you should be foolish regarding the things sent, I advise you so that you may enjoy these goods.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:11">
+<head>11. To the companions.</head>
+<p>Practice needing few things (for this is closest to god, and the opposite furthest), and it will be possible for you, having become a middle point between gods and irrational animals, to become like the better kind and not the worse.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:12">
+<head>12. To Orion.</head>
+<p>The countryside does not make men diligent, nor the city vile, but rather the associations with the good and the bad. Therefore, if you wish your children to become good and not vile, send them not to the countryside, but to a philosopher, so that they themselves, by walking, may learn the beautiful things. For virtue is a matter of practice and does not enter the soul automatically as vice does.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="13" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:13">
+<head>13. To Eumolpus.</head>
+<p>The Diogenic dress is without prestige, but secure, and the one who uses it is more trustworthy than those who wear the dress of the Chalcedonians; and the life is frugal, but healthier than the Persian one; and the conduct is laborious, but freer than that of Sardanapalus. So that if the secure is better than the Chalcedonian dress, and health better than a splendid life, and freedom better than the most laborious conduct, then the philosophy producing these things is better than all others, and if not that according to others, but that according to Diogenes, who is found to have discovered the short road to happiness.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="14" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:14">
+<head>14. To the young.</head>
+<p>Accustom yourselves to eat barley bread and to drink water, and do not taste fish or wine; for these things make the old men savage as the drugs by Circe, and they make the young effeminate.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="15" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:15">
+<head>15. To the companions.</head>
+<p>Avoid not only the ends of evils, injustice and intemperance, but also the producers of these things, the pleasures; for to these alone, both present and hoped for, do you devote yourselves, and to nothing else. And pursue not only the ends of goods, self-control and endurance, but also the producers of these things, the labors, and do not avoid them because of their roughness; for you will not exchange them for anything greatly better, but only by as much as bronze labors are to golden ones toward virtue.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="16" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:16">
+<head>16. To the companions.</head>
+<p>Cynic philosophy is that of Diogenes, and the dog is he who labors according to this, and to act the dog is to philosophize briefly. Therefore do not fear the name, nor for these reasons avoid the rough cloak and the wallet, the weapons of the gods; for it is briefly borne by those who are honorable because of their character. Just as therefore, if you were good, you would not be shaken while being called bad, so neither now, when even to philosophize briefly is called to act the dog, and he who philosophizes here is a dog, and the philosophy is Cynic; for this whole thing is opinion. And to be a slave to opinion and to lack of opinion, and this too in shadows, as they say, to names, is the most difficult of all things. Try therefore to despise these things and those like them.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="17" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:17">
+<head>17. To the same persons.</head>
+<p>Certain physicians wrote of one abdominal disposition, which they said caused indigestion, but Diogenes of another, which he said caused hunger. But regarding the former, to ask for a remedy from the physicians was not dishonorable, but regarding the latter [it was]. Therefore because of this despise those who say such things are shameful and dishonorable, and ask for bread equally from the passers-by; for it is not shameful to ask, but not to make oneself worthy of that which is given. ** And that which is through indigestion or hunger is upon easy things; ** for the one happens through gluttony because of vice, while the other through want because of poverty.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="18" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:18">
+<head>18. To the young men.</head>
+<p>Accustom yourselves to bathing in cold water and drinking water and eating not without sweating and abstaining from soft beds and lying on the ground, and the baths will never be closed to you, and the vines and the sheep will perish and the vegetable-sellers and bed-sellers will be impoverished, as for those who have learned to bathe in warm water, to drink wine and to eat without having labored and to abstain from roughness and to rest upon a couch.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="19" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:19">
+<head>19. To Patrocles.</head>
+<p>Do not call Odysseus the father of the Cynic way, he who was the softest of all companions and who advocated pleasure above all things, because once he put on the garments of the dog; for it is not the garment that makes a dog, but the dog the garment, which Odysseus was not, being always defeated by sleep, being defeated by food, praising the sweet life, doing nothing ever without a god and chance, begging from everyone even the lowly, and taking whatever anyone might grant. But call Diogenes the one who did not once put on the Cynic garment, but he who throughout his whole life was superior to both toil and pleasure, the one demanding and not from the lowly, the one casting aside all necessary things, the one trusting in himself, the one never praying to come to honors as a wretched man, but as a dignified man, and trusting in the word and not in guile nor in a bow, the one who was not courageous in dying, but manly in practicing virtue; and it will be possible for you not to emulate Odysseus, but Diogenes, whom many chose from vice toward virtue when he lived, and since he has died, through the words which he left to us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="20" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:20">
+<head>κ′. Metrocles.</head>
+<p>After you had departed from us, I went down from the house to the palaestra of the young men and, having oiled myself, I was running. And the young men, seeing me, laughed; but I, so that I might not cease from the gymnasia too quickly, was urging myself, saying "Crates, you are toiling for eyes, for head, for ears, for feet." Those who heard these things from me no longer laughed, but having attempted it, they themselves began to run; and from then on they were no longer only oiling themselves, but also exercising, and because of these things they did not live slovenly, as in the past; and they recognized me as the cause of their health, and they did not leave me, but followed wherever I might walk, listening intently to and imitating what I would say and do. I have sent these things to you, so that you too may not run by yourself, but go there where the young men spend their time, whom it was necessary for us to provide for, since the work of the word teaches endurance more quickly, which is in the philosophy of Diogenes alone.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="21" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:21">
+<head>21. To Metrocles the Cynic.</head>
+<p>Until you fear the dog, this I declare; but he seems to be fearing up to this point. And you yourself, writing to us, wrote of a dog. And he will learn to do the other things thus, not to be afraid by becoming accustomed, not only to reason; for long is the way through words toward happiness, but the study through daily works is short. But the many, desiring the same thing as the dogs, when they behold the difficulty of it, flee those who shout out. But through this way one must not become the dog, but be born; for by nature the study is more insurmountable than this way.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="22" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:22">
+<head>Metrocles.</head>
+<p>Do not ask of all, but of those who are worthy, nor receive the same from all, but three obols from the temperate, and a mina from the prodigal; for it is not possible to receive again from them, as from the temperate, while they spend in this manner.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="23" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:23">
+<head>23. To Ganymedes.</head>
+<p>Until you fear the coarse cloak and the pouch and the staff and the long hair, and love the luxurious things and luxury, you will not stop the lovers drawing you to themselves, just as Penelope did the suitors. Thus, if such people are not a nuisance to you, continue in the life you have chosen; but if they are, as I believe, and not a few, allow the others to be glad as helpers, through whom you have often attempted to drive them away from you and did not succeed, but put on the Diogenic armor, with which he also drove away those who were plotting against him, and be convinced that no one will drive away the lovers from you anymore; for it is difficult to struggle against such enemies and to hide the person who does not wish to fight these from the open, just as a dog-skin hides the person surrounded by it.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="24" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:24">
+<head>64. To the Thessalians.</head>
+<p>Men have not come into being for the sake of horses, but horses for the sake of men, so that you should attempt either to take care of yourselves or of the horses. Since you well know that you will possess horses worth much, while you yourselves are worth little.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="25" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:25">
+<head>25. To the Athenians.</head>
+<p>I hear that you are lacking in money. Therefore, give up the horses and you will be well-provided. And whenever there is a need for horses, appoint the donkeys to be horses; for this is customary for you in everything, not to make those who are suitable for the needs, but those who have been appointed. But if in the greater things that which is not exists, yet it does not destroy the need, do not expect it in the lesser things. Therefore because of this, be persuaded by me, and the horses, when you lack silver and there is no other resource, give them up, and the donkeys, whenever there is a need, appoint them to be horses.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="26" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:26">
+<head>25. To the same.</head>
+<p>Do not marvel if Diogenes, saying that all things are of the serious man, approaching did not ask of you, but demanded. For it is not that all things are of the god that you marvel, but you admit; and if anyone having approached you in a dream commands you to sacrifice, you sacrifice to him, and you do not say that he asks for the Sun beyond his rights, but that he demands his own. Then, saying that all things are of the god, you are not confused when something is demanded of you by him. It is the same regarding the serious man. You say that all things are of the god and that the things of friends are common and that only the serious man is a friend to the god, but when he demands the obol from one of you, as if they were their own things, you are bewildered.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="27" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:27">
+<head>27. To the same.</head>
+<p>Diogenes the Dog said that all things are of the god and the things of friends are common, so that all things are of the serious man, and he [said] to those who deny some of these tenets from the argument that they confuse oaths not of the Achaeans and Trojans, but those of life, so that, being persuaded by the argument, you do not be distressed when you are asked for the three obols from the serious men; for you do not give back their own things, but the things of those others.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="28" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:28">
+<head>81. To Hipparchia.</head>
+<p>The wives of men were not born inferior. For the Amazons, having practiced so many such tasks, were deficient in nothing compared to men. Therefore, if you remember these things, do not abandon these things; for you would not persuade us as she claims for herself. And it is shameful that, having been well-regarded at the gates because of the spouse and because of wealth, she should now be confused by this and change her mind and turn back from the middle of the road.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="29" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:29">
+<head>104. To the same.</head>
+<p>They did not call our Cynic philosophy so from being indifferent about all things, but from vigorously enduring those things which are unendurable for others because of softness or opinion, so that because of this and not because of the former things they have called us dogs. Remain therefore and associate with us (for you were not born worse than us; nor are the female dogs [different] from the dogs), so that it may happen for you also to be liberated from nature, since all serve either because of law or because of vice.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="30" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:30">
+<head>83. To the same woman.</head>
+<p>I have sent back to you the outer garment, which you sent to me having woven it, because it is forbidden for those who use endurance to possess such things, and so that I might stop you from this task, into which you entered with much diligence, so that you might seem to the many to be a lover of men. Now I, if indeed I regarded you because of these things, you do well and you yourself demonstrating these things to me; but if because of philosophy, for which you yourself also desired, leave these kinds of pursuits to be rejoiced in, and strive instead to make your life useful toward the better of men. For you learned these things both from me and from Diogenes.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="31" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:31">
+<head>130. To the same.</head>
+<p>Reason as leader of the soul is a noble work and the greatest good for human beings. Seek therefore in what way you may acquire this; for you will possess a happy life and estate. And seek wise men, even if it be necessary to reach the ends of the earth.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="32" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:32">
+<head>32. To the same woman.</head>
+<p>Some have come from you bringing a new cloak, which they said you made so that I might have it for the winter quarters. Now, while I care for you, I welcomed you; but because you still live as a private person and do not philosophize, toward which I exhorted you, I express disapproval. Therefore, it is still now time, if you truly care and do not make a show of it by this, and if you are eager to do these things for which you desired to come together with us for marriage, leave the small profits of the wool-workers to be done by the other women, who have desired none of these things from you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="33" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:33">
+<head>133. To the same woman.</head>
+<p>I have heard that you have given birth, and prosperously; for you had indicated nothing to us. Thanks be to God and to you. You have therefore been convinced that toiling is the cause of not toiling; for you would not have given birth so prosperously if, while pregnant, you had not toiled like the contestants. But most women, when they conceive, are exhausted; and when they give birth, for those whom it happens to be saved, the infants are born sickly. But having demonstrated this, if that which was necessary to arrive has arrived, let me care for this puppy of ours; and I will care for it, if you safely approach me in a similar manner. **.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:33">
+<p>Let there therefore be a cold bath, and the rubbing of rags, and food of milk as much as is not for satiety, and you shall amuse him in a tortoise shell; for they say that this is also beneficial for childhood illnesses. When he comes to speaking or walking, having equipped him not with a sword, as Aithra did Theseus, but with a staff and a rubbing-cloth and a stone, for those more capable of guarding men from swords, send him to Athens. As for the other things, it will be our care to rear a stork for their own old age instead of a dog.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="34" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:34">
+<head>34. To Metrocles.</head>
+<p>Know that I have been in a state of misfortune, having learned that Diogenes was captured for piracy, and if someone of those captured had not come to Athens having been ransomed, he would still be now among his fellows. Now, having arrived, this man healed me, having related how "he bore the misfortune gently, so that at one time he even said to the pirates who were neglecting us, 'O you people, why is this? If you had led goods for trade, you would care for them, so that they, being sold for you, might bring more silver; but you neglect us, whom you intend to sell just as you do the goods.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:34">
+<p>Or do you not think that you also find us of more value if we are seen to be stout, and of less if we are thin? Since men are not eaten, do you not think it necessary to care for men in this way? But know at least that all who buy slaves look to this one thing, whether the body is stout and large. I will also tell you the reason, namely that they buy a man because of the need of the body and not of the soul.' From then on the pirates no longer neglected us, and for this reason we also recognized a favor from him.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:34">
+<p>And when we arrived at a certain city, so that we might be able to become a gain to them, they led us into the marketplace; then we, standing, were weeping, but he, having taken hold of some bread, ate and offered it to us. And while we were shaking our heads, he said that he would receive us, "for even the dark-haired Niobe remembered food." And having said this with playfulness and laughter, he said, "you will not cease mocking and weeping at the prospect of serving as slaves, just as previously you were captured by the pirates while being free and not slaves, and indeed of worthless masters? Now perhaps you will be allotted moderate masters, who will cut away your luxury, by which you were corrupted, and will produce in you endurance and self-control, the most precious goods."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:34">
+<p>Therefore, while he was saying these things, the buyers, standing, were listening to the words and were marveling at his impassivity, and some even were asking if he knew anything. What he said was that he knew how to rule men, "so that if any of you needs a master, let him agree, approaching the sellers." And those men, laughing at this, said, "and who is it who, being free, needs a master?" "All," he said, "the worthless ones, and those who honor pleasure but dishonor toil, the greatest of evils."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:34">
+<p>Because of these things Diogenes became sought after and was no longer sold, but the pirates, casting him down from the stone, were leading him home to their own place, promising that if he should demonstrate to them anything of what he said he knew while selling himself, they would release him." Because of these things neither he, having returned home, provided the ransom, nor did he send to you to provide it. But farewell you also, because he lives having fallen into the hands of pirates and because things which were not believed by many to be were shown to be.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="35" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:35">
+<head>35. On how to fare well.</head>
+<p>That which is brief and fitting for every circumstance, O most honored man, the oracle of the ancients said: not to flee the necessary; for the one fleeing the unavoidable must be unfortunate, and the one aspiring to the impossible must fail to attain them. Perhaps therefore I shall seem to you to be more untimely and more scholarly. And for this I do not make an apology; however, if it seems so, disregard me, but pay attention to the ancients. For I conjecture from myself that we humans are distressed when we wish to live a life without circumstance.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:35">
+<p>This is the state of the helpless; for it is necessary to live with a body, and it is also necessary with other humans, and the most circumstances arise either from the folly of those living together or again from the body. If therefore someone knowledgeable conducts himself in these things, this person is without pain and undisturbed, the blessed man; but if he is ignorant even of these things, he will never cease being suspended by empty hopes and being followed by desires. You therefore, if you please the life of the many, use those as advisors, for they are indeed more experienced in these things; but if the life of Socrates and Diogenes pleases you, leave the matters of the tragedians to others and apply yourself to the zeal of those men.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="36" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0623.tlg001.kit-eng1:36">
+<head>36. To Deinomachus.</head>
+<p>Diogenes declared that the cynic's poverty was silver not only to those asking, but also that the charitable [gift] was trivial to those giving. Therefore, knowing this, do not approach and ask of everyone, for you will not receive, but only of the serious man. For we say that it is this man who is happy to listen, and none of the others.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>16 works (development)</title>
+<author>Theophrastus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 196,804 source words in 777 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="196804"/><measure type="passages" quantity="777"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Theophrastus</author>
+<title xml:lang="lat">Theophrasti Eresii Opera, Quae Supersunt, Omnia.</title>
+<editor>
+<persName><name>Friedrich Wimmer</name></persName>
+</editor>
+<imprint>
+<pubPlace>Paris</pubPlace>
+<publisher>A.F. Didot</publisher>
+<date type="printing">1866</date>
+</imprint>
+<biblScope unit="volume" />
+</monogr>
+                    <ref target="https://hdl.handle.net/2027/uiug.30112023840660?urlappend=%3Bseq=412">HathiTrust</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0093.tlg010x02.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0093.tlg010x02.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c209fcd1f15f4548afa23f2daf0f5312198072aa541d420845a9fcf67f5af5d2, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts chapter and section</p>
+</cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts chapter</p>
+</cRefPattern>
+</refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 7640f2a8c0b278f4, chunks 25fc88f72305fa6d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div n="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>From what and how and for what reasons the nature of the winds is produced has been observed previously; but that the powers of each and overall the accompanying things follow according to a ratio, it is necessary to attempt to say, as they differ almost from one another. For the differences concerning these things and in these things are, for example, magnitude, smallness, coldness, heat, simply the wintery or fair-weathered and rainy or clear; furthermore the frequent or infrequent, according to the hour or the not always blowing and continuous and smooth or intermittent and uneven. And overall those things that happen concerning the sky or concerning the air and the earth and the sea because of the blowing. For as it were simply to say, in these things and concerning these things the investigations occur, in which also the things concerning animals and plants are included.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>Since a specific place is situated for each, and this as well as the essence, from this, as it were simply to say, both the differences and the powers according to each arise, for example first that of magnitude and smallness, and coldness and heat, and abundance and scarcity and most of the others. And there exist these same opposites for the opposites, both reasonably. For example for the north wind and the south wind; for both are great and blow for the greatest time because the greatest air is pushed together toward the north and the south, being oblique to the movement of the sun from the east to the west; for it is pushed out there by the power of the sun, which is why the air is most dense and most cloudy. When it is gathered on either side, the flow becomes more frequent and greater and more continuous in many cases, from which both the magnitudes, and the continuity and the number of them and other such things result.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>As for coldness and heat, it would seem that they are most evident as occurring because of the places; for the things toward the north are cold and those toward the south are warm, and that which flows from either side is similar. For both the nearby air is less expanded and the current is not expanded, whereas that which is carried through a narrow space is colder, and that which is scattered further is more warm and elevated. Therefore also the south wind is colder there than among us, as some say even more so than the north wind. And the change toward the appearance of the place pre-existing as warm also does something.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>And this is, so to speak, common to all. But the rainy and clear nature of each, and the wavy and calm, and dense and continuous, and irregular and smooth, and further the magnitude of that which begins and that which ceases, is attributed more to the distance of the places. For from where each blows it is clear among those people, but where it pushes the air it is cloudy and rainy among those people. For this reason the north wind and especially the etesian winds are rainy for those dwelling toward the south and east, while the south wind and, simply speaking, those blowing from that place are rainy for those toward the north.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>Not a small but a greatest influence here is for the countries to have height; wherever the clouds strike and take a stand, there also is the generation of water. Therefore also among nearby places some are rainy because of the winds more than others. But concerning waters it has been spoken in other places at greater length. From the same cause also the north wind is great immediately upon beginning, while the south wind is great upon ceasing, from which the proverb advises things concerning voyages. For the one is as it were immediately upon those dwelling around the north, while the other stands far off; for the outflow from afar is more time-consuming and occurs when a multitude has gathered. For those around Egypt and those places the south wind, beginning conversely, is great, from which they say the proverb in the opposite way.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>Likewise also the south wind makes it more dense and calm and continuous and smooth for those people; for to those nearby each such wind is always so, but to those far off it is both uneven and scattered. Therefore, the causes mentioned concerning these things are to be considered as being obvious, and in other places they are lesser and are further apart from one another; this might even seem to be irrational. For the south wind is always clear in its own places, while the north wind, whenever it is a great winter wind, is cloudy in those nearby but clear outside.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:1">
+<p>The cause is that because of its size it moves much air, and it reaches there having fixed this before pushing it away; and having been fixed, the clouds remain because of weight; but to the outside and further away, the size is transmitted more than the coldness, and this produces the effect. The south wind, however, has less matter and does not fix this but pushes it away, blowing clear and ceasing more than beginning, because when it begins it pushes away little air, but as it proceeds it pushes more, and thus gathering, it becomes cloudy and, having become dense, it becomes rainy. Furthermore, whether it begins from a lesser or greater start also differs; for when it is small it is clear, but when it is great it is cloudy and rainy because it pushes together more air.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>That the south wind does not blow in Egypt itself by the sea, as some say, nor for as many days as it is distant and a night's journey, but that it is bright above Memphis, and likewise whatever is distant by that much, they say this is not true but a falsehood; it does not perhaps not blow at all, but blows less. The cause is that lower Egypt is hollow such that it is leaped over, while the upper parts are higher. Since that which is nearby requires the size; for such things are most to be attributed from the places as they have according to nature. These winds remain cloudy and clear likewise as was just said.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>But that the north wind blows against the south wind, and the south wind not against the north wind, must be attributed to that cause which divides each according to their places; for among us this happens, and generally for those dwelling under the bear, but for those toward the south it is the reverse. The cause for both is the same; for to some the north wind is near and to others the south wind, so that beginning immediately they produce sensation, whereas toward distant places they are perceived slowly.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>Since there are most, as has been said, of both north and south winds, like a sequence, in which times they blow most according to the account […] until they cease, and for the south winds during winter and at the beginning of spring and when the equinoctial ceases. For both the movements of the sun cooperate for both, and the return occurs as if the air were flowing back; for whatever is pushed away during winter—for more generally north winds blow—and still before summer by the annual winds and those following them, it is returned again in spring to these places, and when the equinoctial ceases and around the setting of the Pleiades according to the account.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>From this, the thing wondered at as if it were not [clear], why north winds become annual but south winds do not become so, seems somehow to happen. For the early south winds are like certain annual winds which they call white-crested; for they are clear and cloudless generally. At the same time, because they are distant from us, they escape notice; but the north wind is immediately among us. This is the nature of the annual winds. Why they blow at this hour and to such an extent, and why they cease when the day ceases and do not blow at night, is said to be for almost these causes: that the blowing occurs because of the melting of the snow; for when the sun begins to loosen the ice and prevail, the precursors [blow], and after these the annual winds.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>And that they cease together with the descent of the sun and do not blow at night, the cause is that the melting of the snow ceases when it is cooled and does not melt at night when it has become cold. Nevertheless, sometimes they blow when the melting has become greater; for this is to be considered the cause of the irregularity. For sometimes they blow strong and continuous, and sometimes weaker and intermittent, because the meltings become irregular. And the movement is according to the matter. And it happens that they are affected by proximity or distance and other such differences.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>If then it is true, those who say, others and those around Crete, that now the winters are greater and more snow falls, bringing proofs that then the mountains were inhabited and bore fruit, both the grain-bearing and the tree-bearing, with the land having been planted and cultivated—for there are plains in the Idaean mountains and in the others which are very large, where now they cultivate nothing because they do not bear fruit, but then, as has been said, they also dwelt there, whence also the island was full of people, rains having become abundant at that time and snows and winters not occurring—if these things which they say are true, it is necessary also for the annual winds to be greater.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:2">
+<p>If however they ever failed and Aristaeus summoned them back having offered the sacrifices in Keos to Zeus as they tell the story, the winter-winds would be less cold and not equally snowy. If these things have any change, whether it be ordered or disordered, there would be also a cessation and a change of the winds at the same times. It would seem absurd if there were not also such a restoration according to the year for those toward the south; for that place is much more scorched. This is therefore clear, except in [...] the fruit. Those which precede are the indifferent ones. Concerning these things it is to be examined.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>If however the same thing and the same origin belong to all the winds, it would be the sun that produces them. Perhaps it is not true to say this generally, but rather as the heating, and this as cooperating. But the sun seems both to move the winds by rising and to stop them; therefore it also increases and often falls. This is not generally true, but in those cases where it happens, this cause is to be assumed. For when the raised moisture is less, the sun, prevailing over this, consumed it and stopped it; but when it is more, it drove it along and made the motion stronger.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>At times also, together with the setting, it stopped them, removing from itself the motion which it had given. It is clear that this must have a certain symmetry so as neither to be completely exhausted nor to be able to be moved for a longer time from it. In some years, however, nothing prevents winds from blowing even while the sun is capable, such as those things which are held by the heat and as it were are dried out and scorched. For this reason also, at midday they are least windy, but when the sun has declined, they are windier.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>The moon also does the same things, except not in the same way; for it is as if a weak sun. Therefore also at night they are more severe and the conjunctions of the months are more wintry. It happens therefore that sometimes when the sun rises the winds are raised and sometimes they cease; and at the setting likewise; for sometimes it stopped them and sometimes as it were it let them go. If ever these things happened by coincidence, as also those at the risings and settings of the stars, it is to be examined whether this would be the case.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>And from the same cause, both in the middle of nights and at midday, calms occur, and most especially; for it happens that sometimes the air of this kind prevails and sometimes it is overcome by the sun; and in the middle of nights it prevails, for the sun is then furthest away; but at midday it is overcome; and while prevailing and being overcome it has remained stationary, and stationarity is stillness. It also happens that the cessations of the winds occur according to a ratio; for they begin either about dawn or about sunset; and those from dawn end when it has prevailed and is overcome at midday, and those from sunset when it ceases to prevail, which happens in the middle of nights.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>If some wonder as if it were irrational that the winds are cold from the motion of the sun and that the phenomenon appearing to them as irrational is simply produced by the hot; for it should be attached neither simply but as a co-cause, nor is the motion under the hot always hot and fiery, but only if it happens in a certain way. For heat is fiery when falling out suddenly and continuously from that which releases it. But when it is little by little and through some narrow passage, it itself is hot, but the air moved by it gives back such a motion as it happens to be pre-existing.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>A sufficient example is that which is released from the mouths, which they say is hot and cold, not speaking truthfully, but it is always hot, though it differs in its ascent and descent. For when they yawn and release it suddenly, it is hot; but if, being carried more strongly through a narrow passage, it pushes the adjacent air and that which follows, while both the breath and the motion are cold, the motion becomes cold. The same thing also happens with the winds; for since the first motion is through a narrow passage, the first thing itself is not cold, but that which is moved by it is as it happens to be in relation to heat and cold, being cold if it is cold and hot if it is hot. And for this reason, in summer the winds are hot and in winter they are cold. For at each season the air is such.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>It is evident that where through the […] it has happened to be as if burnt; for if where […] the breath and the desire […] whether hot or cold however […] the difference of the air, whatever it may be, appears such. And in the places themselves and the continuities the breath becomes fiery, but further away they do not proceed in the same way. Sometimes moreover that which comes from elsewhere, if it is from fiery places and those having air that is thick and scorched, appears excessive in its heat. Therefore both the travelers and the reapers often die from such breaths in the plains and in the stifling places, some because of the cooperation of the coexisting air and some because of the different [air] through the breath and the falling […]</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>That neither is the air moved by itself alone nor is it carried in this motion while being dominated by the hot, is evident from there; for if it were by itself, because of being cold by nature and vaporous, it would be carried downward, and if by the hot, upward; for this motion is according to the nature of fire. Now however it is as if mixed from both, because neither dominates the other.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>Therefore, by this general common fact, that whatever the air or the agitation may be in each place, so also the breaths will be in their coldness, and these things bear witness to this. For as many things as are from rivers or lakes are all cold because of the humidity of the air; for it becomes chilled when the sun departs and at the same time the vapor is thicker, and even more so if one is close. Whenever it falls upon [one], it happens as if a shivering were to occur to the bodies.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>And for this reason, often certain places being hollow and well-exposed, the breaths from the outside are cold because of those of the interior; for that which has been raised up by the sun is neither by nature disposed nor able to remain, but is carried away and produces a breath. Whence both the breezes from the rivers and lakes and generally those from the land blow at dawn as the vapor becomes chilled because of the departure of the heat; for it is according to reason that this very breeze comes to be both because of the other things and because of the fair weather. And when light drizzles and moderate rains occur, they blow more; for matter is then added everywhere, and those from the land become more so after this.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:3">
+<p>But from the Nile alone, it seems, breezes do not blow or they are minimal, because the place is hot, as well as that from which and to which it flows; for breezes occur when the moist is condensed. Therefore, neither from the rivers in Libya nor from a single one do breezes occur in any way; for they are all hot. This is evident also that neither from those around Babylon and Susa nor generally toward the fiery places. Yet they say indeed that the air is wonderfully chilled toward dawn. This, therefore, must be examined. For perhaps it is chilled, but it is not able to proceed further and produce a breeze, because the places receiving it are immediately fiery,</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>Thus, both from the land-breezes and from breezes of this kind, the reversals occur when the moist air has been collected; for the reversal is like a kind of back-breath of the wind, as occurs in the narrows of moist places; for when it is collected and attains a multitude, it turns back again into the opposite direction. Most especially these things happen in hollows and where the land-breezes blow. Each of these is reasonable; for in the hollows the air will be collected by falling in, whereas in the open spaces it is dispersed. Of the land-winds, the nature is weak such that it is not able to force its way far; but the return happens in proportion to both the multitude and the magnitude, so that the land-breezes may blow. Similarly also according to the hours, as when they set in later in the evening or earlier in the morning.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>There also occurs a kind of reflection of the winds such that they blow against themselves, when, having blown toward higher places, they are not able to rise over them. Therefore, in some places the clouds are carried opposite to the winds, as around Aigiai of Macedonia when the north wind is blowing toward the north. The cause is that, since the mountains are high, both those around Olympus and Ossa, the winds, falling against them and not rising over them, are reflected toward the opposite, so that they also carry the clouds, being lower, in the opposite direction. This same thing also happens in other places.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>In some places also, under the seasonal winds themselves, counter-blows occur to the north wind because of the reflection, so that the ships even sail in the opposite direction, as also around the passage from Chalcis to Oropus, which they indeed call the back-north-winds. This happens almost whenever they are most brilliant; for then they are most able to extend as far as possible when the reflecting surface is large. In some places, because of the striking, it happens that the wind is split, so that one part flows thither and the other hither, just as water flowing from one spring and from the same one.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>Simply, the places produce many changes of the winds, and others that they become either more violent or calmer, as if it blows through a narrow and tight space. For that which is through the narrow is always more violent and faster, just like a stream of water; for it is forced and driven more densely. Therefore also, while there is a lack of wind in other places, in the narrow places there is always wind; for the air is not able to remain because of the quantity, and the motion of this is wind. Whence also in the narrow-passaged places, when they are closed off and come together, they blow brilliantly, and in the gates, and the vents always draw and provide a breath. For of all these and such things, the same and one stated cause is responsible.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>Again, some places, because of the hollowness and because of being enclosed, are more completely windless, being near or nearer to the sources than others. Those further away are windy; as it also happens around Thessaly and Macedonia according to the seasonal winds; for they do not blow among them, so to speak, but in the islands, those far removed, they are brilliant. The cause is that the lands are hollow and covered, while for the islands there is nothing in front of the blast. And these and every wind are prevented from blowing either because of the distance, for they are not able to extend to the further distance because of the length, — or because of some addition, or thirdly if some local wind blows against them and prevails.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:4">
+<p>That it happens at the hour for the seasonal winds to cease and the tropic wind to blow around Macedonia is to be considered a coincidence. For everywhere at midday the winds cease because of the sun, and at the same time with the evening they are raised again. It happens at the same time both the tropic wind with the land breezes and the seasonal winds to be raised again; for indeed one should not attribute the reflection of the seasonal winds from Olympus and Ossa unless * they interpret or are entirely moderate. Therefore, one must try to distinguish the coincidences from all else.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:5">
+<p>That would seem absurd and illogical, why among the high places some happen to be entirely windless on their windward sides, while others are windy on their leeward sides, and not moderately but violently; for example, in Plataea of Boeotia, which lies toward the north wind, the north wind is calm, but the south wind is great and wintry, with Cithaeron being an addition. And again, beside the hollows of Euboea, the tropic winds are placed by the seasonal winds, but at Carystus they blow to such an extent that the magnitude is extraordinary.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:5">
+<p>Furthermore, where the Kuriados lies at the place called Phaistos, toward the south, high and precipitous, a certain marvelous wave falls in, but it is not a wind; rather, ships are moored there although the harbors of the nearby places are smooth, and the things that happen are to be observed. The cause of the wind not reaching the land is that the air does not ascend nor flow, which happens because of the height toward the [missing text] it does not rise above. For it is always necessary for the air to ascend and not to stand still to be evident; for in dwellings, whoever should close the doors, the breath is carried less through the windows; for being full and not ascending, it does not admit the air from without; for the movement is toward the void; therefore also the term "pulling" is not well said.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:5">
+<p>The places toward the north and generally according to the winds are more windy on their leeward sides for this reason: because it happens that, being gathered upon the height, for example, the wind overflows and falls in as a mass; for wherever it strikes, it has broken truly as a mass. And storms also occur in such places; for there are whirls here and a gathering of wind. So that when it strikes, it has made as if a blow. For the mass is powerful and continuous, just as in the case of typhoons. These things therefore happen because of the places, and such things occur. There are many things and in many places about each of which it is for history to speak.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:6">
+<p>But such things as these are common to all the winds, such as whatever signs for each one exist in the preceding; for the air, becoming clouded according to density and thickness or according to heat and cooling or according to some other such disposition, has always revealed the succeeding breath; for the things according to the air are of a similar nature and precede the winds in our sensation. Likewise also on the sea and the waters it is possible for some to obtain the same signs; since the waves, rising beforehand and falling beforehand, signify the winds; for it is pushed forward not continuously but by little; and that which has been pushed forward pushes forward another and again is set in motion by another breath when the first has faded; it is customary that they always approach thus being pushed forward; and when that which is moved is present, it is evident that also that which moves will arrive. It happens also for the waves to lag behind the breaths; for they are dissolved and subside later because of being most difficult to move and most difficult to stop.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:6">
+<p>Common also are such things as these for many, such as the appearance and disappearance of stars passing through or parhelia or a rupture or if anything else is like this. For the air above reveals the nature of the breaths by suffering beforehand. Furthermore, that it is greatest at the end, for this also is common to most; for when they blow densely, the remainder becomes small. These things therefore, as has been said, are in a way common to the essence.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>But there are things particular to each one according to the nature and position of each, of which some are divided by the places along which and toward which the breaths are, and some by the origins from which, and some by other such things. Most particular, so to speak, are the things concerning the Caecias and the things concerning the Zephyrus. For the Caecias alone draws the clouds toward itself, just as the proverb also says, "drawing clouds toward itself like the Caecias."</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>The Zephyrus, however, is the smoothest of the winds and blows in the evening and toward the earth and is cold, of the annual ones in only two seasons, the spring and the early summer. In some places it blows in winter, whence also the poet called it "unseasonable." In some places it is moderate and soft, which is why Philoxenus has made its breath pleasant. And of the fruits, some it nourishes, others it destroys and ruins completely.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>The cause for the Caecias is that it is natured to be carried in a more circular line, of which the hollow is toward the sky and not toward the earth as is the case with the others because of blowing from below; blowing toward the origin, it thus brings the clouds upon itself; for the breath and the movement of the clouds are hence toward there.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>The Zephyrus, however, is cold because of blowing from the west from the sea and from open plains, and still after winter in spring when the sun is just becoming powerful, and in early summer again when it no longer prevails. It is less cold than the Boreas because of blowing from water and not from snow. It is not continuous because the resulting breath does not prevail; for it is not as in land […] but it wanders because it has come from moisture over a smooth surface, for this reason it is smooth;</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>for it does not blow from mountains nor is it violently compressed, but flows easily as if through a pipe. For the things toward the Boreas and Notus are mountainous, but toward the west there is neither mountain nor land but the Atlantic ocean, so that it is carried upon the land. The breath is of the evening because of the place; for everything after the sun's dispersing becomes either evaporated or works together toward the origin; when therefore the breath has reached the place, it also ceases at night because of the absence of the motion of the sun.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>It also brings very large clouds because it blows from the open sea and along the sea, so that it gathers from a great area. It is moreover moderate and not harmful for the reasons previously stated; for it blows after winter while the air is still cold; since the late-summer wind is not such, unless we take the winter wind in terms of magnitude; for in contiguous places it blows strongly just as the others do. And perhaps the winter wind should be taken in this way, not as for all; unless indeed some, varying, make their designation by calling the bold wind the Zephyr; for this is a winter wind. But these things must be examined.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>The uniformity and smoothness, when it exists, produces a certain grace according to the motion and carriage, so that where it is such, it is here also pleasant. As for the fact that it destroys some fruits and nourishes others, to say this in general is true, and it is common regarding the others, that it nourishes where it blows cold in summer, but destroys where it is warm. And again in winter and spring, likewise, where it is cold it destroys, and where it is warm it nourishes and saves, having a breath opposite to the seasons. This is when it is from the sea; for this is warm in winter, and cold in summer. For this reason also the Notus is in some places such as it is in Argos, and the Boreas is so for others.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>The simple and common part has thus been discussed. But the things according to each place must be investigated and observed from the position and from the other things that happen; for you will find the difference almost in these causes; for example, of Italy, Locris and the area contiguous to it is favored by the Zephyr because it falls upon it from the sea. Another place is not similarly so, and some are even harmed. And again of Crete, Gortyne is nourished, for it lies open and it strikes it from the open sea; another place is destroyed toward which it falls from the land and from certain mountains.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>But it destroys everything in the soft gulf, both the things on the slopes and the things of the trees, and in Thessaly around Pierion; for of both places the nature is the same and the surrounding things are similar; for they both lie toward the east, and are surrounded by high mountains, the one by Oeta and those contiguous to it, and the other by Pierus. The blowing Zephyr, however, from the west-southwest, having deflected the heat falling from the sun against the mountains, turned it straight into the plain and scorched it. Similarly it is also with others to whom something such as this or similar to this is likely to happen, and conversely for those in opposite positions.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:7">
+<p>For overall that which is often said is true, that a great difference is made by the things through which it blows and from where into other things, both toward heat and toward cold. For this reason also the Notus is no less cold than the Boreas according to the proverb, because through the air still chilled and moist from the winter there is such a necessity for the breath to fall as the air may be. The Boreas, however, upon the mud of the souths, which the proverb again says it makes in winter, does so for the same reason; for the air having been drenched is cold. Likewise also are the breezes from the rivers, as was mentioned previously.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:8">
+<p>The particularity of these things, therefore, has a certain explanation. That the winds of winter and the morning wind blow from the east, and those of summer and the evening from the west, that cause is to be assumed; when the sun, drawing, no longer prevails, then the air, being released, flows; setting, therefore, it leaves clouds from which the Zephyrs come; and however much it brings a morning wind to those dwelling in the lower hemisphere, the opposite happens when it sets in the lower part: it will make Zephyrs for them, but for those here a morning wind from the air following it.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:8">
+<p>For this reason, also if it receives another wind blowing, it becomes greater because it has added to it. Just as the Zephyr always blows far for those in the west, so for those in the south, toward our east and their west, other winds [blow]. These things, therefore, are according to similarity for both sides; and the breath at the extremities of each occurs just as the waters and the other things do according to what is customary, not certainly with precision but as a general rule. It is accustomed, however, as is something else of the ordered things, for the south wind to blow also at the Cynosura. The cause is that the southern regions are warm when the sun is present so that much vapor is produced. Many would have blown if they were not hindered by the etesian winds; now these hinder them.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:8">
+<p>The nocturnal north winds fall off on the third day, from which the proverb is said as, "never did a nocturnal north wind reach a third light", because the winds beginning from the north at night become weak; for it is evident that the air set in motion is not much when it blows at such a time as there is little heat, for a little moves a little. Everything ends in three, and the smallest things in the first triad. That this same thing does not happen also when the nocturnal south wind blows is because the sun is near the region toward the south and the nights there are brighter than the days toward the north; and the air set in motion is no less than with the day, but by as much as the days are warmer they hinder it from blowing by drying up the moistnesses.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:8">
+<p>Perhaps that also is caused by the north wind, because the outpouring is sudden as that of the clouds, and the cessation of sudden things is quick; for from a weak beginning there is no magnitude. Always as if a light rain, and after snow and frost the south wind, whence also the proverb "the south wind kisses after frost," because when a certain concoction and a purification have occurred, each of them falls; and after the concoction and the purification the change is toward the opposite; and the south wind is opposite to the north wind. The same is the case with this, that after rain and hail and such winter-weather the winds mostly fall. For all these and such things are certain concoctions and purifications.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:9">
+<p>Since, however, with respect to the regions, cloudiness and clear skies occur for each of them and their places. For this reason also, of those things said in proverbs regarding certain places, some exist, as that of the argestes and the lips, which they use most especially about Knidos and Rhodes, "the lips wind quickly makes clouds and quickly makes clear skies, but with the argestes wind every cloud follows." For around these places, both the lips, blowing from such a beginning, quickly makes both things happen, and the argestes quickly darkens the sky.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:9">
+<p>In some places, however, as if there is a certain order of the winds so that one blows after another if it remains for a certain time. Perhaps the whole thing is not absurd, if the circumstance of the winds always changes from those that are adjacent, and again to those that are opposite. For these two are the modes of change, either of those remaining or of those having ceased completely. That which is according to circumstance is the euros toward those that are adjacent, for this transition is closer, in which it also often returns to the same when there is a certain indeterminacy under winter—while that according to change is toward those that are opposite.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:9">
+<p>And generally it is the nature of all things and of these that the counter-response and as it were the counter-flow occurs according to the principle that the one regarding the apogeia exists toward the tropaia. This, however, often happens as if the order of change is ephemeral. In some places the counter-blowing wind is not a tropaia but some other marine wind, as also around the Panphylic Gulf. For from the east, called the dyris from the river Idyrus, a great and strong wind blows, and the notos and euros blow upon it; and when they face one another, the magnitude of the wave is raised by the sea being pushed together, and many ships sink, because of which also the vessels are destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:9">
+<p>For the whole area where such a collision of winds occurs, both the magnitude of waves is raised and a great storm arises, just as when the winds seem to fight by blowing against one another. Since that also is according to reason, when they fall upon one another before they have fully blown out the storm; for one has provided material for the other. This is more evident in the case of the boreas; for this is more wintry and immediately froze the material brought to it. Likewise also the notos thawed it and made it watery. In some places it seems also to cause snows, as both around the Pontus and the Hellespont, when the boreas becomes so cold as to hold it by freezing; it has nonetheless frozen the greater part or dissolved it into water.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:9">
+<p>And these are, as it were, certain wintry over-blowings and counter-facings. Those at the rising and setting of Orion happen to be indeterminate responses of the winds, because in transitions everything is by nature most indeterminate. For Orion rises indeed at the beginning of autumn and sets at the beginning of winter, so that because no season is yet established, one arising and the other ceasing, it is necessary for the winds also to be unstable and indeterminate because they blow from opposite sides; whence indeed it is also said to be difficult, both setting and rising, because of the indeterminacy of the season; for it is necessary for it to be turbulent and uneven.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1">
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>And these things then, and whatever other such things happen concerning the air and the whole sky; but those [...] concerning our dispositions; for example, men in the souths have a heavier and weaker condition; the cause is that from a little, much moisture is produced, having been preserved because of the salt and, instead of a light spirit, there is heavy moisture. Furthermore, strength and power are in the joints; these are loosened by the souths; for that which is slippery, having frozen in the joints, prevents us from moving, and being very watery, does not allow for contraction; but the norths produce a certain symmetry so that one both has strength and contracts more.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>And again, being dry and not watery, the souths are fever-inducing; for, being hot by nature and moist, they produce a foreign heat moisture in the bodies. And such a disposition is fever-inducing; for fever is from an excess of both these things; but when the norths blow, the water cools the condition. In the same way also whatever other things happen concerning the dispositions of the bodies in either case; for such things are more numerous and in more of all those things for which the same and certain similar causes exist.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>And it is likewise with the fruits and other such things; for everything concerning moisture and diffusion and density and composition and whatever other things of alignment will be referred to either side. And it is similarly with the inanimate things, such as the snapping of strings and the sounds of those that have been glued and whatever other things happen to those being loosened and slackened, such as concerning the working of iron; for they say it is driven out more by the souths than the norths; the cause being that the norths dry and harden, while the souths moisten and dissolve; and everything is slower whether diffused or over-hardened; but at the same time they are both stronger and more in tune with the norths.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>Simply put, the causes of such things are almost apparent, such as those having a proportional relationship from the start to that which follows; but that which is in perplexity and requires more searching happens in either case, such as if there were neither hardness nor dryness nor density with the norths but the opposites, and likewise with the south; for the irrational seeks a cause, while the rational people accept even without a cause; for they are adept at adding that which is missing.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>That the winds, being cold, dry and dry more quickly than the sun while it is warm, and most of all the coldest ones, this cause is to be assumed: that they make it into a vapor and carry this away, and the colder ones do so more, whereas the sun leaves it behind. Why is it said, "lest perhaps from the land you fear a cloud as from the sea in winter, but in summer from the land a black one"? Or is it because in winter the sea is warmer, so that if anything has condensed, it is evident that it has condensed from the start strongly? For it would have been dissolved by the air because the place is unstable. In summer however the sea is cold and the maritime winds, while the land is warm; so that if anything is carried from the land, it has condensed through a greater source; for it would have been dissolved if it were weak.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>The fact that the south wind does not blow brightly in Egypt, neither during the day at a distance of one day's journey nor at night, is a falsehood. And to cloud the sky most of all the north wind and the west wind to carry it along; and in the mornings to bring clouds and to cloud until the sun rises; and not to rain because there is no place where the clouds may settle. The south wind and the east wind and whatever begins from the south to move together with the sun from the easts; the north wind and the west wind conversely from the wests toward the easts.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0093.tlg010x02.kit-eng1:10">
+<p>In Sicily they do not call the caecias but the apheliotes; it seems to some not to be the same but to differ, because one clouds the sky and the other does not. The arogetes some call the olympian, and some the skiron, and those around Sicily the dercias. The apheliotes they call the hellespontian, the Phoenicians karban, and those in the Pontus the berekyntian.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

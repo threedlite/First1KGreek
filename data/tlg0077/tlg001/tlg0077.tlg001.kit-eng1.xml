@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Stadiasmus Magni Maris (development)</title>
+<author>Stadiasmus Magni Maris</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0077.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 5,690 source words in 24 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="5690"/><measure type="passages" quantity="24"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+
+
+<title xml:lang="lat">Geographi Graeci Minores</title>
+<editor>
+<persName>
+<name xml:lang="lat">Carolus Müllerus</name>
+<addName xml:lang="deu">Karl Müller</addName>
+</persName>
+</editor>
+<author ref="urn:cts:greekLit:tlg0077">Anonymous</author>
+
+<imprint>
+<publisher>Ambroise-Firmin Didot</publisher>
+<pubPlace>Paris</pubPlace>
+<date>1855</date>
+</imprint>
+
+<biblScope unit="volume">1</biblScope>
+
+</monogr>
+<ref target="https://archive.org/details/geographigraeci00philgoog">The Internet Archive</ref>
+</biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0077.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0077.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 cfae15abdc8592dcfe2f606e5ae036c2f64f3ece7160cd0f14f91dc60d0ac542, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+<cRefPattern n="paragraph" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts paragraphs</p>
+</cRefPattern>
+
+<cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts sections</p>
+
+</cRefPattern>
+
+
+</refsDecl>
+
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 99228f85c8fb7613, chunks a9f02daa9582e988, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0077.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1a" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:1">
+<head>ANONYMOUS STADIASMUS OR PERIPLUS OF THE GREAT SEA.</head>
+<head>PROEM.</head>
+<p>Since these things have been demonstrated, it seemed right to me, for the sake of one who loves learning and is diligent and beloved of your love, most honored brother, to declare to you most accurately the stadiasmus or periplus of the great sea, so that by reading these also you may be experienced. Beginning therefore from Alexandria of the Pharites, I shall relate those things of Libya as far as the Pillars of Hercules, then those of Asia, beginning again from Alexandria of the Pharites as far as Dioscuridas, which lies in the Pontus, and those of Europe from Hieros, which lies near Chalcedon, until the Pillars of Hercules and Gades, wishing to benefit all men. Clearly also I shall write the divisions from Asia toward Europe, and I shall write the distances of the islands from one another, how many they are, and which ones appear in the sailing, and how large they are, and which winds they use, and what the voyage is, I shall show to you according to the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<head>STADIASMOS OF THE SEA</head>
+<p>From Alexandria to Chersoneson — it is a harbor — 2 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Chersoneson to Dysmas — (it is a harbor for transports not larger than a thousand) — 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Dysmas to Plinthine — it is a surf; the place is an anchorage — 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Plinthine to Taposiris — it is a city, an anchorage, a sanctuary of Osiris — 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Taposiris to Chimō — it is a village; rocks are appearing — 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Chimō to Glaukos 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Glaukos to Antiphras — the place is a surf — 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Antiphras to Dera — it is a summer anchorage, and it has water — 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Dera to Zephyrian — it is a harbor and it has surf — 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Zephyrian to Pezone 150 stadia. From […] of these stadia there is a rock, and it is called Myrmex; and a cape, and it is called Tracheia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Pezone to Pnigea 7 stadia; it is a low cape; it leads in on the right into the channel.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Pnigea to Phoinikountas 140 stadia; there are islands, Didyma; an anchorage is under it; depth for transports; it has brackish water in the gorge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Phoinikountas to Hermaia 7 stadia; having the outermost on the right, set sail; it has water at the tower.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Hermaia to Leukē Aktē 20 stadia; a low islet lies there, distant from the land 2 stadia; it is an anchorage for transports, for the westerly winds; and in the land under the cape there is a long harbor for all kinds of ships; a sanctuary of Apollo, a distinguished oracle; and it has water by the sanctuary.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Leukē Aktē to Zygrin 7 stadia; it is an islet; having this well-named one, approach; it has water in the sand.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Zygrin to Ladamantia 20 stadia; a sufficient island lies there; having it on the right, there is a harbor for every wind; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Ladamantia to Kalamaiou 40 stadia; it is a cape having a rock on its right as an anchorage.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Kalamaiou to Graias gonu 9 stadia; it is a rugged cape, having a rock on the high part; and on the land a tree; there is a harbor, and it has water under the tree; beware of the south wind.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Graias gonatos to Arton 120 stadia; it is a rugged promontory, not having an anchorage, and on the promontory two bulls as islands extending into the sea; having turned this, you will see the city Paraitonion. All together they amount from Alexandria to Paraitonion 490 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Paraitonion to Delphinas and to Zephyrian 7 stadia; there are two islands and a promontory; there is a harbor for every wind; and it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Zephyrian and the Delphinas to Apis 30 stadia; it is a village; you sail to this 20 stadia; there is a harbor; it has water in the village.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Apis to Nesous 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Nesous to Selenida 80 stadia; it is a cape, having an anchorage; and it has cliffs on the right; observing the rock of the descent.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Selenidos to Azu 8 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Azu to Tyndareious 120 stadia; they are rocks; under these there is an anchorage for transports.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Tyndareious rocks to Chautoion 140 stadia; it is an anchorage for small ships; it has spring water found in the fields.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From the Chautaion to Zygras 140 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Zygras to Ennesyphora 80 stadia; it is a summer anchorage; it has water in the sand, and on the sea a rock.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Ennesyphora to Katabathmon 120 stadia; it is a high country; there is a harbor for every wind; it has rainwater in the first landing in the part toward the south, in the fort.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Katabathmon to Petranta 190 stadia. Having sailed by as 30 stadia you will see appearing a high and great cape; along it you will see a surge and a great lake; and from the well-named ones there is a man-made harbor; and it has water under the fig tree; therefore also the place is called Syke.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="31" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Syke to Panormon 30 stadia; it is a deep landing; it has very good water under the fig trees.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="32" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Panormon to Eureian 190 stadia; it is a gorge, and inside a beach and on it fig trees; there is a good harbor; it has sweet water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="33" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:2">
+<p>From Eureias to Petranta stadia[...]; it has much water in both parts. All together they amount from Alexandria until Petrantos 660 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="34" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<head>REMAINING MARMARICA.</head>
+<p>From Petrantos to Kardamin 290 stadia; it is a harbor; the cape is receding, having lookouts; sail toward it with the northerly winds; it has water in the mainlands.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="35" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Kardameus to Menelaon 100 stadia; it is a haven; it has broad water in the sand.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="36" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Menelaon to Kataneis stadia […]</p>
+</div>
+<div type="textpart" subtype="paragraph" n="37" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Kataneis to Kyrthanion 290 stadia; sail past by eight stadia; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="38" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Kyrthanion to Antipyrgon 60 stadia; it is a summer harbor, and there is an island, and upon it a tower; the sanctuary of Ammon has water on the opposite shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="39" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Antipyrgon to Mikron Petrenta stadia […].</p>
+</div>
+<div type="textpart" subtype="paragraph" n="40" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Mikron Petrantos to Batrachon 30 stadia; it is a summer cove, the cape has lookouts; it has much water in the hollow.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="41" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Batrachon to Plateian 160 stadia; lying toward the open sea is an island called Sidonia (it has a summer cove for cargo ships) by 30 stadia; and it has water toward the land at the tower.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="42" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Plateia to Paliouron stadia […]; it has broad water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="43" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Paliouron to Phaian 7 stadia; it has joined water by 15 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="44" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Phaia to Dionysos 7 stadia; from here on the left is a descent.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="45" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Dionysos to Chersonison 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="46" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Chersonisos to Azarin 100 stadia; having departed from here, sail past; there are high rocks; it has water and a great river.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="47" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Azaridos, having sailed past the coastal areas, to Darne 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="48" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Darne to Zephyrian 290 stadia; the cape is wooded; it is a summer cove.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="49" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Zephyrian to Chersin 80 stadia; between Zephyrian and Chersios, being 10 stadia away, there is a harbor called Aphrodisias, and upon it is a sanctuary of Aphrodite.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="50" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Chersios to Erythron 7 stadia; it is a village.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="51" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Erythron to Naustathmon 80 stadia; it is a rising surge; it has water in the sand.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="52" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:3">
+<p>From Naustathmos to Apollonian 160 stadia. All together from Paraetonion to Apolloniada 1,940 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="53" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:4">
+<head>THE REMAINDER IS THE PENTAPOLIS OF CYRENE.</head>
+<p>From Apolloniada to Phykoun 210 stadia; it has a village; you should set sail under it with the westerly winds; it is a summer cove; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="54" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:4">
+<p>From Phykoun to Nausida 257 stadia; it is a village; it has water on the shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="55" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:4">
+<p>From Nausida to Ptolemais 290 stadia; it is a very great city; the place is coastal, and it has an island; it is called Ilos; be cautious.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="56" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:4">
+<p>From Ptolemais to Teucheira 290 stadia; it is an ancient city of the Pentapolis. This is called Arsinoe.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="57" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:4">
+<p>From Teucheira to Bernikida 390 stadia. The voyage bends; having sailed for 60 stadia you will see a cape projecting toward the west; and there lie overhanging rocks; be watchful while sailing past; and you will see a low black islet; the cape is called Brachea; toward the well-named places it has a cove for small boats.</p>
+<p>All together from Apolloniada to Bernikida 1,140 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="58" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<head>SYRTIS OF THE CYRENAICANS.</head>
+<p>From Bernikida to the Rhinia 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="59" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From the Rhinia to Pithon 10 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="60" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Pithon to Theotimaion 100 stadia; it is a summer harbor; the shore is deep.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="61" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Theotimaion to the Halas 450 stadia; it is a shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="62" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From the Halas to Boreion 90 stadia; it is a cape having a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="63" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Boreion to Chersin 150 stadia; it is a harbor for the annual winds; it has water at the fort.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="64" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Kerkios to Amastoros 110 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="65" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Amastoros to Herakleion 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="66" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Herakleion to Drepanon 7 stadia; Herakleion is a high cape, having banks of white sand; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="67" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Drepanon to Serapeion 100 stadia; you will see a passing bank of greatest whiteness, from which, if you dig, you will find sweet water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="68" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Serapeion to Diarrhoiada 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="69" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Diarrhoiada to Apin 100 stadia; it is a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="70" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>And from Serapeion to Kainon 190 stadia; it is a deserted fort, it has water; and it is of the sea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="71" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Kainon to Euschoinos 5 stadia; the shore is deep; and there is a mountain in the region, circular; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="72" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Euschoinos to the Hyphaloi 5 stadia; it is a submerged islet; and it also has a deep shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="73" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From the Hyphaloi to Scopelites 80 stadia; it is a rock, 15 stadia from the land, high, resembling an elephant.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="74" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From the rock toward the west at 2 stadia there is a high island; it is called Pontia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="75" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Pontia toward the south at 7 stadia there is an island called Maia, and beneath it a harbor; it has a palace of water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="76" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Maia to Astrochonda 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="77" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Astrochonda to Crocodile 80 stadia; it is a summer harbor and it has water having streams.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="78" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Crocodile to Boreion 84 stadia; it is a village; a deserted fort; a good harbor from the west, it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="79" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Boreion to Antidrepanon 20 stadia; it is a cape having water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="80" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Antidrepanon to Mendrion 150 stadia; it is waterless.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="81" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Mendrion to Kozynthion 290 stadia; it is a rugged cape; a good harbor, but waterless.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="82" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Kozynthion to the Springs of Ammonios 310 stadia; it is a shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="83" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From the Springs of Ammonios to Automalaka 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="84" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:5">
+<p>From Automalaka to the altars of Philainon 350 stadia; it is a good summer harbor, and it has water. Up to this cape are the mountains of the Cyrenaians and the land of the Cyrenaians.</p>
+<p>All together from Berenice to the altars of Philainon 2,000 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="85" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<head>THE GREAT SYRTIS SANDS.</head>
+<p>From the altars of Philainon to the cape of Hippos 110 stadia; it is a rugged cape; it has a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="86" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From the cape of Hippos to Epeiron 140 stadia; it is a harbor for small ships; it has water; this is a fortress of barbarians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="87" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Epeiron to Korakas 190 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="88" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Korakas to Euphrantas 200 stadia; it is a harbor, and it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="89" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Euphrantas to Dysopos 190 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="90" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Dysopos to Aspida 140 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="91" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Aspida to Taricheias 140 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="92" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Taricheias to Kephalas 110 stadia; it is a cape.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="93" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Kephalas to Neapolis 540 stadia. Approaching from the open sea, one will see a low land having islands; but when you draw near to them, you will see the city by the sea and a white cliff and a beach; and the city is entirely white; it does not have a harbor, so land safely at Hermaion. This is called Leptis. All together from the altars of Philainon to Great Leptis 1,660 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="94" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Leptis to Hermaion 5 stadia; it is a harbor for small ships.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="95" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Hermaion to Gaphara 100 stadia; it is a cape having a harbor on both sides; it has water; it is called Aineospora; for it is like an island.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="96" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Gaphara to Amaraias 1,100 stadia; it is a tower with a harbor; it has river water; and there is farmland near the river. The river is called Oinoladon.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="97" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Amaraias to Megerthin 1,100 stadia; it is a city and it has a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="98" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Megerthes to Makaraia 110 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="99" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:6">
+<p>From Makaraia to Sabratha 110 stadia; it is a city having the agitation of a harbor.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="100" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<head>SMALL SYRTIS</head>
+<p>From Sabratha to Locroi 10 stadia; it is a village, and above the village is a high tower.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="101" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Locroi to Zeucharin 10 stadia; a fort having a tower; it is a distinguished harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="102" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Zeucharios to Gergin 30 stadia; it is a tower, and it has a fort and a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="103" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Gergeos to Meninga 190 stadia; it is a city on an island; and the island is distant from the land 8 stadia; it has sufficient cities, and this is a metropolis. This therefore is the island of the Lotophagi. There is in it an altar of Heracles called the greatest. And there is a harbor and it has water. All together from Leptis to Meninga 520 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="104" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Meninga to the mainland […] 60 stadia; it is a city, and it has a fine harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="105" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>And from Gergeos to Kidifthan 190 stadia; it is a city and it has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="106" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Kidifthes to Takape 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="107" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Takape to Neapolis 200 stadia; it is a city and it has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="108" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Neapolis to Thenan 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="109" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Thenes to Acholla 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="110" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Acholla to Alipotan 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="111" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>From Alipotes to Thapsos 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="112" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:7">
+<p>These cities have harbors, and because rocks are situated before them, ships proportionate to these sail to them. And to Acholla and to Alipote and to Kidifthe is situated Kerkina the island, distant 150 stadia. And from that of the Lotophagi, which is Meninx, to the Kerkinan island via a passage 290 stadia. From Thenes to Kerkina […]; according to the city there are rocks carried toward the city. From Kerkine to Thapsos 290 stadia; and it has a fine island, oceanic, lying according to Thapsos toward the north, distant 100 stadia; and it has a harbor and water. These islands surround the Icarian sea.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="113" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<head>REMAINING PHOENICIA.</head>
+<p>From Thapsos to Leptis the small 150 stadia; it is a small city; it has a conspicuous rock; and the landing is very difficult at the city.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="114" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Leptis to Thermae 60 stadia; it is a village; in the same way here there is a rock that is difficult for landing.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="115" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>Having sailed from Thermae 100 stadia you will see a promontory having upon it two islands carved out; it is well-harbored.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="116" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From the promontory you will see Adramyttium the city from 100 stadia; of a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="117" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Adramyttium to the Aspis 400 stadia; it is a high and conspicuous promontory, like a shield. Upon it sail north as to appear from the right side; for there are many and rough rocks in that sea; then Neapolis will appear to you. From the bay of Neapolis to the Aspis 200 stadia; the place is high, and upon it the city has a harbor toward the west 10 stadia above the city.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="118" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Aspis to the Hermian cape 200 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="119" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From the Hermian cape to Misoua harbor 250 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="120" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Misoua harbor to Thermae 60 stadia; it is a village and above are the hot springs.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="121" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From the Thermae to Carpus 160 stadia; it is a city and has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="122" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Carpus to Maxyla 20 stadia; it is a city and has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="123" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Maxyla to Galabrantus 50 stadia—it is a mooring up to the sandy passage.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="124" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Galabrantus to Carthage 250 stadia; it is a very great city and has a harbor, and in the city there is a tower; on the right you moor under the embankment. All together from Meninx of the island of the Lotophagi as far as Carthage 850 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="125" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>And from Carthage to Castra Cornelii 130 stadia; it is a harbor for wintering; in this great ships winter.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="126" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Castra Cornelii to Utica 24 stadia; it is a city; it does not have a harbor, but it has a safe anchorage.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="127" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Utica […].</p>
+<p>It omits the things from Utica as far as the Pillars of Hercules and the things from Alexandria as far as Carnes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="128" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From […] to Carnes 24 stadia; it is an anchorage; but it has berths for small ships to land safely.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="129" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From Carnes to a promontory called Balaneas 200 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="130" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From the promontory of Balaneas to the promontory Palton 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="131" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>From the promontory of Palton, having turned, to the promontory Brachion 10 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="132" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:8">
+<p>And from the cape of Balaneas in a straight line to Palton 200 stadia. All together from Ptolemais, sailing along the land, to Palton 2 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="133" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<head>AND SYRIA.</head>
+<p>From Palton to a place called Paltenon 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="134" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Paltenon to a harbor lying on the shore, having a ravine of its own, 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="135" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Paltenon to Gabala 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="136" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Gabala to a navigable river called[…], 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="137" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the […] navigable river to a cape, on which lies the city Laodicea, 60 stadia; and from the river to Balaneas 70 stadia; from Balaneas to Laodicea, sailing swiftly with a white foam toward the eastern parts of the north, 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="138" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Laodicea to Heraclea 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="139" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>Turning, the promontory is a harbor called Leukos; 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="140" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the harbor of Leukos to a village called Pasierean 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="141" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the village to a cape called Polian 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="142" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Heraclea to Poseidion the Epitomon 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="143" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>And from the cape of Poseidion to the city Sidon 90 stadia; above which is a high mountain, called Thronos.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="144" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the city of Sidon to a place marking the Cassian, and called Chaladropolis 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="145" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Chaladros to an island called Makra 10 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="146" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the island of Makra to the Nymphaion 50 stadia. And the whole circumnavigation is rough from the Cassian. Sail past this place from the land by 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="147" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Nymphaion to the gulf of Antioch, having a market and by itself the river called Orontes, 400 stadia; and the river is from 25 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="148" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the river to Seleucia 100 stadia; and from Poseidion the Epitomon to Seleucia, falling […] west wind, 310 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="149" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Seleucia to the Georgia 240 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="150" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From the Georgia to the Rossaios gulf 90 stadia; and from the promontory of Poseidion to the gulf, most windily, 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="151" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Rossu Terdnia to the city Myriandron 7 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="152" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Myriandron to Alexandria by Issus 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="153" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:9">
+<p>From Alexandria to the Cilician Gates 60 stadia. All together from Palton until the Cilician Gates 850 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="154" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<head>THE REST OF CILICIA.</head>
+<p>From the Cilician Gates to the Hieron 100 stadia; from this it is to cross over into the city of Nico.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="155" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Hieron to the city of Issus 400 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="156" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Issus to the Amanian Gates in the deepest part of the gulf 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="157" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Gates to the village of Alas 50 stadia; from Myriandron, sailing with the wind, 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="158" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Alas to the city of Aigai 100 stadia; but from Myriandron to Aigai, sailing straight toward the south pole, 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="159" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Aigai the coasting is cliffy to the village of Serretilla, 290 stadia. But from Rossu, sailing straight to Serretilla toward the south pole, 290 stadia; and according to the village of Serretilla, the village above is called Pyramus, and above it the mountain called Parion is at 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="160" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the village of Serretilla to Cape Ianuaria 1 stadium.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="161" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Cape Ianuaria to the Didymous islands 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="162" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Didymous islands to the city called Mallus 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="163" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Mallus to Antioch on the river Pyramus 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="164" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Antioch to Ionia, which they now call Kephale, 70 stadia. Beside the promontory there is a navigable river, which is called Pyramus. But from the rock of Rossaios, not coasting, but sailing straight to Antioch toward the parts of the north toward the west, in the south, crossing a long distance according to the well-named places of the mainland, 490 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="165" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the river Pyramus, sailing straight to Soli toward the parts of the north toward the west, passing a little bit away from the west in the south, 500 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="166" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the head of the Pyramus to the river Sarus 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="167" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the river Sarus to the mouth of the lake, which is called Rhegmoi, 70 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="168" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Rhegmoi to Tarsus 70 stadia; through the middle of the city is the river Cydnus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="169" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Rhegmoi to the place Zephyrium 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="170" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Zephyrium to Soli 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="171" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>But from Soli to the village of Calanthia 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="172" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the village of Calanthia to Elaiontas 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="173" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Elaeoussa to a village called Corycus 20 stadia; and from Soli to Corycus 80 stadia. Beyond these is a cave called Corycian, 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="174" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Corycus to a harbor called Kalon Korakesion 265 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="175" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Korakesion is the Variegated Rock, which has a ladder, by which there is a road to Seleucia on the Calycadnus, 70 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="176" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Korakesion to the river Kalodnos 110 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="177" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the river to a sandy cape, narrow, called Sarpedonia, 80 stadia. From it extends a projection of about 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="178" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the cape of Sarpedonia, lying nearest to Cyprus, to the city of Carpasia, with a very favorable wind, 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="179" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the cape of Sarpedonia to Seleucia 95 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="180" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>Likewise also to Olmus 95 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="181" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>And from the Olmus to a cape and village called Mylas 110 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="182" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the cape to the harbor Nesoulion and an offshore cape 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="183" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the cape to the place Philaia 20 stadia. All together from the Mylai to Philaia, the shortcut, 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="184" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Philaia to the island Pityoussa 110 stadia. Pityoussa is distant from the peninsula that is toward Mole 20 stadia. From the capes of Pityoussa to Aphrosidada 65 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="185" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Aphrosidada, having Pityoussa on the right hand, to a tower lying by a cape, which is called Zephyrium, 110 stadia; and from the cape of Sarpedonia to Aphrosidada the voyage is 95 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="186" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>And Aphrosidada lies nearest to Cyprus toward the coast of the Achaeans, having the parts of the north on the stern, 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="187" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Aphrosidada to a place called Kifison 64 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="188" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Melas river to the cape Krounoi 110 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="189" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Krounoi to the Pisourgia, having the Krambousa on the right hand, 65 stadia. From Aphrosidada to the Pisourgia 95 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="190" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Pisourgia to the bay Bernike 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="191" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Bernike to Kelenderis 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="192" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Kelenderes to Mandane 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="193" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Mandane to a promontory called Poseidion 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="194" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Mandane to the Dionysophanoi 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="195" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Dionysophanoi to Rhygmanoi 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="196" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Rhygmanoi to Anemurion 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="197" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Anemurion to the nearest parts of Cyprus, to the cape of Krommyos, 300 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="198" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>And from Anemurion to Platanountas 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="199" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Platanountas to a place Charadron 290 stadia. Above Charadron lies a great mountain, called Androkos, by 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="200" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Charadron to a place called Kragon 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="201" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Kragon to a place on the sea Nephelion 125 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="202" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Nephelion to an island-like cape 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="203" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the island-like cape to Selinountas 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="204" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Selinountas to the Akamantas of Cyprus, a sailing, 616 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="205" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>And from Selinountas to Nauloi 120 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="206" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the Nauloi to a place called Laertes on the sea 220 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="207" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Laertes to Korakesion 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="208" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Korakesion to Aunesis 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="209" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Aunesis to a place called Augas 5 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="210" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Augas to the Leukotheion promontory 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="211" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Leukotheion to Kibyra 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="212" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From Kibyra to the temple of Artemis 50 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="213" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:10">
+<p>From the temple of Artemis to the navigable Melas river 9 stadia. Therefore, all together from the Cilician Gates until the Melas river are 540 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="214" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<head>PAMPHILIA REMAINS.</head>
+<p>From the Melas river to Side, 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="215" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Side to Attaleia, 290 stadia; from Attaleia to the emporium of Corycus, 300 stadia, and from the emporium of Corycus to Side, 90 stadia. From Side to Akamantas, 45 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="216" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Side to Seleucia, 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="217" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Seleucia to a navigable river called Eurymedon, 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="218" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Eurymedon to Cynosarium, [...] stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="219" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Cynosarium to a river called Kestron, 60 stadia; having sailed up the river, there is the city of Perge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="220" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From the Kestron to Rouskopoda, [number missing] stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="221" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Rouskopoda to Masoura and the Cataracts, 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="222" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Masoura to Mygdale, 70 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="223" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Mygdale to Attaleia, 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="224" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Attaleia to the place Tenedon, 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="225" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Tenedon to the place Lyrnanta, 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="226" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Lyrnanta to Phaselis, 100 stadia; above the city a great mountain lies over it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="227" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Phaselis to Corycus, [...] stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="228" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Corycus to Phoenicountas, 30 stadia. Above it lies a great high mountain called Olympus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="229" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Phoenicountas to Krambousa, 250 stadia; and from Phaselis in a straight line to Krambousa, 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="230" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Krambousa to the region of Posidarisountas, 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="231" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From Posidarisountas to a water called Moron, 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="232" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>From the water of Moron to the Hieran cape and the island Chelidonia, 90 stadia. Altogether all from the Melas river until the Chelidonians for the one sailing along the land are 500 stadia; but the one cutting across via a passage to the Chelidonians is 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="233" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:11">
+<p>And it is from the Chelidonians to Marion and the cape of Cyprus, the Akamantas, toward the risings of the sun with a most favorable west wind, 640 stadia; but from Anemurium to the islands of the Chelidonians, 66 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="234" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<head>AOIPON AUKIA.</head>
+<p>From the Hieran cape to Melanippe 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="235" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Melanippe to Gagas 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="236" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Gagas to the river Lamyron 60 stadia; beyond 60 stadia lies a city called Lamyra.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="237" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the Lamyron river to the tower called Ision 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="238" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the Ision tower to Andriake 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="239" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Andriake to Somena 4 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="240" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Somena to Aperlas 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="241" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Aperlas to […] cape 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="242" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the cape to Antiphellos 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="243" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Antiphellos to the island Megiste 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="244" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Megiste to the island Rhoge 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="245" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Rhoge to the islands of Xenagoras 70 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="246" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the islands of Xenagoras to Patara 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="247" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Patara to the navigable river Xanthus 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="248" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the Xanthus river to Pydna in a straight line 60 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="249" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Pydna until the Hieran cape 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="250" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From the Hieran cape to Calabantia 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="251" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Calabantia to Perdikians 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="252" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Perdikians to Kiesidas 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="253" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Kiesidas to the island Lagousa 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="254" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:12">
+<p>From Lagousa to Telmessos 5 stadia. Altogether all from the Hieran cape until Telmessos are 580 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="255" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<head>AOIPON CARIA.</head>
+<p>From Telmessos to Pedalion along the Ropisan 200 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="256" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Telmessos to Daidala 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="257" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Daidala to Kallimache 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="258" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Kallimache to Krya 160 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="259" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Krya to the Klydes, 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="260" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Klydes to the Pedalion cape 130 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="261" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Pedalion to the Agkon which is on the Glaukos 180 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="262" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From the agkon to the Kaunian Panormos 260 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="263" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Panormos to that called Kymaria 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="264" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Kymaria to Pasada 160 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="265" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Pasada to Kaunos 130 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="266" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Kaunos to the Rhopousan 25 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="267" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From the Rhopousan to the opposite side, to Leukopagon, 140 stadia; and from the Rhopousan to Samos 200 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="268" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Samos to Poseidion 160 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="269" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Poseidion to Phalaros 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="270" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Phalaros to the island called Elaioussa 150 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="271" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Elaioussa to Rhodos 290 stadia; which makes toward Mallon 100 stadia, and toward the Sanctuary of the Byzantines 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="272" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Rhodos to Alexandria 500 stadia. From Rhodos to Ascalon 360 stadia. From Rhodos to Caesarea 360 stadia. From Rhodos to Berytus 360 stadia. From Rhodos to Sidon 360 stadia. From Rhodos to Byblos 360 stadia. From Rhodos to Tripolis 360 stadia. From Rhodos to Seleucia 360 stadia. From Rhodos to Cilicia 400 stadia. From Rhodos to Corycus 100 stadia. And from Rhodos to Cyprus the western, toward the risings of the sun, most favorably with a west wind, 800 stadia. From Rhodos to Patara 70 stadia. From Rhodos to Cauon 150 stadia. From Rhodos to the island Rhopousan 190 stadia. From Rhodos to Physcon 150 stadia. In Rhodos to Agne 190 stadia. From Rhodos to Knidos 270 stadia. From Rhodos to Nisyros 280 stadia. From Rhodos to Tilos 290 stadia. From Lepataleon to Poseidion of Carpathos 160 stadia. From Rhodos to Cos 800 stadia. From Rhodos to Chios 300 stadia. From Rhodos to Myndos 100 stadia. From Rhodos to Samos 800 stadia. From Rhodos to Tenedos 370 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="273" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>And it is from Rhodos to the Skyllaion of Argolis to sail toward the setting of the sun, most favorably with a south-west wind, [...] stadia; and having sailings from the left-hand islands Nisyros and Astypalaia, and from the right-hand Cos and Leros and Kinara and Amorgos, and sailings toward Donousa [...] stadia; the remainder from Donousa take the well-named Ion and Sikinon and Siphnos and Seriphos and Kythnos, from where the Skyllaion is seen.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="274" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Knidos to Cos 190 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="275" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Cos to Halicarnassus 190 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="276" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Halicarnassus to Myndos 140 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="277" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Myndos to Leros 190 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="278" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Myndos to Cos 120 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="279" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>And from Cos to Leros 190 stadia. From Cos to Delos 170 stadia. From Cos to Samos 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="280" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>But it is to sail from Cos to Delos at the setting of the sun, most favorably with a west wind, 400 stadia. And there are sailings to Calydna; and as for the sail-downs, having on the right Hypsirisma and the Calydnae and Leros and Potmos taking them on the right, and the Melanteioi and Mykonos from among the well-named and Tenos having them on the right, you shall descend to Delos.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="281" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Myndos […] which is via Attica 600 stadia. And sailings via the Corsicae and both Leros and Calydna and taking Orobida on the right, sail toward the Amorgiae having Donousa and Naxos and Kythnos on the right.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="282" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>If however you wish to sail via islands, thus you sail: From Cos to Leros 50 stadia. From Leros to Lebinthos 70 stadia. From Lebinthos to Kinara 80 stadia. From Kinara to the nearest points of Amorgos 50 stadia. And the coastal voyage of Amorgos to Minoa 50 stadia. From Minoa to Kereia sailings 50 stadia. From Kereia, having the well-named Kereia, to the Panormos of the Naxians 60 stadia. From Panormos to Delos 100 stadia. From Cos to Leros 90 stadia. From Leros to Parthenion 60 stadia. From the Parthenion of Leros to the Amazonion of Potmos 60 stadia. From Amazonion to Corsia 40 stadia. From the [...] Amazonion to Delos 90 stadia. From Delos to Syros 100 stadia. From Syros to Andros 100 stadia. From Andros to the harbor of Gavrios 80 stadia. From Gavrios to the Paionion cape 50 stadia. From the cape to Geraiston, nearest capes, 110 stadia. From Geraiston to Karystos 120 stadia. From Karystos to Petalias 100 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="284" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>I return; again to the distances from Delos toward these islands: From Delos to Thera 290 stadia. From Delos to Amorgos 650 stadia. From Delos to Anaphe 100 stadia. From Delos to Ios 650 stadia. From Delos to the Corsiae 650 stadia. From Delos to Kimolos 80 stadia. From Delos to Sifnos 640 stadia. From Delos to Kythnos 290 stadia. From Delos to Tenos 290 stadia. From Delos to Naxos 290 stadia. From Delos to Donousa 220 stadia. From Delos to Patmos 850 stadia. From Delos to the Meleenteion rock 250 stadia. From Delos to Keos 300 stadia. From Delos to Andros 80 stadia. From Delos to Paros 400 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="285" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>I return again to Myndos, from where I left off. From Myndos to Panormos 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="286" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Myndos to Bargylia 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="287" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Panormos to Poseidion, which is also Ankistron, 290 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="288" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Bargylia to Iasos 240 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="289" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Iasos to the Poseidion cape 220 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="290" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Poseidion to Akritan 260 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="291" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>Opposite Iasos lies the Passala spring; from there it is to disembark to Mylasa 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="292" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>And from Poseidion to Panormos 40 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="293" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Panormos to Miletus 80 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="294" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>I return again via a passage to Myndos, From Panormos to Miletus 300 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="295" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>And from Pharmakoussa to Miletus 220 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="296" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:13">
+<p>From Miletus to Samos 300 stadia. The total from Telmessos to Miletus is 250 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="297" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<head>CIRCUMNAVIGATION OF CYPRUS.</head>
+<p>From Akamantos, having well-named Cyprus on the right, to Paphos 300 stadia; it is a city lying toward the south; it has a triple harbor for every wind, and a sanctuary of Aphrodite.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="298" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Paphos to Noumenion (it is an island having a spring; and the voyage is short; when you approach the island, keep the land on the right) 265 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="299" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Noumenion to Palaipaphos 265 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="300" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Palaipaphos to Tretoi (it is a cape) 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="301" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Tretoi to the Kouriakon [...] stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="302" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From the Kouriakon to Amathus 290 stadia; it is a city, the place being a secure harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="303" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>And from the Kouriakon to Kargaia 120 stadia; it is a cape having a harbor, a mooring-place and water. [...]</p>
+</div>
+<div type="textpart" subtype="paragraph" n="304" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>And from Pedalion to the islands 80 stadia; it is a deserted city, called Ammochostos, and it has a harbor for every wind; it has pirates in the landing-place; be on your guard.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="305" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From the islands to Salamis 90 stadia; it is a city, it has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="305a" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>305. From Salamis to Palaia 250 stadia; it is [a place] and has both a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="306" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Palaia to Phileoun 300 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="307" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Phileoun to the Akra [...] 60 stadia; there are two bays, one is the Charopos and the other the Leukos, both having water. Above lies a sanctuary of Aphrodite; and there also lie two islands, both having anchorages.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="308" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Anemurion of Cilicia to Akamantos of Cyprus 490 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="309" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Akamantos, having Cyprus on the right, to Arsinoe of Cyprus 760 stadia; it is a city; it has a deserted harbor; it winters under the north wind.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="310" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>And from the Krommyakon to the Melabron 90 stadia; it is a summer bay.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="311" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Melabros to Soli 300 stadia; it is a city of the harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="312" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Soli to Keryneia 390 stadia; it is a city; it has a mooring-place.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="313" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Keryneia to Lapathos 190 stadia; it is a city having a bay.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="314" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Lapathos to Karpaseia 390 stadia; it is a city; it has a harbor for small ships; it winters under the north wind.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="315" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From Karpaseia to the Akra 200 stadia; from here we departed for Anemurion. The entire circumnavigation of Cyprus is 1690 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="316" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>From the same Kouriakon to Pelusium 630 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="317" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:14">
+<p>And from Kition of Cyprus to Ascalon 730 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="318" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<head>CIRCUMNAVIGATION OF CRETE.</head>
+<p>From Kasos to Samonion of Crete, 400 stadia; it is a cape of Crete extending much toward the north; it has a sanctuary of Athena, a mooring-place, and water; the other things are vanished.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="319" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Samonion to Hiera Pydna 80 stadia; it is a city; it has a harbor; and it also has an island which is called Chrysea; it has a port and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="320" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Hiera Pydna to Bienon 70 stadia; it is a village distant from the sea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="321" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Bienon to Aebeana 70 stadia; there lies an islet, and it is called Oxea; it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="322" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Lebena to Halas 20 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="323" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Halas to Matala 90 stadia; it is a city, and it has a port.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="324" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Matala to Soulian 60 stadia; it is a cape extending toward the south; it is a port; it has good water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="325" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Sooleanas to Psychea 12 stadia; and from Pydna to Psychea 90 stadia; the port is for summer; and it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="326" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Psyche to Lamon 90 stadia; it is a port; and it has a city and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="327" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Lamon to Apolloniada 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="328" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Apollonia to Phoinix 100 stadia; it is a city; it has a port and an island. And from Klaudia to Phoinix 90 stadia. It has a city and a port.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="329" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Phoinix to Tarrhon 60 stadia; it is a small city; it has a harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="330" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Tarrhon to Poikilasson 60 stadia; it is a city and it has a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="331" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Poikilassou to Sythan 50 stadia; it is a city and it has a good port.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="332" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Sybe to Lisson 30 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="333" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Lisson to Kalamyde 70 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="334" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Kalamyde to Kriou Metopon 30 stadia; it is a high cape; it has water and a mooring-place.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="335" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Kriou Metopon by circumnavigation to Biennon 12 stadia; it has a port and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="336" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Biennon to Phalasarnan 160 stadia; it is a harbor, a trading station, an ancient city; and an island is at 60 stadia, Iousagoura, facing toward the east; it has a port; it has also a sanctuary of Apollo in the port; and there is also another island at 3 stadia; it is called Mese, and it has a harbor; and the third is called Myle, and the sailing is deep and it has a market.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="337" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Myle to the Treton 90 stadia; it is a cape, perforated, precipitous from Crete.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="338" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From the Treton to Agneion 90 stadia; it is a port having a sanctuary of Apollo, and there is an inner gulf, and it is called Myrtilos and it has water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="339" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Agneion to Kisamon 80 stadia; it is a city lying in a gulf. There is a port; it has also water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="340" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Kisamon to Tituron 125 stadia; it is a high cape, wooded; it faces toward the north.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="341" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Tituron to the Diktynnaion 80 stadia; it is a harbor on the shore.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="342" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From the Diktynnaion to Koite 100 stadia; it is an island; it has a harbor and water; it faces toward Crete and toward the north.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="343" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Akoition to Kydonian 60 stadia; it is a city; it has a port, and at the entrance it has a rock.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="344" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Kydonia to Aptera it is circumnavigated in 190 stadia; but on foot it is 140 stadia; the place is called Minos, toward which lie three islands, they are called Leukai.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="345" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Minos to Amphimatrion 190 stadia; there is a river and a port around it for wintering, and it has a tower.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="346" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Amphimatrion to Hydramon 100 stadia; it is a city; it has a shore; and the city is called Eleuthera; but to ascend on foot from Amphimatrion is 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="347" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Amphimatrion to Astale 30 stadia; it is a port well-named; it has water. From here Eleuthera is at 90 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="348" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Astale to Herakleion 100 stadia; it is a city; it has a port and water; at 20 stadia the city Knossos lies; and there also lies an island at 100 stadia toward the west; it is called Dios.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="349" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Herakleion to the city Chersoneson 30 stadia; it has water and an island having a tower and a port.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="350" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Chersoneson to Olounthos 60 stadia; it is a cape; it has a port and good water; and it is distant from the land 20 stadia[...];</p>
+</div>
+<div type="textpart" subtype="paragraph" n="351" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Olounthos to Kamara 15 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="352" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Kamara to Istron 25 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="353" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Istron to the Cetian cape 15 stadia; it is a port, but without water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="354" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From the Cetian cape to Dionysiadas 30 stadia; they are two islands, having a harbor and water.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="355" xml:base="urn:cts:greekLit:tlg0077.tlg001.kit-eng1:15">
+<p>From Dionysiadas to Samonion, from where we began to sail around Crete, 100 stadia.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

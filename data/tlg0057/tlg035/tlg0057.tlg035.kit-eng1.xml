@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>29 works (development)</title>
+<author>Galen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0057.tlg035.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 397,528 source words in 1,606 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="397528"/><measure type="passages" quantity="1606"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Oribasii collectionum medicarum reliquiae</title>
+                            <editor>
+                                <persName>
+                                    <name>Hans Raeder</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0057">Galen</author>
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <pubPlace>Berlin</pubPlace>
+                                <date>1928</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                            <biblScope unit="pp" from="187" to="189">187-189</biblScope>
+                        </monogr>
+                        <ref target="http://cmg.bbaw.de/epubl/online/cmg_06_01_01.php">Corpus
+                            Medicorum Graecorum/Latinorum</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0057.tlg035.1st1K-grc3.xml, edition urn:cts:greekLit:tlg0057.tlg035.1st1K-grc3, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f972be01b881e539c433b39e50b7a6f92f476cc04c7c1a7a5ecd30cff7ed5d7e, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 06a7d4702e76d042, chunks 78172cd0df9ecf1a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0057.tlg035.kit-eng1">
+<div n="urn:cts:greekLit:tlg0057.tlg035.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0057.tlg035.kit-eng1">
+<head>λζ. On aphrodisiaca, from Galen.</head>
+<p>As for aphrodisiaca, according to Epicurus there is no healthy use; but according to the truth, [they are used] from intervals of such a kind, so that during the uses one does not feel exhaustion and seems to have become lighter than himself and more alert. And the time of the use is when the body is precisely in the middle of all external surroundings, neither overfilled nor deficient, neither overcooled nor overheated, nor dried out or moistened immoderately. If indeed they should sometimes err in some respect, let the error be small; it is better to use aphrodisiaca when the body is rather heated than cooled, and rather filled than deficient, and rather moistened than dried out. Those therefore who have weak strength reach the utmost sickness because of lust; but those who are strong and are sick from phlegm will neither be broken nor do they dry out the substance of the phlegm by straining the humors more. For aphrodisiaca are harmless to those who are moist and warm and those who are by nature polysemic. But lust also warms the body for those who have strong strength; for those who are weak, it warms in the immediate; but after this it cools down vigorously. Some therefore become weak from youth immediately upon the sexual acts; others, if they do not use them continuously, their head becomes heavy and they become unhealthy and feverish and they desire worse and fly less. Since some are thus of such a nature, we have found that having then become temperate in the use of aphrodisiaca they became numb and sluggish, and some also irascible without reason and hopeless like the melancholics; and these things cease quickly upon the uses of aphrodisiaca. Considering these things, it seems to me that the restraint of the seed harms greatly, while it itself is by nature more evil-humored and more abundant, and the life is slower, and the use of aphrodisiaca was previously quite sufficient, after which [...] strong and young; for these the state of the body is turned more toward thinness than the strength is altered toward sickness, and therefore a restoration is made for them through those things which collect and tighten, such as the preparatory gymnasium is.</p>
+<p>But if indeed some cooling should also occur in those using aphrodisiaca, and according to this the preparatory gymnasium should be used; for it awakens the heat. And when the season of the year permits, neither should the cold-bathing be abandoned. As for foods, they should be given fewer in quantity, but moister in quality, so that he may both digest them well and correct the dryness resulting from the aphrodisiaca. They must not be colder in temperament, but must be of the middle character of those which warm; for because from aphrodisiaca the body becomes at once thinner and weaker and drier, it is necessary surely that things which thicken and warm and strengthen the power be provided, and that this be the aim regarding them.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

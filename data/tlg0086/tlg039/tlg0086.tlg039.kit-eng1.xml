@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg039.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 322,702 source words in 1,360 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="322702"/><measure type="passages" quantity="1360"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+      <title xml:lang="lat">Aristotelis Opera</title>
+        <author>Aristotle</author>
+        <editor>Immanuel Bekker</editor>
+          <imprint>
+            <publisher>Oxford University Press</publisher>
+            <pubPlace>Oxford</pubPlace>
+           <biblScope unit="volume">6</biblScope>
+           <date>1837</date>
+           </imprint>
+    </monogr>
+    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/60/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg039.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg039.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 41f68fcd6bad6800d2887a55749a31dfbc49aee2f883c32527458d247fd75484, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+            <p>This pointer pattern extracts part, chapter, and section.</p></cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts part and chapter.</p></cRefPattern>
+        <cRefPattern n="part" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts part.</p></cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units db53c5c9e263b3d0, chunks 267182a15797203e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg039.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="part" n="prol" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<head>PROLOGUE TO THE COMMENTARY ON ARISTOTLE'S ON PLANTS</head>
+<p>In the ever-flourishing meadow of Aristotelian philosophy, many other pages have grown according to their noble nature like plants, which we observe to be fruit-bearing throughout the year, and from which we see the fruits being produced in abundance.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>And among the others there was also that which concerned plants; and as a well-growing plant is short, yet it sprouts with frequent graces and receives the lovers of words with the most beautiful blossoms—I speak not only of our own, those who are entirely distinguished in words and wisdom and the Ausonians in understanding, but also those from the Italian region, and not these alone, but also as many such as the fortunate Arabs and the Indians are known to nourish.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>For the supreme philosopher from Stagira frequently cast a desire for his own writings into the minds of philosophers everywhere. But I do not know how this particular plant has not only suffered growth among us, but perhaps some alteration toward the worse, such as time likes to produce, but also a premature cutting-off and a turning toward non-existence, as if no gardener had ever seen it, nor had it ever come into the light.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>The same situation existed for the Italian who for a long time lived among us in want of money. It was known only to the Arabs, and they alone enjoyed the fruits of this work in abundance.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>But a certain man, Celt by race, yet having reached such a degree of the wisdom of the Italians as to yield to none of the primary ones, then considering this thing short, although it is so great in itself, that unless he should obtain the knowledge of the Arabs after that of the Latins and practice the most beautiful habit, he becomes entirely devoted to the work, and wishes to bring the thought to an end and to succeed in any way in this year's endeavor.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>He prepares, therefore, for the foreign land, employs Arab teachers, and, having proportioned diligence to his intelligence, he acquired so much learning, they say, as to be able both to transport the things of the Arabs into Italian and the things of the Italians into Arabic. This man, then, for certain others translates also this book concerning plants, and from the logical Arabic meadows, as many noble plants as there are, he transplants into Italian gardens.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>The Italian, therefore, rejoiced in this, and he vied in great things; for it is rumored that he takes pride in the Aristotelian books above all others; and he boasted so much in this possession that Xerxes was no less than he when he overshadowed and showed his golden plane tree. I came into desire (a long time having passed) I also for the plant; for to me, the discourses of all things in the world are the most precious possession.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>I longed to be supplied with the fruits of this, to come to the habit of the meanings. Hope encourages my desire, and prayer in turn received the hope. But for a long time the things of desire remained unfinished, hope was only hope; and the things of prayer were stretched out. What is the complete cause of all good things, and the surpassing and primary cause? Solitude provides the chorus for desire, a limit for hope, and the things of request for prayer.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>For a certain Italian, having appeared to us suddenly from afar, possessing sufficient logical education and knowledge, approaches us, greets us graciously, speaks friendly words, and then hands over to us the longed-for book. I was gladdened as if by a possession brought by Hermes. I received the book with eagerness.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>I became entirely absorbed by it, I read through the contained mind carefully, and as if in a mirror, from the first cover of this work, I recognized Aristotle and the Aristotelian logical arrangements against those who philosophized of old.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>And I thought that I was doing wrong, indeed the discourses, the discourses themselves and the lovers of them, and I feared to be written as a soul of envy, unless I should translate this work sufficiently, by the grace from above, into the Greek tongue and show the numerical sequence with the remaining Aristotelian leaves.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>For I completed the work also with God, and I offered the book for common use to those desiring enjoyment, having found much ill-will and a confusion of names because of the frequent changes of the translations from our own into that of the Italians, from there to the Arabs, and again from the Arabs into the Italians, and finally from these to us.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>For the Stagirite did not appear two-faced in this book, according to that rumored Italian, of whom a thin report still exists, but rather polymorphic according to Proteus of Pharos.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>Since every leaf, being transferred from one dialect to another, proceeds either according to the word or according to the meaning, and while the latter, having the clear, falls short of the precise, the other and former, while possessing the precise, is turned into obscurity, we, following this safer and uninterrupted path, as we have also done in other leaves, possess the precision.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>And so that we might not seem to be giving place to obscurity, if we recognized total deficiency in the words, we have, by certain re-translations and scholarly marginal notes, if anywhere from the obscurity we have brought forth something graceless and unpleasant, and have led the logical travelers from the hard and rough path into the smooth and broad one, and we have directed toward Him above us the thanksgiving and, as is fitting, the floral praise.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:prol.1">
+<p>For this He requires from us, the only wise and powerful God at hand, according to the divine apostle. For what else does He need from us, who through one of the prophets says concerning Himself "he fills the heaven and the earth," and whose the inhabited world and its fullness are, according to David, and with whom every field is adorned with diverse plants?</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="part" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>LIFE has been found in animals and in plants. But in animals it is apparent and obvious, while in plants it is hidden and not manifest. Therefore, for the confirmation of this, there is a great necessity to precede with an inquiry. For it is questioned whether plants possess or do not possess soul and the power of desire, of pain and pleasure, and of discernment.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Anaxagoras and Empedocles, then, say that these things are moved by desire, and they maintain that they feel, and suffer pain, and experience pleasure. Anaxagoras said that they are animals and experience pleasure and pain, inferring this from the shedding of the leaves and from growth; whereas Empedocles thought that a kind is mixed in these things.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Likewise, Plato also said that they desire only out of the necessity of the intensity of the nutritive power. If this were to be established, it would be consistent that they truly experience pleasure and pain and feel. And if this were to be established, that they desire, it would be consistent even if they are always overcome by sleep and are awakened by the states of wakefulness.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Likewise, if we were to inquire whether they possess breath and a kind from a mixture or the opposite, we would make the doubt concerning this great and the inquiry long. But it is proper to leave aside such things and not to spend oneself in exhaustive researches concerning each individual matter.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>But those who said that plants possess souls did so because they have observed that they are born, are nourished and grow, put forth shoots and grow green, and are dissolved by old age, since nothing without soul shares these things with the plants. And because the plants possess these things, they believed that they are likewise possessed by desire. But let us follow first the apparent things, and then the hidden things.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>We say, therefore, that if anything is nourished, it already desires, and it takes pleasure in satiety, but suffers pain when it hungers; and these dispositions do not occur unless with sensation. Therefore, the aim of him who thought that plants also feel and desire is indeed marvelous, yet not trivial, even if he is mistaken.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Anaxagoras and Democritus and Empedocles said that plants possess both mind and knowledge. We, however, turning away from such things as trivial, adhere to the sound argument. We say, therefore, that plants possess neither desire nor sensation. For desire is not, unless it is from sensation, and the end of our will is turned toward sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>We do not find, therefore, in such things sensation, nor a sensing organ, nor a likeness of it, nor a defined form, nor anything accompanying this, nor local motion, nor a path toward anything sensible, nor any sign by which we might judge that these things possess sensation, whereas we find signs by which we know that these things both are nourished and grow.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Nor does this stand with us except because we think the nutritive and augmentative to be parts of the soul. Whenever, therefore, we find such a plant having some part of such a soul in itself, we necessarily think that it also possesses a soul; but when it is deprived of sensation, then it must not be allowed that it is not sensitive; for sensation is the cause of the radiance of life.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>The nutritive, however, is the cause of the growth of some living thing. These differences proceed in this place because it is difficult to grasp something in the middle between life and the deprivation of it in the same thing. Someone might say that since the plant is living, we would already call this also an animal. In no way.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>For it is difficult to conceive to attribute the governance of the plant to the governance of the soul of the animal. For those who deny that plants live in this way mean that they do not sense. For there are also some animals deprived of knowledge.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Since nature, destroying the life of the animal in death, again preserves this in its own kind through generation, it is entirely inconsistent that we should place something else as a middle between the ensouled and the soulless. We know, however, that shellfish also are animals, deprived of knowledge, because they are both plants and animals in the same way.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Sensation is therefore the only cause by which these are called animals. For genera give names and definitions to their respective species, and species give names to their respective individuals. It is necessary for the genus to be present in the many from one and common cause, and not from many.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>But the account of the cause by which the genus is established is not known to everyone. Again, there are animals that are deprived of a female genus, others that do not procreate, others that do not have motion; and there are others of different colors, and there are some that produce offspring unlike themselves, and there are others that grow from the earth or from trees.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>What then is the principle in the soul of the animal? What else if not the noble animal which wanders the heaven, the sun, the stars and the planets, those things which are external to the interwoven ambiguity, which indeed are also impassible? For the sensation of those who sense is a passion.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>It must also be known that plants do not have motion from themselves; for they are fixed in the earth, and the earth is motionless. Let us therefore reason from where this life might come, so that we may make them also sensing things. For these are not contained by one common thing. But we say that sensation is the common cause of the life of animals. And this makes a distinction between life and death.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>But since the heaven has a governance more noble and more worthy of reason than our governance, it was removed from these things. It is necessary therefore that the perfect animal and the deficient animal have something in common; and this is the purpose of life. By the deprivation of this, therefore, it is necessary that everyone depart from such names, because there is no middle.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>Life, however, is a middle; for the lifeless thing has neither soul nor any of its parts. The plant is not among those deprived of soul, because there is in it some part of soul; but it is not an animal, because sensation is not in it. It emerges from life into non-life by degrees, as also do the things according to each kind.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>We are also able to say in another way that the plant is animate, and we do not say that it is lifeless. But if it has soul, we do not say that it already has some sensation. For a thing that is nourished is not without soul. And every animal has soul. The plant, however, is an incomplete thing. Again, the animal has distinct organs, while the plant has indistinct ones.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>It has a proper matter of motion, which it has in itself. Again, we are able to say that plants have soul, because soul is that which causes motions to be produced in them. Desire and motion in places, however, are not present unless according to sensation. Again, the drawing in of nourishment is from a natural principle, and this very thing is the commonality of animal and plant.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>There will not be a concern for sensation regarding the drawing in of nourishment beyond this: that everything nourished has need, in its proper nourishment, of two certain qualities, I say heat and cold; and for this reason it has need of moist nourishment as well as dry; and heat and cold are found in dry and moist foods.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.1">
+<p>None of such natures is separated from that which participates in it. For this reason also, first, nourishment became continuous for the nourished thing until the very hour of its destruction; and the animal and the plant are obliged to use this nourishment according to what each of them is.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Let us therefore investigate also this, which he put forward in his discourse, concerning the desire of a plant and its motion and its own soul, and whether anything is released from the plant itself, as for breath. For Anaxagoras said that these things also have breath. And how, since we find many animals not having breath, and again we find precisely that plants neither sleep nor wake?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>For waking is nothing if not from the disposition of sensation, and sleeping is nothing if not a weakness of it; and none of these things is found in a thing that is nourished at all times according to one administration, but in its own nature does not sense.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>For when the animal is nourished, what happens? The ascending of vapors from the food toward its head, and from this it sleeps in every case; and when the vapor ascending toward the head is consumed, then it wakes. And in some of the animals this vapor is great, and they sleep for a short time.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Drowsiness is a hindrance of motion, and hindrance is again the stillness of a thing being moved. That which most and primarily is to be sought in this science is that which Empedocles said, namely whether there is found in plants a female kind and a male kind, and whether there is a form blended from these two kinds.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>We say therefore that the male, when it generates, generates into another, and both are separated from one another.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Since then it is found among plants that plants have a male and female kind, and in every case the male is rougher and harder and more shrivelled, while the female is weaker and more fruitful, we must again seek whether these two kinds are found blended together in plants, as Empedocles said,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>But I do not assume that this matter is thus. For things that are blended must be first simple in themselves, and be the male in itself and the female in itself, and from there be mixed. And the blending will not be unless it is through the proper generation.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Thus, a blending was found in plants before the blending, which also must be an efficient and passive cause in one season; but masculinity and femininity are not found united in any of the plants. If indeed this were thus, perhaps the plant would be more perfect than the animal.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>And how, since the animal does not require any external thing in its proper generation, does the plant require this in the seasons of the year? For it requires sun and good temperament and more of the air; and it requires these more in the season of its growth.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>And there is also a certain principle of the nourishment of plants from the earth, and again another principle of generation from the sun. And Anaxagoras also said that the moisture of these is from the earth, and for this reason he said to Lechineon that the earth is the mother of plants, and the sun is the father.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>But we must formulate the blending of the male of plants and the female not thus but in some other way, such as that the seed of the plant is like the conception of an animal, which is a mixing of both male and female.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>And just as it is in those that lay eggs when a chick is produced, there is from this also its nourishment until the very hour of completion and the proper exit, and then the female lays the chick in one season; so also is the seed of the plant.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Empedocles said again that plants, even if they do not produce chicks, it is because that which is produced is not produced unless from the nature of the seed, and that whatever remains from it in the beginning becomes nourishment for the root, and the thing being produced moves itself immediately; nevertheless we ought to assume thus also in the mixing of male and female plants, as with animals, that the mixing of plants is also in some administration; but in animals, when they mix, the kinds mix and the powers of the kinds, which were previously separated, and from both of these a single thing has come forth; which indeed is not the case in plants.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>For when the kinds mix, the powers of them do not afterwards become separated. If therefore nature mixed the male with the female, it proceeded well, since we do not find any activity in plants beyond the generation of the fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>Nor is there an animal separated from the female except in seasons in which it is not joined to her. This is because of its many activities and because of its many faculties.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>There are those who assume plants to be complete, and that the grace of their life is because of the two powers which it has, namely because of the nourishment suitable for nourishing them and because of the length of its own existence and of the time when their life sprouts and bears fruit, and their youth turns toward them, and nothing superfluous is produced in them,</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>And the plant does not need sleep for many reasons, since the plant lies in the earth, and is bound by it, and has no motion, in itself, nor a defined limit in its own parts nor does it have sensation, nor voluntary motion, nor a complete soul; but this has rather a part of a part of a soul.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>And the plant was not created except for the sake of the animal, but the animal was not created for the sake of the plant. And again, if someone should say that the plant requires nourishment that is base and wretched, even if it requires such, it nonetheless requires it to be by far more stable and continuous and not easily corrupted, and from this it is composed so that the plant may have something superior to the animal, and for this reason it is necessary that inanimate things be more noble than animate things.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>But a work in the animal is superior to any work of the plant; moreover, we find in the animal all the powers that are in the plant, and many others, though not conversely. Empedocles said again that plants have their genesis in a world that is diminished and not complete according to its fulfillment, and when this is fulfilled, no animal is born.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.2">
+<p>But this account is inconsistent, because the world is complete and continuous, and it never ceased to produce animals and plants and all other kinds. In each kind of plant there is a natural heat and moisture, which whenever it is consumed, the plants grow weak and grow old and waste away and dry up. And some call this decay, others do not.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>Some of the plants have something liquid such as resin, such as gum, such as myrrh, such as incense and such as Arabic gum. Again, some trees have ligaments and veins and a cavity and fibers and bark and marrow within. And some are, for the most part, bark.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And in some the fruit is under the bark, that is, inside the bark and the fiber. And some parts of the tree are simple, such as the sap found in them and the ligaments and the veins; others are composite from these, such as branches and twigs and leaves. All these we do not find in all plants.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>For some of the plants have both these and other parts: stems, leaves, branches, flowers and shoots and the bark that surrounds the fruit. And just as there are homoiomerous parts in animals, so also in plants.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And each of the parts of the plant are composites similar to parts of an animal; the bark of the plant is naturally similar to the skin of an animal, and the ligaments again are similar to the nerves of an animal.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>Similarly also the remaining things in it. And some of the parts are divided in a way through unlike parts, and some through like parts, as for example in the case of clay; for this is divided in one way through the earth alone, and in another way through the elements. In the same way the lung and the flesh are divided primarily, and parts of these are flesh and lung; but otherwise they are divided also through the elements.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>Similarly also the roots of plants. However, neither is the hand divided into another hand, nor the root into another root, nor the leaves into other leaves. For in these roots and in the leaves themselves is the composition. Again, some of the fruits are composed from few parts, and some from many parts, as in the case of olives.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>For these have bark, flesh and something shell-like and a seed and a fruit. And some have also coverings. All seeds are from two barks.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And parts of the plants are such as we have mentioned; but the extremity of the present discussion is to define these parts of the plants, their coverings and their differences; which is very difficult, and especially to define their substance and the color and the time of their duration and the accidents that happen to them, and that the plants do not have habits of soul, nor a disposition equal to a disposition of soul.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>For if we were to place the parts of the soul in analogy with the parts of the plant, the discourse would be lengthened, and perhaps we would not even be able to emerge from these things, enumerating the parts of the plants with great differences. For a part of each thing is from its own genus and from its own substance.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And when some species of plant is generated, it remains in its proper disposition, unless by some temporal weakness or heaviness of its own it falls out of such a disposition. Of the flowers therefore and of the fruits and of the leaves in the plants, some are present in every year, and some are not thus and do not remain, as the bark and some body falling from a thing that casts this off for some reason.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And these do not remain in the plant, because often certain undefined parts fall from it, as hairs from humans and nails. However, hairs are generated either in the parts themselves from where they fell, or outside in others. And it has already become evident that the parts of the plant are not defined, whether or not they are, but only indefinite.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>For us it is shameful to say of certain things with which the animal grows and is completed together with them, that they are not its parts, but to say so regarding the leaves and all such things in the plant, even if such parts of the animal are not defined, and even if they fall off little by little, as the horns of the deer and the manes of some animals and the hairs of others, which hide themselves during the winter season in shelters and fall under the earth, even if such a passion is similar to the falling of the plants.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>We ought therefore to speak concerning the things which we have previously investigated, and to begin to enumerate the specific parts of the plants and the common ones and the differences of these. We say then that regarding the parts of the plants there is a great difference in number and in fewness, in size and in smallness, in strength and in weakness.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>This is because the juice in the large trees is in some as milk, as in the fig tree, in some similar to liquid pitch, as the juice dripping from the vine, and in some primordial, as in the oregano and in the plant called opigaios and in others.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>Again, there is a plant having dry parts, another moist, and such like. And there is that having parts distinct, neither similar nor equal. And some have parts similar but not equal; some equal but not similar.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.3">
+<p>And that there is no defined place in these. The differences of the plants are well recognized in their respective parts; likewise also their shapes from the color, from the rareness, from the density, from the roughness, and from all other things that have happened to them in equality, in natural increase, in distinction, in size, in smallness. And these are of such a manner, but they also have many differences, as we have previously said.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And again, some of the plants produce fruit above their own leaves, and some below the leaves. And in some the fruit is separated from its own sprout, and in some from the root, as the plants in Egypt called margaritai. In some the fruits are in the midst of them. And in some the fruits and the leaves and the bonds are indistinguishable.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And the leaves of some are similar to one another, and of others they are not. And some have equal branches, and some not such. And there are also the parts which we have named in all trees, undergoing increase and addition, as the root, the shoots, the stems, and the branches; and these are likened to the limbs of humans that encompass all the other limbs.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And the root mediates both in the plant and in the nourishment, and we call it not only the root but also the cause of life; for this brings life to the plants. And the stem is the only one becoming from the earth, and it is similar in size to a human; and the side-shoots are those sprouting from the root of the tree, and branches are those which increase above the side-shoots.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>But these are not found in all plants. And again, of those having branches, some are continuous, and some are not, but rather from year to year. And again there are plants not having branches nor leaves, as the mushrooms and similar things.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And the branches produced in the trees and the barks and the stems and the piths are not produced unless from the juice of the trees themselves. And some call the pith in the trees the womb, others the viscera, and others the heart. These and the veins and the flesh of the whole tree have been formed from the four elements.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And often certain parts are found suitable for producing leaves and flowers. And certain shoots are short, suitable for producing flowers, as in the willows. Some also produce flowers and fruits in the trees, and all other things that are produced from seed, and those things which cover them.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And again, of the plants some are trees, and some are between trees and herbs; and these are called shrubs. And some are herbs, and some are vegetables. Almost therefore all plants fall under such names.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>Again, there are trees that have a shoot from their own root, and many branches are produced in them, as in fig trees and olive trees; but some do not. Again, there are other plants that are between trees and small herbs, as we have said, those called shrubs, having many branches in their roots, as those called agnoi and brambles.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>Vegetables are those having many shoots from one root and many branches, as the pyganon, the cabbages and such things. And there are also herbs which do not have a shoot from their own root, but immediately bear leaves.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And some are produced and wither every year, as wheat and similar things, and some are not. We are not able to understand all these things except through syllogisms and examples and descriptions. Again, there are herbs leaning toward two extremes, as the so-called royal vegetable.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>There are others called in the same way herbs and vegetables; and some others which in their producing first appear in the form of an ear, and after this become trees, as the Arabian bentels and the plant called the helioskopion.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>Myrtle and apple and ochne and the remaining similar trees are contained in this genus, in which there are many and vain branches growing from their roots. And for this reason it is appropriate to specify these, so that they may be for example and syllogism; for we ought not to investigate definitions in all things,</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>Again, of the plants some are domestic, and some are of gardens, and others are wild. In this way we call ochne and other such kinds of plants wild, because they are not from agricultural care. Again, of the plants some produce fruit, and some do not, as willows and certain kinds of oaks.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And some produce oil, and some do not. And some produce leaves, and some do not. And for some the leaves fall, and for some they do not. And for some branches occur, and for some they do not. Concerning the difference of plants in size and smallness, in beauty and ugliness, in the goodness of fruits and badness, there are many things to say.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>Again, wild trees bear fruit more than garden trees, and the fruits of garden trees are better than those of wild ones. And some of the plants are produced in dry places, and some in the sea; and some in rivers, others in the Red Sea; and some in certain places are large, and in others small.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And some are produced on riverbanks, and some in lakes. And of those produced in dry places, some are produced in mountains, and some in plains. And some live in the driest places, as those in the land of the Ethiopians, and there they grow better than elsewhere.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.4">
+<p>And some live in high places, and some in low places. And some live in moist places, and some in dry places, and some in both, as the willow. The plants, therefore, vary greatly according to the difference of places, and from this it is necessary to understand their differences.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>Again, some of the plants have been fixed in the soil and do not like to be separated from it; others are transferred to better places. Similarly, some of the fruits are better in this place than in another. And of some plants the leaves are hard, and of others smooth; and of some they are cleft, as those of vines and figs, and of some they are not; and of others they are greatly cleft, as those of the pine.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some plants are entirely covered by a bark. And some have joints, as the reeds, and some do not. And some have thorns, as the brambles, and some are devoid of thorns. And some have many branches, as the wild mulberry, and some do not.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some have other differences from which offshoots proceed and from which they do not; and this is not from anywhere else but from the difference of the roots. And some have one root, as the squill; and this is produced from the soil, and it proceeds sparsely, because it widens underneath, and following more closely it is distinguished by the sun; for when it strikes it, it increases.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And this also draws up its offshoots from below. Again, of the juices in the fruits, some are potable, and some are not potable; and potable are those of the grapes and of the pomegranates and of many other remaining ones, and non-potable those of other plants.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And those of some are fatty, as those of the olive, the pine, and the walnut, and those of some are not. And those of some are sweet and honey-like, as those of the date-palms and of the figs; and those of some are warm and pungent, as that of the oregano and of the mustard, and those of some are bitter, as that of the wormwood and of the centaury. Again, of the fruits, some are composite from flesh and seeds and husks, as the gourds, and some from juice and seeds, as the pomegranates.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some have the barks on the outside and the flesh on the inside, and some have the stone on the inside and the flesh on the outside. And in some the seed and the covering with which they are covered are produced simultaneously, as the fruits of the date-palms and of the almonds; and in some they are not.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some fruits are edible and by chance inedible; and some fruits are inedible for us, but edible for others, as the hyoscyamus and the hellebore are poisonous to humans, but food for quails. Again, some of the fruits are in pods, as the seeds of the bean; some are in a covering and in a membrane like some fabric, as is found in wheat and in the others.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some are in flesh, as the fruits of the date-palms, and some are as if in small houses, as the acorns, and others are in many small houses and membranes and shells, as the walnuts.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And some are ripened quickly, as the fruits of the mulberry and of the cherry, and some slowly, as all the wild fruits or most of them. And some plants bring forth leaves and fruits quickly, and some slowly; and some of these follow the winter, before they have blossomed.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>And again the colors of the leaves and of the fruits and of the things like fabrics upon them are very diverse; for some of the plants are green in their own entirety, and some incline toward blackness, and some toward whiteness, and some toward redness because of the heat that scorches the air mixed with the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.5">
+<p>Again the shapes of the fruits, if they are wild, are of diverse positions; for not all fruits are angular, nor all by a straight line.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>Again of the aromatic trees, in some the root is aromatic, in some the bark, in some the wood; in others all the parts are aromatic, as the balsam. Again of the trees, some are produced from seed, and some by themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>And again some sprout from roots and are transplanted, some from the shoot, some from the branches or from the seed. And some extend by themselves little by little, and some in the earth. And some are planted in the trees, as those that are grafted. And grafting of like into like is better.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>And there is also another proportion, through which unlike things come together best, as apples with pears. And in the like, as a fig in a fig and a vine in a vine and an almond in an almond,</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>And there is also other grafting in others of different kinds, as wormwood into wild wormwood and fine olive into wild olive and the ivy into many trees. Of the trees again there are the wild and the cultivated, and not every plant produces seed like the seed from which each grew.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>For some produce better seed, some worse. And from some bad seeds good trees emerge, as those from small and easy sour almonds. Of some trees again, if the seed should become weak, they fail to become good, as the pines and the date-palms.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>Good trees do not easily come forth from bad seed, nor bad trees from good seed. But for the good to come from the bad, and the opposite, is often found in animals. Again a tree having a very hard bark becomes barren; but if its root is split and a stone is inserted into the split, it becomes fruitful.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>And in the date-palms, if leaves or husks or bark of the male date-palm should be joined to the leaves of the female, so that they might somehow touch, the fruits are quickly ripened, and their falling is also prevented. And the male is distinguished from the female because first its leaves sprout, which are smaller than those of the female; but also through the fragrance.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>In some cases this happens from one of these things or from all of them. And it may happen that if a wind brings something from the fragrance of the male to the female, the fruits are ripened in this way also, just as when the leaves of the male are brushing against the female.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.6">
+<p>In the same way, wild figs, having been spread out into the soil, are often grafted onto garden figs. The shoots of the olive are grafted when they are planted together.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>Again, some plants are changed, as they say, into another species, such as the walnut tree when it grows old. They say again that the reed is changed into the sweet-smelling reed; and the wild goat-thorn, having been cut and planted by the sea, will perhaps be a sisybrion. They say again that the wheat and the flax are changed into another species,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>And the poisonous vetch, which grows in Persia, when transplanted into Egypt or Palestine, becomes edible. In the same way, almonds and pomegranates are changed from their own badness into the better through soil-cultivation.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>But pomegranates are improved by pig manure having been cast upon the roots, and by being watered with sweet and cool water; and almonds by stakes having been driven into them, and by the removal of shoots through frequent pruning. Many wild plants become garden plants through this technical art.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>Place and soil-cultivation contribute greatly to these things, and even more the time of the year, which the planters need more. Again, most plants are planted in spring, a few in winter and autumn, and very few in summer after the dog-star has risen.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>In few places does such planting occur, and it never occurs unless the soil is light, as in Rome at this time. In Egypt, planting does not occur except once a year. Again, some of the plants put forth leaves from their own roots, some from their own shoots or from their own wood.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>And some [put forth leaves] near the ground, some far [from it], and some in the middle. And some bear fruit once a year, and some many times, but their fruits are not ripened; rather they remain unripe,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>And some trees are productive through many years, such as the fig trees; some bear fruit in one year, and in the other they recover themselves, such as the olive trees when they put forth many branches, by which they are also covered. And some of the plants are more productive in old age, and some, on the contrary, bear fruit more in youth, such as almonds and pistachios and goats-thorn.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>The difference between the wild plants and the garden plants is distinguished by males and females, when each of them is identified by the characteristics found in them, namely that the male is denser, harder, and has more branches, is less moist, and is quicker to ripen, and has different leaves and offshoots. The female has these things to a lesser extent.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>It is necessary therefore, when we have understood these things, to consider again how we might identify the trees according to themselves and the genera according to themselves. And concerning the herbs likewise, how we might understand what the ancients said. How?</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>If we carefully examine their books, which they wrote, and if we were able to investigate the marrow of these things by a synoptic investigation, and to identify the oily herbs and the herbs having only seed, and those providing assistance, and the medicinal ones and the destructive ones. Likewise also the trees along with the herbs.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:1.7">
+<p>And for the purpose of learning and their causes, we ought to seek the genesis of these things, how some are produced in certain places and in others not; and further also their plantings and their roots, and the differences of the juices and of the odors and of the milk and of the fluff, and the usefulness and the badness of each, and the durations, how the fruits of some endure and those of others do not, and for what reason some rot quickly and others slowly, and to investigate also the peculiarities of the plants, and more so of the roots; and how the fruits of some become soft and those of others do not; and how some provoke aphrodite, some sleep, some even destroy, and many other differences; and how the fruits of some produce milk and those of others do not. B. The tree has three powers, the first from the genus of earth, the second from the genus of water, the third from the genus of fire. For from the earth is the growth of the plant, from the water the thickening, from the fire the union of the thickening of the plant. And we see many of these also in those things which are shell-like.</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="part" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>For in these things there are three: clay, from which a shell-like brick is produced; second, water, which is that which hardens the shell-like things; third, the fire that brings together its parts, if through it the generation of this thing were to be completed. The manifestation therefore of the whole union of these is from the fire, because there is thinness in the shell-like things according to the parts that are seen.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>And when the fire mixes these, the matter of the moist is completed, and the parts of the clay are glued together, and dryness comes forth in the place of the moist. And through the predominance, concoction follows in every animal and plant and in minerals. For concoction is where moisture and heat follow to their own limit.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>And this is manifest in the concoction of the stone and of the minerals; but in the animal and in the plant it is not so, because the parts of these are not fused into one as in the stones, and because from these a certain flow proceeds, whereas from the stones and the minerals no flow or certain sweat will come forth.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>For their parts are not thin, and from this nothing comes out of them, as from the animal and the plant waste products, nor does any other exit occur from the thinness. For in that which there is no thinness, absolutely nothing comes out of it. For this reason it is solid, which is not by nature to increase in any way.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>For that which is by nature to increase requires a place in which it may be broadened and limited. But stones and shells and such things are always in the same state, neither increasing nor extending. Again, in plants there is motion in a second way, and there is also attraction, which is a power drawing the moist from the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>Now attraction is a motion which comes into a place, and in some way the concoction is completed; and for this reason, for the most part, small plants are generated in a single hour of a single day. This is not the case also in animals; for the matter in animals is by itself and while being divided. Nor is there concoction unless it is primarily in use, and this as well.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>The whole of the plant is near to this, and for this reason its generation is swifter. It is stretched and it increases, and that which is more thin in it, as opposed to the dense. For the dense requires manifold powers both because of the difference of its proper shape and because of the length of its parts toward one another.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>And from this the generation of a plant is swifter, because of the thinness of one part toward another, and the completion is faster. The parts of plants are for the most part rare, because their heat draws the moisture toward the extremities of the plants. Moreover, the nutritive matter is scattered into all their parts; and that which is in excess is poured out.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.1">
+<p>Just as in the baths the heat draws the moisture and transforms this into steam, and this, becoming hollow, when it is in excess, is changed into drops, so also in animals and in plants the waste products ascend from the lower to the upper, and descend from the upper to the lower. In such a manner also the rivers under the earth are generated from the mountains. For their matter are the rains; and when the waters increase and are constricted within, there is produced from these an excess steam, which because of the internal compression splits the earth; and thus springs and rivers appear which previously were not appearing but happened to be hidden.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>We have set forth causes concerning the genesis of springs and rivers in our book concerning meteorology, in which we also said concerning earthquakes that these often reveal springs and rivers which previously did not appear, as when the earth is split from the exhalation. And often we find that both springs and rivers are joined together when an earthquake occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>This does not happen to the plant, because air is in the rarity of its parts; and a sign of this again is that an earthquake is not by nature to occur even in sandy places, but in dense and hard places, such as those of waters and mountains.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For indeed an earthquake happens in these places because water is solid and stones are solid; but it is in the nature of warm and dry air to ascend from hollowness. When therefore its parts come together and prevail, they push against the place, and from this a violent exhalation comes out from it.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>If the place were rare, it would not come out in this way, but as happens on the sand. For exhalation comes out from there also, but by little; and for this reason an earthquake does not occur. Simply, therefore, in all solid things this does not happen—I mean the air coming out by little.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For the parts of this, coming together, are able to split the earth, and this is the cause of the earthquake in solid bodies. In the parts of plants and animals an earthquake does not occur, but in all other things, and very often both in shell-like things and in clay and other minerals.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For in whatever body there is much rarity, it is the habit for the exhalation to ascend; for the air makes it hollow. And frequently we see this, when we throw gold into the water or something else heavy, and it immediately sinks; and again when we throw in light wood or a small piece, and it floats and does not sink.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>Whence it is not because of the leaves that wood which sinks often does not sink, nor because of the underlying heavy part, but because the one is hard and dense, and the other is rare; and the rare thing in no way sinks.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>Ebony and things similar to it sink, because the rarity in these is small; and there is not in them air capable of making these light. They sink because their parts are very dense and hard. All oil and all the leaves of the water float above.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>And we are already demonstrating this. For we have known that in these there is moisture and heat, and it is the habit of the moist to connect with the parts of the water; and the heat causes the moist to ascend, as happens in the time of spring. It is also the habit of the water to make everything light toward its own surface up to the surface of the air, so as to cause it to ascend.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>The water does not exceed its own surface; for its whole surface is one with that of the air. And because of this, oil also rises above the water. There are also certain stones which float above the water, solely because the void in these is greater than the parts within them, and because the place of the air is greater than the place of the body of the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For it is the nature of the water to go above the earth, and of the air to go above the water. The nature of the air, therefore, that which is enclosed by the stone, ascends above the water, and connects with the whole air; for each thing is drawn toward its own like, and the nature of the part follows the whole to which it is joined.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>If therefore there should be a hollow pumice, one half of it will sink in water, and the remainder will float above, because the air within it is greater than the remainder of the body of the stone. For this reason all trees are heavier than such stones. The stones in the waters, however, come into being from the clashing of the strong waters.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For first foam is produced, then it is compacted like a kind of fatty milk; and when the water rubs against the sand, the sand gathers together the fattiness of the foam in some way, and the dryness of the sea dries it out along with the excess of saltness; and thus the parts of the sand are brought together, and by the extension of time they become stones.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>The proof that the sea produces sand by itself is thus: that not all earth is sweet; therefore, when some water stands within it, the air is prevented from altering it,</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>And further, while the place of the enclosed water persists in time, since the air is not able to make this like itself (for the earthy parts, which are salty, prevail within the water itself), it is necessary that, having been heated more, it should little by little make both into an innate clay.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>This is not able to happen in sweet waters because of their sweetness and their thinness, but in the salty ones, because the dryness of the earth prevails in these, and it either transforms the water into its own form, or makes it near to itself, and each is altered.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>And the hardness of the earth, according to the power of its compaction, hardening the substance of the water, divides the clay into its own small parts; and for this reason the earth that is near the sea becomes sandy. Thus also the plains, which have nothing that covers them from the sun, and are also distant from sweet water.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>For the sun dries the parts of the sweet moisture, and that which is from the genus of earth remains. And because the sun dwells in this uncovered place, the parts of the clay are separated, and from this sand is produced. The sign of this is that in such a place we dig deep and find innate clay, and this is the root of sand.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>Sand is not produced unless by chance. This happens because there is the wearing away of the motion of the sun, as we have said, and distance from sweet water. In a similar way it is to be thought concerning the saltness of the waters of the sea. For the root of all waters is sweet, and saltness does not happen to it in any other way than according to the manner that has been spoken of.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>And this is a perceptible sign, that the earth is underneath the water, and the water is above by necessity and naturally. And from this it has happened more predominantly for water to be an element than for earth. Some thought that the greatest of all waters is the element; and the water of the sea is the greatest, and for this reason it was judged to be the element of all waters.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>But water is naturally superior to earth and thinner than it. And for this reason we have demonstrated that also water in every way is the sweet lighter than the salty. However, let us take as in an example two equal vessels, and let us put in them sweet water and salty water. After these things let us take an egg, and let us put this in the sweet water, and it will immediately sink.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>After these things let us put it also in the salty water, and it will float, and it will rise above the parts of such water, because the parts of this are not separated as the parts of the sweet water. For the parts of the latter are not able to sustain weight because of thinness, but those of the former are able because of thickness; and for this reason that which is placed upon it does not sink.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>In this way, naturally, in the Dead Sea neither animal sinks nor is it born; for dryness prevails in it, and in everything that is near to the shape of the earth. It appears therefore from this that the thick water is underneath the non-thick. For the thick is from the genus of earth, while the thin and rare is from the genus of air.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>And for this reason the sweet water surpasses all waters; for that is existing further from the earth. Already therefore we have known that the water furthest from the earth is natural. And we have demonstrated that the sweet is above the salty. And that this is natural became evident and necessary by the sign mentioned.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.2">
+<p>Salt, however, is born in standing waters, in which the sweet becomes salty. But the saltiness of the earth surpasses that saltiness. For air remains locked in the former, but not in the latter. And for this reason that body of the earth is not, participating in some sweetness in every way, even if this genus is from water, which comes out from the earth itself as sweat.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>In addition to these things, we ought to know that both the plants and the species are not unless they are from a composition, and not from simple matter, but just as saltiness is from the water of the sea and the essence of the sands.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>For the exhalations that ascend, when they condense, are able to encompass the cause of the existence of the plants; for air falls down from this, and cools the place, and the species of the seeds come forth from it by the power of the stars.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>Water is necessary matter, even if there is a difference in the genus of water. For that which ascends is not unless it is sweet water; but the salty is heavy, and does not ascend together with the sweet. And that which surpasses is the thinner of the water.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>Whatever is drawn up by the air is thinned and ascends further, and from this springs and rivers come into being in the mountains, and they run through much distance. And a sign of this is the blood that ascends into the brain. For just as something from the foods ascends along with the exhalation, so also it is with all waters,</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>For indeed something of the salty water ascends with that which the heat has dried, into the form of air, which is precisely above all sweet and salty water. An example of this argument we have found often in the baths.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>For when the salty water is seized by heat, it thins its parts, and an exhalation ascends, which was in the floor of the bath, and the dense parts of the saltiness withdraw together with the natural moisture (for they are not of the genus of air), so that they may follow the exhalation, which proceeds upward one after another.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>When therefore many of them proceed, the ceiling is pressed, and from this it is gathered and condensed and returns and drips down as sweet water. And thus in all salty baths there is sweet water. The plants therefore growing in salty waters are not obliged to have a deficiency because of the dryness.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>For the plant requires two things, I mean matter and place, agreeing with its own nature. When therefore these two are present together, the plant prospers. But when we find matter far removed from the proper mixture, it is hindered; for to be in a place that is not well-mixed is an obstacle to being.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>Furthermore, generally we do not find a plant in snow, although we sometimes see a plant appearing in it, and certain animals, and especially worms. For these are generated in the snow, and the phlomos, and all bitter plants. But the snow does not seek to proceed by this, unless some cause were also joined within it.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>And this is that the snow sometimes descends like smoke, and wind freezes it and air compresses it. There also occurs a certain rarefaction in its parts; for in these a certain warm part of air is contained, and from it remains also a marked water.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>When therefore the enclosed air becomes of greater expansion and the sun appears, the air piled up in the snow bursts, and the marked moisture appears, which is also frozen together with the heat of the sun; and thus certain plants grow,</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>But if the place is covered over, plants do not occur in it except without leaves; for the good mixture of the earth, that which is homogeneous to it, has departed from it. From this, flowers and leaves in small plants are found mixed in places mixed purely by air and water; but in others not such as these, the flowers and the leaves of the plants occurring in the snow are scarce.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>Similarly also in many salty and dry places, for the most part, no plant appears. For these places are far from a good mixture; for the earth is deficient, from which moisture and heat are distant, which are provided through sweet water. Sometimes the sweet earth is dead, and then plants are not generated quickly in it.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>In warm places, where there is sweet water and much heat, concoction occurs from the two parts, from the disposition of the place together with the air existing in it. And the concoction of the air is from the heat of the sun in that place. From this also the mountains draw moisture, and the heat of the air helps them.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>And concoction is accelerated; and for this reason plants grow for the most part in the mountains. But in the sands, as we have said, the saltness prevails, and there remain in the parts of the sand rarefactions similar to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.3">
+<p>The sun, therefore, does not have the power so that in them it might provide and establish a continuity of substances. For in them plants for the most part are not generated; and if they are generated, not according to distinct and different species, but according to species similar to one another.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>But the plants which are generated on the surface of the water are not generated otherwise than through the thickness of the water. For when heat touches the water, which above in some way has no means by which it might be moved, then there comes upon it something similar to a cloud, which holds a little of the air, and such moisture putrefies, and the heat draws it, which extends to the surface of the water, and from this a plant is produced.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>It does not have a root, because the root is seated in the parts of the earth, having separated parts. Nor again does it have leaves, because it is far from the eucrasia, and its parts are not compacted. This plant is generated as if in similarity to leaves, and is called an epipteron.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>As for the remaining plants in the earth, since the parts of the earth are compacted, and the parts of these are necessarily such. The plants, therefore, which are compacted from the earth become from putrefactions in a moist and smoky place.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>For putrefactions hold air; and when the rains and the winds are multiplied, the sun makes them to appear, and they are pressed to be dried and to be compacted, and the dryness of the earth makes their roots; and from this plants and mushrooms and hydna and similar things become.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>All these things happen in places warm according to proportion, because the heat compresses the water in the interiors of the earth, and the sun holds this, and exhalation occurs, and from this the alteration into a plant happens. Similarly, and in all places, for the most part in warm ones, the provision of the plant is fulfilled.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>But the cold places, even if they sometimes produce the same thing, do so from the opposite. For the cold air compresses the warm air below and compacts its parts, and the place undergoes putrefaction along with the moisture present in it; thus, when the excess moisture is dried, the place is split, and plants come out of it.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>In sweet places, in which the water does not happen to be separated to a great extent, when the air, being enclosed in the earth, is dried, and the moisture of the water is compacted, and the same air remains in the interiors of the water, plants come out, such as the medicinal water-lily, and many other kinds of small herbs, which are indeed generated in this manner.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>However, they are not extended, because their roots are superficially in the earth. In places likewise in which warm water flows, plants are often generated, because the heat of the water draws fresh exhalations upon the earth, while the cold nature of the moisture of the water remains underneath,</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>and the air in this moisture is compacted. And when the heat of the air has been felt, the plant is again generated in this, not otherwise except in a great season,</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>But the small herbs, those appearing in wonderful places, come to be when winds blow sharply and make counter-blasts and strike one another, and the air in them is stirred up and the place is heated and fire is generated from this, and after these things that which is in the depths, arsenic, is generated, which descends from the slime of the air, and draws fire with putrefaction (for this is the arsenic); for then plants are made from this.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>But not many leaves are produced from these, as we have previously demonstrated, because the good mixture is far from these things. Whatever brings some nourishing plant, that grows in places that are warm and dry and high, and more so in the third and fourth climates; and again, whatever tree produces something near a nourishing plant, that is generated in places that are high and cold.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.4">
+<p>And for this reason the species multiply in such places, because of the attraction of the moisture and the good mixture resulting from the heat of the sun on winter days. Similarly, the innate clay quickly produces more abundant plants; for the accumulation of this moisture occurs in soft places, as we have previously said.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.5">
+<p>Again, the plant being generated in hard stones happens over a long time. For the air enclosed within these is forced to ascend, and not finding an exit because of the strength of the stones, it turns back and heats itself, and it attracts the moisture left behind in the stones upward, and an exhalation comes out together with moisture, after the dissolution of the smallest parts which are in the stones.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.5">
+<p>And indeed it is often the habit of the stones that the sun may assist them through the daytime cooking. And thus a plant is generated from them. But it does not ascend unless earth or moisture is nearby. For the substrate of the plant requires earth, water, and air. Let it be understood therefore that the plant is affected; and if it is near the sun, it is quickly generated, but if the sun is in the west, it is slowed.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.5">
+<p>Again, where the water prevails for the plant, it does not yield to the air to ascend, and for this reason it is not nourished. Similarly, when dryness prevails, the natural heat turns toward the extremities, and it consumes the paths of the plant through which are the pores; and for this reason the plant is not nourished.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>In general terms, every plant requires four things: a distinguished seed, a suitable place, proportionate water, and similar air. When therefore all these are completed, a plant is generated and grows; but when these depart, the plant weakens by the departure.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>Again, the plant that is produced in high mountains, if it is of a kind, will be more available and more useful for medical treatment; but the harder fruit does not nourish as much for the most part toward digestion. Places remote from the sun are not generative of many herbs,</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>Similarly, if the sun adds length to the day in its motion and prevails over the moisture, the plant does not have the powers to produce leaves and fruits. What then must be understood concerning those plants which are generated in watery places? In these, when the water is still, something becomes like slime, and there is no power in the air so that it may support the parts of the water.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>For the air itself is held in the interiors of the earth, and it prevents the thickness of the water from ascending.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>If indeed a wind floods in that place and the earth is tightened, and the enclosed air compresses itself, and the wind binds the moisture, plants will emerge from this moisture not differing much from one another in kind and shape, because of the duration and the thickness of the water and the heat of the sun from above.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>Again, concerning those plants which are in moist places, and whose surface appears in the sight of the earth as greening, I say that in that place there is a small rareness.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>When therefore the sun, having fallen, moves the moisture in that place, and warms the place by the resulting motion and by the heat enclosed within the interiors of the earth—which indeed does not happen in those cases where the plant does not have from where it might increase—and the moisture is diffused by its own extension, there becomes a smoke above the earth like a greening fabric, and from this is generated a plant not having leaves, existing from the kind of the plant appearing on the surface of the water.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>And it is larger than that, because it is near the earth, even if it is not able to ascend and extend. Often also in plants another plant is generated not of the same species and of the same likeness, without a root.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>This is moved thus: when a plant of many thorns moves itself in abundant water, its parts are opened, and the sun warms the putrefactions within it, and produces a concoction in it, and by its own nature provides assistance to the marked place with a well-tempered heat, and from this the plant increases, as it seems that threads extend throughout all of it.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.6">
+<p>And this is peculiar to the plants having many thorns. Then indeed is generated the herb called linozostis and those similar to it. All herbs, whether something increases above the earth or in the earth, proceed from some of these five, which are seed, moisture from water, a favorable place, air, and planting. And these five are, as one might say, the roots of plants.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>The abundance of trees follows threefold: for either they bring forward the fruits before the leaves, or together with the leaves, or after the leaves. There is therefore a plant which has neither root nor leaves; there is also that which bears a shoot without fruit and leaves, such as that called chrysokome or chrysitis.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>But the plants which bring forward fruit before the leaves have much fluidity. For when the heat that is naturally in the plant is extended, the digestion of it also is quickened, and it strengthens and boils in the branches of the plant, and prevents the juice from ascending from it; and from this, fruits and leaves advance.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>But in the plants which bring forward the leaves more quickly, what is to be understood? The dispositions of the moists are many. For when the heat of the sun begins to scatter the parts of the water, the sun draws up the parts of the moisture, and the ripeness is slowed, because the digestion of the fruit is not unless there is a thickening, and the leaves precede the fruits by the addition of much moisture.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>Often it happens to them also to have fluidity, when the moisture in the plant receives digestion and a thick vapor ascends from it, and the air draws it up together with the sun; for then there comes forth from that moisture both fluidity and fruit and leaves in one exposure. The ancient wise men used to maintain that all leaves are fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>It is to be known therefore that when the moisture is such that it is not digested nor thickened because of the expansion from the air and the haste of the drawing up from above by the sun, then this moisture, if digestion has not acted upon it, is altered into leaves; which indeed have no other purpose than the drawing up of the moisture, and so that they may be also coverings of the fruits from the intensity of the sun.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>It is therefore not necessary that the leaves be as the fruits; for the juice ascending having been altered, this is the leaves, as we have said. Such is the distinction also in the olive trees, which often are deprived of edible fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>For whenever nature effects digestion, it ascends first from the thinness, which has not been affected by the heat. Therefore this moisture is leaves, and the digestion is flower. When however the digestion is completed in the second year, fruits are produced, and the matter comes to an end according to the place within them.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>Thorns are likewise from the genus of plants, though not of the same nature. I say therefore that in the plant there is thinness, and in the beginning of its nature there is digestion, and cold moisture ascends with a slight separation accompanying it, passing through that thinness. The sun causes this to be condensed, and from this are the thorns.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.7">
+<p>For this reason also their form is pyramidal; for their base begins from thickness and proceeds toward thinness. This happens because the air, expanding by little, increases the parts of the plant with a splashing of the moisture. In this manner every tree or plant becomes, whose head is pyramidal.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>The green color ought to be a most common thing in trees. For we see that, just as whiteness is common within, so also greenness is common without. And this is because they use matter that is closer, that is, more digested.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>It is therefore necessary that there be greenness in all plants, because the fibers draw and thin the wood of the tree, and the heat effects a slight digestion, and some moisture remains there, which appears from the outside; and this is the greenness in the plants, unless the digestion becomes greater. It ought to be middle in power between the leaves and the woods.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>And the greenness is not destroyed if there is moisture in it, which is from the nature of the earth. Therefore, from both of these the green color is made. A sign of this is that the barks of the tree, when it is dried, become black, but inside they are white. Therefore, in trees, between the two colors, a green color is made on their surface.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>As for the shape of plants, there are three ways; for some proceed upward, some downward, and some in the middle. Now those extending upward have as a cause that their nature appears in the inner-core, and it draws the heat, and compresses within itself the air that is in its rarefactions.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>They become pyramidal, just as fire becomes pyramidal in thin materials and becomes hollow. As for those that extend downward, their pores are compacted. For when digestion occurs, then the material of the moist is thickened, in which the inner-core is. And from this the thin proceeds upward, but the moist returns toward those parts below; for its own heaviness moves it. But plants that are in the middle of the two are thus.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>The moist is thinned, because the nature of the good mixture is close to digestion, and the pores are also middle, and the material extends both upward and downward.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>Now the first digestion is under the plant, but the second is in the inner-core, which comes out from the earth, and is also in the middle of the plant; and after these occurs the division, which happens from the second digestion, not from the first.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>And the third digestion is in the animal; for this digestion does not occur unless through the division of the nature of the organs and the distance of the natural parts from one another. But plants are neighbors to themselves, and for this reason they multiply in many places. As for the most part, the material of plants extends downward,</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>The forms therefore of the plants are in the nature and the quantity of the seeds, but the flowers of the plants and the fruits are in the moistnesses and in the materials. The first motion therefore lies universally and the digestion in all animals, and all animals do not depart from it.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>In the plants however there is the first digestion, then the completion of digestion according to their nourishment. Each tree therefore always ascends, if it should be fulfilled. This is the cause, because in each of the animals the length is near to its own breadth, but in the plant it is far, because its root, namely the fire and the water, hasten toward ascent, so that the plant may be created.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.8">
+<p>The difference of the plants in the branches is from the excessive rarefaction. For when the juices are compressed, the nature is heated and hastens toward digestion, and from this the branches are formed and the leaves grow, as we have mentioned.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>The falling of the leaves of the trees is because of the onset of the sharp rarefaction. For when the moistness has been cooked with the material, it is pyramidalized, and after these things they become thin. And when the material appears to have been fulfilled by the digestion, then the ends of the pores above are completely blocked. And because of these things, since the leaves do not have material, they dry up and fall.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>But if the opposite occurs, as we have said, the plant does not fall into a deprivation of its own leaves. When however coldness again moves the plant, the heat enclosed by this warms it, and the manifestation of the coldness happens outside in its extremities, and from this the leaves are completed as glaucous, and they do not even fall, as neither in the case of the olive trees and the myrtles and the others.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>When however the trees and the plants have the power to draw strongly, fruit-bearing happens simultaneously; which occurs because nature employs digestion in frequent succession, and in each digestion it brings forward much fruit. And for this reason some plants bear fruit many times within the period of time.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>The plant which is like the nature of water barely bears fruit because of the predominance of its moisture and the widening of its own pores and the runoff of its own roots. When however the heat is strengthened, the digestion of this is accelerated, and the moisture is thinned and is not condensed; nor in this way does it happen for fruit-bearing to occur again.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>And this is found in all thin herbs, but indeed also in some vegetables. Brownness happens in very hot places, and in these there is little fruit from the moisture, because the pores are narrow. When therefore nature wishes to make digestion, not having moisture sufficient for the material, then the pores become narrower.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>Therefore the digestion turns back, and the heat makes this continuous, and then the middle of white and black appears in color. And when this happens in such a way, then the wood comes to be black, and everything neighboring the brown; and this is to be seen from the ebony and the elm.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>The ebony sinks in the water, because its parts are condensed and the pores are narrow, and air does not enter into them. That which of the white woods sinks is because of the narrowness of the pores and the excess of the moisture surrounding the pores, so that air does not go out from them.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>The flower is from thin matter alone, when the digestion begins; and for this reason it precedes the plant, as we have shown. From this therefore we demonstrate also the cause why plants produce leaves first, then fruits. That which in the plant having narrow pores becomes color, will be in sapphire color, and because its parts are compressed, it inclines toward whiteness.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>When however it reaches a good mixture, it is glaucous. As for why some plants do not have flowers, the cause is that, as in most cases, this happens because of the difference of the parts in them and the thinness and roughness and thickness in them.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>Date-palms, fig-trees, and those similar to these do not have flowers. The plant having thick barks extends according to the extension of the moisture and the pressure of the heat. And this is in the pine and the date-palm.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>The plant casting out milk has this in the middle. And the heat is stronger underneath, and thickness remains there. When therefore the heat begins to cook, the thickness is turned into its proper moisture, and it congeals this, congealing it shortly.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>And while the place is being heated, the moisture becomes fatty, similar to milk, and an effervescence is raised from the moisture that draws that milk there toward the extremities, and the moisture holds the appearing heat, and thus the milk is congealed; for it is the nature of heat to congeal.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>Whatever milk is of much congealment, then it happens when cold appears in the tree; for being congealed after this it comes out from its proper place. And from this is the resin. The warm resin comes forth in the dripping; when therefore it touches the air, it is congealed and flows down in a well-mixed place, and it is similar to water,</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>Another flows and is congealed similar to shell-stones. When it flows according to a strainer, remaining in its proper form, it becomes as the thing called smyrion. But that which is altered as a stone is, according to appearance, very cold. Heat makes it to be such; but when cold comes and it flows down, it becomes stony.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>Again, some of the trees are altered in the winter, and sometimes they become green and sometimes grayish, and neither their leaves nor their fruits are destroyed, because the plants in which this happens have above them a thick heat and in the roots a thin moisture; whence in the beginning of the year the moisture retains that color because of the coldness of the air.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.9">
+<p>And when the heat clashes against the coldness, the heat pushes the moisture outward, with the color which it had dyed following on the surface of the tree. When however the coldness and the dryness turn again into activity, and the moisture retains the heat, then the grayish color appears.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>A fruit becomes bitter when the heat and the moisture are not full in the concoction. For the coldness and the dryness hinder the completion, and thus the fruit turns toward bitterness. The sign of this is that the bitter, having been thrown into fire, becomes sweet. Trees however that are produced in acidic water produce sweet fruit, because the acidic is drawn away with the heat of the sun, which is of its own quality.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>And this is coldness and dryness; and from this some small sweet moistures remain within. And the belly of the tree is also heated when the sun remains toward it, and thus the juice of the fruit becomes slightly astringent. And the more it has become concocted, the acidic is dissolved little by little, if it should be consumed and the sweetness appear.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>The fruit will therefore be sweet, but its leaves and the twigs dry. When however the ripening is completed, the fruit becomes more bitter. This is because of the excess heat along with a shortness of moisture. For the moisture is consumed, and the fruit causes the heat to ascend, and then the fruit is bitter. And there become also</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>the stones pyramidal because of the attraction of the hot and the excess coldness and moisture lying within, which are from the nature of the acidic water. For the moist remains in the middle and becomes condensed and thins the extremities.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>The trees however that are in well-tempered soil hasten the ripening before the winter days, because when the heat is near the temperament, and the moisture also becomes apparent and the air clear, and the fruit does not need much moisture and concoction, then the ripening of this one hastens, and it precedes the winter days.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>In all trees therefore, when they are first planted, the bitter or the astringent prevails, since when the moisture occurs in their extremities, it compresses the places that are in the middle of the trees, from which is also the matter of the fruits, and dryness comes forward and follows the moisture, and thus the first concoction becomes pungent or bitter or astringent.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>The cause is that concoction is with heat and moisture. When however moisture and dryness prevail over the hot, there is from it a fruit in the beginning not well-concocted, because the generation of the fruit in the beginning is without sweetness. Of the myrrh trees however, when they appear in the beginning, the fruits are sweet; but commonly they are astringent and in their temperament bitter.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>The cause is that their tree is thin in its branches. But at the time of concoction, when the pores are wide, heat follows the moisture, and the fruits are concocted, and they are sweet in the beginning. Again, because of the thinness, this tree draws pores successively, and coldness and dryness prevail over the hot and the moist, and from this the fruits are altered toward astringency.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg039.kit-eng1:2.10">
+<p>Again the sun prevails with the heat because of the drawing of the excess dryness in that seed, which is on the surface of the trees, and the coldness conquers the dryness, and the fruits are of strong astringency. From this, however, natural heat again ascends upward, and the heat of the sun from without assists it, and the heat and the dryness conquer, and the fruits become bitter.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

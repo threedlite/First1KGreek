@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Conica (development)</title>
+<author>Apollonius of Perga</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0550.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 8,757 source words in 59 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="8757"/><measure type="passages" quantity="59"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+        <monogr>
+          <author xml:lang="lat">Apollonius Pergaeus</author>
+          <title xml:lang="lat">Apollonii Pergaei quae graece exstant</title>
+          <editor>J. L. Heiberg</editor>
+          <imprint>
+            <pubPlace>Leipzig</pubPlace>
+            <publisher>Teubner</publisher>
+            <date>1893</date>
+          </imprint>
+           <biblScope unit="volume">2</biblScope>
+        </monogr>
+        <ref target="https://archive.org/details/apolloniipergaei02apoluoft/page/2/mode/1up">Internet Archive</ref>
+      </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0550.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0550.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 6d6d5bb17dea43ec238e777fb413af56137e49dcd76e8e02dbc515ae0a5db0eb, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">      
+        <p>This pointer pattern extracts section</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units f23700d0946b5f98, chunks 19b36b1f63aef80a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0550.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>α′.</head>
+<p>If a section of a cone or the circumference of a circle be taken, and from some point outside it two straight lines fall upon the section, one of which touches it and the other cuts it according to two points, and in the ratio which the whole cutting line has to the part taken outside between the point and the line, the straight line taken inside is cut so that the proportional lines are at the same point, the straight line led from the touch to the division will coincide with the line, and the straight line led from the coincidence to the outside point touches the line.</p>
+<p>For let a section of a cone or the circumference of a circle be ABC, and let some point D be taken outside, and from it let DB touch according to B and let DEG cut the section according to E, C, and let GC have the ratio to ZE which CD has to DE. I say that the line led from B to Z coincides with the section, and the line from the coincidence to D touches the section.</p>
+<p>[Since therefore CD cuts the section according to two points, it will not be a diameter of it. It is therefore possible to lead a diameter through D; and likewise a touching line.] Let therefore DA be led from D touching the section, and let BA, being joined, cut EC, if possible, not according to Z, but according to H. Since therefore BD, DA touch, and BA is upon the touches, and CD has been drawn cutting the section according to C, E, and AB according to H, it will be as CD is to DE, so GH is to HE; which is absurd; for it is assumed that as CD is to DE, so GZ is to ZE. Therefore BA does not cut GE according to another point; but according to Z.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>β′.</head>
+<p>These things are shown commonly for all the sections, but for the hyperbola alone: if DB touches, and DG cuts at two points E, G, and E, G contain the touch according to B, and the point D be inside the angle contained by the asymptotes, the proof will be similarly; for it is possible from the point D to draw another touching line DA and to do the remaining things of the proof similarly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>γ′.</head>
+<p>The same things being, let the points E, G not contain the touch according to B between them, and let the point D be inside the angle contained by the asymptotes. It is possible, therefore, from the D to lead another touching line DA and to prove the remaining things similarly.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>4.</head>
+<p>Given the same conditions, if the coincidences E, G contain the touch according to B, and the point D be in the adjacent angle of that contained by the asymptotes, the straight line led from the touch to the division will coincide with the opposite section, and the straight line led from the coincidence will touch the opposite.</p>
+<p>Let the sections B, Theta be opposite and the lines KL, MNX asymptotes, and the point D in the angle LXN, and let the line DB touch from it, and let the line DG cut, and let the coincidences E, G contain the touch B, and let the line GZ have to ZE the ratio which GD has to DE.</p>
+<p>It is to be shown that the line joined from B to Z will coincide with the section Theta, and the line from the coincidence to D will touch the section.</p>
+<p>For let the line DTheta be led from D touching the section, and let the line ThetaB, being joined, fall, if possible, not through Z, but through H. It is then the case that as GD is to DE, so GH is to HE; which is absurd; for it is assumed that as GD is to DE, so GZ is to ZE.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>5.</head>
+<p>With the same things being, if the point D be on one of the asymptotes, the line led from B to Z will be parallel to that same asymptote. For let the same things be assumed, and let the point D be on one of the asymptotes, the MN. It is to be shown that the line led from B parallel to MN will fall upon Z.</p>
+<p>For let it not be so, but, if possible, let it be BH. It will then be the case that as Gamma Delta is to Delta Epsilon, so Gamma Eta is to Eta Epsilon; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>Ϛ′.</head>
+<p>If a certain point be taken outside a hyperbola, and from it two straight lines be drawn toward the section, of which one touches it and the other is parallel to one of the asymptotes, and if an equal length be placed on a straight line inside the section, starting from the length taken from the parallel between the section and the point, the straight line joined from the point of contact to the resulting point will coincide with the section, and the line led from the coincidence to the outside point will touch the section.</p>
+<p>Let AEB be a hyperbola, and let a certain point D be taken outside, and let D be first inside the angle contained by the asymptotes, and from it let BD touch, and let DEZ be parallel to the other of the asymptotes, and let EZ be equal to DE. I say that the line joined from B to Z will coincide with the section, and the line from the coincidence to D will touch the section.</p>
+<p>For let DA be touching the section, and let BA, having been joined, cut DE, if possible, not at Z, but at some other point H. It will then be that DE is equal to EH; which is impossible; for DE is assumed to be equal to EZ.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>7.</head>
+<p>With the same things being, let the point D be in the adjacent angle of that contained by the asymptotes. I say that even thus the same things will happen. For let DT be touching, and let TB, having been joined, fall, if possible, not through Z, but through H. Then DE is equal to EH; which is absurd; for DE is assumed to be equal to EZ.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>8.</head>
+<p>With the same things being, let the point D be on one of the asymptotes, and let the remaining things be the same. I say that the line taken from the touch-point to the extremity will be led parallel to the asymptote on which the point D is.</p>
+<p>For let the things mentioned be, and let EZ be equal to DE, and let BH be drawn from B, if possible, parallel to MN. Then DE is equal to EH; which is absurd; for DE is assumed to be equal to EZ.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>9</head>
+<p>If from the same point two straight lines are drawn cutting a section of a cone or the circumference of a circle each according to two points, and as the wholes are taken in relation to the outer parts, so let the inner parts be taken, such that the corresponding ones are at the same point, the straight line led through the divisions will coincide with the section according to two points, and the lines led from the coincidences to the outer point will touch the line.</p>
+<p>For let one of the aforementioned lines be AB, and from a certain point D let DE, DZ be drawn cutting the line, the one according to Theta, E, and the other according to Z, H, and the ratio which DE has to ThetaD, let EL have to LTheta, and that which DZ has to DH, let ZK have to KH. I say that the line joined from L to K will coincide with the section on both sides, and the lines joined from the coincidences to D will touch the section.</p>
+<p>For since ED, ZD each cut the section according to two points, it is possible to lead a diameter of the section from D; so also tangents on both sides. Let DB, DA be drawn touching, and let BA, if possible, not go through L, K, but rather through one of them or through neither.</p>
+<p>Let it first go through L alone and let it cut ZH according to M. Then it is, as ZD is to DH, so ZM is to MH; which is absurd; for it is assumed that as ZD is to DH, so ZK is to KH.</p>
+<p>But if BA goes through neither of L, K, the absurdity will occur on both of DE, DZ.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>15.</head>
+<p>These things generally; but in the case of the hyperbola alone: if all other things are the same, but the coincidences of one straight line contain the coincidences of the other, and the point Δ is inside the angle contained by the asymptotes, the same things will happen as those previously mentioned, as has been mentioned in the second theorem.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>11.</head>
+<p>With the same things being, if the coincidences of one do not contain the coincidences of the other, the point D will be inside the angle contained by the asymptotes, and the construction and the proof are the same as in the 8th theorem.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>12.</head>
+<p>Given the same conditions, if the coincidences of one straight line contain those of the other, and the point taken is in the adjacent angle of that contained by the asymptotes, the straight line led through the divisions, being projected, will coincide with the opposite section, and the straight lines led from the coincidences to the point D will touch the opposites.</p>
+<p>Let the hyperbola be EH, the asymptotes NX, OP, and the center R, and let the point D be in the angle XRP, and let DE, DZ have been led cutting the hyperbola each at two points, and let E, Theta be contained by Z, H, and let it be as ED is to DTheta, so EK is to KTheta, and as ZD is to DH, so ZL is to LH. It is to be shown that the line through K, L will coincide both with the EZ section and with the opposite, and that those from the coincidences to D will touch the sections.</p>
+<p>Let M be the opposite, and let DM, DS have been led from D touching the sections, and let MS be joined; if possible, let it not go through K, L, but rather through one of them or through neither.</p>
+<p>Let it go first through K and let it cut ZH at X. Then it is as ZD is to DH, so XZ is to XH; which is absurd; for it is assumed that as ZD is to DH, so ZL is to LH. But if MS goes through neither of K, L, the impossible happens on each of ED, DZ.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>13.</head>
+<p>Given the same conditions, if the point D is on one of the asymptotes, and the remaining things are the same, the parallel led through the divisions will be parallel to the asymptote on which the point is, and being projected it will coincide with the section, and the line led from the coincidence to the point will touch the section.</p>
+<p>For let there be a hyperbola and asymptotes, and let D be taken on one of the asymptotes, and let the lines be drawn and let them be divided as has been said, and let DB be led from D touching the section. I say that the line led from B parallel to PO will go through K, L.</p>
+<p>For if not, it will go either through one of them or through neither.</p>
+<p>Let it go through K alone. Then it is, as ZD is to DH, so ZX is to XH; which is absurd. Therefore the line led from B parallel to PO will not go through K alone; therefore it goes through both.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>14.</head>
+<p>With the same things being, if the point D be on one of the asymptotes, and if DE cuts the section according to two points, and DH according to the point H alone while being parallel to the other of the asymptotes, and it happens that as DE is to DT, so EK is to KT, and HL be set equal to DH in a straight line, the line led through the points K, L will be both parallel to the asymptote and will coincide with the section, and the line from the coincidence to D will touch the section.</p>
+<p>For similarly to the previously mentioned, having led DB touching, I say that the line led from B parallel to the PO asymptote will go through the points K, L.</p>
+<p>For if it goes through K alone, DH will not be equal to HL; which is absurd. If through L alone, it will not be that as ED is to DT, so EK is to KT. If neither through K nor through L, the absurd will happen in both cases. Therefore it will go through both.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>15.</head>
+<p>If in opposite sections a certain point be taken between the two sections, and from it one line touches one of the opposite sections, and another cuts both of the opposite sections, and as the distance between the other section, which the line does not touch, and the point is to the distance between the point and the other section, so let a certain greater line, placed in a straight line and at the same end as the corresponding one, be to its excess; the line led from the end of the greater line onto the touching line will coincide with the section, and the line led from the coincidence onto the taken point touches the section.</p>
+<p>Let A, B be opposite sections, and let a certain point D be taken between the sections inside the angle contained by the asymptotes, and from it let DZ be led touching, and ADB cutting the sections, and the ratio which AD has to DB, let AG have to GB. It is to be shown that the line projected from Z onto G will coincide with the section, and the line led from the coincidence onto D will touch the section.</p>
+<p>For since the point D is inside the angle containing the section, it is possible also to lead another touching line from D. Let DE be led, and let ZE, being joined, come, if possible, not through G, but through H. Then it will be that as AD is to DB, so AH is to HB; which is absurd; for it is assumed that as AD is to DB, so AG is to GB.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>16.</head>
+<p>Let the same things be given, and let the point Delta be in the adjacent angle contained by the asymptotes, and let the remaining things be the same.</p>
+<p>I say that the line joined from Zeta to Gamma and projected will coincide with the opposite section, and the line from the coincidence to Delta will touch the opposite section.</p>
+<p>For let the same things be given, and the point Delta in the adjacent angle contained by the asymptotes, and let Delta Epsilon be led from Delta touching the section A, and let Epsilon Zeta be joined and, being projected, if possible, let it come not to Gamma, but to Eta. Then it will be that as AH is to HB, so AD is to DB; which is absurd; for it is assumed that as AD is to DB, so AG is to GB.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>17.</head>
+<p>Let the same things be, and let the point D be on one of the asymptotes.</p>
+<p>I say that the line led from Z to C parallel to the asymptote on which the point is will be parallel.</p>
+<p>Let the same things be as before, and let the point D be on one of the asymptotes, and let a parallel be led through Z, and if possible, let it fall not upon C, but upon H. Then it will be that as AD is to DB, so AH is to HB; which is absurd. Therefore the line from Z parallel to the asymptote falls upon C.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>18.</head>
+<p>If a certain point be taken between two sections in opposite hyperbolas, and from it two straight lines be drawn cutting each of the sections, and as the parts between the one section are to those between the other section and the same point, so let the greater of the segments taken between the opposite hyperbolas be to their excesses, the straight line led through the endpoints of the greater straight lines will coincide with the sections, and the straight lines led from the coincidences to the taken point will touch the curves.</p>
+<p>Let A, B be opposite hyperbolas, and D be a point between the sections. First let it be assumed to be in the angle contained by the asymptotes, and let ADB, GDT be drawn through D. Therefore AD is greater than DB, and GD is greater than DT, because BN is equal to AM. And as AD has a ratio to DB, so let AK have a ratio to KB, and as GA has a ratio to DT, so let GH have a ratio to HT. I say that the line through K, H will coincide with the section, and the lines from D to the coincidences will touch the curve. For since D is inside the angle contained by the asymptotes, it is possible to lead two tangents from D. Let DE, DZ be led, and let EZ be joined; it will then pass through the points K, H [for if not, it will pass either through one of them alone or through neither]. For if through one of them alone, the other of the straight lines will be cut in the same ratio by another point; which is impossible; but if through neither, the impossible will happen for both.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>19.</head>
+<p>Let the point D be taken in the adjacent angle contained by the asymptotes, and let the straight lines be drawn cutting the sections, and let them be divided as has been said.</p>
+<p>I say that the line projected through K, H will coincide with each of the opposite ones, and the lines from the coincidences to D will touch the sections.</p>
+<p>For let DE, DZ be drawn from D touching each of the sections; then the line through E, Z will pass through K, H. For if not, it will come either through one of them or through neither, and again similarly the impossible will be deduced.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>20.</head>
+<p>If however the point taken is on one of the asymptotes, and the remaining things happen to be the same, the straight line led through the endpoints of the diameters will be parallel to the asymptote on which the point is, and the straight line from the point to the coincidence of the section and of the straight line led through the endpoints will touch the section.</p>
+<p>Let A, B be opposite, and let the point D be on one of the asymptotes, and let the remaining things be the same. I say that the line through K, H will coincide with the section, and the line from the coincidence to D will touch the section.</p>
+<p>Let DZ be drawn from D touching the section, and let a straight line be drawn from Z parallel to the asymptote on which D is. It will come through K, H. For if not, it will come either through the other of them or through neither, and the same absurdities will happen as before.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>21.</head>
+<p>Let A, B be opposite again, and let D be a point on one of the asymptotes, and let the line DBK coincide with the section at only one point, being parallel to the other of the asymptotes, and let the line GDT coincide with each of the sections, and let it be as GD is to DT, so GH is to HT, and let BK be equal to DB.</p>
+<p>I say that the line through the points K, H will coincide with the section and will be parallel to the asymptote on which the point D is, and the line led from the coincidence to D will touch the section.</p>
+<p>For let DZ be drawn touching the section, and from Z let a straight line be drawn parallel to the asymptote on which D is; it will then come through K, H. For if not, the things previously said will happen absurdly.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>22.</head>
+<p>Let the opposite sections and the asymptotes be similarly taken, and let the point D be similarly taken, and let GDT cut the sections, and let DB be parallel to the other of the asymptotes, and let it be as GD is to DT, so GH is to HT, and let BK be equal to DB.</p>
+<p>I say that the line through K, H will coincide with each of the opposite sections, and the lines led from the coincidences to D will touch the opposite sections.</p>
+<p>Let DE, DF be drawn touching them, and let EF be joined and, if possible, let it not pass through K, H, but rather through one of the other or through neither [it will come]. If through H alone, DB will not be equal to BK, but to another; which is absurd. If through K alone, it will not be as GD is to DT, so GH is to HT, but some other to another. If through neither of K, H, both the impossibilities will happen.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>23.</head>
+<p>Let the sections A, B be again opposite, and let Delta be a point in the adjacent angle contained by the asymptotes, and let the line Beta Delta cut the section B according to one only, being parallel to the other of the asymptotes, and let the line Delta Alpha similarly cut the section A, and let Delta Beta be equal to Beta Eta, and Delta Alpha to Alpha Kappa.</p>
+<p>I say that the line through Kappa, Eta coincides with the sections, and the lines led from the coincidences to Delta will touch the sections.</p>
+<p>Let the lines Delta Epsilon, Delta Zeta be drawn touching them, and let Epsilon Zeta, having been joined, if possible, not pass through Kappa, Eta. Either then it will pass through one of them or through neither, and either Delta Alpha will not be equal to Alpha Kappa, but to some other; which is absurd; or Delta Beta will not be equal to Beta Eta, or neither to the other, and again on both the same absurdity will happen. Therefore Epsilon Zeta will pass through Kappa, Eta.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>24.</head>
+<p>A section of a cone does not coincide with a section of a cone or with the circumference of a circle in such a way that some part is the same and some part is not common.</p>
+<p>For if it were possible, let a section of a cone DA B G coincide with the circumference of a circle EA B G, and let the common part of them be the same ABG, but let AD and AE not be common, and let a point Th be taken upon them, and let ThA be joined, and through a chance point E let DEG be drawn parallel to ATh, and let ATh be cut in two at H, and let the diameter BHZ be drawn through H. Then the line through B parallel to ATh will touch each of the sections and will be parallel to DEG, and it will be in one section that DZ is equal to ZG, and in the other that EZ is equal to ZG. So that DZ is also equal to ZE; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>105.</head>
+<p>A section of a cone does not cut a section of a cone or the circumference of a circle in more than four points.</p>
+<p>For if it were possible, let it cut in five points A, B, G, D, E, and let A, B, G, D, E be coincidences in succession leaving none between them, and let AB, GD be joined and extended; these will then coincide outside the sections upon the parabola and hyperbola. Let them coincide at L, and let AO to OB have the ratio that AL has to LB, and let DP to PG have the ratio that DL has to LG. Then the line joined from P to O and extended on either side will coincide with the section, and the lines joined from the coincidences to L will touch the sections. Let them coincide at Th, R, and let ThL, LR be joined; these will then touch. Then EA cuts each section, since there is no coincidence between B and G. Let it cut at M, H; then through one section, as EL is to LH, so EN is to NH, and through the other, as EL is to LM, so EN is to NM. But this is impossible; therefore also that from the beginning.</p>
+<p>But if the AB, DG are parallel, the sections will be ellipses or the circumference of a circle. Let the AB, GD be bisected at O, P, and let the PO be joined and extended on either side; it will indeed coincide with the sections. Let it coincide at Th, R. Then the ThR will be a diameter of the sections, and the AB, GD are positioned as perpendiculars upon it. Let the ENMH be drawn from E parallel to the AB, GD; then the EMH cuts the ThR and each of the lines, because there is no other coincidence parallel to the A, B, G, D. Then because of these things, in one section the NM will be equal to the EN, and in the other the NE will be equal to the NH; so that the NM is also equal to the NH; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>26.</head>
+<p>If some of the lines mentioned touch one another at one point, they do not coincide with themselves at other points more than two.</p>
+<p>For let two of the lines mentioned touch one another at point A. I say that they do not coincide at other points more than two.</p>
+<p>For if it were possible, let them coincide at B, G, D, and let the coincidences be consecutive to one another leaving none between them, and let BG be joined and extended, and from A let AL be drawn touching; it will indeed touch the two sections and will coincide with GB. Let it coincide at L, and let it be as GL is to LB, so GP is to PB, and let AP be joined and extended; it will indeed coincide with the sections, and the lines from the coincidences onto L will touch the sections. Let it be extended and let it coincide at Th, R, and let ThL, LR be joined; these will indeed touch the sections. Therefore the line joined from D onto L cuts each of the sections, and the things previously mentioned will happen to be absurd. Therefore they do not cut one another at more than two points.</p>
+<p>But if on the ellipse or the circumference of the circle GB is parallel to AL, we shall similarly make the proof by showing ATh to be a diameter.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>27.</head>
+<p>If some of the previously mentioned lines touch one another according to two points, they do not coincide with one another according to another.</p>
+<p>For let two of the mentioned lines touch one another according to two points, A, B. I say that they do not coincide with one another according to another point.</p>
+<p>For if it were possible, let them coincide also according to C, and let C be first outside the touching A, B, and let them be led away from the touching A, B; they will therefore touch both of the lines. Let them touch and coincide according to L, as in the first description, and let CL be joined; it will indeed cut each of the sections. Let it cut according to H, M, and let ANB be joined. It will be therefore in one section, as CL is to LH, CN is to NH, and in the other, as CL is to LM, CN is to NM; which is absurd.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>81.</head>
+<p>But if the GH be parallel to those touching according to the points A, B, as in the second description of the hyperbola, having joined the AB we shall say that it will be a diameter of the sections. So each of the GH, GM will be cut in two according to the N; which is absurd. Therefore the lines do not coincide with one another according to another point, but according to the A, B alone.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>108.</head>
+<p>Let G be between the touching lines, as in the third figure.</p>
+<p>it is evident that the lines will not touch one another according to G; for they are situated touching only by two. Let them therefore be cut according to G, and let AL, LB be drawn from A, B touching, and let AB be joined and let it be cut in two according to Z; the line therefore from L to Z will be a diameter. For it will not pass through G. For if it should pass, the line passing through G led parallel to AB will touch both of the sections; but this is impossible. Let GKHM be drawn from G parallel to AB; GK will therefore be equal to KH in one section, and KM will be equal to KG in the other. So that also KM is equal to KH; which is impossible.</p>
+<p>And similarly also, if the touching lines are parallel, the impossible will be shown according to the same things as above.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>15.</head>
+<p>A parabola will not touch a parabola according to more points than one.</p>
+<p>For if it were possible, let the AHB, AMB parabolas touch according to the A, B, and let the AL, LB be drawn touching; these will therefore touch both of the sections and will coincide according to the L.</p>
+<p>Let the AB be joined and let it be cut in two according to the Z, and let the LZ be drawn. Since therefore two lines, the AHB, AMB, touch one another according to two [points] the A, B, they do not coincide with one another according to another; so that the LZ cuts each of the sections. Let it cut according to the H, M; the LH will therefore be equal to the HZ through the one section, and the LM will be equal to the MZ through the other; which is impossible. Therefore a parabola will not touch a parabola according to more points than one.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>140.</head>
+<p>A parabola will not touch a hyperbola according to two points, falling outside of it.</p>
+<p>Let the AHB be a parabola and the AMB a hyperbola, and if it be possible, let them touch according to the A, B, and let there be drawn from the A, B lines touching each of the A, B sections, coinciding with one another according to the L, and let the AB be joined and let it be cut in two according to the Z, and let the LZ be joined.</p>
+<p>Since therefore the AHB, AMB sections touch according to the A, B, they do not coincide according to any other [point]; therefore the LZ cuts the sections according to another and another [point]. Let it cut according to the H, M, and let the LZ be extended; it will then fall upon the center of the hyperbola. Let the center be the D; there will be therefore, through the hyperbola, as the ZD is to DM, the MD is to DL, and the remaining ZM is to ML. But the ZD is greater than the DM; therefore the ZM is also greater than the ML. But through the parabola the ZH is equal to the HL; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>12.</head>
+<p>A parabola will not touch an ellipse or the circumference of a circle at two points, falling within it.</p>
+<p>For let the AHB be an ellipse or the circumference of a circle, and let the AMB be a parabola, and if it be possible, let them touch at the two points A, B, and let lines be drawn from the A, B touching the sections and coinciding at the L, and let the AB be joined and let it be bisected at the Z, and let the LZ be joined; it will then cut each of the sections at another and another point, as has been said. Let it cut at the H, M, and let the LZ be extended to the D, and let the D be the center of the ellipse or of the circle. There is therefore, through the ellipse and the circle, as the LD is to DH, the DH is to DZ and the remaining LH is to HZ. But the LD is greater than the DH; therefore the LH is also greater than the HZ. But through the parabola the LM is equal to the MZ; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>13.</head>
+<p>A hyperbola having the same center as another hyperbola will not touch it at two points.</p>
+<p>For let hyperbolae AHB and AMB, having the same center D, if it be possible, touch at A and B; and let AL and LB be drawn from A and B touching them and coinciding with one another, and let DL be joined and produced.</p>
+<p>Let AB also be joined; then DZ cuts AB in two at Z. Now DZ cuts the sections at H and M. It will then be the case that through the AHB hyperbola the [area] under ZDL is equal to that from DH, and through the AMB [hyperbola] the [area] under ZDL is equal to that from DM. Therefore the [area] from MD is equal to that from DH; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>34.</head>
+<p>If a hyperbola touches the circumference of a hyperbola or of a circle at two points, having the same center, the line joining the contacts will fall through the center.</p>
+<p>For let the mentioned lines touch one another at the points A, B, and let AB be joined, and let lines touching the sections through A, B be drawn and, if possible, let them coincide at L, and let AB be cut in two at Z, and let LZ be joined; LZ is therefore a diameter of the sections.</p>
+<p>Let D be the center, if possible; then the [area] under LDZ will be through the one section equal to that from DH, and through the other equal to that from MD; so that that from HD is equal to that from DM; which is impossible. Therefore the lines touching at A, B will not coincide; they are therefore parallel, and because of this AB is a diameter. So it falls through the center; which was to be shown.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>35.</head>
+<p>A section of a cone or the circumference of a circle will not coincide with a section of a cone or the circumference of a circle at more points than two, if they do not have the convex parts on the same sides.</p>
+<p>For if it were possible, let a section of a cone or the circumference of a circle ABG coincide with a section of a cone or the circumference of a circle ADBEG at more points than two, not having the convex parts A, B, G on the same sides.</p>
+<p>And since in the line ABG three points A, B, G have been taken and the AB, BG joined, they therefore enclose an angle on the same sides as the hollows of the line ABG. For the same reason the AB, BG enclose the same angle on the same sides as the hollows of the line ADBEG. The mentioned lines therefore have the hollows and at the same time the convexes on the same sides; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>36.</head>
+<p>If a section of a cone or the circumference of a circle coincides with one of the opposite ones at two points, and the lines between the coincidences have the hollows on the same sides, the line produced through the coincidences will not coincide with the other of the opposite ones.</p>
+<p>Let D, AEGZ be opposite, and let a section of a cone or the circumference of a circle ABZ coincide with the other of the opposite ones at two points A, Z, and let the sections ABZ, AGZ have the hollows on the same sides. I say that the line ABZ produced will not coincide with D.</p>
+<p>For let AZ be joined. And since D, AGZ are opposite, and the straight line AZ cuts the hyperbola at two points, it will not coincide when produced with the opposite D. Therefore the line ABZ will not coincide with D.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>37.</head>
+<p>If a section of a cone or the circumference of a circle coincides with one of two opposite ones, it will not coincide with the remaining one of them at more points than two.</p>
+<p>Let A, B be opposite, and let a section of a cone or the circumference of a circle ABC coincide with A, and let it cut the opposite B at B, C. I say that it will not coincide with BC at another point.</p>
+<p>For if it were possible, let it coincide at D. Then BCD coincides with the section BC at more points than two, not having the hollows on the same sides; which is impossible. Similarly it will be shown, even if the line ABC touches the opposite one.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>37.</head>
+<p>A section of a cone or the circumference of a circle will not coincide with the opposite ones at more points than four.</p>
+<p>For this is evident from that which coincides with one of the opposite ones not coinciding with the remaining one at more points than two.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>23.</head>
+<p>If a section of a cone or the circumference of a circle touches one of the opposite ones at its hollows, it will not coincide with the other of the opposite ones.</p>
+<p>Let A and B be opposite, and let GAD touch the A. I say that GAD will not coincide with B.</p>
+<p>Let EAZ be drawn touching from A. Now it touches each of the lines at A; so it will not coincide with B. Therefore neither will GAD.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>μ′.</head>
+<p>If a section of a cone or the circumference of a circle touches each of the opposite ones at one point, it will not coincide with the opposite ones at another point.</p>
+<p>Let A and B be opposite, and let a section of a cone or the circumference of a circle touch each of A and B at A and B. I say that the line ABΓ will not coincide with the sections A and B at another point.</p>
+<p>Since therefore the line ABΓ touches the section A while coinciding also with B, the section A will therefore not be touched at the hollows. Similarly it will be shown that neither will B. Let AD and BE be drawn touching the sections A and B; these will touch the line ABΓ. For if it were possible, let one of them cut it, and let it be AZ. Then between AZ touching and the section A, the straight line AH has been interposed; which is impossible. They will therefore touch ABΓ, and for this reason it is evident that ABΓ does not coincide with the opposite A and B at another point.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>40.</head>
+<p>If a hyperbola coincides with one of the opposite sections at two points, having the convexities turned oppositely, the section opposite to it will not coincide with the other of the opposite sections.</p>
+<p>Let the ABD and Z be opposite sections, and let the hyperbola ABΓ coincide with the ABD at the points A and B, having the convexities turned oppositely to the hollows, and let the E be opposite to the ABΓ. I say that it will not coincide with the Z. Let the AB be joined and let it be extended to the H. Since therefore the straight line ABH cuts the hyperbola ABD, and when extended it falls on both sides outside the section, it will not coincide with the Z section. Similarly indeed, through the ABΓ hyperbola, it does not coincide with the E opposite section. Therefore neither will the E coincide with the Z.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>mb'.</head>
+<p>If a hyperbola coincides with either of the opposite sections, the section opposite to it will not coincide with either of the opposite sections according to two points.</p>
+<p>Let A and B be opposite sections, and let the AG B hyperbola coincide with either of the A, B opposite sections. I say that the section opposite to the AG B does not coincide with the A, B sections according to two points.</p>
+<p>For if it were possible, let it coincide according to the D, E, and let the DE having been joined be extended. For because of the DE section, the DE straight line will not coincide with the AB section, and because of the AED it will not coincide with the B; for it will pass through the three places; which is impossible. Similarly indeed it will be shown that it will not coincide with the B section according to two points.</p>
+<p>For because of the same things, it will not touch either of them. For having brought the THE touching, this touches either of the sections; so that because of the DE it will not coincide with the AG, and because of the AE it does not coincide with the B. So that neither does the AG coincide with the B; which is not possible.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>13.</head>
+<p>If a hyperbola cuts each of two opposite sections according to two points, having the convex parts turned toward each other, the section opposite to it will not coincide with either of the opposite sections.</p>
+<p>Let A and B be opposite, and let a hyperbola GABD cut each of A and B according to two points, having the convex parts turned toward each other. I say that the section EZ opposite to it will not coincide with either of A or B.</p>
+<p>For if it were possible, let it coincide with A according to E, and let GA and DB be joined and extended; they will then coincide with one another. Let them coincide according to Theta; then Theta will be in the angle contained by the asymptotes of the GABD section. And EZ is opposite to it; therefore the line joined from E to Theta will fall inside the angle contained by ATHB. Again, since GAE is a hyperbola, and GATH and THE coincide, and the coincidences of G and A contain the point E, Theta will be between the asymptotes of the GAE section. And BD is opposite to it; therefore the line from B to Theta will fall inside the angle GTHE; which is absurd; for it fell also into that under ATHB. Therefore EZ will not coincide with either of A or B.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>md'.</head>
+<p>If a hyperbola cuts one of the opposite sections according to four points, the section opposite to it will not coincide with the other of the opposite sections.</p>
+<p>Let AB and GD be opposite sections, E, and let a hyperbola cut the AB GD according to four points A, B, G, D, and let K be the section opposite to it. I say that K will not coincide with E.</p>
+<p>For if it were possible, let it coincide according to K, and let the AB, GD be joined and extended; they will then coincide with one another. Let them coincide according to L, and let AP toward PB have the ratio which AL has toward LB, and let DR toward RG have that which DL has toward LG. The section then projected through P, R will coincide with each of the sections, and the lines from L to the coincidences will touch them. Let KL be joined and extended; it will then cut the angle under BLG and the sections according to different and different points. Let it cut according to Z, M; it will then be such that through the ATHZ, K being opposite, as NK is toward KL, so NZ is toward ZA, and through the ABGD, E, as NK is toward KL, so NM is toward ML; which is impossible. Therefore E, K do not coincide with one another.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>me'.</head>
+<p>If a hyperbola coincides with one of the opposite sections according to two points having the hollows on the same for itself, and with the other according to one point, the section opposite to it will coincide with neither of the opposite sections.</p>
+<p>Let AB and G be opposite, and let the hyperbola AGB coincide with AB according to A and B, and with G according to one point, G, and let D be opposite to AGB. I say that D will coincide with neither AB nor G.</p>
+<p>For let AG and BG be joined and extended. Then AG and BG will not coincide with the section D. But they will not coincide with the section G according to any other point except G. For if they coincide also according to another, they will not coincide with AB being opposite; yet they are assumed to coincide. Therefore the straight lines AG and BG coincide with the section G according to one point, G, and with the section D not at all. Therefore D will be under the angle under EGZ. So the section D will not coincide with AB and G.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>56.</head>
+<p>If a hyperbola coincides with one of the opposite sections according to three points, the section opposite to it among the other opposite sections will not coincide except according to one.</p>
+<p>Let ABG, DEF be opposite, and let the hyperbola AMBG coincide with ABG according to three points A, B, G, and let DEK [DEF for ABG] be opposite to AMG. I say that DEK does not coincide with DEF according to more points than one.</p>
+<p>For if it were possible, let it coincide according to D, E, and let AB, DE be joined.</p>
+<p>Let them first be parallel, and let AB, DE be cut in half according to H, Th, and let HTh be joined; then it is a diameter of all the sections, and AB, DE are positioned as being descended upon it. Let GNXO be drawn from G parallel to AB; then it also will be positioned as being descended upon the diameter and will coincide with the sections according to different and different points. For if according to the same, they no longer coincide according to three, but four. Then in the AMB section GN will be equal to NX, and in the ALB section GN to NO. And ON therefore is equal to NX; which is impossible.</p>
+<p>Let AB, DE not be parallel, but let them coincide when produced according to P, and let GO be drawn parallel to AP and let it coincide with DP when produced according to R, and let AB, DE be cut in half according to H, Th, and let diameters be drawn through H, Th; for if it were possible, let it coincide according to D, E, and let AB, DE be joined. Either they are parallel or they are not. Let them first be parallel, and let AB, DE be cut in half according to H, Th, and let HT be joined; then it is a diameter of all the sections, and AB, DE are positioned as being descended upon it. Let HSI, ThLM be drawn, and from I, L, M let IUT, MU, LT be tangent to the sections; then IT will be parallel to DP, and LT, MU will be parallel to AP, OR. And since it is, as the part from MU to that from UI, so the area under APB to that under DPE, but as the area under APB to that under DPE, so the part from LT to that from TI, and therefore as the part from MU to that from UI, so the part from LT to that from TI. For the same reasons it will be, as the part from MU to that from UI, so the area under XRG to that under DRE, and as the part from LT to that from TI, so the area under ORG to that under DRE. Therefore the area under ORG is equal to that under XRG; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>56.</head>
+<p>If a hyperbola touches one of the opposite sections and cuts the other at two points, the section opposite to it will coincide with neither of the opposite sections.</p>
+<p>Let ABC, D be opposite sections, and let some hyperbola ABD cut ABC at A, B, and touch D at D, and let CE be the section opposite to the section ABD. I say that CE will coincide with neither of ABC, D.</p>
+<p>For if it were possible, let it coincide with AB at C, and let AB be joined, and let a line touching at D be drawn coinciding with AB at Z; then Z will be a point inside the asymptotes of the section ABD. And CE is opposite to it; therefore the line from C to Z will fall inside the angle contained by BZ, D. Again, since ABC is a hyperbola, and AB, CZ coincide, and the coincidences A, B do not contain C, the point Z is between the asymptotes of the section ABC. And D is opposite to it; therefore the line from D to Z will fall inside the angle AZC; which is impossible; for it falls also into that under BZD. Therefore CE will not coincide with either of ABC, D.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>56.</head>
+<p>If a hyperbola of one of the opposite sections touches according to one point and coincides according to two, the section opposite to it will not coincide with that opposite section.</p>
+<p>Let ABC and D be opposite, and let some hyperbola AHG touch according to A and cut according to B and C, and let E be opposite to AHG. I say that E will not coincide with D.</p>
+<p>For if it were possible, let it coincide according to D, and let BC be joined and be extended to Z, and let AZ be drawn from A touching. It will then be shown in the same way as before that the point Z is a point inside the angle contained by the asymptotes. And AZ will touch both sections, and DZ being extended cuts the sections between A and B according to H and K. And the ratio which CZ has to ZB, let CL have to LB, and let AL being joined be extended; it then cuts the sections according to different points. Let it cut according to N and M; then the lines from Z to N and M will touch the sections, and it will be in the same way as before, for through one section, as XD is to DZ, so XK is to KZ, and through the other, as XD is to DZ, so XH is to HZ; which is impossible. Therefore the opposite section will not coincide.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>80.</head>
+<p>If a hyperbola touching one of the opposite sections coincides with it at another point, the section opposite to that other of the opposite sections will not coincide at more points than one.</p>
+<p>Let ABC, EFH be opposite, and let some hyperbola DAG touch at A and cut at G, and let EFTh be opposite to DAG. I say that it will not coincide with the other opposite section at more points than one.</p>
+<p>For if it were possible, let it coincide at two points, E and F, and let EF be joined, and let AK be drawn touching the sections through A.</p>
+<p>Either they are parallel or they are not.</p>
+<p>Let them first be parallel, and let the bisecting diameter be drawn to EF; it will therefore go through A and will be a diameter of the two conjugate sections. Let GLDB be drawn through G parallel to AK and EF; it therefore cuts the sections at different points. Now in one section GA will be equal to LD, and in the remaining one GA to LB. But this is impossible.</p>
+<p>Let AK and EF not be parallel, but let them coincide at K, and let GD drawn parallel to AK coincide with EF at N, and let AB bisecting EF cut the sections at X and O, and let XP and OR be drawn touching the sections from X and O. Therefore, as the distance from AP is to that from PX, so the distance from AR is to that from RO, and because of this, as the distance under DNG is to that under ENF, so the distance under BNG is to that under ENF. Therefore the distance under DNG is equal to that under BNG; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>ν′.</head>
+<p>If a hyperbola touches one of two opposite sections at one point, the section opposite to it among the two opposite sections will not coincide at more than two points.</p>
+<p>Let AB and EDH be opposite, and let the hyperbola AG of AB be touching at A, and let EDZ be opposite to AG. I say that EDZ will not coincide with EDH at more than two points. For if it were possible, let it coincide at three, D, E, Theta, and let AK be drawn touching AB and AG, and let DE, having been joined, be produced, and let AK and DE first be parallel; and let DE be cut in half at L, and let AL be joined. AL will then be the diameter of the two conjugate sections and it cuts the sections between D and E at M and N [so that DLE is cut in half at L]. Let TZ H be drawn from Theta parallel to DE; then in one section TX will be equal to XZ, and in the other TX will be equal to XH. So that XZ is also equal to XH; which is impossible.</p>
+<p>Let AK and DE not be parallel, but let them coincide at K, and let the remaining things be the same, and let AK, having been produced, coincide with ZTheta at R. We shall show similarly to the former case that as the distance under DKE is to that from AK, so in the ZDE section the distance under ZRTheta is to that from RA, and in the HDE section the distance under HRTheta is to that from RA. Therefore the distance under HRTheta is equal to that under ZRTheta; which is impossible. Therefore EDZ does not coincide with EDH at more than two points.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>14.</head>
+<p>If a hyperbola touches each of the opposite sections, the section opposite to it will coincide with neither of the opposite sections.</p>
+<p>Let A and B be opposite sections, and let the hyperbola AB touch each of them according to A and B, and let E be the section opposite to it. I say that E will coincide with neither of A nor B.</p>
+<p>For if it were possible, let it coincide with A according to D, and let lines be drawn from A and B touching the sections; they will then coincide with one another within the asymptotes of the AB section. Let them coincide according to G, and let GD be joined; then GD will be in the intermediate space between AG and GB. But also between BG and GZ; which is impossible. Therefore E will not coincide with A or B.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>122.</head>
+<p>If each of two opposite sections touches the other according to one point, having the same concavities, they will not coincide according to another point.</p>
+<p>For let them touch one another, being opposite, according to the points A, Delta. I say that according to another point they do not coincide.</p>
+<p>For if it were possible, let them coincide according to E. Since then a hyperbola touching one of the opposite sections according to Delta has coincided according to E, the AB does not coincide with the AG according to more points than one. Let lines touching the sections be drawn from A, Delta, namely ATheta, ThetaDelta, and let AD be joined, and through E parallel to AD let EBG be drawn, and from Theta let a second diameter of the opposite sections be drawn, ThetaKL; it will then cut AD in half according to K. And therefore each of EB, EG is cut in half according to L. Therefore BL is equal to LG; which is impossible. Therefore they will not coincide according to another point.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>23.</head>
+<p>If a hyperbola of one of the opposite sections touches according to two points, the section opposite to it of the other of the opposite sections will not coincide.</p>
+<p>Let ADB and E be opposite sections, and let the hyperbola AG of the ADB touch according to two points A and B, and let Z be opposite to the AG. I say that the Z will not coincide with the E.</p>
+<p>For if it were possible, let it coincide according to the E, and let lines AH and HB touching the sections be drawn from the A and B, and let the AB and the EH be joined and extended; it will indeed cut the sections according to another and another point. Let it be as the EHGDTh. Since therefore the AH and HB touch, and the AB has joined the tangents, there will be in one syzygy, as the ThE toward EH, the ThD toward DH, and in the other the ThG toward GH; which is impossible. Therefore the Z does not coincide with the E.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>54.</head>
+<p>If a hyperbola of one of the opposite sections touches having the convexities turned opposite, the section opposite to it of the other of the opposite sections will not coincide.</p>
+<p>Let A and B be opposite, and let some hyperbola AD touch the A section at A, and let Z be opposite to AD. I say that Z will not coincide with B.</p>
+<p>Let AG be drawn from A touching the sections; therefore AG will not coincide with Z because of AD, and it will not coincide with B because of A. So AG will fall between the B and Z sections. And it is evident that B will not coincide with Z.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>145.</head>
+<p>Opposite sections do not cut opposite sections according to more points than four.</p>
+<p>For let AB, GD be opposite, and let other opposite ones be AB, GD, EZ, and let the first ABGD section cut each of the AB, GD according to four points A, B, G, D having the convexities turned opposite, as is in the first figure. The one opposite to ABGD, that is, the EZ, will therefore not coincide with either of the AB, GD.</p>
+<p>But if indeed the ABGD cuts the AB according to the A, B, and the G according to one point G, as it is in the second figure; the EZ will therefore not coincide with the G. If however the EZ coincides with the AB, it coincides according to one point only; for if it coincides with the AB according to two, the one opposite to it, the ABG, will not coincide with the other opposite one, the G; but it is situated coinciding according to one point G.</p>
+<p>If however, as it is in the third figure, the ABG cuts the ABE according to two points A, B, and the EZ coincides with the ABE, it will not coincide with the D, and coinciding with the ABE it will not coincide according to more points than two.</p>
+<p>If however, as it is in the fourth figure, the ABGD cuts each according to one point, the EZ will not coincide with either according to two points. So that because of the things stated and their opposites, the ABGD, GZ being opposite to the BE, EZ sections, they will not coincide according to more points than four.</p>
+<p>If however the sections have the concavities toward the same side, and the one cuts the other according to four points A, B, G, D, as is in the fifth figure, the EZ will not coincide with the other. Nor indeed will the EZ coincide with the AB; for again the AB would be coinciding with the ABGD, EZ being opposite according to more points than four [nor will the GA coincide with the EZ].</p>
+<p>If however, as it is in the sixth figure, the ABGD coincides with the other section according to three points, the EZ will coincide with the other according to one point only.</p>
+<p>And concerning the remaining cases we shall say the same as for the former ones.</p>
+<p>Since therefore we shall say concerning all; since therefore concerning all possible differences it is evident that the thing proposed is so, opposite sections do not coincide with opposite sections according to more points than four.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>56.</head>
+<p>If, while being opposite, they touch according to one point, they will not coincide also according to other points more than two.</p>
+<p>Let AB, BC be opposite, and DE, EZ be others, and let the section BCD touch that of AB according to the B, and let the convexities be opposite, and let the BCD first coincide with the CD according to two points, the C, D, as in the first figure.</p>
+<p>Since therefore the BCD cuts according to two, having the convexities opposite, the EZ will not coincide with the AB. Again, since the BCD touches that of AB according to the B, having the convexities opposite, the EZ will not coincide with the CD. Therefore the EZ will coincide with neither of the AB, CD sections; therefore they coincide only according to two, the C, D.</p>
+<p>But rather let the BC cut the CD according to one point, the C, as in the second figure. Therefore the EZ will not coincide with the CD, but it will coincide with the AB according to one only. For if the EZ coincides with the AB according to two, the BC will not coincide with the CD; but it is assumed to coincide according to one.</p>
+<p>If however the BC does not coincide with the D section, as in the third figure, then because of the things previously mentioned the EZ will not coincide with the D, and the EZ will not coincide with the AB according to more points than two.</p>
+<p>If however the sections have the same concavities, the same proofs will be applicable.</p>
+<p>Therefore, according to all possible differences, it is evident from the things demonstrated that the thing proposed is so.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0550.tlg001.kit-eng1">
+<head>57.</head>
+<p>If, while being opposite, they touch according to two points, they will not coincide according to another point.</p>
+<p>Let AB, GD be opposite, and AG, EZ be others, and let them touch first, as in the first figure, according to the points A, G.</p>
+<p>Since therefore AG touches each of AB, GD according to the points A, G, EZ will therefore not coincide with either of AB, GD.</p>
+<p>Let them touch, however, as in the second. Similarly it will be shown that GD will not coincide with EZ.</p>
+<p>Let it touch, however, as in the third figure, GA of AB according to A, and D of EZ according to Z. Since therefore AG touches AB having the convexities reversed, EZ will not coincide with AB. Again, since ZD touches EZ, GA will not coincide with DZ.</p>
+<p>If however AG touches AB according to A, and EG touches GD according to G, and they have the same concavities, as in the fourth figure, they will not coincide according to another point. Nor will EZ coincide with AB.</p>
+<p>Therefore, according to all possible differences, it is evident from the things demonstrated that the thing proposed is so.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,1001 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Scholia in Dionysium Periegetam</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5019.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 18,759 source words in 74 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="18759"/><measure type="passages" quantity="74"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+    <biblStruct>
+        <monogr>
+            
+            <title xml:lang="lat">Geographi Graeci Minores</title>
+            <editor>
+                <persName>
+                    <name>Karl Müller</name>
+                </persName>
+            </editor>
+            <imprint>
+                <publisher>Ambroise-Firmin Didot</publisher>
+                <pubPlace>Paris</pubPlace>
+                <date>1861</date>
+            </imprint>
+            <biblScope unit="volume">2</biblScope>
+        </monogr>
+        <ref target="https://archive.org/details/bub_gb_63VfAAAAMAAJ/page/426/mode/2up">The Internet Archive</ref>
+    </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5019.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5019.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 50f4d2dd84e3f968a63e04eaa22c0f57a6b1842ff849128f00bbca3ae1206752, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+<cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+
+
+
+
+
+</refsDecl>
+
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6cdc7c5b0cbe727c, chunks 25e737a77708fdd1, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg5019.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="vita" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<head>SCHOLIA.</head>
+<head>Of Dionysius Alexandrus the Periegetes.</head>
+<p>Dionysius the Periegetes was the son of Dionysius Alexandrus. He existed during the Roman times, after Augustus Caesar or during his reign. Others say he existed during the time of Nero, the king of the Romans. It is unclear from where he came and who his parents were. Other writings of his are also reported, namely Lithiaka, Ornithiaka, and Bassarika. The Lithiaka were judged to be those of Dionysius himself because of the similarity of the character; the Bassarika, having been judged not worthy of him because of their roughness, were attributed to Dionysius the Samian; and the Ornithiaka to another certain Dionysius of Philadelphia. The present poem some have called historical, consisting of local, factual, chronological, and genealogical elements, into which they say history is divided.</p>
+<p>[…] the epics, as has been demonstrated in his Lithiaka; but at times he cuts through with a polished style, as is clear from the book lying nearby. That the thick [style] has been scattered is clearly indicated by Callimachus in the Epigrams; for he said that Antimachus dragged his poem through Lydia: "Lydian and thick letter and not smooth." A cliff-maker and a loud-mouth is how Aeschylus is spoken of by the tragic poets, since he did not use pure and unmixed language. Why must one take Aristophanes, who in the Frogs did not moderately mock the bad poems? Since it is therefore urgent for us to arrive at the explanation, and moreover judging is not our […] (for the greater philosophy being promised disfigures him who wishes to attempt this by the truth of the proofs), let us therefore go to the explanation.</p>
+<p>In what way does geography differ from chorography? Because in geography the general things are spoken of, not the particular; for example, he speaks about Egypt, but does not mention the places according to part, such as every city and every river; but in chorography he mentions all the cities and the rivers.</p>
+<p>Who were the first to draw the inhabited world on a tablet? First Anaximander; second Hecataeus of Miletus; third Democritus, pupil of Thales; fourth Eudoxus. These men drew it spherical, Democritus elongated, Crates semicircular, Hipparchus trapezoidal, and others dome-shaped.</p>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Beginning to sing of the earth and the wide sea"] The prologue he arranged is appropriate to the premise and not inconsistent with the purpose. For he has now declined the invocation of a poetic god, as if hurrying to depart together with the discourse. He emulates Apollonius, being not a lover of his style, but of his timeliness because of the need for application. Having therefore proposed to draw the inhabited world, both land and sea, defined together by the rivers flowing into it, he takes up the ocean in memory well, if the genesis is spoken of according to Homer regarding the gods, the concept of which signifies the cosmic elements in certain respects; for first among them is water, and likewise also the earth. For the opinion of Heraclitus says that all things are from flow and stasis. Proceeding further after not much, he takes along the Muses, guarding a certain goodwill together with the art. He avoids the unevidenced, perhaps having learned this from Callimachus, since he also says "nothing unevidenced do I sing." Does the poem, by rendering what is preserved in the following, bring trust to itself; having said: "but you, O Muses, described winding paths."</p>
+<p>The earth contains cities, and the ocean contains the rivers and seas. He therefore considered it reasonable to make the beginning from that which contains the earth, that is, the ocean. Having thus named the earth, he first treats concerning the ocean, as containing the earth, then concerning the seas, then having treated concerning the earth he begins from Libya, then he speaks concerning Europe, since it is also of the same position (if indeed previously they divided all the earth into Asia and Europe, adding Libya to Europe); then having mentioned the islands he describes Asia over all. And they divide the inhabited world into three, into Asia, Europe, and Libya.</p>
+<p>Having placed the singing of the sea and rivers, he appropriately places first the ocean, which is the origin for the gods, that is, the elements. For according to Heraclitus, all things are from flow and stasis.</p>
+<p>It is not to be heard together with the uninhabited; for the composition is ecumenical. And being a follower of Eratosthenes, he says that the earth is enclosed in a circle by the ocean.</p>
+<p>Let us see what general shape he himself wishes to show, and how it seems to some; the more true account, the prose of the periegeses being more precise, judges it. For Ptolemy does not wish the ocean to lie in a circle, but separates it from the others by specific seas, and posits it around the west, thus calling it unknown and western, of which the beginning is said to lie toward the north at the island of Thule, and to be called the Sarmatian ocean, lying beside some unknown land; but the western [ocean], being joined to it and not another, because of the place beyond, extends as far as the western gulf called around inner Ethiopia and the plain of Pyrrhus, named so from the color of which it is said, with which he joins Libya together and brings it to rest at the Nile. The Indian sea, which is that of the Red [Sea], begins from the Arabian gulf, and extends, having the island of Taprobane in the middle, as far as the eastern gulf thus called by the Indians and the Sindians, the Great [Gulf]. And these things have been misunderstood by them for some reason; the cause is shown; for concerning other things the opinion is not ambiguous; let me first set forth what is appropriate.</p>
+<p>For the man says that the whole inhabited world is divided into three continents, Libya, Europe, Asia; and from the east it is bounded by an unknown land lying beside the eastern nations of Great Asia, namely Sinae and Serica; and from the south likewise by an unknown land enclosing the Indian sea; and from the west by an unknown land encompassing the gulf so called Ethiopian and by the western adjacent ocean and sea containing together the passages of both Libya and Europe; and from the north it is surrounded by the ocean containing Thule and Britannia and the more northern parts of Europe; and he says that the northern ocean is called both Sarmatian and Doecalidonion; but it is nevertheless also surrounded by an unknown land, lying beside the northernmost regions of the great east, namely the Sarmatian and Scythian lands and Serica; for according to him there are two Scythias and two Sarmatias: Scythia outside the Imaus mountain, and Scythia inside the Imaus mountain, and Sarmatia in Europe, and Sarmatia in Asia. He said that the seas generally lie thus: one is that which is near us together with the gulfs, namely the Adriatic and the Aegean sea and Propontis and Pontus and the Maeotis lake, and it flows through the Pillars of Heracles, beginning from the Iberians; another is called by two names, namely Caspian and Hyrcanian, which some continent blocking it from the opposite side makes the sea into an island; a third is the Indian, conspicuous because of the distinguished gulfs in it, namely the Arabian and Persian, and the Gangetic and that specifically so called Great; however it too is encompassed by an unknown land, and he said it is larger than the list of the others and first, and the one near us second in size, and he makes the Hyrcanian smaller, and by this one [...] he defines.</p>
+<p>Since he did not consider it a small matter to show the size of the gulfs, likewise we shall speak of these in numerical order. For, he says, the greatest and first among them is the Gangetic, after which is the Persian, that which is called thus Eous Great, and after this the Arabian, fifth the Ethiopian, sixth the Pontic, seventh the Aegean, eighth the Maeotis, ninth that which enters into Dalmatia, which is called both Adriatic and Ionian, after which tenth of those mentioned is the Propontis. And if it is also necessary to speak concerning the islands, which of them is greater and by far more distinguished in report, we shall set them forth from there as it seems to him. First in size and glory is the Indian Taprobane; after it that called Britannic, though to those inhabiting it Aluvionis, and third is the Golden, an Indian peninsula; fourth of the Britanns is the other one called by them Hibernia; fifth of these is the Peloponnese, and Sicily after it is sixth; Sardinia after that is seventh; and after this Cypros is eighth; Crete is ninth in order; and after this Cyprus being tenth in the list, to speak is a conclusion. And thus Ptolemy defines these things.</p>
+<p>Dionysius, being a lover of Eratosthenes, says that the ocean lies in a circle, and that the inhabited land is encompassed by it as if it were an island (for the account is thus concerning this land and not that which is displaced); however, it is no longer continuously conforming to it in shape, but the projections on either side taper both ends to a point, whereby it happens to be similar to a wedge according to the model. For he says thus: "it is not indeed entirely circuitous throughout, but on both sides it is more pointed and firm toward the path of the sun, resembling a wedge." For did he not also speak of the uninhabited part? It is clear, since he was not able to demonstrate it, nor does he promise astronomy. For he would reasonably have said that it itself is a sphere, being more circular than wedge-shaped or conical according to some; moreover, he confessed this also through the inscription; for it is inscribed "Oikoumenikon." What then is the cause of their disagreeing with one another? We do not know. That Dionysius knows the ocean to be circular, he himself confesses through the verses thus: "for in that one all land, as an infinite island, is crowned." And in the following: "everywhere the current of the ocean is carried untiringly, being one, but with many names confusedly." Or descending thus: "the ocean has run around all the earth"; indeed in the manner of Homer toward this opinion; for the Poet said: "of the unceasingly flowing ocean." And Orpheus in the work concerning Zeus and Kore says: "and the eternal circle of the beautiful-flowing ocean which has the earth within its whirl, having wound around it." There, however, they say that in the following (you have) "the current of the ocean" as if it were spoken concerning the sea according to us. H.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[For in that one] instead of from that one. He says, "all land," but it is clear that he means the inhabited world; for not all. For if it encircles all, it is outside of it. Upon what then, while moving, does it encircle the earth? For all those who said this assumed it absurdly. That he says this, he makes clear by describing the outflows from it through all the inhabited world, and recounting the adjacent nations right from the beginning, and proceeding with the naming of the rivers.</p>
+<p>Concerning those who have thus written against him, Ptolemy defends him, saying that they assumed a circle out of some necessity and not truth. For the map-makers, having perceived that the depiction was not sufficient for inscription on the tablet, they widened Europe more, for which reason they also extended the ocean beyond the boundaries, and Libya, while being wide but exceeding the nations in size, they narrowed because there was no space remaining on the tablet; likewise also Asia, from both parts, they joined together continuously with the two lines that had been drawn; this having happened, it came to pass that he himself is encircled by a circle.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The composition of the discourse and the thought is such: not all the earth is entirely circular, but according to some part. And it is swifter toward each way of the sun, both the western and the opposite eastern. Or the diameter is joined to the swifter one, so that the diameter may be swifter, not separately but toward each side. Those who transcribe "the wider" as *babauia*, assume the following to be such: a wider *bebekyia* sling; for it diminishes toward both parts of the width.</p>
+<p>And those who write "wider," [do so] so that the diameter may be wider instead of toward the south and north. And toward the paths of the sun it is like a sling, so that we may take the legs of the sling to be the east and the west, and the middle and side parts of the sling to be the southern and northern parts; for these are the wider parts of the sling (as they diminish from both sides from the easts and wests into a sharp cone-shape). The prevailing writing, and that which is found, as it were, in all [copies] by the transcribers, is "the wider," which is completely opposite to being like a sling. And *bebauia* is instead of "treading" and "proceeding."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The shape of the inhabited earth is like a sling. Therefore it is also cut into two cones, one of which constitutes Asia, and one which is completed by Libya, since the two cones are together according to their bases. That which is according to the peaks lies sharp toward the east and west, and that which is according to the bases is wide toward the south and north.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He begins sequentially from the boundaries of Libya; for it is not because of size—for Asia is first, after which are the two—since he says they have the same shape, speaking thus: "and if you wished for the form of Europe, I would by no means deceive you; for the current of Libya is the same." And again: "both have an equal narrow trace upon Asia." Perhaps therefore he grants honor to the Nile; for with two rivers lying opposite in the arrangement of the boundaries, both the Nile and the Tanais, it was reasonable to honor the greater in distance and than the others. But he kept Asia for the end, since, dividing the two by the sea that is before us, it is a boundary closing off both. They say that Libya is named after Libya, the daughter of Epaphus and mother of Belus. He therefore separates it from Europe, beginning indeed from the Gadirians themselves, and ending by the Heracleotic mouth of the Nile, beside which also is the Canonbic circular precinct of Amyclaeum of Canon. The things concerning the pilot of Menelaus, how he perished and where, having ended his life, he was granted a splendid tomb, Nicander clearly demonstrated in the Theriaca, speaking of the nature of the hemorrhoid. It should be known that Gadiria was previously called Cotinoussa, and was renamed Gadiria because the land is as a fold. He showed this through the following, having said: "and the more nautical [city], called Cotinoussa by earlier men, they named Gadiria." Having shown the boundaries of Libya, he proceeds to the others, dividing Asia from Europe. He says that the boundary of the distance of both is the Tanais, the Scythian river, having its sources in the Caucasus, watering Sarmatia, and flowing into Lake Maeotis, thus called in Scythia. That it descends from the Caucasus has been said through the following: "for its sources are indeed in the Caucasian mountains," which are the Ripaean. For some say that the sources are within them, and that it is spoken as "the Idaean mountains"; for the Ripaean are a part of the Caucasus, just as Gargaron and Lecton are of Ida. Ptolemy, however, says that he himself comes to Scythia and the Sauromatae from anonymous Hyperborean parts; and Aeschylus in Prometheus Unbound and Sophocles in the Scythians say that the continents are demarcated by this.</p>
+</div>
+<div type="textpart" subtype="section" n="10a" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Libya, he says, has its boundary far from Europe, both Gadeira and the mouth of the Nile, but according to Gadeira it is demarcated from Europe, and according to the mouth of the Nile from Asia; and he says it is far from Europe because the seas through the middle demarcate them, which we shall know in the following. Far from Europe, not joining Europe in any part; or obliquely, because the shape of Libya is like a table, or because of the Nile; for it separates Libya from Europe, beginning indeed (from the Gadeiras themselves, and ending by the Heracleian mouth. Libya was so called because of its nature, being as it were a kind of *liphye* and *libye*; and Europe has been spoken of because of the *euros*, that is, the width; Asia however because of the moisture; for moisture is called *asis*. He placed Libya first because he was a Libyan, or because of the Nile.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Obliquely on lines] Obliquely in the lines, instead of having the side taken between the two extremities as oblique, that is, those from Gadeira until the Nile. Obliquely because in many parts it is as if it were indented and appears convex and winding in shape.</p>
+</div>
+<div type="textpart" subtype="section" n="11a" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And mouth of the Nile] Because when Heracles returned carrying the golden apples, he crossed Libya on foot, so that he might see both all of it and Asia; and having come to Ammon, there he sacrificed magnificently to the daemon, and from there he crossed into Egypt, from which the mouth is called Heracleian.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Where most northern] He says the innermost part here is the last part of Egypt. It is also written as most southern; and it is the same thing. For in summer the sun passes by the northern parts, so that through the most southern the most northern is also indicated. He says the outlet and the mouth of the Nile are innermost here, not the sources; and it is not absurd; for the same thing toward a different relation might be understood as something else at another time, so that this too is an innermost [part] toward the south [...].</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And a walled precinct] the well-known place of Laconian Canopus. Now Canopus was the helmsman of Menelaus. For after the capture of Troy, when Menelaus had wandered toward the regions of Egypt and his own helmsman, Phrontis, had drowned, Canopus took over the ship, who, having spent much time in Egypt building ships, died having been struck by a snake. Having buried him, Menelaus founded a city in his name, allowing the most unnecessary part of the army and certain Egyptians to inhabit the city.</p>
+<p>Of Amyclae] Because Argos looks toward the east of the Peloponnese, while Lacedaemon is toward the west. Laconian Hecatompolis was called so in ancient times, as Crete is also said to be; therefore the hectombs were sacrificed there for the safety of so many cities; and one of the hundred is Amyclae, which Amyclas, son of Lacedaemon, founded.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Having shown the boundaries of Libya he says regarding the others, dividing Asia from Europe. And he names the cause of this to be the Tanais, which is called Silis by those who dwell there. It is called Tanais because it flows steadily. Artemidorus says that the two mouths of the Tanaïs are distant from each other by seven stadia[...]. For one of them flows out into Lake Maeotis, and the other into Scythia.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Who perhaps winding] For it carries forward into Scythia toward the north, as if its northern parts were striving as far as the Hellespont. It is called a middle boundary, cutting across the whole land toward the equator, a middle boundary.</p>
+<p>Toward the north, that is, toward the northern parts of Europe, of which the river is the boundary toward the south. Therefore he also posits the Hellespont as a middle boundary, and the Nile to be situated further south. For the rivers are opposite to one another. For the Tanais, being carried from the north, falls into the lake, while the Nile from the south preserves for the land the trust of the current. And the final boundary of Europe and of the Pontus is the sea that delimits Europe, the final [boundary] being the Nile.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Southern middle boundary of the Hellespont] the more southern (part) is the boundary, the Hellespont. In another way: The middle boundary of the Hellespont; for it is more southern. And the southern part is the Hellespont.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[An isthmus stretches opposite] This isthmus, some say is the Caucasus, and others the Thracian plain; but it is better to hear that it is eastern Iberia, which is between Colchis and Albania, dividing the Euxine and the Hyrcanian sea. He says that this isthmus clearly divides Asia from Europe between the Caspian sea and the Euxine sea. […] reaching toward Arabia and toward Egypt.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of the Euxine] The Euxine was called Axine because it was inhabited by robbers and no one of the foreigners would venture there; but it is now called Euxine according to antiphrasis, or because, as some say, Heracles, having driven out the robbers from there, settled some hospitable people.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Namely, that which is at the border of the Locrian] Because he says that the Atlantic sea toward the west is called the ocean. He says of the Italian Locrian. For in Italy there are Epizephyrian Locrians, between the west wind and the Logicanus river. Just as the north wind is to be called Thracian, so also the west wind is to be called Locrian.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[But beyond there toward the north] Because they call the gulf toward the north Cronian; and perhaps because Cronus is associated with the cold, or because of the coldness; for to Cronus the cold is attributed. Others [say it is] Cronian because the genitals of Cronus were cast there. It is better [to say it is] because of the extreme cold; for those who use results say that Cronus is cold; and rightly the Hyperborean ocean has been frozen, not being influenced by the proximity of the zodiacal circle. And the sea called Cronian by Apollonius the poet is around the innermost parts of the Ionian gulf and is so called from the island of Cronia. For the leap of the other sphere is great; and in winter the circle above the earth is between the earth, and the day is then short. And in summer the air is cloudy and the arctic circle is far from the zodiacal [circle], that is, the one called by us, which is between all the western [parts] as well as the eastern, beginning from the west. Others again said it is dead. Both because of the coldness of the places. For it freezes. And it is called the Cronian sea, as some say, because Cronus is allegorized in relation to the cold; but dead because of the distance of the sun and its having inclined toward the southern parts; for by the absence of the heat the things that are brought to life cease; or it is called [so] because the sun strikes there weakly. For for a long time it happens above that sea, that is, it approaches. For it strikes continuously upon each [part] and for the greatest time. The sun shines, in general. For he said because of the lack of sun, because the ether is cold, and that it is called dead, because it does not bring to life because of the great cold.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Because the part toward the east is eastern and Indian. For the Indians are eastern. There also is the Indus river.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Near [it] both the Erythraean and the Aethiopian. Perhaps because the climate is more scorched by the sun. Moreover, Aethiopians inhabit [it] (since) the part toward the south is Erythraean. And for this reason [it is] an Aethiopian nation, as it is to lie beside a long stretch of the uninhabited. And he says the scorched [zone]. — toward the south. Because beginning from Gades it ends at the gulf toward Cilicia — the courtyard; the extension and the broadening of the scorched zone; for it immediately receives the southern [parts]. It is also written as a stretch.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>A completion and an epiphone among the rhetoricians, but among the poets an apotheosis, and among the philosophers a conclusion.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>From this it is clear that the shape is oblique. For I do not consider it foreign to the circle that it leaves various gulfs here and there, and that there are many of the smaller ones, while four are exceptional and exceeding in size. Of which the first, starting from the west, leads to the land and to the Pamphylian extremity; and the second is the Hyrcanian, filled from the Cronian gulf. But concerning this also the opinion is again ambiguous, for Ptolemy, enclosing the Caspian, defined its nature as an island in opposition to the mainland; and perhaps the rivers flowing there sail through the forest, having by necessity transformed the drinking water because of the inhospitable place. Or perhaps through those unknown places the Cronian, sending itself forth, gives rise far off to the Hyrcanian.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Dragging from Libya] Dragging through Libya as far as Pamphylia; but he speaks according to the direct [path], for it also inclines and makes the Ionian gulf and the Aegean sea as far as the Euxine Pontus. From Gades and the Erythian island as far as the Issic gulf is the Iberian, which is one of the four, larger than the three; for from it also the following seas are formed, so as for it to be the origin of the whole sea.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Second again a little] In comparison to that from Gades it is said to be smaller; but the Hyrcanian is larger, as compared to the Persian and Arabian gulfs, being filled from the Cronian ocean. Perhaps through unknown places the Caspian ought to be situated toward the north (the northernmost H, the more northern Q) around Scythia, as Apollonius also says regarding Media: "he stayed in the Caspian shell." But Ptolemy says that it is surrounded by land like an island.</p>
+<p>[But most prominent] While dragging along for a little, it is nevertheless superior to the others; and he speaks according to the strength of the current, as he also says in the discourse concerning it: "for such is the relentless passage."</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Another the Arabian] is the Erythraean, which in comparison is said to be more southern than the Persian and the Caspian, which are opposite to one another and lie correctly. Therefore, more southern than both of these is the Arabian, which is also called Erythraean; for it lies in the south toward the scorched land.</p>
+<p>[Nearby gulf] either toward the west, or since it is carried between the Arabian mountain, as by way of a passage. Here the water comes in all the time, and being struck back by the ebb it returns again, as Herodotus says; whence it is now called Clysma.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Instead of that which lies in the southern parts opposite the Euxine Pontus. For the Persian sea is higher than the Erythraean, as if lying according to a diameter. For we have said that the western sea, turning around toward the north, reaches as far as the Euxine Pontus, as he himself also says. The Arabian therefore, being more southern, lies opposite the Euxine.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Concerning the sea from Gades as far as Pamphylia. For flowing directly from the western parts it has here Libya and there Europe; then Asia follows as far as the Issic gulf. For the seas are together: Atlantic, Ligustian, Tyrrhenian, Libyan, Myrtian, Egyptian, Pamphylian, Icarian, Aegean, Hellespontine, Black Gulf, Euxine hospitable Pontus, Caspian, Erythraean.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Circuitous] the sea evidently, either surrounding the islands in a circle, or being sent forth in a circle like an island.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"And there also are pillars"] Heracles, having circumnavigated the whole earth, placed pillars of it. And he placed them around Atlas, when he drove away the oxen of Geryon crossing the strait, which is in width very narrow, about 100 stadia, but double in length, and very turbulent, as when the ocean and the sea according to us are driven into a narrow space. The hills on either side of the strait he called Heraclean pillars; and the height of each is not less than 100 cubits; and the width across the sea is 500 stadia. As for the name, the European one is according to the barbarians Calpe, and according to the Greeks Alby; and the Libyan one according to the Greeks Cynegetica, and according to the barbarians Abinna, as Charax records. These were first said to be pillars of Cronus, because his beginning is allegedly disputed up to these; second they were said to be of Briareus, as Euphorion says; third of Heracles. He says they are a great marvel because of the height; for they are mountains, large and high.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Long under a projection"] this is this, under the great projection of the Atlases extended to a great extent. For the projections are great, where also are the pillars of Heracles. He calls the extension a projection; for the protrusion is a projection, as if it goes forward somewhere in the western ocean. Atlas is the greatest mountain around the ends of Libya, from which also the Atlantic sea is called. This, because of its excessive size, was mythologized as a pillar of the heaven. And Herodotus says this, whence also the Periegete called it in the plural Atlases; and Homer: "Atlas has the wide heaven;" "And he himself has long pillars." Either of the Atlases, of the Atlantic straits, or of those dwelling there; for both of them, being around the Atlantic, happen to be a mountain. But there are two Atlases. For this one is greater than the other outlets of the ocean. And the name is from the neighboring nation.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Galatians in Asia are settlers of those in Europe, just as the Iberians in Asia are settlers of those in that [region]. Concerning whom Callimachus also says: "whom Brennus led from the western sea for the uprising of the Greeks."</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Having a returning harbor] because the sea approaches helically. For thus it lies according to a vortex.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>After the Iberian and Galatian seas, next is the Ligurian, which is called after Ligys the brother of Alebion, whom they relate hindered Heracles departing for the cattle of Geryon, and that he prayed to Zeus because no defense was brought. But he, having thrown stones, detained them. Whence the Aethinon plain there is so called.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Ausones were called so by the Romans from a certain king Auson, who was the son of Odysseus and Circe.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>By porthmidos] he means the sea; for the White Rock is above the Sicelian sea. For Brettia and Sicily make a strait. Now a strait is a narrow sea, having land on either side; but an isthmus is narrow land, being surrounded by sea on either side. He therefore called the middle sea of Italy and Sicily a porthmidos; thus indeed Regium is also called, since later they stood apart, having previously been in union.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>First is Kyrnos, and second is Sardo. But since he seems to speak up until Kyrnos, for this reason he remembered her first. For thereafter there lies much sea. And the salty water is the Ligurian sea itself. For to this must be joined the sea of Liguria. And the line is like a bypass of speech toward the Ligurian sea. For it is defined, he says, up until Kyrnos and Sardonias itself.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Endothen] For Sardo lies before Kyrnos.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And it divides the Sicelian sea, which they now call the Adriatic sea, from the Tyrrhenian by wind and shape. For he says that the Tyrrhenian comes more toward the south, while the other sea is curved toward the east, which begins from the place around the island of Kerkina and extends to the cape Pachynon, where it also ends, as at Crete. Toward the south, he says, because it is stretched from north to south, not from west to east; whence, in opposition to this, he says again: "but afterwards toward the rays of the sun."</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Phaistos] Phaistos lies in the middle of the mainland. Or that which falls into the mainland and is widened. — For these are in the middle of Crete and Cyrene.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Proprhenes is projecting forward, looking out toward the sea. That which being carried forward is called a ram because of its narrowness. Paraugazousa is appearing beside, resembling. For the eyes are augai. The projection of it is the forehead of a ram because it lies as if upon the head.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Nai men kai tetanystai] A transition to the Hyperborean things. For Iapygia is from the Adriatic, and the Iapyges are a part of Calabria, having been colonized there from Iapyx of Crete, so that also beside the White Rock the Sicelian [sea] extended toward the currents of the Adriu.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Keithen d' euryntheisa] He expresses the Ionian gulf here. And the "widened" is not in reference to the aforementioned things (for he spoke of many other things as wider), but in reference to the innermost part and the narrowness that follows.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Where also Ionia"] some [say] from Ious, and others from Ioneus, who, inhabiting the place, took possession of the sea. And others say Ionion from Ianos, from whom the sea is said to be named. Archemachus [says] from the Ionians who perished in it, who are Athenians. For he himself is both Ionios and Adrias. And the son of Ion is Adrias, from whom the sea [is named].</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Enualion," that is, warlike. For the Dalmatians are warlike. From this, Apollonius [says] "dielemikoi" as if having erred. For there is no sea from the Ister connecting to Dalmatia and to the Adria.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Isthmos," narrow land. For Italy is narrow as toward length. And he called it an isthmus because it is between the Adria and the Ligustian. "Polyteneis" however, stretched out over a great distance. Not that Italy is narrow, for it is wide, but that the inhabited border of it is narrow; for all the rest is border.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Adrias lies beside until the [territory] of the Iapyges, who are in Italy. Callimachus also mentions them thus: "having distanced himself from the land of the Ipyges."</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"They say a wider [one]" the greater, since as toward the south it has extended, being stretched out more than the other.</p>
+</div>
+<div type="textpart" subtype="section" n="106" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Being within" happening to be the more westerly. For he says "within" as toward the west.</p>
+</div>
+<div type="textpart" subtype="section" n="107" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"It receives a flood" either receiving it from the Sardonic and Ligustian sea, which is very far away, or also from the Sicelian.</p>
+</div>
+<div type="textpart" subtype="section" n="109" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"From the mountains of the Sicels Crete appears" as if to those sailing from Sicily, when its mountains no longer appear, then it is succeeded by the Cretan sea. Crete has been revealed as a peak, that is, of the Salmonis cape, which is more easterly than Crete.</p>
+</div>
+<div type="textpart" subtype="section" n="113" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Of Ismarus, that is, of Thrace. For Ismarus is a city of Thrace, "and he circled Ismarus," in which place the north wind most violently breaks. In another way. Ismarus is around Ciconia, as the Poet makes clear: "from Ilium the wind bearing me brought me near the Cicones, to Ismarus." They say that two seas, those connected from the Adriatic, lie under the aforementioned sea, of which the Egyptian one reaches as far as Casius; this extremity is sandy, lying toward the north of Pelusium; and the Syrian one hangs over the Issic gulf, which lies above Sidonia toward the north of the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="116" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Stretching to] Casius] for Casius is of Syria, extending as far as Pelusium. Or also in another way: Casius is at the right hand of the Nile where it flows out into the sea, near Pelusium. And Pelusium is by the lake of Serbōn. 117. [And companion] Sidonia is called Sidonia from there, where the Issic gulf ends at the borders of the land toward the north. And it has another sea attached to itself; for this reason he calls it infinite. And thus are the things of the inscription.</p>
+</div>
+<div type="textpart" subtype="section" n="118" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Issus] of the place now named Nicopolis because Alexander the Macedonian conquered Darius there.</p>
+</div>
+<div type="textpart" subtype="section" n="120" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Isodromus however does not move toward the north throughout its whole length, not being carried in a straight line for much (of the inclination), but being drawn wide toward the west, and extending the Pharian sea itself to the final projection of Casius, which is Pelusium.</p>
+</div>
+<div type="textpart" subtype="section" n="121" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"At the dark Hypelinx" refers to the curve and the black starting point and the impulse. Hypelinx is properly the device that pushes away the rule of the runner. It signifies both a beginning and a starting point. It is like a certain line and division. Dark because of the color of the sea or land there. And after bending, it is again like a return for the runners (a course); for when it strikes against Cilicia, it withdraws again toward the west. Therefore he also likens its creeping to a serpent, since it is not carried in a straight line, but winds around itself twistedly; however, one must now understand this regarding the gulf, since the Issic gulf, extending toward the north, bends at this part. Dark because of the blackish color, and it ceases at that of the Cilicians, as the end of the transport is until Cilicia, and by the whole transport until Pamphylia, and from Pamphylia again toward the west until the Swallow Islands. For when, he says, it has come to the land of the Cilicians, then it ceases extending toward the north, and thereafter bends toward the west, because the waves are brought from both sides into the enclosed gulf, and because of this the passage along the circumference of the gulf is made difficult. For it is inferior in speed to those carried in a straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="122" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Temos toward the west"] Temos can be both local and temporal, but now instead of the local. From there, having made the turn as if toward the west, he unfolds the sea and mixes it.</p>
+</div>
+<div type="textpart" subtype="section" n="126" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Nechyton"] very wavy and heavy-waved. And the Pamphylians are situated at the continental part of the Issic, where the Swallow islands are. He says this because they also lie beside the Issic from the other side. Wishing to show the position of Pamphylia, he uses as a mark the Swallow islands.</p>
+</div>
+<div type="textpart" subtype="section" n="128" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"As much as it has advanced"] until the Swallow Islands of Pamphylia. These are three: Melanippe, Gagae and Corydalai.</p>
+</div>
+<div type="textpart" subtype="section" n="129" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"It has a mark toward the west"] The gulf has as its final mark toward the west the outermost point of the Patarans. There is a promontory which divides Lycia and Caria. Otherwise: It has a mark within the Patarans of Lycia, and according to the end of the Sidonian sea and of the sea carried around Patara, toward the north it sees the Aegean sea.</p>
+</div>
+<div type="textpart" subtype="section" n="130" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Describe from that point"] From there, he says, O listener (for the speech is addressed to him), survey the north, in order to know what the Aegean is like, being deep and boasting of waves. The mark of the turbulence is the adjacent islands, which are separated from one another, which is why they are called Sporades, but surrounding and striking against the incoming current. The completion of the Aegean extends as far as Tenedos, with Imbros lying beside it on the other side, outside and far off. Moving further toward the north, it joins with the Propontis and comes to rest. For Imbros is toward the regions of Thrace, while Tenedos, which is toward Asia, marks the Hellespont from the beginning. Therefore, from that Issic gulf of Pamphylia, toward the northern regions is the Aegean sea.</p>
+</div>
+<div type="textpart" subtype="section" n="133" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Sporades islands: Donousa, near the Naxian; Lebynthos; Korsia, near Ikaria; Therasia; Kos; Pholegandros, near Paros; Anaphe; Sikinos, Gyaros, in front of Andros; Astypalaia; Patmos; Leros; Nikasia; Milos; Kimolos; Paros. They are called Sporades because, being near themselves, they are separated by a little and are like seeds that have been cast.</p>
+</div>
+<div type="textpart" subtype="section" n="135" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"A boundary toward Tenedos"] northern clearly, since it has a long gulf toward the west. It has this still according to what was mentioned before on both sides of the Bosporus; but Tenedos is on the right for one entering, and Imbros on the left.</p>
+</div>
+<div type="textpart" subtype="section" n="136" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"having Imbros"] Imbros is from the Thracian parts; but Tenedos lies toward Asia. And from Tenedos the Hellespont begins. The end of the Aegean is the beginning of the Hellespont. The beginning of the Hellespont is wider, since it is also the end of the Aegean, as also Homer [says]: "into the wide Hellespont." But that of the Hellespont at Constantinople is narrow; or it is called Hellespont where Sestos and Abydos are.</p>
+</div>
+<div type="textpart" subtype="section" n="138" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Of which over unapproachable guards"] The meaning is thus: over which Propontis toward the southern parts there are many nations of Asia; so that he may speak those concerning Ionia and Lydia and Lycia, and all the shores of Asia looking toward the south upon the Aegean and the Hellespont. And he calls this part an isthmus, which Herodotus also calls a neck. And this neck is toward the south, lying opposite the Karambios and the forehead of Krios; and this having become narrow beside the Pontus, it is likely that the two seas further on are seen. For the Propontis becomes more northern than the aforementioned nations. But he called it wide, since it has many nations within itself. And between it lies the Euxine Pontus, which leads as far as the Colchians, and the Propontis. The nations are Cilicia, Isauria, Pamphylia, Lycia, Caria, Asia, Hellespont, the land of Phrygia of those in the second Phrygia, Cappadocia, Armenia, Galatia, Paphlagonia, Polemonian Pontus, Bithynia. See the lands.</p>
+</div>
+<div type="textpart" subtype="section" n="140" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Paros Io"] Just as he wished to unfold the etymology of the Bosporus, he brought forth this: for it is from Io, like a passage for an ox. For Hera, out of jealousy, sent a yoke upon her, and being driven like a ferry-boat she passed through this place.</p>
+</div>
+<div type="textpart" subtype="section" n="142" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Narrowest"] That crossing in the Bosporus and between Chalcedon and Byzantium called Anaplus is narrower around the Cyan rocks than the other crossings, which are those of Euboea and Sicily.</p>
+<p>That crossing in the Bosporus and between Chalcedon and Byzantium, or that of Ciconium and that called Anaplus, is narrower around the Cyan rocks than the other crossings, clearly.</p>
+</div>
+<div type="textpart" subtype="section" n="142a" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Bosporus, he says, is narrower than the […] two seas opposite Hyrcania. But he speaks of the Propontis; for the Bosporus is more interior than these. And it is narrower, because the width is 12 stadia, as if an ox were to pass through, whereas the Hellespont has a width of 7 stadia; or he speaks of the narrowest passage between Chalcedon and Byzantium, or that called between Ciconium and Anaplus. Otherwise. He speaks of the same Anaplus […] as those parts seem to the one sailing up not to have an exit, until one has come near.</p>
+</div>
+<div type="textpart" subtype="section" n="146" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He speaks concerning the Euxine. This was previously called Axine, because it was inhabited by robbers, and no one of the strangers would venture there; but it is now called Euxine by antiphrasis, or, as some say, because Heracles, having expelled the robbers from there, settled some hospitable people.</p>
+</div>
+<div type="textpart" subtype="section" n="148" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>As this Pontus becomes narrow, it is likely that the two seas further on are seen as wide. They extend, indeed, as toward the east, and they make their turn as toward the north and the Maeotis, which lies at the end of the Pontus; and it seems as if the sea is generated from it. In the middle there and there two high capes project into the Pontus, of which the lower one is as toward the south, which they call Carambis, and the upper one projects toward the north, the forehead of the Ram.</p>
+</div>
+<div type="textpart" subtype="section" n="156" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From this it could be] local or chronological. After the newly opened sea has become nearby, from there one will see two seas and gulfs by way of distance, between which the forehead of the Ram lies like a bow. Otherwise: because, he says, these have been projected and incline toward one another, the Pontus becomes double-seaed, which is to say it is divided into two gulfs resembling a bow. By "turn" he speaks of the circumference; and by "bow" periphrastically the bow, despite the fact that he mentioned its string. He says, therefore, that it resembles the circumference of a bow, because these headlands have advanced in such a way. For consider, he says, all the right-hand parts to be the string of the bow, except for Carambis, and the left-hand parts to be that which is bent toward the string. But someone will say: why would the right-hand parts resemble the string more, except for Carambis, than the left-hand parts resemble the horns, except for the forehead of the Ram? For whatever one says about one side also fits the other, so that it does not resemble a bow, but a blending of two bows facing each other. To whom it must be said that, foreseeing this, the Periegetes added "only Carambis for you"; and again on the other side these things: "toward the northern waters of the Maeotis lake," as if he were saying: not only the forehead of the Ram, but also the lake, which Herodotus says is not much smaller than the Pontus itself; so that (as) against the curving parts the left side is little, and Carambis is little, and it could not resemble the two horns of two bows; for the curvature in the middle is not equal for both, but in some part the shape of the string is distorted.</p>
+</div>
+<div type="textpart" subtype="section" n="157" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[By turn [...] of a bow] by the circumference, and by "bow" either by that which is joined together, or by the turn, the joining; for the joining of the horns makes the bows.</p>
+</div>
+<div type="textpart" subtype="section" n="158" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[But if it were of a string] but if the right-hand parts of the Pontus were signs of a string, and it carries a circumference, you would see the Pontus in a shape similar to a bow, for two small gulfs, being from distances, resemble the character of a bow.</p>
+</div>
+<div type="textpart" subtype="section" n="160" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Outside the line] that which is made from the two gulfs; but it seems to those sailing to converge because of the indentations. The passage, clearly, winds like a spiral, resembling the horn of an animal; for it resembles the bow according to the description.</p>
+</div>
+<div type="textpart" subtype="section" n="163" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[And this toward the north] The discourse returns again to the Pontus, saying that the Maeotis lies beyond it, around which dwell the Maeotians, of the Scythian race. That the lake is called mother of the Pontus by those people is reasonable; for flowing through the Bosporus, it blends with the sea and fills the gulf. And the Cimmerians are under the projection of the Taurus, which is called the Tauric Peninsula, lying to the west of the mouth of the Maeotis; and many Scythian nations dwell near it. Apollonius, describing the Maeotis, indicates the shape along with the height, saying, "above the north storms are torn asunder."</p>
+</div>
+<div type="textpart" subtype="section" n="166" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From the Pontic, the myrrh] That is, either that the water is brought forth from the Pontus itself, or from the Pontus itself also the water.</p>
+</div>
+<div type="textpart" subtype="section" n="167" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of the Cimmerian through the Bosporus] For the Cimmerians are lying nearby by the isthmus where the Taurus is; and he calls an isthmus that which divides Europe from Asia according to some. The many are called Cimmerians in this regard because of their number; but those in the more northern parts of the island, according to Ptolemy, are Alans, Hamaxobioi, Choni.</p>
+</div>
+<div type="textpart" subtype="section" n="168" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[At the cold foot of Taurus] instead of at the furthest and lowest part of the Taurus. And he calls the Taurus cold because it is high. For the high places are freezing. And by foot again he means the lower part, as in "and the feet of Ida," instead of the furthest parts and the bottom of Ida. And there are Cimmerians in other places also.</p>
+</div>
+<div type="textpart" subtype="section" n="169" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Such a form] He filled the sea that is near us; for around it and only it do the parts pass through, as the other seas do not have such a noteworthy thing. Consequently, he speaks about the Gadirians.</p>
+</div>
+<div type="textpart" subtype="section" n="173" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[To the one recognizing] some explain this as to the expert, others as to the one who is ignorant.</p>
+</div>
+<div type="textpart" subtype="section" n="174" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Either Libya] According to the division of the sea, Libya extends as far as Canopus, and not all of Egypt is Libya; but according to the division of the land, it extends as far as the Arabian gulf, and the remainder of Egypt is Libya.</p>
+</div>
+<div type="textpart" subtype="section" n="175" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Trapezoidal form] Of the quadrilaterals, that which is scalene is the trapezium, as Euclid says; and let all such quadrilaterals be called trapeziums. Otherwise. Toward the east near the south. For there is a northern east and a southern east. Likewise also toward the west.</p>
+</div>
+<div type="textpart" subtype="section" n="176" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Beginning first] From Gadir, Libya is drawn toward the southern shapes, having a trapezoidal form, which is a geometric theorem; where at Gadir, tapering to a point, it terminates from the ocean into a sharp recess, either according to the furthest part having been sharpened from it, or into the deepest part of the ocean, instead of into much of the ocean.</p>
+</div>
+<div type="textpart" subtype="section" n="180" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Of the others] For there are also other mountains around the western parts of Libya; and of these, he says, those around the Troglodytes, the eastern ones. And of the others he speaks of the Erembones, the western ones, who are surrounded throughout all the furthest parts of Libya. For there are also eastern ones, called Indians.</p>
+</div>
+<div type="textpart" subtype="section" n="181" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And leopard-like because of the variegated color of the land in that region.</p>
+</div>
+<div type="textpart" subtype="section" n="183" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>To the and to the blueish] To say it is spotted and variegated, he showed many colors of the earth (for it would not have been spotted, but black from the start). For Libya is diverse in colors; for it is blackish, sandy, clayey, red-throwing. Otherwise. For the land of Libya is variegated by the scales of droughts, and it is like the skin of a leopard. And it is spotted by metaphor from the leopard.</p>
+</div>
+<div type="textpart" subtype="section" n="184" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>From this shape he took the beginning, saying "under a barb"; for the word is used for those having angles, if the angle is of the quadrilaterals. And he says that it has Maurusians, and that many nations of Nomads lie beside them, Massylians and Masylians, whom he also called husbandmen, because they neither plow nor farm, but hunt and use this alone for their economy. Therefore it is not consistent to accent the word on the antepenult; for it does not signify action but a state. And he said barb in reference to the shape of the line; and pumate, since it is toward the end of the Pillars. And first of the other nations are the Maurusians.</p>
+</div>
+<div type="textpart" subtype="section" n="186" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[To those next the Nomads] Near are the Nomads of Africa around Carthage. But he has made the list not according to the order of writing; for they are nomads […]. Therefore it must be understood thus where the Masaesylians, Massylians, Negrites, Numidians and Garenians, and those following, are.</p>
+</div>
+<div type="textpart" subtype="section" n="189" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Providing for their livelihood, always hunting the things that come before them. For they are nomads.</p>
+</div>
+<div type="textpart" subtype="section" n="192" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Dria, the oak-bearing plains. And through the fact that they live as herdsmen he shows their diet in distribution.</p>
+</div>
+<div type="textpart" subtype="section" n="195" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[To those next Carthage] Pygmalion, son of Belus the king of the Tyrians, and daughters Dido who is also Elissa and Anna, who is married to Sychaeus the Tyrian. This one, while traveling, is murdered by Pygmalion, out of love for his properties. And he, through dreams, signals the suffering to Dido, and orders her, having taken the properties, to flee. And she, having taken those of the Tyrians who had joined together, comes to Libya. And while King Iarbas was casting her out, she requested to purchase a plot of land as much as the nose of an ox encompasses. Succeeding and having taken the nose and having cut it thinly and having extended the land, she took it, and she founded Carthage. And they call her in the local tongue Dido, which is man-slayer. Previously he said Phoenicians, since first Phoenicians inhabited Carthage, and later Libyans.</p>
+</div>
+<div type="textpart" subtype="section" n="200" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He said it to be heavy because it is dragged below and suffers this as if from weight.</p>
+</div>
+<div type="textpart" subtype="section" n="201" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Where it is crested] at the beginning of the Tyrsenian sea of the increase by the carry of the waves. For as if it were a continent, the Syrtis receives the multitude of the waters. And it is similar to that by the Poet: "on the sea first it is crested; but afterwards, breaking on land, it roars loudly." And the ebb, that is the withdrawal, runs over dry sands, making it appear to be withdrawing.</p>
+</div>
+<div type="textpart" subtype="section" n="205" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[New city] Because little Leptis is called New City according to the Greeks. — Neapolis of Africa, Neapolis of Campania, Neapolis of Syria, Neapolis of Aetolia.</p>
+</div>
+<div type="textpart" subtype="section" n="206" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Lotophagoi dwell] He says that the Lotophagoi are hospitable because of the lotus flower which is among them. For they are thought to possess hospitality. Or hospitable. For the flower that grows among them, having some natural property of suspension, has been considered a possession of hospitality. And the Poet testifies to these things, saying: "and whoever of them eats the honey-sweet fruit of the lotus, he no longer wished to send word back, nor to return, but they wished to remain there with the Lotophagoi men, having plucked the lotus, and to forget the homecoming."</p>
+</div>
+<div type="textpart" subtype="section" n="210" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Ausonian spear] Some say it is because they treacherously killed Rentulus, a general of the Romans; others say that after Pompeius had been chased as far as Pharsalus and fled into Egypt, those who thought as he did—Scepio, Petreius, and the younger Cato—assembled in Libya against Caesar, together with Juba the king of the Mauri, of whom Scepio perished while drawing up in battle, and the others, not bearing the shame of defeat, killed themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="211" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Meseipeiroi reach their end] either lying in the middle of the open continent of Libya, or having a continent in the middle. And he speaks of the mountainous isthmus.</p>
+</div>
+<div type="textpart" subtype="section" n="213" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Cyrene, well-horsed] Instead of saying the Pentapolis, he said Cyrene, the metropolis of the Pentapolis. And he says of the Amyclaeans of the Laconians, since Theras was from above a Laconian, and established a colony in Cyrene, which Callimachus mentions (concerning the history): "from you, O Sparta, the sixth generation of Oedipus led Theraea to colonization, and from you, O Theras, Aristotle the only one." For those who previously dwelt around Thera were Laconians, and later they sailed with Aristotle to Cyrene.</p>
+</div>
+<div type="textpart" subtype="section" n="219" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Tempea Kernes] Kernes is a lake of Ethiopia by the ocean; and the hollows of the mountains are called tempe. And there are among the Ethiopians themselves high places, which Dionysius calls both tempea and columns.</p>
+</div>
+<div type="textpart" subtype="section" n="221" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From the most fertile] The Nile descends from the mountains of the Moon. He has called it the most fertile, since the Nile makes the Egyptian land more rich, while Libya is dry. Ptolemy says that it flows from the south across the diameter from the Moon mountains, dividing into Astapo and Astabora, by which Meroe is surrounded. Theocritus says that it can be seen as far as the Blemmyes; but Callimachus, a mortal man, does not know from where it wanders.</p>
+</div>
+<div type="textpart" subtype="section" n="223" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Siris among the Ethiopians] because then the Nile rises and floods, when the rising of the dog occurs. Siris is so called for the sun because it has hissed and shines.</p>
+</div>
+<div type="textpart" subtype="section" n="226" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Seven through mouths] From the Blemmyes toward the north the Nile is carried through seven distinguished mouths. These are: Heracleotic, Bolbitic, Sebennitic, Mendesian, Pelusiac, Canobic, Thermuthiac.</p>
+</div>
+<div type="textpart" subtype="section" n="228" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And "for no seafarer has sailed the Nile," he says not according to its size, but according to its increase and irrigation, as he himself suggests.</p>
+</div>
+<div type="textpart" subtype="section" n="230" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[It cuts off] the Nile divides Libya from Asia. He says this in order to show how far Libya extends.</p>
+</div>
+<div type="textpart" subtype="section" n="233" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Those first of life] the race of the Egyptians. For he says they are the inventors of life, since they also invented the plow and are most especially husbandmen, and that they are the inventors of astronomy, from which we also determine the seasons, and they were the first to survey the land, and they found the mapping of the stars. They guide the seasons through the stars, which are necessary for agriculture and sailing and are advantageous for other things.</p>
+</div>
+<div type="textpart" subtype="section" n="237" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Having discerned with the mind the oblique path of the sun" because the zodiacal [path] is oblique. He says oblique regarding that which is in the zodiac; for the zodiacal [path] is oblique. Instead of "they are those who have grasped the oblique circle of the sun," that is, the zodiacal [circle], which it makes through a year. The Egyptians, he says, were the first to discover the circles of the heaven; for having seen it oblique and driving the zodiacal [circle] through a year, they conceived that it does not make its motion upon a parallel plane, but through the middle of the equinoctial and two extremes of the summer tropic and winter [tropic]; then through this they discovered also the furthest [points], the arctic and the antarctic.</p>
+</div>
+<div type="textpart" subtype="section" n="240" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Nor is its size small" And for this reason also Egypt has happened to have its own map, since it is not small.</p>
+</div>
+<div type="textpart" subtype="section" n="242" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"As for the shape" In the map according to Eratosthenes and Dionysius the shape of Egypt is not inscribed, if one must take it lying thus, as Dionysius also describes, as an isosceles triangle, of which the width lies toward the north, and the angle of the bottom is drawn sharply toward the east. Let whoever wishes take Sicily as a paradigm according to the three sides.</p>
+</div>
+<div type="textpart" subtype="section" n="244" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"And Syene of the deep cliff," because it has many cliffs due to the cataracts. A cliff is high, great, fearsome, strong.</p>
+</div>
+<div type="textpart" subtype="section" n="249" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"The far-off Thebes" instead of that which is toward Ethiopia, where Eos greets Memnon who was slain. For there stood in the Egyptian Thebes statues of Memnon, which through some mechanism at dawn call out to his own mother Eos.</p>
+</div>
+<div type="textpart" subtype="section" n="251" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Heptapolis" He calls it Heptapolis because of the cities lying beside the Nile; from the left six, Memphis, Diospolis, Memnon, the small Cataract, the great Cataract and Syene, and from the right Babylon.</p>
+</div>
+<div type="textpart" subtype="section" n="253" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"And the brine of Serbonis." The lake of Pelusium in Egypt. For Alexandria lies toward the west.</p>
+</div>
+<div type="textpart" subtype="section" n="255" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Where the Sinopean" The sanctuary of Sarapis from Sinope of the Pontus, from where the statue was brought. Or of Memphites. For there is a mountain called Sinopian in Memphis, on which was the sanctuary of Sarapis or of Zeus, whose statue was transferred to nearby Alexandria. Otherwise. The sanctuary of Sarapis from Sinopos of the river, from where the statue came. It was unclear to those seeing it what its nature was. Otherwise. A certain daemon appearing to Lagus Ptolemy ordered him, having sent a ship, to bring him.</p>
+<p>This is the reason why the Sinopean Zeus is honored in Alexandria. A certain king saw that a daemon had appeared to him; who also said to him: "Bring me into your city." Being perplexed therefore by this because he did not know from where he might be and who he is, later he shared this also with his nobles; who, for the solution of this perplexity, spoke thus: "Let it be to you, O king, whatever [...] a ship may encounter in the seas, and thus being carried hither and thither by the winds it might come there where the daemon is; the providence of all this is present." Thus, having already boarded the ship, certain men were carried in the sea wandering in royal order. Having once gone off course and having been told by an oracle to depart for Pontic Sinope, they arrived there. There, having found the particular statue, they brought it into the land of the king, Alexandria. Where a public festival was established, and it was honored with great honor, but indeed also those under it.</p>
+</div>
+<div type="textpart" subtype="section" n="259" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Watchtowers appear" Proteus, praying to the gods because of the injustice of the child-slaying of the children, was brought to the Pharos with Eidothea his daughter, where it is said he was placed. And he calls watchtowers of Eidothea either the Pharos itself, which is a [...] building, or that called Antipharos, which is in Taposiris. And it is said to be the tomb of Eidothea, being a highest place, whence also he said watchtowers of Eidothea. Otherwise. Watchtowers are either the Pharos or her tomb as above Taposiris.</p>
+<p>[Eidothea of Pallene.] For Pallene was a city of Thrace, from which Proteus [came], as Lycophron, who wrote the Alexandra, says. For Eidothea was the daughter of Proteus.</p>
+<p>Since Eidothea was from Pallene above, so also Lycophron, who wrote the Alexandra, says that Proteus was from Pallene above, but later (it is to be understood v. I) he migrated to Egypt because of the hostility toward the children, "having unloosed the hostile children of old." This Eidothea was the daughter of Proteus, who, being Egyptian, had gone to Thrace. And he also had two sons who were killers of guests; these Heracles murdered. Having called upon Poseidon, he came through the depths of the earth, and he founded the island of Pharos. Eidothea therefore was his daughter, and she neither laughs because of the children, nor weeps, as a spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="260" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The [city] with Antolion. After Egypt there is a city near the Casium of Peleus, the eponymous Pelusium. From this it is clear that Pelusium is a city of Asia and not of Libya.</p>
+</div>
+<div type="textpart" subtype="section" n="262" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Not those [ones]... For the Pelusians are no longer of Libya, but of Asia. For they are outside of Egypt. And the wretched city perhaps refers to the city being so called because of its name.</p>
+</div>
+<div type="textpart" subtype="section" n="270" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>If indeed and of Europe] He follows consistently after Libya by coming to Europe. And she herself in position is filled in shape on either side, but the one is of the norths, and the other has been allotted to the south. They say that the region of Phoenicia is named from Europe, as Lycophron says: "to the wretched mother of Prometheus it has happened to be common and to the nurse of Sarpedon." For Sarpedon is from this [woman], as Euripides records in Rhesus. Herodotus however agrees that she is derived from a woman; Hippias indeed says from the daughters of Oceanus. For two Oceanids were born previously, Asia and Europe, from whom the regions are derived. Nicias says from a certain Europus and Asius and Libyus.</p>
+</div>
+<div type="textpart" subtype="section" n="271" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>This indeed is the boundary of Libya] either as the boundary of Libya sharpens toward the wests, or as Libya is seen according to width toward the north wind or even the east. And the (and) other-measure does not point (toward land) as toward the norths; for if it indeed pointed as toward the norths, it would be broad throughout, but it points rather from the norths toward the wests, as these parts are sharper, but after the north. For Europe is more northern, and has been enclosed toward the northern ocean. It is drawn along therefore, he says, toward the east in the same shape, except facing the opposite way. Otherwise. The same boundary, that is, limit. For Europe, being divided from Asia, is further subdivided and into Libya.</p>
+</div>
+<div type="textpart" subtype="section" n="274" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Both indeed have equal] For toward Asia they terminate at an equal [point].</p>
+</div>
+<div type="textpart" subtype="section" n="275" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>If indeed of the divine] For the two sides of the two regions are equal. For the half of the whole earth is such a cone-like thing.</p>
+</div>
+<div type="textpart" subtype="section" n="277" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Shape of a clay-loaf] He speaks toward the west, whence both Libya and Europe sharpen; for two sides tending toward sharpness, if they were joined, would form a cone, as it happens to be narrow toward the wests, and broad toward the easts. For the shape is diminished toward the end of the regions.</p>
+</div>
+<div type="textpart" subtype="section" n="280" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The shape of Europe. Wishing to show the similarity of Europe to Libya gracefully, he makes the same beginning of the description.</p>
+</div>
+<div type="textpart" subtype="section" n="281" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Glōkhina] since the land toward Iberia is cone-shaped like an angle. It is also written "pymathē hypo glōkhini." It is also written "pymathēs men epi pleurais."</p>
+</div>
+<div type="textpart" subtype="section" n="283" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>sqq. Length upon the edge] regarding the length. For it is possible also to take length upon the other. — There are Britons, not where the Iberians are, but where the ocean is. For Britannia is there. White tribes of Germans, since they are such in complexion. Otherwise. There are Britons. Brettanoi is the more complete form. But because of the meter it became Bretanoi without the one tau. — where the northern ocean is. Extending from the western ocean until the northern ocean. — The "areimaneōn" of Germans is also written as "eristheneōn."</p>
+</div>
+<div type="textpart" subtype="section" n="286" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Hercynian forest. For the Hercynian mountain is near the Pyrenean mountain. Otherwise. Instead of those dwelling by the Hercynian mountain. He calls "orgkous" either the masses or the peaks of the mountains, or the rugged places. And "parathrōskontes" means running along, as if extending, having their habitation until the Hercynian forest. As also Apollonius: "but Hera from a cliff according to the Hercynian [forest] shrieked."</p>
+</div>
+<div type="textpart" subtype="section" n="287" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Boeian] both in color and in smoothness.</p>
+</div>
+<div type="textpart" subtype="section" n="289" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Near the springs] For the Ister is near. And so that he may not be entirely unpoetic, he added also a story. Philostephanus says that at this time it is called Rhone by the locals. Some however think them to be two joined together, as also Apollonius: "and they entered the deep mouth of the Rhone, which has stretched into the Ister, and the water is mixed."</p>
+</div>
+<div type="textpart" subtype="section" n="290" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Where once upon the projections] Phaethon, son of Helios, fell there and was lamented by his brothers, and from their eyes the amber was made. And there indeed amber was found. The Ister [flows] from a mountain called the Captor of Helios, or as some say, from the Keraunian [mountains]. It is in the middle of Germans and Celts.</p>
+</div>
+<div type="textpart" subtype="section" n="291" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Lamenting Phaethon] For he tells a story thus: that once, having been trusted by his father Helios to drive the chariot, Phaethon, steering it more disorderly, first burned the scorched zone. And Zeus, having become angry, struck him with lightning; he was cast down upon the Hebrus. The sisters, therefore, weeping for him, were transformed into poplars; and the tear carried by them does not harden, but makes amber.</p>
+</div>
+<div type="textpart" subtype="section" n="293" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And the tear is not milked, instead they gather the amber. He says tears, because he says they are the tears of the Heliades. There is indeed a stone so called; for he does not speak of the mixture from gold and silver. Herodotus prepares this story.</p>
+<p>Tyrrhenian] The Tyrrhenians now are called Tosci.</p>
+</div>
+<div type="textpart" subtype="section" n="295" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Alpine origin] The Alps are the greatest mountains of Europe, and from one part flows the Ister, and from the more westerly part the Rhine.</p>
+</div>
+<div type="textpart" subtype="section" n="297" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Northern Amphitrite] For from the northern ocean the Ister issues forth.</p>
+</div>
+<div type="textpart" subtype="section" n="300" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Ister is carried as far as the Euxine Sea. But the island is not contained in the image, because it is surrounded by the river, as Apollonius says.</p>
+</div>
+<div type="textpart" subtype="section" n="301" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Peuke is an island, which the Ister forms, of which Apollonius also remembers: "for there is an island worked by the Ister, the name is Peuke."</p>
+<p>Peuke is a triangular island lying between the mouths of the Ister. Ptolemy says it is seven-mouthed and the Ister like the Nile; likewise also the Geographer.</p>
+</div>
+<div type="textpart" subtype="section" n="303" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>To the mouth of the Maeotis lake] as far as, he says, the Maeotis, for up to this point are the Scythians, as Herodotus also records, saying: "for having crossed the river Tanais, it is no longer Scythia." Dionysius says this, not as wishing to end Scythia in general here, but that which is to the north of the Ister. The Bastarnae and Germans and all these lie to the left of the Ister; and the Taurians of Scythia, in which is the path of Achilles; and the Scythians by the White island.</p>
+</div>
+<div type="textpart" subtype="section" n="304" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Samatai] Sarmatae ought to have been said and not Samatai; but the force of the meter pushed out the rho, as also in the preceding passages, in Britannia, the meter having commanded, it separated the one tau.</p>
+</div>
+<div type="textpart" subtype="section" n="306" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The path of Achilles was called so from such a cause: while Iphigenia was about to be sacrificed in Aulis to Artemis, Artemis snatched her away and sent her into Scythia. Then Achilles fell in love with her, and remained pursuing her until a certain place; and from this it was called the path of Achilles.</p>
+</div>
+<div type="textpart" subtype="section" n="309" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Where both Melanchlainoi] These are names of nations; and perhaps they were called so from what happened. Of these also the Poet remembered, when he was also speaking about the Mysians. Others supposed these to be named from their clothing, and some from their food, and others from their color.</p>
+</div>
+<div type="textpart" subtype="section" n="310" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Agathyrsoi] Agathyrsos was a son of Heracles, brother of Gelonus, from whom also the nations received their eponymy.</p>
+</div>
+<div type="textpart" subtype="section" n="311" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Borysthenes river around the Pontus, whence also the Pontic Borysthenites, as Menander says: — "a Borysthenite was dividing."</p>
+</div>
+<div type="textpart" subtype="section" n="314" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Keithis and Aldeskos and waters] These are names of rivers. The Pantikapes is contiguous to the Ister. And it is of Europe. The Ripaean mountains are of Scythia, from which such rivers flow down. They are separated from one another by a great distance.</p>
+</div>
+<div type="textpart" subtype="section" n="316" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Of those with projections] of the Ripaean mountains of Scythia. And of the sea that has been fixed, he says the Cronian ocean, of the sea called the Dead. Now amber is produced not only in the Eridanus, but also in Scythia, and it differs according to the Celtic. For one is sweet-sounding, that is, having a pleasant resonance, and the other is gold-bright. For he says: "they milk the tear of gold-bright amber."</p>
+</div>
+<div type="textpart" subtype="section" n="321" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Toward the south Gerrai] These are on the right, for this reason he said "toward the south." Orikia instead of that of the Orikioi; and the secure settlements are rugged. — I mean desolate; but he says the innate and well-fortified. Whence also they appear black. And the city is called Orikos.</p>
+</div>
+<div type="textpart" subtype="section" n="322" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Pannonians] Bulgarians.</p>
+</div>
+<div type="textpart" subtype="section" n="323" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Are they not the boundless of Thrace"] They begin indeed from Macedonia together with Paionia, and they extend as far as Scythia; and the Macedonians inhabit the plains, while the Scythians inhabit the rugged lands. Prominent nations are the Sithones, Triballians, Bistones and the like. And there are also Thracians of Asia, the Bithynians.</p>
+</div>
+<div type="textpart" subtype="section" n="327" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He calls Pallene "honey-gathering," since it has many bees. According to the lookouts, according to the cape of Thrace that bears bees.</p>
+</div>
+<div type="textpart" subtype="section" n="329" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Lychnis is a stone, the lychnites, which they say has a lunar light, and both wastes away with it and increases with it, whence also they call it selenites.</p>
+</div>
+<div type="textpart" subtype="section" n="331" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Describe Europe"] He passes over to the remainder of Europe, and he says that it is composed of three defined angles. For he calls a krepis a certain defined triangular measure or the base. Some place a point at the krepis.</p>
+<p>"As upon three-fold"] A triangular side, coming from the west toward the east, is extended toward the eastern parts. And the remainder of Europe left over from the Ister begins to be divided by the coastal extremities extending toward the nations, being along our sea. When he says "toward the dawn," he means not the land lying toward the east, but that which, from the Iberians, proceeds toward the eastern parts.</p>
+</div>
+<div type="textpart" subtype="section" n="332" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Iberians, he says, and all Italians together with the Greeks, after the mentioned lands, inhabit the south toward our sea; and Iberia is to be placed as neighboring the ocean beginning from the west; where also one of the Heraclean columns is, Alube by name, or according to some Abyle, beside which also is Tartessos, which also Anakreon says is most happy. Arganthonios reigned over this. Alube is an island under the Heraclean columns, the beginning of the mouth of the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="337" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Of the Ryhephinae, wealthy, from having their wealth in a rut.</p>
+</div>
+<div type="textpart" subtype="section" n="338" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"And the Kempsoi who dwell"] For the Kempsoi are below the Pyrenees. And the Pyrene is a mountain, having its beginning from the northern ocean, and extending into our sea, and dividing the Celts from the Iberians (and Panhellenes).</p>
+</div>
+<div type="textpart" subtype="section" n="341" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"From a station"] instead of "straightened by a station."</p>
+</div>
+<div type="textpart" subtype="section" n="345" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"These things all I shall recount." He says, I shall recount, beginning from the western side of the Ausonic promontory. Then, since the western side is set out, it is delimited from which part of it it begins, and he says from the north.</p>
+</div>
+<div type="textpart" subtype="section" n="348" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Those who once from Cyllene] According to Agamedes, the ruler of Stymphalus in Arcadia, Evander son of Charman, having been persuaded by his god-bearing mother and having gathered a people, came to Italy, and he seized a hill called Kermalos, which he called Pallantion after his son, and over it he established a temple to Pan. When he died, the son Pallas buried him on the peaks of the hills. From this, even now Rome is called Pallantion. He also entertained Heracles, returning from the cattle of Geryon, and as the first, like a seer, he established an altar for him. Cyllene is a mountain of Arcadia. The Arcadians are those Pelasgians from above, as Ephorus also says. For Evander, having come from there, being persuaded by the oracles of his god-bearing mother, gathered a people and, having come, inhabited Tyrrhenia, having fortified a certain hill there, in which they dwelt. From Pallant, the son of Evander, it was called Pallantion, from which now the Romans call the fortified places, according to the corruption of the one l and the n, palatia.</p>
+</div>
+<div type="textpart" subtype="section" n="350" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Mermeron is a people, instead of warlike, as if providing anxieties to their opponents. The river Thymbris, which is also Tiber, lies around Campania.</p>
+</div>
+<div type="textpart" subtype="section" n="355" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Rome some say] He says this because of Nero who reigned over the Romans; during whose time the poet Dionysius was born, as he himself says: "of the Ausonian king." He becomes excessive in the encomia and the praises of Rome. For he says it is also the mother-city of all cities.</p>
+</div>
+<div type="textpart" subtype="section" n="356" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Campanians are said to be so either from the campus, in which they have their dwelling, or from Campus or from some person so named Campanus. Herodian, however, sharpens the name. The plain is rich because Campania is fertile.</p>
+</div>
+<div type="textpart" subtype="section" n="358" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"The tomb of Parthenope"] not, as some attending to the history of dance have implied, is said to be of Parthenope the Samian, who, seeking her husband Anaxilaos, wandered about, but of one of the Sirens, who is said to have settled herself there. The history lies complete with Lycophron, who wrote the Alexandra. — Parthenope is so called because, despite falling for many men, she preserved her virginity. Having been loved by Metiochos from Phrygia and having cut off her hair, she came to Campania and dwelt there. Others say that one of the Sirens was cast up there after the shipwreck and was considered a goddess. For when Odysseus sailed past them and was not enchanted by their song, nor was any of his companions, then Parthenope, who was one of the Sirens, remaining, since she was not able to enchant those around Odysseus, threw herself into the sea. And the names of the Sirens are these, as also Lycophron [says], Parthenope, Leukosia and Ligia.</p>
+</div>
+<div type="textpart" subtype="section" n="360" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Toward the south"] of the Siren Parthenope, from whom also is the rock Sirenis. And he speaks of Naples. Perhaps because she lies upon a mountain. For there Parthenope was honored. — Silaros is a river further down from the Leukans. And Peukentinos, because this people dwells in it.</p>
+</div>
+<div type="textpart" subtype="section" n="361" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"From here toward the north west"] This [is] from the mountain Zephyros, but Callimachus and many others say that the Locrians are called Epizephyrians because they lie toward the west wind.</p>
+</div>
+<div type="textpart" subtype="section" n="366" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"They came to Ausonia"] For these Locrians, being slaves, having come together with their own mistresses, while the masters had gone out to war, then hearing that their masters were returning and having been afraid, fled together with the mistresses to Italy from Locris of Epiknemidis.</p>
+</div>
+<div type="textpart" subtype="section" n="369" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Of well-crowned Kroton" he said because of the victories from those dwelling there, as Callimachus says. For many Krotonians, having won the sacred crowns and games, were crowned. The Lakunion is a mountain of Kroton, and he says [it is] the house of Lakiniados the Sicilian. For Lakunion is a place in Sicily. Theocritus also mentions it, and as being a river Lakunion.</p>
+</div>
+<div type="textpart" subtype="section" n="373" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Sybarites, because of the desire of Alpheios, wished to transfer the Olympic games to themselves at Arethusa. But they perished by the Krotonians, who, having played the aulos in the war, charmed the horses, which had been taught by them to dance to the aulos; these, while dancing, having already thrown down their own masters, perished. Others [say] not because of this, but because they stole some of the dedications of Alpheios; for Alpheios has honors in Ortygia both toward Syracuse and toward Arethusa; having stolen these, according to the anger of Alpheios, they were defeated in the war in the manner which has been told. — The Sybarites plundered the dedications of Alpheios, and having used them shamefully, they profaned them. These, having progressed to the utmost of luxury, taught their own horses to dance to the aulos. And indeed the Krotonians, having war against them, brought auloi to the battle, and the horses of the Sybarites, by habit, were turned toward dancing upon hearing the auloi, and they threw down their masters. And the Krotonians took up all those who had fallen, and the city became desolate. For because of this he said "cowardly Sybaris mourning its inhabitants."</p>
+</div>
+<div type="textpart" subtype="section" n="375" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[The Saunites are] upon Hyperano; the Saunites lie above the river Silarus. The Marsi lie above Sybaris.</p>
+</div>
+<div type="textpart" subtype="section" n="377" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Which once] which Tarentum; and he spoke effeminately. Callimachus also remembers the story, saying thus: "all from Heracles they named the village of Hessa; but you who settled the city of the Italians in the open plains." It must be known that Taras is masculine, from the part of the Lacedaemonians.[…]</p>
+</div>
+<div type="textpart" subtype="section" n="377a" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Which once of the Amyclaeans he guarded.] The Lacedaemonians, because of the continuous defections of the Messenians, campaigned against them, having sworn not to return before they should enslave them. And while the war was prolonged, and they, as they had sworn, did not return, the elder women sent messengers to them saying that they might perish childless unless they send men to mingle with the virgins. Those having heard chose fifty of the younger men who were fit to produce children. And after these things, when the Lacedaemonians returned from the war, the children who were born were dishonored as illegitimate, and not bearing the insult, they wished to revolt against the Lacedaemonians. The Lacedaemonians, having feared, sent them to Tarentum as colonists. For the Tarentines are colonists of the Lacedaemonians, of those around Phalanthus who settled there.</p>
+</div>
+<div type="textpart" subtype="section" n="381" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Acyly is a city in the innermost part of the Adriatic.</p>
+</div>
+<div type="textpart" subtype="section" n="384" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From there to the shores] He completed also the chorography of the second coast, and passes over to the following things. The Adriatic is winding instead of circular.</p>
+</div>
+<div type="textpart" subtype="section" n="386" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[The land of the Hyllians] The Hyllians inhabit a peninsula, equal to the Peloponnese in size.</p>
+</div>
+<div type="textpart" subtype="section" n="388" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Around the Illyrian peninsula] Below Illyria lies the tomb of those around Harmonia and Cadmus, who were transformed into snakes. The story is with Apollonius in the fourth book. It must be known that Illyrios is the son of Cadmus and Harmonia, from whom the Illyrians are named.</p>
+</div>
+<div type="textpart" subtype="section" n="389" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The mountains are called Keraunia because of the multitude of thunderbolts falling there.</p>
+</div>
+<div type="textpart" subtype="section" n="391" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[The tomb which of Harmonia and Cadmus] he spoke of gracefully in the saying. For he does not believe that this transformation into snakes occurred. It is distressing that after old age, either after the misfortunes in Thebes they went into exile, or that they ought to have lived more luxuriously in old age. And Homer: "For such is the justice for old men." It must be known, however, that Cadmus and Harmonia his wife were transformed into beasts, because Cadmus killed the snake of Ares, which had snatched away his companions, Eriphos and Deileon, as Euripides also says in the Bacchae concerning Cadmus: "A dragon you shall become, changing, and your man, having been beasted, shall change his form, if you, Harmonia, had become mortal for Ares." Ismenos is a river of Boeotia; and some say of the Thebans.</p>
+</div>
+<div type="textpart" subtype="section" n="399" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[And Oricia across the sea] For after Oricia there is as if a certain isthmus dividing the land. For the Greek lands are remaining from Epirus. He says that Oricia is the Epirus according to Molottia and the Thesprotians. And it is a city of Epirus.</p>
+</div>
+<div type="textpart" subtype="section" n="401" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Seen like a plane tree, something slender at the leaf] For the perimeter of the mainland according to the Peloponnese resembles a leaf of a plane tree, and the isthmus resembles the branch of the leaf, that which is attached to the leaf; and it is very slender at the end; for they used to call those things slender around the tail. And toward the north, such as toward Greece, he says that (it has a third) leaf, commonly neighboring Boeotia and Locris and the remaining land of Greece.</p>
+</div>
+<div type="textpart" subtype="section" n="406" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[And common upon Greece] upon the common base of Greece, connecting the Peloponnese.</p>
+</div>
+<div type="textpart" subtype="section" n="409" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of that which toward the west] toward the setting sun. It is not lying on the tablet. And Triphylis is of Elis. It was called Triphylis because it was inhabited by three indigenous tribes, the Eleans, the Epeians, and the Minyans. It is most desirable because it is of Olympia.</p>
+</div>
+<div type="textpart" subtype="section" n="411" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Splitting it shall reach the Messenian Eurotas] He connects the Laconian with the Messenian, wherefore he called the Eurotas Messenian. And for this reason, if not of four parts, the Peloponnese is not remembered. Otherwise: the Messenian Eurotas, that of Laconian; for there is a Messene of Laconian, another from Pylos.</p>
+</div>
+<div type="textpart" subtype="section" n="412" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Whether both from the earth] as if they were of one origin. But Asea is a city of the Peloponnese; the mountain is Laconian. It is also written Aiethen, so that it may be Aia, a village of Arcadia. It is also written hoit ampho. He wishes to say that it is a land between the two rivers, from which the water springing up and splitting toward each part produces the two rivers, the Eurotas toward the south, and the Alpheios toward the west.</p>
+</div>
+<div type="textpart" subtype="section" n="414" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Cadda shall be in the middle, hollow] It should be noted that he named the convex hollow. And in the middle, as in the interior. For this reason also Agamemnon gives his ships as to those in the interior.</p>
+</div>
+<div type="textpart" subtype="section" n="415" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Arcadians Apidaneans] After the death of Arcas, his children, being three, shared the rule. Elatus received as a portion Orchomenos, Mantineia and Cynuria, which includes Thyrea and Anthene and the areas around those called Praioi; Apheidas received Tegea and the areas around Mainalia; and Azan received also Azania from himself[...] because of boldness, they were driven out into the common entrances at the sanctuary of Lycaean Zeus. The Arcadians were called Apidaneans from a certain physician Apis, who, having come from the mainland upon seeing the Peloponnese oppressed, liberated it, and inhabited Arcadia, whence the Peloponnese was previously called Apia, and the Arcadians Apidaneans, especially those among whom Apis lived, as Aeschylus says; for Apis came from the border of Naupactia. Some say, because the beginning had neither pidakas nor water, whence also it was called Azenis, as Callimachus says; and it was almost about to be called eudros; which is polyudros, as the following things make clear; for he lists many rivers being in it.</p>
+</div>
+<div type="textpart" subtype="section" n="416" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Where the Krathis] There is also the river Krathis of Sicily, as Theocritus says: "and you, Krathis, with purple wine."</p>
+</div>
+<div type="textpart" subtype="section" n="420" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[The Isthmian seas] Which Isthmus he says is surrounded by the Sicilian and Aegean [seas]. Otherwise. Around the Isthmian ridges, that is, the narrow parts, two seas resound, both the Corinthian and the Saronic; the Corinthian is opposite the city of Ephyrus toward the west along the Adriatic sea, and the Saronic is stretched toward the easts. And this Corinthian [sea] they call Saronic, as Euphorion says, because a certain hunter named Saron, while pursuing a pig, fell from a cliff there into the sea, and for this reason the sea was called Saronic; as however Parthenius says in the Metamorphoses, because Minos, having taken Megara through the daughter of Nisus, who had fallen in love with him and had cut off the fated lock of her father's head and thus betrayed him, having considered that she who betrayed her father would never most easily care for anyone, bound her to be dragged by the sea, whence this Saronic sea was called. For the maiden was transformed into a bird. Otherwise. The one toward the east] because Saron the Troezenian once gave her out.</p>
+</div>
+<div type="textpart" subtype="section" n="425" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From there and Boreas] This Boreas became king of Thrace, and he snatched Oreithyia from there, and was transformed into the wind; just as also Aidoneus, the king of Epirus, into Pluto. To whom Peirithous and Theseus are said to have come, and after them Heracles because of Cerberus.</p>
+</div>
+<div type="textpart" subtype="section" n="427" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[And the cities of Macedonia] Macedonia was previously called Himation from Himathion the son of Zeus and Electra; later however Macedonia from Makedon the son of Aeacus. It was also once called Pelagonia.</p>
+</div>
+<div type="textpart" subtype="section" n="431" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of which above] For Aetolia is lower than Dodona, or than the middle land of Epirus. — For through the Echinades the Achelous flows out into the Ionian sea. The islands are called Echinades because sea urchins are many in them, or after a certain Echion, or because of the rougher nature of the rocks.</p>
+</div>
+<div type="textpart" subtype="section" n="437" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Upon it Phocis is an area] upon the plain. — Because it is in the middle of west and east, inclining as toward the north.</p>
+</div>
+<div type="textpart" subtype="section" n="441" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>By the Kephisos is the Pythia. — As when the dragon was still there, or when its body had been crushed. He spoke of the Delphyne dragon in the feminine instead of the masculine, as also the Poet did; "a lion of the cheek"; for the male does not have a cheek. Holkos is the winding around the leg. Some said the line was redundant: "holkos by the coils." — By holkon he means either the tail of the dragon, or the whole body being likened to some other piece of craftsmanship.</p>
+</div>
+<div type="textpart" subtype="section" n="449" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>It appears to men] Did the poet say this? It is posited in contrast to things that are invisible, such as those of the Cimmerians and the Alans and the Cyclopes. And "to men" instead of "by men," using the dative of possession instead of the genitive.</p>
+</div>
+<div type="textpart" subtype="section" n="450" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Under the pillars, so that he may say they are densely packed according to the middle of the crossing. So that he may say: the city Gadir is lying on the island. Subsequently the island was also called thus. For there are also eastern pillars of Alexander. And the same again regarding the visible things and as many agree.</p>
+</div>
+<div type="textpart" subtype="section" n="453" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>For as merchants the Phoenicians passed through every place.</p>
+</div>
+<div type="textpart" subtype="section" n="454" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Heraclean] The most ancient Heracles was a Phoenician, as Herodotus says; or that Heracles brought peace to the place, when he also erected the pillars.</p>
+</div>
+<div type="textpart" subtype="section" n="456" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Cleizomena Cotinousa] From the wild olive the Phoenicians named Gadir, and there are the pillars of Heracles. Those of Dionysus are eastern. But Parthenios says the pillars are of Briareus: "as a witness for us he left on Gadir the spirit of ancient Briareus from the name that previously began[...]" It was called Cotinousa formerly by the inhabitants, because there were many baskets in it or wild olives, but later it was renamed Gadir by the Phoenicians because of the narrowness, like a neck of land, instead of "trachelos" (neck), for the neck is the narrowest part of the human being.</p>
+</div>
+<div type="textpart" subtype="section" n="458" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Sardo] from Sardonos, son of Heracles. It was settled by the Idarae, then by the Heracleidae, then by the Chalcedonians. It was called Ichnousa, since it was similar to a footprint of a human. Heracles resettled there the Thespians, and having gathered a people, Cadmeans, Aetolians, Locrians.</p>
+</div>
+<div type="textpart" subtype="section" n="461" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The one with Aeolus] Aeolus was a man who became long-lived and most skilled in navigation, capable of preceding the winds, and the first to discover sails; therefore they also say that he is the treasurer of the winds. One of his sons, Iocastus, founded Rhirion, an ancient city; it is called Erythra, as Callimachus [says] "leaving the city of Rhegium, [he went to] Iocasteum of the Aeolians," and he called Aeolus hospitable, since he welcomed Odysseus and provided the winds to him. Otherwise. Arne, being pregnant before marriage, the father Aeolus exiles to the Italoi. Later, a ruler of those places makes her his wife, having previously resettled Sirin into the city bearing the same name as her. And those born from Arne, Boeotus and Aeolus, by the will of their mother kill Sirin, and they resettle themselves for fear of Metapontus; but one [goes] to Boeotia together with the mother, and the other to Liparos, the ruler of the nearby islands, who also makes him his son and after death leaves the islands to him, from which they were named Aeolians. One of these gives off a sacred fire.</p>
+</div>
+<div type="textpart" subtype="section" n="465" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>These are Strongyle, Euonymos, Didyme, Phoinicodes, Ericodes, Hiera of Hephaestus, and Lipara.</p>
+</div>
+<div type="textpart" subtype="section" n="476" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Cut by the Aonian] [trident] of Poseidon, the Boeotian one, since in Boeotia Poseidon was honored; whence also: "the sanctuary of Onchestos, a splendid grove of Poseidon"; or because of the strong [metal], for the iron from there is the best. And they say that Poseidon, favoring Iocastus the son of Aeolus, cut Sicily with iron, it having previously been a peninsula, so that he might have this for habitation, as Callimachus also says: "leaving the city of Rhegium, [he went to] Iocasteum of the Aeolians." Otherwise. Polyglochinus instead of having three corners. For if there are three, this is also many; but if there is not many, this is also not three; for the argument does not reverse. The trident of Poseidon had three points, since there are also three qualities of waters: salty, like that of the sea, sweet, like that of the rivers, and middle, like that of the lakes.</p>
+</div>
+<div type="textpart" subtype="section" n="482" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Ipygine with petrne] He speaks of the White Rock. For it is of the Iapygian region. And this rock exists near the Locrians.</p>
+</div>
+<div type="textpart" subtype="section" n="483" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of strong Diomedes] For previously Argos was named Hippion; now however it is called Argyrippa, as Lycophron says: "Argyrippa shall be granted as a full allotment of the Daunians to Phylamus the Ausonian; then after a short while and: they shall inhabit a name-bearing island in front." Going forth to Troy, Diomedes appointed Cometes, the son of Sthenelus, as guardian for his wife. Then Aphrodite, having become angry because of the wound, made the Aigialean woman love Cometes. Therefore, when Diomedes returned, she plotted against him. He however came to this island while wandering, and there he perished. Thus, the island of Diomedes, that which is called Diomedian. And it is near the Locrians.</p>
+</div>
+<div type="textpart" subtype="section" n="484" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of Chalsamene] for this reason he wounded her in the war while she was assisting Aeneas.</p>
+</div>
+<div type="textpart" subtype="section" n="493" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Ambrax was the son of a Thesprotian, from which both the gulf was named Ambracian and the city Ambracia. And there are two Corcyras, the one called now Phaeacian, at the beginning of the Adriatic, and concerning those within, the other called Meligunis. And the Phaeacian has two harbors, the one of Alcinous, the other of Hyllus. Therefore Callimachus says "Amphidymus is a Phaeax."</p>
+</div>
+<div type="textpart" subtype="section" n="496" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[From Chalcis] Chalcis is a city of Aetolia; and the Poet [says]: "Chalcis is the shore," namely the Calydonian.</p>
+</div>
+<div type="textpart" subtype="section" n="497" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of Achelous] For they say that the Echinades are embanked by the Achelous. It happened for Alcmaeon to inhabit an island which the sun had not seen.</p>
+</div>
+<div type="textpart" subtype="section" n="498" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Of Amnisos] Amnisos is a river of Crete; and Homer [says]: "he stood at Amnisos, where is the cave of Eileithyia."</p>
+</div>
+<div type="textpart" subtype="section" n="500" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He says Carpathos is on the other side, because it lies to the north. For Aigylla and others lie to the west of Crete, but Carpathos is toward the east, that is, on the other side of the west. Otherwise. Carpathos lies further east than Crete, which is why he also says toward the darkness toward the north. For Homer also said that Ithaca and the islands around it lie toward the darkness, and this one lies to the north of them. Homer [says]: "and she herself is low and furthest out in the sea, toward the darkness; but those nearby are toward the dawn and the sun."</p>
+</div>
+<div type="textpart" subtype="section" n="504" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[And the coast of Peze] He descends to the next parts of Rhodes lying toward the east. He describes the visible and higher parts of them.</p>
+</div>
+<div type="textpart" subtype="section" n="505" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Ialysos is a city of Rhodes. It is to be read quickly. And Homer [calls] Lindos Ialysos.</p>
+</div>
+<div type="textpart" subtype="section" n="506" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Sounion is a cape of Attica; and Aristophanes [says] "Sounion the cape of the Athenians."</p>
+</div>
+<div type="textpart" subtype="section" n="509" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[The city of Paphos of Aphrodite] it is called so by the Egyptian Hyon, who is the son of Kettes and ends with arrows. Kephalos, however, the son of Pandion and Hersé, living in Asia, had children Aoion and Paphos, who, having crossed over to it, founds the city Paphos, whose son Kinyras took possession of the island and Pygmalion the Phoenician, whose daughter Thymarete Kinyras marries, and begets Oxyporos and Adonis, whom he persuaded to say was snatched away by Aphrodite after he died under a boar, and having sent him, buried him in Byblos of Phoenicia by a river, which is called Adonis. Otherwise. Cyprus is further east than Rhodes; for that which [is] toward the dawn brought him back toward Rhodes, therefore toward the dawn of Rhodes. For it is to be concluded there. And as far as Pamphylia, the sea ends greatly in Pamphylia.</p>
+</div>
+<div type="textpart" subtype="section" n="510" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"The one toward the east"] Here he is mistaken; for there lies not a single island further east than Cyprus. It is necessary, therefore, as we have shown, to reverse the directions toward that which is indicated.</p>
+</div>
+<div type="textpart" subtype="section" n="517" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Of Europe indeed the [islands]"] He divided the islands of the Aegean sea into two, and he says that those which are of Europe lie for those entering into the well-named [places], while those which are of Asia are as many as lie similarly toward the right.</p>
+</div>
+<div type="textpart" subtype="section" n="520" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Makris sailed to Abantiades"] that is, Euboea. Thus Callimachus also calls Makris an Abantiad.</p>
+</div>
+<div type="textpart" subtype="section" n="522" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Pekarethos"] it is a Thracian city, which is not situated within the general scope of the chorography.</p>
+</div>
+<div type="textpart" subtype="section" n="523" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Ogygie"] From the beginning they honored Demeter greatly.</p>
+<p>"Shore of Demeter"] For Thasos is fruitful, as it were a forest, and by the change of d into th, Thasos; from this is the wealthy Thasian, and Thasos is also wealthy.</p>
+</div>
+<div type="textpart" subtype="section" n="524" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Samos"] There are three Samoi, and these are different. For there is Samos of the Cephallenians, Samos of the Ionians, and Samos of Thrace, which is also Samothrace and called Electris, for there Electra of the Atlantians begot Dardanos by Zeus.</p>
+<p>"The city Kyrbantion", that is, Kyrbantias. The city was called Kyrbantion from the fact that the mystery of the Korybantes is performed there.</p>
+</div>
+<div type="textpart" subtype="section" n="525" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Those of Asia"] the Cyclades lying before Asia are these. For they are found further west of it. Let it be granted that Asia extends as far as there. The remainder is the Aegean sea and is not Asia. And in the Aegean the Cyclades are first. He said them to be first in order; for they had preference over the others regarding the annual sacrifices in Delos. These Cyclades were colonized by the Athenians, and they appointed as governors Thersidamas for Keos, Alkenor for Siphnos, Naxians for Amorgos, Kynaithos and Eurylochos for Andros, Kestor and Kephalenos for Kythnos, Klytios and Melas for Paros, Antiochos for Delos, Archertimos and Teuklos for Naxos, Delon for Rhenaia, Hippomedon for Syros, and Hippokles for Mykonos. Otherwise. Having completed Europe together with Libya, he passes over to Asia, and first he comes from the Cyclades. And "around" instead of being around it, [he means] Delos.</p>
+</div>
+<div type="textpart" subtype="section" n="530" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Sporades"] because they lie scattered, or in contrast to the Cyclades they are called Sporades. And they are these: Donousa near Naxos […].</p>
+</div>
+<div type="textpart" subtype="section" n="533" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"To those the Ionides are adjacent"] The Ionides are adjacent to the Sporades; but they do not have the inscription on the tablet.</p>
+</div>
+<div type="textpart" subtype="section" n="534" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Hera"] For Hera is greatly honored in this Samos. And Samos was called Parthenie, because being a virgin she spent time there.</p>
+</div>
+<div type="textpart" subtype="section" n="536" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Pelleinaion is a mountain of Chios. But he says regarding Pelleinaion that it is not the island but the city.</p>
+</div>
+<div type="textpart" subtype="section" n="545" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>For there they suppose Achilles to dwell together with Diomedes.</p>
+</div>
+<div type="textpart" subtype="section" n="560" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Makrobion"] For these are colonists of the eastern Ethiopians or of the Hyperboreans.</p>
+<p>Around the cattle-rearing Erytheia and the current of Atlas dwell the god-like Ethiopians, the blameless sons of the long-lived ones; who once, after the death of the ignoble—which is to say the self-willed or over-proud or boastful—Geryon, as he excelled in courage, inhabited that place; for while he was living the island was uninhabited because of him. And Erytheia is called cattle-rearing because of the cattle of Geryon taken by Heracles; and the god-like Ethiopians either because the Hyperboreans are said to be long-lived or because, as god-like, he separates them from the others; for those of the west Ethiopians are unjust.</p>
+<p>And some say that the being called long-lived refers to the Hyperboreans, since Callimachus records regarding these also that the time is long (saying) and very long-lasting.</p>
+<p>561. That around the cape called Hiera the Cassiterides islands happen to be (around Europe). And the islands called the Cassiterides are ten in number, which he himself calls Hesperides. For there the origin of tin was seen. For Orgenia lies adjacent to Spain […].</p>
+</div>
+<div type="textpart" subtype="section" n="568" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Exceeding the others in size. Therefore he calls those near them not islands, but islets as a diminutive. Thus some of those of Britain are called Iuernia and Aluion, while the islets are mentioned anonymously.</p>
+</div>
+<div type="textpart" subtype="section" n="576" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Eribromon because of the sound occurring in their mysteries. Likewise also Priapus is said by Theocritus to be the same.</p>
+</div>
+<div type="textpart" subtype="section" n="579" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>They say Euan is a refrain performed in a hymn for the Dionysia. He says Dionysus is Eiraphiotes, because he was sewn to the thigh of Zeus. And others [say it is] from some city called Eiraphia.</p>
+</div>
+<div type="textpart" subtype="section" n="582" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Of the Britons they dwell rather in the more northern parts and Thule, where they say the sun, having reached the norths, extends the summer day for a long time. For there it makes the equinoctial day twenty hours and the night four, and in winter the opposite. From there, by addition, the time of the day increases and becomes greater than itself, until, having become at the summit, the northern pole results in the six-month day as well as night.</p>
+</div>
+<div type="textpart" subtype="section" n="586" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[There the sun is] always visible. For in summer the sun journeys through the northern parts; therefore there is the length of the days, for the sun shines thus toward that climate. In this way some have also explained the ambiguous passage in Homer: "but a continuous night is stretched out". And also: "and there are choral dances and the risings of the sun". For there the light becomes six-month long, both the nights and the days; that is to say, the day is six months long, and in the winter solstice the night is six months long, and vice versa when the sun is in the souths at the tropic of Capricorn. For from the vernal equinox until the autumnal equinox it makes the night six hours, but it does not set.</p>
+<p>Aoxon, so as not to set, because turning in a circle around this it does not set.</p>
+<p>And always visible because the norths are invisible. Rising, he says, the sun bends from the more northern parts until the meridian, and again comes toward the norths setting. And thus it happens for it to bend around the heaven. And when, he says, the sun is at the summer solstice, the whole cone is above, and there is produced for those there a six-month light, both the nights and the days.</p>
+<p>Until it comes, he says, to the Ethiopians, instead of until it comes into the equinoctial circle, which is at the beginning of the yoke. For nodding from there as if toward the Ethiopians it results for those at the northern ocean[...] pole by extending the night to be long. Perhaps therefore he calls the southern semicircle Ethiopians. For the one lying opposite is the northern.</p>
+</div>
+<div type="textpart" subtype="section" n="592" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[Koliada] of Aphrodite. Having defeated the Tyrrhenians, the Athenians took captives; and one woman of the Tyrrhenians loved one, and having fled she founded shrines to Aphrodite, naming her Koliada from the loosening of the ankles, or because, while another was sacrificing, she snatched the ankle-bone of the victim and placed it there.</p>
+</div>
+<div type="textpart" subtype="section" n="593" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Taprobane is an island of Africa, sacred and golden, in the Erythraean [Sea]. But Ptolemy calls this the Golden peninsula; and it lies in the land of the Indians.</p>
+</div>
+<div type="textpart" subtype="section" n="594" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He says that the Cancer lies there according to its own zone. And he called it Aithon, either because of the fiery nature of the beast, or because the sun, being in it, burns intensely. And according to the circle, either because of the circumambient motion or the summer solstice.</p>
+</div>
+<div type="textpart" subtype="section" n="607" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Ogyris is an island so called. Alexander mentions it in Asia, saying: "and there is a medium-depth island of the sea according to the Erythraean depths." It should be known that Herodian in the General [work] makes Ogyris heavy, claiming that those ending in -ris are sharpened in the feminine, except for Ogyris, panegyris, Thamyris.</p>
+<p>The king of the Erythraeans, from which the sea is named, was Deriadus, who opposed Dionysus on behalf of the Indians.</p>
+</div>
+<div type="textpart" subtype="section" n="609" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>sq. Ikaros is a sanctuary of Dionysus or Artemis or Sarapis because of the Apin, around the Persian sea. Tauropolio is from Tauropolis, a city so called. Some say that Aphrodite is celebrated there in this way, others Dionysus, others Artemis, and others Alexander, because of the horse Bucephalus. — It should be known that in Ikarios Tauropolio there is an oracle of Apollo, as Strabo says.</p>
+</div>
+<div type="textpart" subtype="section" n="620" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Asia is said to be named from the fact that it has much (esin). Others [say] from Asia, the mother of Prometheus; and Attica also was formerly called Asia, as Dionysius of Cyzicus records. However, it was also called Poseidonia, as Euphorion says; and with the coast having been sounded further, some indeed said that it is also called Asida, while others [said] it was named as an eponym of the Poseidones.</p>
+<p>But just as he said that the cone-like shape connects Europe to Libya, so again he says that Asia is shaped thus, if it is divided in relation to the two. That which is drawn twice instead of that which is scraped off; as he also said concerning those things, "sharp indeed the western, and broad the eastern under the middle"; whence also at the beginning he said, "not all are circuitous runners around, but on both sides it is sharper and more firm." — For Asia is extended as far as the columns of Dionysus. Completing this shape, as he said. Therefore also he said the following thus: beside the flow of the ocean's surge. Yet the ocean has no end, since it is a circle. For whatever the end of the circle is, this is also the beginning. It must be said therefore that in relation to the extremities of the land, the ocean must also be taken. For where some place is middle, the ocean is called middle, but where beside this, final.</p>
+</div>
+<div type="textpart" subtype="section" n="626" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Platamon is properly said of a sea having rocks lying beneath.</p>
+</div>
+<div type="textpart" subtype="section" n="629" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>It should be known that Ptolemy does not posit all of Europe and Libya to be enclosed by waters, but indeed all of Asia, except for the eastern parts.</p>
+</div>
+<div type="textpart" subtype="section" n="651" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Muses] Similar in the things of Apollonius: "Muses would be sub-teachers of song."</p>
+</div>
+<div type="textpart" subtype="section" n="666" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Some, however, understand that which is surging upon the Caucasus as receiving much snow, or that this river is frozen because of the Caucasus being blown upon from the north.</p>
+<p>He posits the Caucasus around the Cronian sea, and he wishes its parts to be the Riphean, and the Caucasus to be a section of the Taurus.</p>
+</div>
+<div type="textpart" subtype="section" n="672" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Agraulon race of sheep] And wishing to demonstrate the excessive cold of that place, he spoke of sheep being kept in courtyards; for cold does not come upon them unless winter becomes great, as Hesiod says: "not at all the wind, but since their hairs have grown thick, the force of the north wind does not pass through."</p>
+</div>
+<div type="textpart" subtype="section" n="681" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Around the Ister are the Sindoi, as Apollonius says.</p>
+</div>
+<div type="textpart" subtype="section" n="685" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Aretiades] or to the one descended from Ares. And he speaks to Agamemnon. For the lineage was from Pelops and Hippodamia of Oenomaus; and Oenomaus was a son of Ares. And he speaks to the most warlike Agamemnon, son of Ares. Having wintered as Aspledonians together with Ialmenus, they inhabited the places, as Pherecydes says. And some say that the Myrmidons, having wandered from Troy with Achilles, dwell there.</p>
+</div>
+<div type="textpart" subtype="section" n="687" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Charax says that the Argonauts sailed out with many ships, of which one ship, having wandered, arrived at the Maeotis. And those who landed, Telchis and Amphitos being charioteers of the Dioscuri, having remained there, established a settlement, from which it happened that those inhabiting there were called Heniochoi, whence also the city was said to be Dioscuria, about which he himself says: beyond the land of the Tyndaridae.</p>
+</div>
+<div type="textpart" subtype="section" n="699" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He wrote the accidental as the cause. For since it happens that those who migrate fight with the locals, the locals, until they seize the place, for this reason he says they have the grudge.</p>
+</div>
+<div type="textpart" subtype="section" n="700" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>It should be known that the Kamaritai were called so from round ships, called kamara, upon which they sailed.</p>
+</div>
+<div type="textpart" subtype="section" n="714" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The Ariani are a nation who dwell by the Erythraean, whom they say inhabit the plains around the Caucasus. But it is better to be written Arabiesknemidai; for being beside the Arabian, they dwell by the Erythraean. Of the Erythraeans who migrated from the Erythraean sea. And sapphire is produced among them, as he says in the Lithika: "and indeed a blue slab of sapphire was carved around the gulf of the Erythraean Arians."</p>
+</div>
+<div type="textpart" subtype="section" n="718" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>This one says that it is circular, but Ptolemy (Poseidonius?) says it resembles a wedge. — This Hyrcanian sea both Ptolemy and Aristotle in the Meteora posit to be an island and to be enclosed by land.</p>
+</div>
+<div type="textpart" subtype="section" n="724" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He said that the Heeroessa is in contrast to the Hesperia, which is clear.</p>
+</div>
+<div type="textpart" subtype="section" n="740" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Ryteras are called the archers or also the guards because of the word ryesthai, which is to guard and to save.</p>
+</div>
+<div type="textpart" subtype="section" n="745" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And he spoke of milk as white because of the thickness; for in that, no shadow is seen.</p>
+</div>
+<div type="textpart" subtype="section" n="752" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And these Seres, selling the seric cloth, are avoided having written the price on the sacks, and the merchant makes the offers from the inscription.</p>
+</div>
+<div type="textpart" subtype="section" n="772" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>This is therefore an overflow of the Alys, as Egypt is of the Nile.</p>
+</div>
+<div type="textpart" subtype="section" n="774" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>"Warm water" is written; inappropriately. For it is cold, as in the northern regions, as he himself says somewhere below.</p>
+</div>
+<div type="textpart" subtype="section" n="775" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Sinope was called so because of the fact that Sinope dwelt there and founded a city. For Apollonius records that Sinope deceived Zeus who was in love with her, along with whom she also asked for the virginity of Apollo and the river Halys, contrary to their expectation, according to a promise of payment for the intercourse. And Zeus, since she deceived him while he was wishing to come together with her, made her wander. She was received by the Thermodon, at the command of Zeus. — Concerning this Sinope, it has been said that Zeus and Apollo and Poseidon were her protectors. It was therefore determined that she should ask whatever she wished. And she, having asked for her virginity, [the] Zeus[...] caused her to migrate from her native land and to dwell in Asia, where, having dwelt, he named the place Oikoun, and there. According to the promise of the intercourse, she founded a sanctuary of Aphrodite. And she marries Doie, which this one desired. He commanded the Thermodon of Maeander, which is a river in Caria, and it makes Keladna, Kaunos, Byblida. Which Kaunos, not bearing it, refused to receive her.</p>
+</div>
+<div type="textpart" subtype="section" n="782" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>For he says that the hydatoissan is the greenish one, as the aeroessan is the dark one; and by the different additive he presented the different nature of the stone.</p>
+</div>
+<div type="textpart" subtype="section" n="791" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Sialodea] For Cerberus, being brought up from Hades by Heracles, having seen the light, vomited, as some say, a certain foam, which sprouted the aconite plant which happens to be poisonous in the land of the Mariandyni; for there are three descents to Hades; for Heracles descended from Taenarum into Hades and ascended from the descent of the Mariandyni.</p>
+</div>
+<div type="textpart" subtype="section" n="805" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Mysidosaies] He calls Mysida the Lesser Bithynia. There also is her city now called Olympia. And the Kios river is of Mysia, or rather of Lesser Bithynia.</p>
+</div>
+<div type="textpart" subtype="section" n="820" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Aeolian lands] These formerly dwelt in Thessaly, and they also received the Cadmeians who had been expelled by the Epigoni, who, not bearing the war of the neighboring Thessalians, came back to Thebes. From these, some crossed over to Lesbos. And these are Aeolians: Sangareis, Antandrioi, Tenedioi, Molossoi, Perraiboi, Ainianoi, Aithikes. They are called Aeolians because Orestes of Agamemnon campaigned against them[...] with various languages.</p>
+</div>
+<div type="textpart" subtype="section" n="822" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>After the Aeolians are the Carians, whom Ion mentions. These dwell in Caria, those who are now Thrakēsioi. They dwell in Caria in three [cities], Miletus, Priene, Myous; in Lydia in five, Ephesus, Lebedos, Colophon, Phocaea, Teos, Chlazomenae.</p>
+</div>
+<div type="textpart" subtype="section" n="825" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Miletus moreover was one of the distinguished men in Crete, from whom also a city there is called Miletus, who, after Minos had campaigned, having been torn away from Crete, descends into Lydia of Asia, where, having dwelt, he named the place Oikous, and founded a sanctuary of Aphrodite. He marries Doe, the daughter of Maiaodrus, from whom a river in Caria [is named], and he makes Keladon, but having begun, he buried the father of Oikous in the nearby island, where he himself also was resettled according to an oracle, and he named Miletus itself. A bridge separates the present Oikous and Miletus.</p>
+</div>
+<div type="textpart" subtype="section" n="827" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>That the Amazons made a sanctuary to Artemis in Ephesus, along with many others Callimachus also records. — Ephesus moreover is named either from a certain Ephesos who traded there and showed hospitality to those passing by and said that everything was sent toward Ephesos; or from Ephesos, a Lydia Amazon; or because she first honored Artemis and named her Ephesian; or because Theseus, having campaigned with Heracles for the girdle of Hippolyta, pursued the Amazons as far as Lydia and, finding them there having taken refuge at a certain altar of Artemis, happened upon the escape.</p>
+</div>
+<div type="textpart" subtype="section" n="850" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Calchas and Leontes and Polypoites, departing from Troy, came to Colophon. And Calchas, having been defeated in divination by Mopsos, ends his life for Apollo. Mopsos, leading them, arrives in Cilicia, and having married Pamphylē the daughter of Kabdēros and having reigned over the land, he called it Pamphylia, and founded a city called the Hearth of Mopsos.</p>
+</div>
+<div type="textpart" subtype="section" n="852" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Paradoxically in Aspendos they honor Aphrodite with the slaughter of pigs. Either because of Adonis they sacrifice a pig to her; for Ares, likened to a pig, killed him. Or because, when Mopsos was going out on a hunt, he desired to sacrifice the firstling to her, and having hunted a pig, he sacrificed it to her.</p>
+</div>
+<div type="textpart" subtype="section" n="870" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>For it is told that Bellerophontes once, having mounted the horse called Pegasus, who happened to be from the herd of Helios, wishing to ascend into the sky because of his arrogance, having been cast down by the god, fell upon the earth together with the horse, as the horse's wings failed. Therefore, and as the first to tread that land, he left such a name in it, where they say Sardanapalus is also buried. There also is the Alēion plain, which the Poet also mentioned. And it is said that Sardanapalus founded Tarsus and Anchiale in one day. Otherwise. Poseidon mated with Medusa, one of the Gorgons. This woman contended regarding beauty with Athena. And she, having given to Perseus the winged sandals of Hermes and the cap of Hades, caused him to cut off her head. And Pegasus emerged from her blood, whom Bellerophontes, having taken, wished to ascend into the sky, and having been brought down, he was cast down, and wandered later in a frenzy.</p>
+</div>
+<div type="textpart" subtype="section" n="875" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Soloi, a city of Cilicia. Soleu conquered it. There is also a city of Cyprus called Soloi, and the ethnonym is Soleios. But Lyrnessus, according to Ptolemy, does not lie in Cilicia, but in Pamphylia.</p>
+</div>
+<div type="textpart" subtype="section" n="907" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And he calls a part of it Koilē, which even until now they name Koilē. And he speaks of the three Syrias, and what happened concerning the three is set forth. They call Koilē Syria the lands beyond Antioch and Apamea; and Assyrians those beyond Cappadocia and Mesopotamia; but Syria was called so from Syru the Ethiopian, and others from Syru the Chaldean; some call the coastal Syria from Cilicia as far as Pelusium, which was formerly called Cilicia; and others say the Assyrians are those around Babylon. — Phoenicians are called so because they are descendants of the Erythraeans; for these are settlers of the Erythraeans. And those among the Arabs are descendants of those near the Erythra, those outside toward Syria and not of the Eudaimones.</p>
+</div>
+<div type="textpart" subtype="section" n="909" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>How then did he say above concerning the Egyptians, who were the first to measure the world by lines? And we say that some [did so] for astronomy and others for commerce, and some cut [the lines] by circles, while others attended only to the movement of the stars.</p>
+</div>
+<div type="textpart" subtype="section" n="910" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Elaia, a city of Asia, Aeolian, a colony of the Pergamenes, which was also called Danos, the foundation of Menestheus. There is also another [city] Elea with the psilon epsilon, from which are the Eleatae, while from the former are the Elaitai. There is also a Phoenician city Elaia between Tyre and Sidon, according to Philo; and a colony of Bithynia, near Mysia; there is also a harbor of Ethiopia and three islands.</p>
+</div>
+<div type="textpart" subtype="section" n="911" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Thus says Helladius; for the well is called behr among the Assyrians. And others [say] that they call the strength of Byblos by this name. — Bostrenos is a river of Sidon, from which the city Bostra was also named.</p>
+</div>
+<div type="textpart" subtype="section" n="912" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Byblis is said to be a most ancient city, and that the books deposited in it were preserved untouched, and on this account [...] the Phoenicians made it famous, because they preserve the books among them; and others say that Isis, having come from Egypt, arrived there and, having lamented Osiris, placed the diadem of the head upon him, it being papyrus from the papyrus growing in the Nile; or that much papyrus grows there, or rather papyrus.</p>
+</div>
+<div type="textpart" subtype="section" n="916" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Temmeam or rather the great narrows. For he speaks properly of the passages and the narrows of the forests. As for Daphne, some say it is Laodicea, and others [say] it is a suburb of Antioch.</p>
+</div>
+<div type="textpart" subtype="section" n="923" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And there are two Arabias, the one eastern, fragrance-bearing, between the Persian and Arabian seas, and the other more western, bordering on the west with Egypt and on the north with Syria.</p>
+</div>
+<div type="textpart" subtype="section" n="926" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And Elana is a city in the innermost place of the Arabian Gulf. Those who dwell there are called Elasioi.</p>
+</div>
+<div type="textpart" subtype="section" n="946" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>The [word] etanysen is not to be understood instead of enedysato, but instead of exekremase.</p>
+</div>
+<div type="textpart" subtype="section" n="970" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>This extends from Lebanon as far as Sinope of the Pontus through Cappadocia into the interior. The coastal and more western [lands] are Assyrians, and those toward the east are Armenians as far as the Pontus. For Armenia and Mesopotamia and Media, all these are of Assyria.</p>
+</div>
+<div type="textpart" subtype="section" n="988" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Thontis] This is nitre-bearing, into which the Tigris is carried from Mount Nifas, preserving its stream unmixed because of the acidity, from which it is also named, since the Medes call the arrow Tigris. According to the depth of the lake, having fallen into a pit, having been held underground for a long time, it rises again according to Chalwanitis. From there it descends to the monument of Semiramis, and having Mesopotamia on the right, it exits through Seleucia into the Persian Gulf. And the journey of seven days from Euphrates to Tigris becomes 180 miles.</p>
+</div>
+<div type="textpart" subtype="section" n="995" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Keronycha] some understand it as one using horn and nail, and others say it is sharp-horned, as the nail here denotes sharpness just as we say a mountain is sharp-nailed.</p>
+</div>
+<div type="textpart" subtype="section" n="1007" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Belos is said to be from Zeus and from Io. And the divine scripture mentions him, naming him Bela. Either he is Zeus himself (for this is Zeus among the Persians), or he is the same as the brother of Agenor, concerning whom it was used for them, that they will be overthrown when his monument is unearthed. And that which she adorned with silver, either at the entrances or at the idols or at the projections; or that it has a yellow color or that it is according to the nature of the metals.</p>
+</div>
+<div type="textpart" subtype="section" n="1013" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>He calls a rock Ophietida, or the tomb of Belos, which they established having a serpent on the right, or a rock called odonto because of the variegated, notched carving deviated from the natural parallel, from which also serpent-columns are quarried.</p>
+</div>
+<div type="textpart" subtype="section" n="1052" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Ausoniu] of Nero. For during this [time] Dionysius flourished. For they elected Krasson as general of the Romans, whom Augustus punished after subjugating them, as they did not even set up a king without the Romans. After a long time the law has been dissolved.</p>
+</div>
+<div type="textpart" subtype="section" n="1053" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Perses becomes a son from Andromeda, whom the foster-father Cepheus, nourishing him with himself, named Perses, and at the end he left to him the rule of the Cephians. But Chaldeans, having attacked him, drove him out of the land. He, bringing with him not a few of the Cephians, departed into the nation of the Argives, and having found them in strife, adding himself to one side he prevails, and names the Persians after himself. And he had a son Achaemenes, from whom the Persians were called Achaemenids.</p>
+</div>
+<div type="textpart" subtype="section" n="1074" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Water from the Indus, drawing from the Indians, goes to Susa through unknown ways. And no one drinks from it except the king.</p>
+</div>
+<div type="textpart" subtype="section" n="1082" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Some read as far as the Persian, placing a middle accent there, and thus they say the following: "beside the Persian stream, that which is into the ocean," since the Red Sea, being the easternmost, is near the ocean; as regarding the stream of the Persian sea, the Carmanians dwell.</p>
+</div>
+<div type="textpart" subtype="section" n="1093" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Patale as the Priene; but some say Patale with an acute accent.</p>
+</div>
+<div type="textpart" subtype="section" n="1097" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[of] Parnesos] The better of the copies write Parpanisaon with a proparoxytone accent, it being an Indian mountain, or Parpamisson with an acute accent through the m.</p>
+</div>
+<div type="textpart" subtype="section" n="1098" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Arihenes] all of them being called similarly Arihenes; for he said above "of the Erythraean Arihenes"; all the Arihenes being called similarly; but nevertheless there are many starting points and paths of life for men.</p>
+</div>
+<div type="textpart" subtype="section" n="1105" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>[of] Sapphire] He says there are two kinds of sapphires, that which is yellowish and that which is blue.</p>
+</div>
+<div type="textpart" subtype="section" n="1115" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Sand] that which is called gold-bearing, from which the gold is smelted.</p>
+</div>
+<div type="textpart" subtype="section" n="1125" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>And the winding places he calls lush meadows.</p>
+</div>
+<div type="textpart" subtype="section" n="1126" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Kenchros] A kind of spice is the kenchros. [of] Erythraean] It grows in the Red [region].</p>
+</div>
+<div type="textpart" subtype="section" n="1131" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Rhombos here is a geometric shape, having four sides as diameters, just as some wooden thing of the placement of the sides constitutes such a shape of a rhombus. There is also a fish called a rhombus; there is also a certain wheel called a rhombus, which they strike by turning it and hitting it with a strap. There is also a rhombus and a wheel of the sorcerers according to Theocritus, being enchanted in the turning.</p>
+<p>1139. Hydespou Chrysippe, through [the wrath] of Aphrodite, falling into desire for the father of Hydaspes and not restraining loves contrary to nature, in the depth of night came together with the aforementioned, with the nurse cooperating. Concerning the things that happened, therefore, the king, having become despondent, kept the old woman who had ambushed him alive, but having crucified the daughter, through an excess of grief he threw himself into the river Indus, which from him was renamed Hydespes; it is carried from there in India into the Saronic Arotas. It produces within itself stones called lamps; it is oily in color and very rough; as the moon waxes, it is found to the melody of flutes. Those who happen to be in a prominent position make use of it. And there, near the places called the Gates, a plant similar to the heliotrope is found; grinding this with the mortar by means of heat (they are also found) and they anoint themselves and safely and nobly endure the greater heat. And the locals, having nailed the prostitutes who behave impiously to crosses, throw them into it, having sung the hymn of Aphrodite. And every year they bury a condemned old woman by the hill named Therogonon; for as soon as the old woman is buried, a multitude of reptiles comes out from the height and eats the surrounding irrational animals.</p>
+</div>
+<div type="textpart" subtype="section" n="1151" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Aornin] because it does not receive birds from the great height or because of the heat of the sun, since there it first rises, and they do not endure its heat.</p>
+</div>
+<div type="textpart" subtype="section" n="1154" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Elassonto] the fawns of the Bacchants were changed into snakes or aspis; and their girdles, which were the size and vines of a grapevine, or the zone, were changed into dragons. And the lenai of the Bacchants were crowned with woolly fleeces which were a sacred crown; or from the lenoi of the sacred vessels belonging to Dionysus because of the abundance of the grapes; and from the lenos Lenaeus is called; or from the helinoi of the grapevine of many shoots; or that each thing that is worn as a girdle by them or that such a thing is grown by nature.</p>
+</div>
+<div type="textpart" subtype="section" n="1165" xml:base="urn:cts:greekLit:tlg5019.tlg001.kit-eng1">
+<p>Ismenoiou] Ismenos is a river of Boeotia in the city of Thebes. For the son of Amphion and Niobe, having been shot by Apollo and being pursued by pain, threw himself into the river, from which it was named Ismenos.</p>
+<p>It must be known that there are twelve winds; and they arise from the four extremities, the easts, the wests, the north, and the south. First is Apheliotes, second Caecias, third Borras who is also Thrax, fourth Aparctias, fifth Thrascias, sixth Iapyx, seventh Zephyros, eighth Lips, ninth Libonotos, tenth Notos, eleventh Euronotos, twelfth Euros.</p>
+<p>From the Sanctuary of Zeus Ourios, or rather from the mouth of the Pontus, which is called the Sanctuary, the five-mouthed Ister river of the Pontus, 680 stadia, becoming 136 miles.</p>
+<p>And from the Borysthenes river, which is also called Danapreus, to the Sanctuary of Zeus Ourios, 564 stadia, 112.8 miles.</p>
+<p>And from Chersonesos to the Sanctuary of Zeus Ourios 700 stadia, 140.5 miles.</p>
+<p>And from the village of Porthmia, which is at the end of the parts of Europe of the Pontus and at the mouth of the Maeotis lake, or the Cimmerian Bosporos, to the Sanctuary of Zeus Ourios 10,400 stadia, 2080 miles.</p>
+<p>From the Sanctuary of Zeus Ourios to the city of Amisos, 2500 stadia, 500.5 miles. And from Amisos to the Phasis river 357 stadia, 71.4 miles. And from the Phasis river to the mouth of the Maeotis lake 4850 stadia, 970.5 miles. The entire circumnavigation of the Euxine Pontus becomes, from the right parts of Asia of the Pontus (the furthest ones) and those of Europe of the same name to the Sanctuary, 25,670 stadia, 5134 miles. And the circumnavigation of the Maeotis lake, into which the Tanais river flows, 9,000 stadia, 180 miles.</p>
+<p>The stadion is such as to have a length like that of the hippodrome. Seven and a half of such make one mile.</p>
+<p>That the circumnavigation of the earth is 12,000 stadia, as it seems to Eratosthenes.</p>
+<p>That the ocean is divided into four seas: into the Atlantic, the Cronian which is also called the Dead, the Indian, and the Erythraean or Ethiopian.</p>
+<p>That there are four gulfs from the western sea until Pamphylia; and from the Cronian sea into the Caspian which is also called the Hyrcanian, the Persian gulf is opposite the Caspian and the Arabian.</p>
+<p>The first sea beginning from the west is the Iberian; second, following this, the Gallic; third next is the Ligurian; fourth next to this toward the south is the Cyrnic; fifth southwards of this is the Sardian; sixth following this toward the south is the Tyrrhenian; seventh more easterly than this turning in a curve is the Ionian; eighth the Cretan; ninth the Euxine sea.</p>
+<p>Libya comes from Gadir and ends in Ethiopia, the land of the Eremians.</p>
+<p>That there are four Neapolises: first of Africa, second of Campania, third of Syria, fourth of Aetolia.</p>
+<p>That the Cyclades islands are seven: Siphnos, Cythnos, Paros, Seriphos, Naxos, Amorgos, Delos.</p>
+<p>That the Sporades islands are sixteen.</p>
+<p>That they say Hyrcania is crossed in three months.</p>
+<p>That the part of Asia beyond the Caspian sea and the Persian gulf is narrow.</p>
+<p>That the Caspian gates are two rocks like gates, or two mountains.</p>
+<p>That Sinope belongs either to the Assyrians or to the Paphlagonians.</p>
+<p>That the length of the Pontus is 104 stadia, and the width 70.</p>
+<p>Of the Propontis the width is 500 stadia, and the length 800 stadia.</p>
+<p>That the Phoenicians, having first invented letters, transferred them to the Greeks.</p>
+<p>That four general winds blow: first from the north the Boreas, second from the south the Notus, third from the east the Apheliotes, fourth from the west the Zephyrus. And beside each of these two are situated, so that all together they are twelve.</p>
+<p>Egypt resembles a triangular delta, and Alexandria a military cloak, and Italy an ivy plant, but Naxos a vine leaf.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

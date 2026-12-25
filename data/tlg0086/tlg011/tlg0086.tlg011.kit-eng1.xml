@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>22 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg011.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 370,071 source words in 1,476 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="370071"/><measure type="passages" quantity="1476"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/172/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg011.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg011.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 d607e79fb5a9d56117144049ad8f9fd39371aaadeef9b2e11419c0752d98d7da, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4b7a1be108eea71a, chunks 323452a570369fab, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg011.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>α′. To Philip.</head>
+<p>Those who take up leaderships for the benefit of the governed do not entrust their rules, which are accustomed to fall away, to chance nor even to nature, but they place great confidence in the virtues, governing well and very wisely. For nothing among humans is stable, and nothing is strong that the sun with a rough inclination alters and transfers by evening. Varying all lives as if by the acting of tragedies, chance rearranges our misfortunes, unless we should deny the truth that just as it happens for each thing growing from the earth to bloom at some time, so also it happens for men to bloom, and for their peaks, being attained in certain times, to differ greatly from those of others. Therefore, strive neither to stand over Greece more tyrannically nor to be more grave in words; for the former is a sign of arrogance, and the latter is a proof of an admitted lack of will. For it is necessary that those who possess intellect among the rulers should be wondered at not because of the rules but because of the rulers, so that when chance falls away they may be worthy of the same praises. As for the other things, fare well, directing the soul toward philosophy and the body toward health, and being attentive.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>β′. To Alexander.</head>
+<p>I am at a loss as to from what or from what kind of beginning I should start with you, for whatever I turn my mind toward while observing, everything appears to me great and wonderful, and I see nothing worthy of oblivion, but rather of memory and of exhortation. None of these things will time obscure; for the beautiful exhortations and encouragements of teachers have the age as their spectator. Therefore, I attempt to set the beginning not toward arrogance but toward beneficence, of which nothing is by nature greater than that which exists in life. Therefore also the mortal part of nature, often being dissolved by necessity, has acquired incorruptible memory because of the greatness of its works. Have therefore this conception of these things; for you were not brought up without reason, as some who were incongruously disposed even in their opinions. For you have both an honorable lineage and a paternal kingdom and a secure education and a conspicuous reputation, and by as much as you differ in the starting points of luck, by that much also you must excel in the virtues of the beautiful; and as for other things, do indeed those things which are advantageous, and bring to completion those things which are esteemed.</p>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>To Philip.</head>
+<p>Many of the philosophers have prepared the act of benefiting to be equal in share to god; for, as it is simple to say, the giving and repayment of gratitude holds together the lives of human beings, some giving, some receiving, and some again repaying. Therefore it is beautiful and just to pity all those who are undeservedly unfortunate; for pity is a sign of a gentle soul, while harshness is of an uneducated one; for it is shameful and wretched to behold virtue being unfortunate. From this I also praise our acquaintance Theophrastus saying that gratitude is not to be neglected and that it is beautiful to bear the fruit of the praise from those who have fared well. For this reason it is necessary for those of human beings who possess intellect to bestow it upon many, believing that, apart from the good reputation, this will be a kind of safeguard for them in the changes of affairs, and that if not all, at least one of those who have been benefited will return the gratitude. From this strive to be eager in acts of benefiting, but a restrainer of the passions; for one thing is both royal and gentle, while the other is both barbarian and hateful. As for other things, do as you may judge, not overlooking the votes that are most advantageous.</p>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>δ′. To the same person.</head>
+<p>Those who have divided the wealth of kings through prudence and having touched the heights of the stars benefit others not only while remaining citizens in the same times, but also observing the instability of fortune, they treasure gratitude toward both sides, wishing in prosperous times to participate in honor (for honor is proper to virtue, but in accidents it is a help; for misfortunes judge the necessary things of the beautiful first. For the clearest test of goodwill is the time of fortune; for it demands not words but deeds appropriately, for the sight of those who wish one well is as if land appeared in a storming sea. For every fortune falling as it were in a desert is truly a target set out for those choosing to war or to wrong or to slander, but only the conduct of the serious does not deny the volatility of fortune, and reasonably arranging all that falls upon it according to the better things of Plato, it is well disposed, why also you should be cautious of the speed of affairs and keep the cycle of downfall and calculate the votes in living; for the spontaneous rush carries many things to life and makes autonomous inclinations. Give repentance to those who are ignorant, and distribute favors readily to those who wish one well; for doing these things not once but throughout, one preserves most securely and without danger the joints of the habits of leadership. As for great things, little has been said; as for you, almost everything has been said.</p>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>ε′. To Theophrastus.</head>
+<p>Immediate injustice has turned out to be more easily resolved than long-standing injustice; for the former has both its memory and its harm for a short time, whereas the latter, growing old and becoming accumulated, prepares an eternal hatred from ill-will; and in the former case, having often given an account, we have found a calming, but in the latter, even after dividing the storms, we have seen the crossing to be a disturbance and distress. Therefore I say that in friendship one must above all not commit injustice, for the excuse does not have a reasonable character; but if one does, having done this unintentionally, the hatred must be dissolved more quickly; for not to commit injustice is perhaps beyond human capacity, but to save one who has erred brings about something noble, and this is very much characteristic of a stable intellect.</p>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg011.kit-eng1">
+<head>ς′. Aristotle to King Alexander, wishing him well.</head>
+<p>You wrote to me concerning the lecture notes, thinking that it is necessary to guard them in secrecy. Be, therefore, regarding them both as if they were published and as if they were not; for they are intelligible only to those who have heard us.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

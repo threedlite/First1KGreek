@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg041.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 322,702 source words in 1,360 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="322702"/><measure type="passages" quantity="1360"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Aristotelis Opera</title>
+            <author>Aristotle</author>
+            <editor>Immanuel Bekker</editor>
+            <imprint>
+              <publisher>Oxford University Press</publisher>
+              <pubPlace>Oxford</pubPlace>
+              <biblScope unit="vol">3</biblScope>
+              <biblScope unit="pp" from="243" to="276">243-276</biblScope>
+              <date>1837</date>
+            </imprint>
+          </monogr>
+  <ref target="https://archive.org/stream/aristotelisoper03arisuoft">Internet Archive</ref>
+        </biblStruct>    
+        
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg041.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg041.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 1c488b74f3ad121ca5788d6705327ff46ca5225810943723de85f71ec489ca17, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+        <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units db53c5c9e263b3d0, chunks 267182a15797203e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg041.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<head>ON SENSATION AND SENSIBLES.</head>
+<p>Since it has been distinguished concerning the soul in itself and concerning each of the powers according to its part, it is possible to make an investigation concerning animals and all things having life, which are their particular and which are their common activities. Let the things said concerning the soul be assumed, and let us speak concerning the remaining things, and first concerning the first things.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>It seems that the greatest things, both the common and the particular of animals, are common to the soul and the body, such as sensation and memory and anger and desire and generally appetite, and along with these pleasure and pain; for these things exist for almost all animals.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>Along with these, some things are common to all who participate in life, and some to certain animals. These happen to be the greatest, being four pairs in number, such as wakefulness and sleep, and youth and old age, and inspiration and expiration, and life and death; concerning which it must be considered both what each of them is, and for what causes it happens.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>It is natural also to see the first principles concerning health and disease; for neither health nor disease is possible for those deprived of life. Therefore almost most of those concerning nature and of the physicians who pursue the art more philosophically, some end in the things concerning medicine, and some, starting from the things concerning nature, begin concerning medicine.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>That the things said are common to both the soul and the body is not hidden. For all things happen either with sensation or through sensation; some of the affections happen to be of this, some habits, some guards and salvations, and some destructions and deprivations. That sensation happens for the soul through the body is evident both through reason and without reason.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>But concerning sensation and the act of sensing, what it is and why this affection happens to animals, it has been spoken of previously in the things concerning the soul. For to animals, insofar as each is an animal, it is necessary for sensation to exist; for by this we distinguish the animal from that which is not an animal.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>Now, specifically according to each, touch and taste follow all by necessity: touch for the reason mentioned in the things concerning the soul, and taste because of nourishment; for this, concerning nourishment, distinguishes the sweet and the bitter, so that it may flee the one and pursue the other, and overall the juice is an affection of the nutritive part.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>But the sensations through external things that are mobile for them, such as smell and hearing and sight, exist for all for the sake of salvations, so that they may pursue nourishment by perceiving it beforehand and flee the bad and the destructive things; and for those who also happen to have intelligence, for the sake of the good; for they report many differences, from which there arises both the intelligence of the intelligible things and that of the practical things.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>Of these, for the necessary things, sight is better and in itself, but for intelligence and by chance, hearing.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>For the power of sight reports many and all kinds of differences because all bodies participate in color, so that through this one perceives most especially the common things (and by common I mean shape, size, motion, number); but hearing reports only the differences of sound, and for a few, those of voice.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>But by chance, hearing is the part that contributes most to intelligence. For discourse is the cause of learning, being audible, not in itself but by chance; for it is composed of names, and each of the names is a symbol.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:1">
+<p>For this reason, those who are blind are more intelligent than the deaf among those deprived of either sensation from birth. Concerning the power which each of the sensations has, therefore, it has been spoken of previously.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>As for the parts of the body in which it is by nature for the sense organs to be located, some seek according to the elements of the bodies; and not succeeding in bringing together five where there are four, they are perplexed concerning the fifth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>But all make sight fire, because they are ignorant of the cause of a certain phenomenon; for when the eye is pressed and moved, it seems that fire flashes forth; this is by nature found to happen in the dark, or when the eyelids are closed; for darkness occurs then also. This has a difficulty and another.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>For if it is not possible for the sensing and seeing subject to be unaware of something being seen, it is necessary that the eye see itself. Why then does this not happen to one who is at rest?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>The causes of this, both of the difficulty and of the appearance that sight is fire, are to be taken from here. For smooth things are by nature found to shine in the dark, though they do not produce light; and the so-called black and middle part of the eye seems smooth. And this seems so when the eye is moving because it happens as if the one becomes two. This is produced by the rapidity of the motion, so that the seeing and the seen seem to be different.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>Therefore it does not happen unless this occurs rapidly and in the dark; for the smooth is by nature found to shine in the dark, such as the heads of certain fish and the opacity of the cornea; and when the eye changes slowly, it does not happen so that the seeing and the seen seem at once to be one and two.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>In that way the eye sees itself, just as also in reflection; for if it were fire, as Empedocles says and as is written in the Timaeus, and seeing happened by the exit of something as from a lamp of light, why would sight not also have seen in the dark?</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>But to say that it is extinguished in the dark while issuing, as the Timaeus says, is completely void; for what is the extinguishing of light? For the hot and dry is extinguished either by the moist or the cold, such as the fire and the flame seem to be in the coals, of which neither appears to be present by means of light.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>If however it is present but escapes us because it is calm, it would be necessary for the light to be extinguished both by day and in water, and for darkness to occur more so in ice; for the flame and the burnt bodies suffer this; now however nothing such happens.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<lg><l>Empedocles seems to believe that one sees when the light issues, as has been said before; for he says thus:</l></lg>
+<lg><l>As when some man, mindful of his journey, armed a lamp,</l></lg>
+<lg><l>through a winter night with the brightness of burning fire,</l></lg>
+<lg><l>having touched various winds with unwearied lamps,</l></lg>
+<lg><l>which the breath of winds scatters without ceasing,</l></lg>
+<lg><l>but light piercing through outside, as much as it was thinner,</l></lg>
+<lg><l>it shone with rays according to a straight departure;</l></lg>
+<lg><l>and thus then the nimble fire worked in a mixture</l></lg>
+<lg><l>was enclosed by thin curtains in a circular vessel;</l></lg>
+<lg><l>the depths of water surrounding it were uncovered,</l></lg>
+<lg><l>but fire piercing through outside, as much as it was thinner.</l></lg>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>At times therefore he says that one sees thus, and at other times by the effluences from the things seen. Democritus says well that it is water, but he does not say well that he thinks seeing is the appearance; for this happens because the eye is smooth, and it is not in that but in the seer; for the affection is reflection.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>But in general concerning the appearing things and reflection nothing was yet clear, as it seems. It is also absurd that he did not think to wonder why the eye alone sees, and nothing of the others in which the images appear. That the sight is of water is true, but seeing does not happen because it is water but because it is transparent; which is also common to air.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>But water is more well-preserved and more easily obtainable than air; therefore the pupil and the eye are of water. This is also evident from the facts; for the fluid flowing from those that are decaying appears to be water, and indeed in all embryos it surpasses in coldness and in brightness.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>And the white of the eye is in those who have blood more thick and fatty; which is for this reason, so that the moisture may remain undisturbed. And for this reason the eye is the most delicate part of the body; for no one has yet toughened that which is inside the eyelids. Of those without blood, the eyes are hard-skinned, and this constitutes the covering.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>It is entirely irrational that the sight, as it seems to some, should go out to see, and extend as far as the stars, or extend until it grows together with something, as some say. For it is better that the eye grow together in the beginning. But even this is improbable; for what is this growing together, light toward light? Or how is it possible to exist? For the random does not grow together with the random.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>And how is the inside toward the outside? For the membrane is between. Concerning the fact that one does not see without light, it has been spoken of in other places; but whether light or air is between the thing seen and the eye, the motion through this is what produces the seeing. And it is reasonable that the inside is of water; for water is transparent.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>It is seen, just as outside not without light, so also inside; therefore it must be transparent. And it is necessary for it to be water, since it is not air. For the soul or the sense-organ of the soul is not at the outermost part of the eye, but it is evident that it is inside; therefore the inside of the eye must be transparent and receptive of light.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>And this is also evident from the things that happen; for already some who have been struck in war near the temple in such a way that the passages of the eye were cut off, it seemed that darkness occurred as if a lamp had been extinguished, because it is as if something brighter had been cut off from the transparent part, that which is called the pupil.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>Thus, if any of these things happen, as we say, it is evident that this method must be employed in attributing and assigning each of the sense-organs to one of the elements. The visual part of the eye is to be considered water, and that which is sensitive to sounds air, and smell fire.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>For that which is smell in actuality is the olfactory faculty in potency; for the sensible makes the sensation act, so that it is necessary for it to exist in potency first. Now smell is a kind of smoky exhalation, and smoky exhalation is from fire.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>Therefore also in the place around the brain is the specific sense-organ of smell; for the matter of the cold is warm in potency. And the genesis of the eye has the same method; for it has been constituted from the brain; for this is the most moist and coldest of the parts in the body.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:2">
+<p>The tactile faculty is earth. The gustatory faculty is a kind of form of touch. And because of this, near the heart is the sense-organ of both of them, of taste and of touch; for this is opposite to the brain, and it is the warmest of the parts. And let the parts of the body that are sensitive be distinguished in this method.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>As for the sensibles according to each sense-organ, such as I say color and sound and smell and savor and touch, it has been spoken of generally in the works on the soul, what their function is and what the activity is according to each of the sense-organs; but what it may be necessary to say about any of them, such as what is color or what is sound or what is smell or savor, and similarly also concerning touch, is to be examined, and first concerning color.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Now each is spoken of in two ways, one in actuality and the other in potency. Thus, how color and sound in actuality are the same or different for the sensations in activity, such as sight and hearing, has been spoken of in the works on the soul; but what each of them being will produce the sensation and the activity, let us now say.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>For as it has been said concerning light in those works, that it is the color of the transparent according to accident; for when something fire-like is present in a transparent, the presence is light, and the privation is darkness.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>That which we call transparent is not proper to air or water nor to any other of the bodies so called, but it is a certain common nature and power, which is not separate, but is in these, and exists in other bodies, in some more and in some less. For just as it is necessary for there to be something last among bodies, so also for this.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Now the nature of light is in the indeterminate transparent; but the last of the transparent in bodies, if indeed it were anything, it is clear that this is the color, which is evident from those things that happen. For color is either in the limit or is a limit; therefore also the Pythagoreans called the appearance color.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>For it is indeed in the limit of the body, but it is not something the limit of the body, but one must consider it to be the same nature, which is colored without, so also within. And both air and water appear to be colored; for brightness is such a thing.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>But there, because of being in the indeterminate, neither air nor the sea has the same color from nearby and approaching as from afar; but in bodies, if that which contains it does not cause it to change, the appearance of the color is defined. It is clear, therefore, that the same thing is receptive of color both there and here.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>The transparent, therefore, insofar as it exists in bodies (and it exists more and less in all), makes it participate in color. Since color is in the limit, it would be in the limit of this. So it would be color, the limit of the transparent in a defined body.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>And of the transparent things themselves, such as water and if anything else of this sort, and for as many as it appears that a proper color exists in the limit, it exists similarly for all. It is possible, then, for that which also produces light in the air to be present in the transparent, and it is possible for it not to be, but to be lacking. Just as there is light and darkness there, so in bodies white and black come to be.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Concerning the other colors, while we are already distinguishing how they may happen to arise, it must be said. For it is possible, when placed against one another, for the white and the black to be such that each is invisible because of smallness, but that something visible arises from both in this way.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>For this is capable of appearing neither white nor black; but since it is necessary to have some color, and neither of these is possible, it is necessary for it to be something mixed and some other form of color.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>It is possible, then, to assume in this way that there are more colors than white and black, and many in number; for they can lie against one another three to two, and three to four, and according to other numbers, and overall some according to no ratio, but according to some excess and asymmetrical deficiency, and these have exactly the same manner as the harmonies; for the colors in rational numbers, just as the harmonies there, seem to be the most pleasing of colors, such as the bright yellow and the crimson and a few others like these, for which reason also the harmonies are few, while the other colors are not in numbers, or else for all colors to be in numbers, some ordered and some disordered, and these themselves, when they are not pure, to become such because of not being in numbers.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>One way of the generation of colors is therefore this, and another is the appearing through one another, as for instance those who paint sometimes do, when they smear one hue over another more vivid one, just as when they wish to make a phenomenon in water or in air, and as for instance the sun appears white in itself, but through mist and smoke it appears crimson.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Many hues will also be thus in the same way as that which was previously stated; for there would be a ratio of those on the surface to those in the depth, and some would be not in ratio at all.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Therefore, to say, as the ancients do, that the hues are effluences and are seen because of such a cause is absurd; for they necessarily make the sensation through touch in any case, so that it is immediately better to say that the sensation happens by the moving of the medium between the sensation by the sensible, by touch and not by the effluences.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Regarding those lying opposite one another, it is necessary, just as magnitude takes an invisible size, so also an imperceptible time, so that the movements arriving may escape notice and it may seem to be one because of appearing at once. Here however there is no necessity, but the color on the surface, being motionless and being moved by the underlying thing, will not make the movement similar. Therefore it appears different and neither white nor black.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>Thus if it is not possible for there to be no invisible magnitude, but everything is visible from some distance, and this would be a mixture of colors. And in that way nothing prevents some common hue from appearing to those from afar; for whether there is no invisible magnitude is to be examined later.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>But if there is a mixture of bodies not only in this way as some suppose, by placing the smallest things opposite one another, which are hidden from us through sensation, but entirely in every way and in all respects, as has been stated generally about all things in the section concerning mixture.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>For in that way only those things are mixed which it is possible to divide into the smallest parts, such as humans, horses, or seeds; for of humans there is a smallest human, and of horses a smallest horse; so that by the placing of these opposite one another the multitude is mixed from both; but we do not say that one human is mixed with one horse.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>But those things which are not divided into the smallest part, it is not possible for a mixture to occur in these in this way, but to be mixed entirely, as they are most naturally constituted to be mixed. And how this is possible to happen has been stated previously in the matters concerning mixture.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>But that it is necessary for colors also to be mixed when things are mixed is evident, and that this cause is the primary one for there to be many colors, but not the superficiality nor the placing opposite one another; for a single color of the mixed things does not appear from afar but not from nearby, but from everywhere.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>There will be many colors because it is possible for the things being mixed to be mixed with one another according to many proportions, some in numbers and others by excellence alone.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:3">
+<p>And the other things indeed can be spoken of in the same way as that which is upon the colors placed opposite one another or superficially; and for what cause the kinds of colors are determined and not infinite, and so also juices and sounds, we shall say later.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>What then is color and for what cause there are many colors has been said; concerning sound and voice it was said previously in the works concerning the soul; concerning smell and juice it must now be spoken of. For the affection is almost the same, but each of them is not in the same things.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>The genus of juices is more evident to us than that of smell. The cause of this is that we have the worst smell of the other animals and, of the senses within ourselves, the touch is the most precise of the other animals. Or taste is a kind of touch.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Either the nature of water wishes to be without juice; and it is necessary either that water has within itself the genera of juices imperceptible because of smallness, as Empedocles says, or that it contains such matter as is all-seeded with juices, and that all things come to be from water, but others from another part, or that it has no difference from water which is the cause of making them so, if someone were to say the heat and the sun.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Of these, as Empedocles says, the falsehood is very easy to perceive; for we see the juices changing under the heat when the fruits are removed into the sun and are scorched, as not becoming such by being drawn from the water, but changing within the fruit itself, and becoming, through time, harsh from sweet and bitter and all sorts of things, both by drying and by remaining, and by boiling, changing, as it were, into all the genera of juices.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Similarly, that water is all-seeded matter is impossible; for we see from the same thing, as from the same food, different juices coming to be. It remains then that water changes by undergoing something.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>That it does not receive this power which we call juice by the power of the hot is evident; for water is the thinnest of all liquids, and so is oil. But oil extends further than water because of its slipperiness. Water, however, is brittle; therefore it is more difficult to keep water in the hand than oil.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Since nothing appears to be thickened by being heated, water alone, it is clear that there would be some other cause; for all juices have more thickness; and the hot is a contributing cause. The juices appear as many as are in the pericarps, these existing also in the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Therefore also many of the ancient physicists say that water is such according to whatever earth it flows through. And this is most evident in the case of salty waters; for salts are a kind of earth. And those things which have passed through ash, when it is bitter, make the juice bitter.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>There are also many springs, some being bitter, some sharp, and others having all sorts of other juices. Reasonably, in growing things, the genus of juices occurs most of all. For the liquid is natured to suffer, as are all other things, by the opposite; and the opposite is the dry. Therefore it also suffers something by the fire; for the nature of fire is dry.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>But the hot is peculiar to fire, and the dry to earth, as has been said in the works on the elements. Insofar as it is fire and insofar as it is earth, it is natured to do or suffer nothing, nor anything else; but insofar as there is opposition in each, by that they both do and suffer all things.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Just as those who wash out colors and juices in the liquid make water to have such a quality, so also nature, the dry and the earthy, and having passed through and moved the dry and earthy by the hot, prepares the liquid to be something.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>And this is juice, that which comes into being by the aforementioned passion of the dry in the moist, making the alterative of taste according to potentiality into actuality; for the sense-organ is led into this as pre-existing in potentiality; for sensing is not according to learning but according to contemplating.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>That juices are not of all dry things but of the nourishing, must be taken from here: that neither the dry without the moist nor the moist without the dry is nourishment for animals, but rather that which is mixed.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>And of the nourishment brought to animals, some of the tangible perceptibles produce increase and some decay; for the cause of these is that which is brought as hot and cold; for these produce both increase and decay; but it nourishes insofar as that which is brought is tasteful; for everything is nourished by the sweet, either simply or mixed.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>It is necessary, therefore, to define these things in the works on generation, but now only as much as it is necessary to touch upon them. For the hot increases and creates the nourishment, and it draws the light, while it leaves the salty and bitter because of weight. That which the external heat does in external bodies, this occurs in the nature of animals and plants; therefore they are nourished by the sweet.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>The other juices are mixed into the nourishment in the same way as the salty and the sour, instead of a sweetener. These, because of the counter-drawing, make the sweet to be very nourishing and predominant. Just as colors are from a mixture of white and black, so juices are from the sweet and the bitter.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>And according to proportion they are more or less, whether according to certain numbers of the mixture and movements, or even indefinitely. But those which produce pleasure, when mixing, these are in numbers only. The fatty is therefore the juice of the sweet, while the salty and bitter are almost the same, and the astringent and pungent and harsh and sour are in between.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>For the kinds of juices and the kinds of colors are almost equal. For there are seven kinds of both, if one posits, as is reasonable, that the brown is something black; for the yellow remains to be of the white, just as the fatty is of the sweet, while the crimson and the pale-yellow and the green and the blue are between the white and the black, and the others are mixtures from these.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>And just as the black is a privation of the white in the transparent, so the salty and bitter are of the sweet in the nourishing fluid. Therefore also the ash of all things that are burnt is bitter; for the nourishment is dried out from them. But Democritus and most of the physiologists, as many as speak about sensation, do something most strange; for they make all sensibles tactile.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>And yet if it has this matter thus, it is evident that each of the other sensations is also a kind of touch; but that this is impossible is not difficult to perceive. Furthermore, they use the common properties of all the sensations as if they were private; for magnitude and shape and the rough and the smooth, and further the sharp and the blunt in bodies, are common to the sensations, or if not to all, at least to sight and touch.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Therefore also concerning these they are deceived, but concerning the private properties they are not deceived, such as sight concerning color and hearing concerning sounds. But those who reduce the private properties to these, as Democritus does; for he says that the white and the black, the one is rough and the other smooth, and he reduces the juices to shapes. And yet he recognizes the common properties either of no sensation or rather of sight.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>If however it is rather of taste, then those things are the least of the most precise sensation to distinguish concerning each genus, so that taste would have had to perceive the other common properties most of all and be the most critical of the shapes.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Furthermore, all sensibles have an opposite, for example, in color the white is the opposite of the black and in juices the bitter is the opposite of the sweet; but shape does not seem to be opposite to shape; for to which of the polygons is the circle opposite?</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:4">
+<p>Furthermore, since shapes are infinite, it is necessary that juices also be infinite; for why would one produce sensation and another not produce it? And concerning the tasteable and juice it has been spoken; for the other affections of juices have their proper consideration in the physiology concerning plants.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>The same method must be understood also concerning smells; for what the dry does in the moist, this the infused moist does in another genus, in air and water alike. Now we call that which is common according to these things the transparent, but it is smellable not in that it is transparent, but in that it is a washing or dirtying of infused dryness; for the capacity of smell is not only in air but also in water.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>This is evident in the case of fish and of shellfish; for they appear to be smellable neither while air is in the water (for air floats, when it is produced) nor while they themselves breathe. If therefore someone were to posit both air and water as both moist, the nature of the infused dry in the moist would be smell, and such a thing would be smellable.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>That the affection is always of juice is evident from those having and not having smell; for the elements are smellless, such as fire, air, water, earth, because both the dry things in them and the moist things are without juice, unless some mixing thing produces it.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Therefore the sea also has smell; for it has juice and dryness. And salts are more smellable than nitre; the oil evaporated from them makes this evident; but nitre is more of the earth. Furthermore, a stone is smellless, for it is without juice, but woods are smellable, for they are infused with juice; and of these, the watery ones are less so.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Furthermore, of the things that are mined, gold is smellless, for it is without juice, but copper and iron are smellable. When the moist is burnt out, the dross becomes more smellless than all things. Silver and tin are some more smellable and some less; for they are watery.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>It seems to some that smoky exhalation is smell, being a common thing of earth and air. And all are led to this regarding smell; therefore Heraclitus also has said thus, that if all existing things were to become smoke, noses would distinguish them.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Regarding smell, all are led, some as steam, some as exhalation, some as both these. Now steam is a certain moisture, and smoky exhalation, as has been said, is a common thing of air and earth; and from the former water consists, and from the latter a certain kind of earth.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>But it resembles neither of these; for steam is of water, and smoky exhalation is unable to come into being in water. But things in the water also are smellable, as has been said before. Furthermore, exhalation is spoken of similarly to effluxes. If therefore neither that one is well [said], neither this one is well [said].</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>That it is possible to enjoy the moist both in the spirit and in the water and to suffer something from the infused dryness is not hidden; for air is moist by nature. That it similarly produces in the moist things and in the air something like the dry being washed away is evident. Furthermore, it is necessary for smells to be analogous to juices.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>But indeed this has happened to some; for there are smells that are pungent and sweet and harsh and astringent and fatty, and one might call the putrid analogous to the bitter. Therefore, just as those things are hard to swallow, the putrid things are hard to breathe. It is clear then that whatever juice is in the water, this smell is in the air and water.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>And for this reason the cold, and solidification, both blunt the juices and make the smells vanish; for cooling and solidification vanish the warm, which is that which moves and creates. But there are two kinds of the smellable; for it is not, as some say, that there are no kinds of the smellable, but there are.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>It must be defined how it is and how it is not; for one is ordered according to the juices, as we have said, and the sweet and the unpleasant they have according to circumstance; for because the nutritional has passions, for those desiring, the smells of these are pleasant, but for those who are filled and lack nothing, they are not pleasant, nor for those for whom the food possessing the smells is not pleasant, nor for them.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<lg><l>So these, as we have said, have the sweet and unpleasant according to circumstance, which is why they are common to all animals; but those of the smells that are pleasant in themselves are, for example, those of flowers; for they do not invite toward food more or less, nor is anything combined with desire, but rather the opposite; for true is what Strattis, mocking Euripides, said,</l></lg>
+<lg><l>"when you are boiling lentils, do not pour in perfume."</l></lg>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>But those who now mix such powers into the dishes force the pleasure by habit, until from two sensations the sweet becomes as one and from one.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>This then, the smellable that is peculiar to man, is so; but that which is ordered according to the juices is also of the other animals, as has been said before; and for those, because they have the sweet according to circumstance, the kinds are distinguished according to the juices, but no longer for this, because its nature is in itself pleasant or unpleasant. The cause of such a smell being peculiar to man is because of the cooling around the brain.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>For because the brain is cold by nature, and the blood around it in the veins is both thin and pure, and easily cooled (which is why also the exhalation of food, being cooled because of the place, produces the morbid humors), this kind of smell has become for humans a help to health; for it has no other function than this.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>It does this clearly; for food that is pleasant, both the dry and the moist, is often diseased, whereas that which possesses in any way the smell that is pleasant in itself is, so to speak, always beneficial.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>And because of this it happens through respiration, not for all but for humans and those of the warm-blooded, such as the quadrupeds and whatever participates more in the nature of air; for as the smells are carried up toward the brain because of the lightness of the heat within them, the areas around this place fare more healthily; for the power of smell is hot by nature.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Nature makes a misuse of respiration for two things, as in function for the help to the chest, and as a side-function for smell; for when one breathes, the motion is made through the nostrils as if from a side-entrance.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>But it is peculiar to the nature of man that this kind of smell exists, because he has the largest and moistest brain of the animals in proportion to size; because of this also, so to speak, man alone of the animals perceives and takes pleasure in the smells of flowers and such smells; for their heat and motion are symmetrical to the excess of moisture and coldness in that place.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>For the others, whatever have a trunk, nature has taken away the perception of the other kind of smell because of breathing, so as not to make two sense-organs; for it was necessary, since they also breathe, as humans do with both olfactory organs, that the perception be present for these others in only one.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>As for those that do not breathe, that they have perception of the olfactory is evident; for both fish and the entire genus of insects perceive accurately and from afar, by way of the nutritive form of the smell, while being far removed from their proper food, as for instance bees do toward honey, and the genus of small ants, which some call knipas, and of the marine creatures the purpuras, and many of other such animals perceive the food keenly by way of the smell.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>By what means they perceive it is not equally evident. Therefore, if someone were to be perplexed as to by what means they perceive the smell, since for those that breathe smelling happens solely by breathing; for this seems to occur in all those that breathe, whereas of those that do not breathe none breathe, yet they perceive, unless there is some other sense besides the five senses.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>This is impossible; for the perception of the olfactory is smelling, and those creatures perceive this, but perhaps not in the same way, but for those that breathe the breath removes that which is lying upon it as if a cover (which is why it does not perceive when not breathing), but for those that do not breathe this has been removed, just as regarding the eyes some animals have eyelids, without the uncovering of which they are not able to see, while those with hard eyes do not have them, whereby they do not depend upon anything uncovering them, but see immediately from that which enables them to see.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Similarly also of other animals, nothing is distressed by the smell of things that are in themselves foul, unless something happens to be destructive. By these things they are similarly destroyed, just as humans are often overcome and destroyed by the vapor of coals; so by the power of sulfur and by bituminous things other animals are destroyed, and flee because of the suffering.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>But of the foulness itself in itself they do not care, although many of the things that grow have foul smells, unless something is combined with the taste or the eating for them.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>It seems that the sense of smelling, being among the senses and having a middle number of the odd ones, is itself middle between those that are tactile, such as touch and taste, and those that are sensory through another, such as sight and hearing.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>Therefore also the smellable is a certain passion of the nutritive (these are in the tactile genus), and of the audible and of the visible, which is why they smell both in air and in water. Thus the smellable is a certain common thing of both of these, which also exists for the tactile and for the audible and for the transparent; therefore it has been reasonably likened to being like a certain dye or a washing of dryness in the moist and fluid.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>As for how one must speak of species of the smellable and how one must not, let it be said up to this point. But that which some of the Pythagoreans say is not reasonable; for they say that some animals are nourished by smells.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>For first we see that nourishment must be composite; for the things being nourished are not simple, which is why there are also residues of the nourishment, either within them or outside, as in plants. Furthermore, even water does not wish to nourish being alone and unmixed; for something corporeal must be the thing that will be composed. Furthermore, it is much less reasonable for air to be made corporeal.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>In addition to these, that for all animals there is a receptive place of nourishment, from which the body takes in the food; but for the smellable, the sensory organ is in the head, and it enters with a spirit-like exhalation, so that it would walk into the respiratory place.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:5">
+<p>That the smellable is not contributed to nourishment as that which is smellable is clear; that it is however for health is evident both from the sense and from the things said, so that what the juice is in the nutritive and toward the things being nourished, that is the smellable toward health. Let therefore each sensory organ be distinguished in this manner.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Someone might be perplexed: if every body is divisible to infinity, are the sensible affections also so, such as color and taste and smell and weight and sound and cold and hot and hollow and hard and soft? Or is it impossible? For each of them is a producer of sensation; for that which is able to move it is called sensible.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Thus it is necessary for sensation to be divisible to infinity and for every magnitude to be sensible; for it is impossible to see white but not some quantity. For if it were not so, it would be possible for some body to exist having neither color nor weight nor any other such affection. Thus it would not be sensible at all; for these are the sensibles.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>The sensible, then, will be composed not out of sensibles. But this is necessary; for surely it is not out of the mathematicals. Further, by what means shall we distinguish these or know them? Or by the mind? But they are not intelligibles, nor does the mind apprehend the external things not being with sensation. Now if these things are thus, it seems to bear witness for those who make magnitudes out of atoms; for in this way the argument would be resolved.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>But these are impossible; and it has been spoken concerning them in the arguments concerning motion. Concerning their resolution it will be evident at the same time, and why the kinds of color and taste and sounds and the other sensibles are limited. For where there are extremes, it is necessary that those within are limited; and the opposites are extremes.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Every sensible has an opposite, such as in color white and black, in taste sweet and bitter; and in all the others indeed the opposites are extremes. The continuous, therefore, is cut to infinity into unequal parts, and into limited equal parts; but that which is not continuous in itself is into limited kinds.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Since, then, the affections must be spoken of as kinds, and there is always continuity in these, it must be held that that which is in potency and that which is in actuality are different; and for this reason the myriad-part escapes the seen pebble, although the sight has been activated, and the sound in the interval escapes, although he hears the whole of the melody as being continuous.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>But the interval of that which is between escapes in relation to the extremes. Similarly also in the other sensibles, the very small things entirely; for they are visible in potency, but not in actuality, when it is separated; for the foot-part exists in potency in the two-footed, but in actuality already having been divided.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Being separated, such differences would reasonably be resolved into the things containing them, just as a tiny amount of juice poured into the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>However, since neither the difference of sensation is in itself sensible nor separable (for the difference exists in potency in the more precise), neither will so small a thing be sensible as something separate to be sensed in actuality, but nevertheless it will be sensible; for it is already so in potency, and it will be so in actuality having been added.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>That some magnitudes and affections escape, and for what reason, and how they are sensible and how they are not, has been said. But when those existing are in such a way that they are also sensible in actuality, and are limited not only in the whole but also separately, it is necessary for the number to be limited, and colors and juices and sounds.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Someone might be perplexed: whether the sensibles or the motions from the sensibles—whichever of the two produces sensation—when they act, reach the middle first, for example as both the smell and the noise appear to do; for the one who is near senses the smell first, and the noise reaches the blow later.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Is it then thus also with the seen thing and the light? Just as Empedocles says that the light from the sun reaches the between first before it reaches the sight or the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>It would seem reasonable that this happens; for that which is moved is moved from some place, so that it is necessary for there to be something and a time in which it is moved from one place toward another; and time is entirely divisible, so that there was a time when he had not yet seen, but the ray was still being carried in the between.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>And even if he hears and has heard all at once, and entirely senses and has sensed, and there is no genesis of them, but they are nonetheless without coming-to-be, just as the sound, having already been produced by the blow, is not yet at the hearing.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>And this is made clear also by the reconfiguration of lines, as the carrying occurs in the between; for they appear not to have heard what was said because the air being carried is reconfigured. Is it then thus also with color and light?</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>For it is not indeed by the fact that the one sees and the other is seen that they are equal; for it was not necessary for either to be in any place; for when things are equal, it makes no difference whether they are near or far from one another.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Either it is reasonable that this happens concerning sound and smell; for just as air and water are continuous, yet nonetheless the motion of both is divided. Therefore it is both as the first and the later hear and smell the same thing, and as they do not.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>It seems to some to be a difficulty also concerning these things; for some say that it is impossible for one to hear or see or smell the same thing as another; for it is not possible for many, being separate, to hear or smell; for the one would have to be separate from itself.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Either all sense the same thing and one in number of that which first moved, such as the bell or the frankincense or the fire, but each senses another in number of his own, yet of the same form, which is why many see and smell and hear at once. But these are neither bodies (for this would not happen), nor without a body.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Concerning light, however, there is another account; for light is something that exists, but it is not a certain motion. In any case, it does not have the same state as alteration and as carriage; for carriages reasonably reach the intervening space first (and sound seems to be the motion of something being carried), whereas those things which are altered do not anymore have it in the same way; for it is possible for them to be altered in a mass, and not the half first, as for example water to be frozen all at once.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>If, however, that which is being heated or frozen is large, that which is held by that which holds suffers, while those things first change by that which alters them, and it is not necessary for them to be altered all at once and in a mass.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:6">
+<p>Tasting would also be as smell, if we were in a liquid and sensed it from a further distance before touching it. Reasonably, of those things which are between the sense organ, it does not suffer all at once, except in the case of light because of what has been said. For the same reason also in the case of seeing; for light makes seeing.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>There is another difficulty of this kind concerning sensation: whether it is possible for two to sense at the same and indivisible time, or not, if indeed the greater motion always strikes out the lesser; which is why, when things are brought before the eyes, they do not sense them, if they happen to be thinking something intensely or fearing or hearing a loud sound.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Let this be granted, and that it is easier for each to sense that which is simple than that which is mixed, as for example pure wine rather than mixed wine, and honey, and color, and the thread alone rather than in the weave of all, because they obscure one another.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>This happens because of that from which one thing becomes. If indeed the greater motion strikes out the lesser, it is necessary, if they are together, for the latter to be less sensible than if it were alone; for something is taken away from the lesser when it is mixed, since all simple things are more sensible. If therefore they are equal while being different, there will be no sensation of either; for the one will obscure the other in the same way. It is not possible to sense a simple thing.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>So either there will be no sensation or another from both. Which also seems to happen from those things which are blended in whatever they may be mixed.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Since therefore from some things something comes to be, and from some things it does not, and such are the things under a different sensation; for the extremes of those which are mixed are blended into one; but it is not possible for one thing to come to be from white and sharp except by chance, but not as from the harmony of sharp and heavy; therefore it is not possible to sense them together.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>For being equal, the motions obscure one another, since one does not come to be from them. But if they are unequal, the greater will produce sensation, since the soul would rather sense two things together by one sensation of those of which there is one sensation, such as sharp and heavy; for the motion of this one is rather together than that of the two, such as sight and hearing.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>But by one sensation it is not possible to sense two things together unless they be mixed; for the mixture wishes to be one, and of one thing there is one sensation, and one together with itself. So necessarily he senses the mixed things together, because he senses them by one sensation in actuality; for in number the one in actuality is one, but in kind the one in potency is one. And if therefore the sensation in actuality is one, he will call those things one.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Therefore it is necessary that they be mixed. When therefore they are not mixed, there will be two sensations in actuality. But according to one potency and an indivisible time the act must be one; for of one thing there is once and for all one motion and use, and one is the potency. Therefore it is not possible to sense two things together by one sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>But indeed if it is impossible for those under the same sensation to be sensed together, if they are two, it is evident that it is even less possible to sense together those according to two sensations, such as white and sweet. For it seems that the soul, being one in number, says this to nothing else but to that which is together, and it is one in kind to the judging sensation and in manner.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>I say this because perhaps the same [sensation] judges white and black, which are different in kind, and the same [sensation] judges sweet and bitter, but it is another from that one, yet each of the opposites is judged differently, and likewise the corresponding things to themselves, for example as taste [judges] sweet, so sight [judges] white; and as this [judges] black, so that one [judges] bitter.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Furthermore, if the motions of the opposites are opposite, and yet it is not possible for opposites to exist together in the same and indivisible [thing], and they are opposite under the one sensation, for example sweet to bitter, it would not be possible to sense these together.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Similarly it is evident that neither those which are not opposite [can be sensed together]; for some things are of white and some are of black, and in other things it is likewise, for example of the juices some are of sweet and some are of bitter. Nor those which are mixed together; for they are ratios of opposites, for example that which is by all and that which is by five, unless one senses them as one.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>In this way a single ratio becomes that of the extremes, but otherwise not; for there would be together one of much toward little or odd toward even, and another of little toward much or even toward odd.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>If therefore those said to be corresponding are still further removed from each other and differ in another genus than those in the same genus (for I call, for example, sweet and white corresponding, but they are of different genera; and sweet differs more in kind from black than white does), it would be even less possible to sense them together than those of the same genus.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Thus if not these, then not those. And what some of those concerning harmonies say, that the plectra do not arrive together, but they seem to, and it escapes notice when the time is imperceptible, whether this is said correctly or not?</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>For someone might perhaps say that even now, because of this, it seems that one sees and hears together, because the intervening times escape notice. Either this is not true, and it is not possible for there to be any time that is imperceptible nor to escape notice, but it is always possible to sense it.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>For if when someone senses himself or another in continuous time, it is not possible then for it to escape notice that he is, yet there is someone in the continuous who is as great as that which is entirely imperceptible, it is clear that then he would escape notice if he is himself, and if he sees, he does not sense; and if he senses, still it would be neither time nor any thing which he senses or in which, unless it is thus, that in some part of this or some thing of this he sees, provided there is some magnitude both of time and of thing entirely imperceptible because of smallness; for if he sees the whole, and senses the same time continuously, it is not in some of these now.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Let the B from G be removed, in which he did not sense. Is it not then in some part of this or some thing of this, just as he sees the whole earth, that this is of it, and in the year he walks, that it is in this part of it? But indeed in the B G he senses nothing. Therefore he who is said to sense in some part of this A B is said to sense the whole and the whole thing.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>The same argument applies also to the A G; for one is always in some part and of some part, but it is not possible to sense the whole. All things are indeed sensible, but it does not appear how much they are; for he sees the magnitude of the sun and the four-cubit length from afar, but it does not appear how much, but sometimes indivisible, yet he sees it not indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>The cause has been stated in the preceding parts concerning this. That indeed there is no time that is imperceptible is evident from these things; but concerning the previously mentioned difficulty it must be considered whether it is possible to sense more things together or whether it is not possible. And by "together" I mean in one and indivisible time toward one another.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>First then, is it possible in this way, to sense at once with one part of the soul and with another, and not with the indivisible part, but in such a way as to be indivisible since it is continuous with everything? Or is it that first those things according to one sense, for example I say sight, if it is sensing this color and that color with another part, will these things have more parts in form?</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>For also the things it senses are in the same genus. And if someone should say as with two eyes, nothing prevents it, so also in the soul, that perhaps from these one thing becomes and their activity is one; there, however, if that which is from both is one, that will be the sensing thing, but if they are separate, it will not be in the same way.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Still, the same sensations will be more, as if someone should say they are different; for neither will the activity be without the power according to itself, nor will sensation be without this. But if it senses these in one and indivisible time, it is evident that it also does so of the others; for it was more possible for these more things to be together than for those of a different genus.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>But if indeed the soul senses sweetness with one part and whiteness with another, either the one thing resulting from these is something or it is not one. But it is necessary that it is one; for the sensing part is one thing. Of what then is that one? For nothing from these is one. It is therefore necessary for there to be one thing of the soul by which it senses all things, as has been said before, and one genus through another.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Is it then so that in the way it is indivisible in activity, the sensing thing of sweetness and whiteness is one thing, but when it becomes divisible in activity, it is another? Or is it as it is possible with the things themselves, so also with the soul? For the same thing and one in number is both white and sweet, and many other things, unless the affections are separate from one another, but the being is different for each.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>Similarly, therefore, it must be posited that regarding the soul, the sensing thing of all things is the same and one in number, while being different and different, some in genus and some in species. So that it would also sense simultaneously with the same and one, but not by the same account. That every sensible thing is a magnitude and that there is no indivisible sensible thing is evident.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>For there is a distance from which it would not be seen, for the distance is infinite, but from which it is seen, it is finite. Similarly also the smellable and the audible and those things which are sensed without touching them. There is some last point of the distance from which it is not seen, and a first point from which it is seen.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg041.kit-eng1:7">
+<p>This must necessarily be indivisible, of which in the beyond it is not possible to sense it being, but in the hither it is necessary to sense it. For if there is some indivisible sensible thing, when it is placed at the last point from which it is last not sensible and first sensible, it will happen simultaneously to be visible and invisible; this is impossible.</p>
+<p>Concerning the sensing organs and the sensibles, therefore, what manner it has, both commonly and according to each sensing organ, has been said.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

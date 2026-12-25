@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Hermetica</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1286.tlg006.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 22,108 source words in 92 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="22108"/><measure type="passages" quantity="92"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="mul">Hermetica. The Ancient Greek and Latin Writings which Contain Religious or Philosophic Teachings Ascribed to Hermes Trismegistus.</title>
+<editor>Walter Scott</editor>
+<imprint>
+<pubPlace>Oxford</pubPlace>
+<publisher>Oxford University Press</publisher>
+<date type="printing">1924</date>
+</imprint>
+<biblScope unit="volume">1</biblScope>
+</monogr>
+    <ref target="https://archive.org/details/ScottHermeticaVolOne/page/n167/mode/2up">The Internet Archive</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1286.tlg006.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1286.tlg006.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f3b618e4e1aecc59f65e5e69347ae3e13dd85a449e4021606a90fe44a8ccc98d, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+         <p>This pointer pattern extracts sections.</p></cRefPattern>
+</refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units aa5c94f645e2a90c, chunks 2127bac8ed01bd39, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<div n="urn:cts:greekLit:tlg1286.tlg006.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1a" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>The good, O Asclepius, [is in nothing unless it is in the god alone. Rather the good is the god himself [always]. And if thus,] it must be an essence of every motion and generation, [but nothing is] desolate, having herself a static energy about herself, without lack and ⟨suffering⟩ infinite, the most full of provisions. [[In the beginning of all things]] for all that provides is the good [whenever] it is said; ⟨⟨one is the beginning of all things,⟩⟩ and all and always ⟨providing, the⟩ good is.</p>
+</div>
+<div type="textpart" subtype="section" n="1b" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>And this [in] nothing else is present unless in the god alone. For neither is he lacking in anything, that having desired to acquire it he might become evil; nor is anything of existing things rejectable to him, which having rejected it he would be grieved; [for grief is a part of wickedness;] nor is anything better than he, by which ⟨having been wronged⟩ he would war; nor is there a spouse to him, [the [[having been wronged]] and because of this] he would be loved; nor anything unbecoming, at which he would be angry; nor anything wiser, which he would envy. And not ⟨in⟩ these being present in his essence ⟨of any of them⟩, what remains except only the good?</p>
+</div>
+<div type="textpart" subtype="section" n="2a" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>For just as nothing of the ⟨evils⟩ is in such an essence, so in nothing of the others shall the good be found. For in all the others all things are ⟨evils⟩, both in the small and in the great, and in those according to one and in the animal itself which is greater and most powerful than all. For the generated things are full of suffering, the generation itself being sufferable. And where there is suffering, nowhere is the good; and where the good is, nowhere is even one suffering. For where there is day, nowhere is night; and where there is night, nowhere is day. Whence it is impossible for the good to be in generation, but only in the unborn.</p>
+</div>
+<div type="textpart" subtype="section" n="2b" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>And just as a participation of all things is given in matter, so also that of the good. In this way the cosmos is good, as he himself makes all things, ⟨as⟩ being good in the part of making. But in all other things he is not good; for he is sufferable [and movable] and a maker of sufferables.</p>
+</div>
+<div type="textpart" subtype="section" n="3a" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>[[but in man, in comparison to the good, the evil is arranged; for that which is not very evil is here the good]] [is]. [[and the good here is the smallest part of the evil.]] It is therefore impossible for [the good] to purify ⟨the⟩ things here from wickedness; ⟨⟨for the good here, ⟨which is⟩ the smallest part of the evil;⟩⟩ for here the good is being made evil. [for being made evil it no longer remains good; and not remaining, it becomes evil.]</p>
+</div>
+<div type="textpart" subtype="section" n="3b" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>Therefore in God alone the good is [or God himself is the good]. ⟨⟨but in man, in comparison to the evil, the good is said; for that which is not very evil is here [the] good⟩⟩ ⟨has been called⟩. Only therefore, O Asclepius, is the name of the good among men, but the work is nowhere; for it is impossible. For a material body does not allow it, being everywhere clamped by wickedness, and by sufferings and pains, and desires and angers, and deceits and mindless opinions. And it is the worst of all, O Asclepius, that each of these aforementioned things has been entrusted here to be the greatest good, [the] more unsurpassable evil. [Gluttony] [the] provider of all evils is this error ⟨this⟩ [the [[absence]] here of the good].</p>
+</div>
+<div type="textpart" subtype="section" n="4a" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>And I give thanks to God, who cast into my mind even concerning the ⟨⟨absence⟨s⟩⟩⟩ of the [knowledge] of the good, that it is impossible for it to be in the cosmos. For the cosmos is a fullness of wickedness, but God [is the fullness] of the good [or the good of God].</p>
+</div>
+<div type="textpart" subtype="section" n="4b" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>⟨[…] ⟩ ⎡for the excellencies of the beautiful things are around it, the essence, appearing and cleaner and most pure, perhaps even these essences are of that one.⎤ For it must be dared to be said, O Asclepius, that the essence of God, if he has an essence, is the beautiful [and the beautiful] and ⟨the⟩ good. ⟨Under these⟩ nothing is to be outshone of the things in the cosmos. For all things falling under the eye are images, and as shadow-paintings; and the things not falling under ⟨[…] ⟩, and most especially that of the beautiful and the good ⟨[…] ⟩. And just as the eye is not able to see God, so neither the beautiful and the good. For these are parts of God, [[complete,]] his own alone, inherent, inseparable, ⟨⟨complete,⟩⟩ most lovely, which [either] God himself loves [or they love God].</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>If you are able to conceive God, you will conceive the beautiful and ⟨the⟩ good, [the super-radiant] that which ⎡is super-radiated⎤ by God. For that beauty is incomparable, and that good is inimitable, just as God himself. As therefore you conceive God, so also conceive the beautiful and ⟨the⟩ good. For these are unshared with others [of other living beings], because of being inseparable from God. If you seek concerning God, you also seek concerning the beautiful. For there is one road leading toward it, piety along with knowledge.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1286.tlg006.kit-eng1">
+<p>Whence those who are ignorant, and have not traveled the road [concerning] piety, dare to call a human being beautiful and good, nor having seen in a dream what is good, but being enveloped by every evil, and believing the evil to be good, and thus using it insatiably, and fearing to be deprived of it, and struggling in all things so that he may not only have it, but also increase it. Such are the human goods and [the] beautiful things, O Asclepius, which we are able neither to flee nor to hate; for the most difficult thing of all is that we have need of them, and we are not able to live without these.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

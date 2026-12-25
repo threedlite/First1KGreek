@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Vitae Aesopi</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1765.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 11,995 source words in 48 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="11995"/><measure type="passages" quantity="48"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Fabulae Romanenses Graece Conscriptae</title>
+       <editor>
+        <persName>
+         <name>Alfred Eberhard</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg1765" xml:lang="lat">Vita Aesopi</author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1872</date>
+       </imprint>
+       <biblScope unit="volume">1</biblScope>
+      </monogr>
+      <ref target="https://archive.org/details/fabulaeromanense01eberuoft/page/308/mode/2up">Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1765.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1765.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 9fea7e808e6475a3ad78e0d20913950176f1a5ae681ba0bbeda3a59d837de241, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3c03f8ec3df43bcf, chunks 4e7ef1ef67dfd945, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1765.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg1765.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1765.tlg005.kit-eng1">
+<p>A book of myths of Aesop, representing from the irrational animals toward the actions of human nature.</p>
+<p>Aesop the fabulist was Phrygian by race, but by fortune a slave, being black and exceedingly ugly to an excess. And the things concerning him you will clearly find at the end of the book. This man, having lacked in good-will, fortune granted to him a gift of wisdom, and he became favorable in mind. For having composed various myths useful and admonitory toward concise education and exhortation, he entered into life, having woven together a community of irrational animals for humans, likening unlawful characters and deeds and various ways, he demonstrated in the myths whence for those living as citizens the abundance of words increases toward the competitions of ambition; for placing before the eyes the wonder of the lions and the deer and the other beasts, he knew how to enchant the listeners. And we find narratives similar to his in the gnomologies of the poems, having been paraphrased and resembling these; furthermore, he placed the things said in each myth parallel, which are these.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

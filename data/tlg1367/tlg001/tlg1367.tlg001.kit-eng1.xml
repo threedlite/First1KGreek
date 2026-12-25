@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Euripides Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1367.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,825 source words in 9 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1825"/><measure type="passages" quantity="9"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/274/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1367.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1367.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 927d510d28fc9f57b160152b03cccb5214cb145d8e7177b4b6db45c62d04ee65, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units ab0ee8b5f92497bb, chunks f6076656dee392f0, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1367.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:1">
+<head>α′. To King Archelaus.</head>
+<p>As for the silver, we have sent it back to you, which Amphias was bringing to us, not seeking empty glory, unless indeed we thought that you would be more annoyed than pleased to receive us because of it, and that the others, and most of all these people, would attempt to slander us by this very thing, as the matter being a demonstration and a pretext rather for the many, not any great-mindedness. So, for both these reasons, even if we had accepted it (and Cliton had sent it to us, so that we might take it, threatening to be angry if they did not take it), but since the sufficient is present for us and for our friends, and that which was sent by you was more than what both the property allowed and our safeguard was easy.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:1">
+<p>(2) And concerning the young men of Pella, we have already sent to you before beseeching, and now we beseech both to save them and to release them from their bonds; for they seem to have done nothing wrong or, having been released, to do no harm. And it is moderate both to grant a favor to those beseeching us and to have pity on their father, an old man, as it is possible to inquire of the most noble in Pella and according to other reputable sources, who himself having come to Athens took refuge with us, hoping to be able to obtain something from you, and besought that these things be sent to you. But let him not become a more insignificant person concerning us than he supposed.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:2">
+<head>β′. To Sophocles.</head>
+<p>You have been brought back to Athens, O Sophocles, from the misfortune that befell you during the voyage to Chios, and know that the whole city is so disposed that not even enemies are less pained than friends. But that you are saved when such a great evil had arrived, and that you have not lost any of the friends or attendants who were with you, I believe it to be nothing other than the providence of god. The misfortune concerning the plays, however, which anyone would consider common to all Greece, is indeed terrible, but while you remain, it will be easily rectified. You would make your return more secure or more rapid, and if the sea or the cold seems to harm immediately or later, having first rested the body, return in haste. And know that the households are according to plan and that those things which you sent are being completed. Greet Chionides and Laprepes, and let them know that we are not least rejoicing for them because they are saved. Greet Antigenes the physician, if you still find him in Chios and he has not yet departed for Rhodes, and know him to be the best of men, and also the sons of Cratinus.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:3">
+<head>3. To King Archelaus.</head>
+<p>The old man from Pella has arrived at Athens to us together with his own young men, and the sight, O best king, was pleasant both to me who beheld it and for whom these things happened, and beautiful also for you who are absent, bringing much glory and zeal from all those who are well-disposed, both my own and of the Athenians as many as saw; and many saw, and no one who did not be charmed by your philanthropy and wish you good things. For the old man had come here not very many days before, being dirty and having long hair, having placed his hope for the safety of his children upon a very meager thing, and suddenly [he appeared] splendid and with two young children, sacrificing to the gods, and I was praising and speaking of you, that I might save the sons for him, and the city of the Athenians, because it nourishes such citizens.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:3">
+<p>(2) And I have many other things to say, but I do not wish, while demonstrating how much more you benefited yourself from this than any other man, to seem for this reason to have less gratitude toward you. I acknowledge that I myself have fared most well and that I shall attempt to provide you with very many and great thanks for this beautiful deed, because you deceived neither that cowardly old man, when he happened [to be in need], of the hope placed upon us, nor us of the hope placed upon you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:4">
+<head>4. To the same man.</head>
+<p>And regarding the Pellaians, O most excellent Archelaus, and many other things, you have conducted yourself well, and toward me and toward others you are both equitable and worthy of diligence; and not less than these, be assured, whether those things which you have done well for certain others or those which you have done for us privately, it is a matter of concern for me to know, not being meddlesome, but rejoicing when I hear that you are well-approved in these things, and I have no less gratitude toward you on account of them; for I do not think it necessary to be much more pleased from things which I myself have personally experienced than from the fact that I, at least, have known you to be such a man. This very thing remains for me above every deed, whatever I hear that you have conducted yourself well toward any of the equitable.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:4">
+<p>(2) And remember these things, O most excellent Archelaus, that as for other things, the god gave you nothing more than many labors and many anxieties, but he gave one good thing, to be able to do well for whomever you might wish, and one must wish for those who are worthy. And as for the other things, they are to be taken away if he so wishes, but one thing he will never take away even if he should wish it, that he has done well for many. Therefore be assured that no greater regret and great pain ever happens to a man who has become powerful than if, while the god was giving, he did nothing good, not even one thing, and while wishing to act, the god having given has ceased. But you would never suffer this, nor will you be distressed that the opportunity for benefiting men has departed, having already attained its end, and the god has ceased to be present, but he is indeed always present and will be present hereafter for one who is indeed worthy and who uses his own favors skillfully.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:4">
+<p>(3) But be assured, even if he should stop breathing, already both cities and nations and many private individuals have felt your power not with evil, and they possess a share of your prosperity. And the labors might cease if you were to step away, and the risking and the anxieties, but the consciousness of what those who suffered suffered and of you who have acted always remains; not a small possession nor enjoyment, but this alone is sufficient to provide pleasures even in misfortunes. These things indeed I am exhorted to do always and not to grow weary, just as you would not grow weary, nor is there any satiety of this, and likewise to use the present power gently and skillfully in other things; for this very thing, and not some other thing of men, nor will he who is about to die immediately at your command be permitted, will gladden that man more than yourself—to be of such a manner.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:4">
+<p>(4) Furthermore, indeed, that you may be summoned from everywhere by those of the Greeks who are worthy of honor and some reputation, and especially those who are diligent according to their crafts, and again especially among all these those who are able to produce or speak something according to education, and to care for them with generous sponsorships from those who are well-disposed and with other courtesies, so that having been freed from other anxieties they may always increase and excel through you in their respective crafts, and not to let the house of these be frequented, but rather men who are flatterers and loud-mouthed, and for him to serve these, not to be served by them, rather admitting, as it is often to be heard, that it is more important for those people that you be what you are and that being such you may have a reputation among later men, than it is for you that they may be fortunate; for to them, even if the gifts from you should fail, the crafts are self-sufficient wealth and glory and pleasure. Who would not please you and call you blessed for all these things, and especially since all already agree and know that you have reached this point in your philanthropy toward those who are with you, so that both power is entirely aligned with you, and the name of the king does not oppose anything to being loved by friends.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<head>5. To Kephisophon.</head>
+<p>And we arrived in Macedonia, O best Kephisophon, our bodies not being poorly disposed and being received with fairness as far as was most possible and swiftly; and Archelaus welcomed us, as it was likely and as we expected, not only with gifts, of which we had no need, but also with kindnesses, of which no one would wish for greater from kings. And we found Klito in good health, and for us with him many things are [well] and, when it happens, with Archelaus the conduct is blameless, and regarding the works we are hindered in nothing from becoming these things. But Klito is very preoccupied, and Archelaus also very much, each of them caring for something and forcing [us] to do things they are accustomed to, so that to me at least it does not seem unpleasant, indeed nor laborious, to recover from Archelaus both the gifts, which he gave to me immediately upon arriving, and that the meal was more splendid than I am fond of each day.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<p>(2) Regarding those things which you sent to us, you do well in sending what you think it is important for us to know; be aware however that we know nothing more of the songs which Agathon or Mesatos now says than the babblings of Aristophanes. And by these things alone you would wrong us most of all if, responding at some point, you should see us not ceasing entirely from the ascent. If however someone of those worthy to say or hear something about Euripides blames us for the journey to Archelaus, let him consider it worthy to reveal to him what you know, O Kephisophon, regarding those things which we said before about not needing for us to travel to Macedonia knowing, and those things which after these forced us to go unknowing; and thus he has ceased, unknowing the causes, and at the same time, which is likely for one who is unknowing to suffer, recognizing us as having become lovers of money.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<p>(3) For surely no one would say that we desired to wear purple and a scepter or, having taken garrisons among the Triballi, to be called governors, and that for this reason we sent the journey to Archelaus, but it is clear that it was for the sake of wealth. Then how, when we were both young and in the middle of our age, and when our mother was still living with us, for whose sake alone we would have desired to be wealthy, if indeed we had desired it otherwise, not only as we pursued but even as we rejected wealth that was available, would anyone likely think that this same wealth should now be desired by us being of such an age, unless it were because we desired to receive many things along with some discredit to ourselves and not even to enjoy them, so that we might die in a barbarian land, and so that I might leave more money to Archelaus?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<p>(4) And furthermore, adding that, since we arrived in Macedonia as quickly as possible, after a few days Archelaus, giving forty talents of silver and being indignant that we would not take them, we promised not to take them; and of the other gifts, as many as either Cliton gave us or Archelaus persuaded us to take, there is nothing of them that we have left behind here, but they are gone carrying them, those who also carry this letter, intending to distribute all of them to you, the companions and friends there. Who would still be found so awkward and unlucky in manner, who should assume that I, having been charmed by love of money, undertook this journey? But surely they will say some vanity or a desire for the ability to do something great.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<p>(5) But the power for us, even remaining in Athens, from Archelaus was there long ago; moreover, Cliton himself was not able to do something so great as to make me live any other way than that which I chose from the beginning, nor to make me die where I would not wish, nor finally to provide accounts for those wishing to speak evil of us. If indeed we had desired some power, what else would we have intended to use this power for, but first for the affairs of the city, and then for the affairs of friends? For the sake of vanity, we would have wished to be able to do something much more in the sight of both friends and not least enemies. And indeed, no one would say that I am fickle, whether looking toward my occupations or toward you friends, and even less toward enemies, all of whom from the beginning until now I have dealt with in the same way, except for one man, Sophocles; for toward this man alone they will perhaps consider me not to have always held the same opinion.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1367.tlg001.kit-eng1:5">
+<p>(6) Whom I never hated, but always admired, and did not always love equally, but I saw that he was perhaps once more ambitious; however, having wished to dissolve the quarrels, I accepted it most readily. And we love one another, from the time it happened, and shall love, but we have slandered those who often cast suspicions upon us, serving the hatred of one for the other, if they possess anything more. And now, O best Kephisophon, I know that these are the ones casting reports about us among the crowds; but just as their evil tongues have always been ineffective and produced from them laughter and hatred, nothing more, they were disappointed, so now know that they will be not only ineffective but also to their own detriment. You indeed do well writing to us about these things, since you think it matters for us; but just as you do well writing, so I would say you do wrong contradicting us on behalf of those who are not worthy.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

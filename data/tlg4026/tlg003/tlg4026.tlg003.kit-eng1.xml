@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Anonymi in Aristotelis Artem Rhetoricam</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4026.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 98,749 source words in 375 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="98749"/><measure type="passages" quantity="375"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Anonymi et Stephani in Artem Rhetoricam Commentaria</title>
+            <editor>Hugo Rabe</editor>
+            <imprint>
+              <pubPlace>Berlin</pubPlace>
+              <publisher>Typ. et impensis G. Reimeri</publisher>
+              <date>1896</date>
+            </imprint>
+          </monogr>
+          <series>
+            <title level="s" xml:lang="lat">Commentaria in Aristotelem graeca</title>
+            <biblScope unit="volume">21, part 2</biblScope>
+          </series>
+          <ref target="https://archive.org/details/commentariaina21pt12akaduoft/page/330/mode/1up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4026.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4026.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 5c5dbef6bb3929a90dceeacf2259da77ec236ef90a9a74abaac92c5214ce718b, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern matchPattern="(\w+)" n="fragment" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+        <p>This pointer pattern extracts fragment.</p>
+      </cRefPattern>
+    </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units f4f9f93658d8b25c, chunks 4821951bc5576f16, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4026.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg4026.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="fragment" n="1" xml:base="urn:cts:greekLit:tlg4026.tlg003.kit-eng1">
+<head>CONCERNING QUESTIONING</head>
+<p>One questions him in four ways; for there are this many modes of questioning; for often these, not occurring according to the occasion, have both benefited and harmed. And the modes are these: leading into absurdity, questioning things that are admitted, and questioning then when you intend to turn toward the opposite, and inquiring by intertwining false things with true things.</p>
+<p>You throw the opponent into absurdity by having questioned him thus, as Heracles questioned Lampon "what these things are," saying "the things being done in the mysteries?" and when Lampon said that 'it is not possible to announce these things to the uninitiated', Heracles asked whether he himself knew; and when Lampon did not agree within the "it is not possible to announce these things to the uninitiated," he said "and how, he said, 'being uninitiated'?"</p>
+<p>You question admitted things if you inquire about those things which will be given by necessity from the opponents, and having had them spoken, you immediately pass over to the conclusion, immediately leaving behind the admitted things, as Lathon did in the apology of Socrates; for when the accusers were saying that Socrates does not believe in gods and introduces new daimones, he asked them concerning the daimones whether they do not consider them to be gods or children of gods; and as they answered, "is there, 147, anyone who does not believe in gods while believing in children of gods?" for he left behind that which is admitted from this, that he who believes in daimones believes in gods.</p>
+<p>You turn toward the opposite, as Lysias did in the Eratosthenes; for since he had admitted that he was leading away his brother Olemarchus because he had given orders to the thirty, of whom he himself was one, and having been questioned whether he himself was present when a resolution concerning him was proposed and whether he contradicted or praised the things appearing right to the others, and as he said that he was both present and contradicting the others, he further asked whether he considered himself to be suffering injustices, and upon his agreeing, he brought forward "then, you most wretched of all, you were contradicting so that you might save, but you were accompanying so that you might kill?"</p>
+<p>The final time for questioning is when it is not possible to dissolve the question by answering sophistically; for example, "some things are so, and some are not" or "in some respects what is said is true, and in some respects it is false"; for toward those who answer thus, the listeners make a noise as if they were at a loss and did not have the means to contradict.</p>
+<p>Beyond these things, one must not devise any other method of questioning directed toward the opponent; for when the person being questioned stands firm regarding anything, he will not seem to be defeated regarding anything.</p>
+<p>Similarly, one must question so as not to reach the enthymemes through too many questions; for the listener is weak.</p>
+<p>When the person being questioned avoids the answer, force him to answer; for those who avoid answers seem to have known, and perhaps they might find some dialogue if forced to meet the answer.</p>
+<p>There is another method of questioning outside of that directed toward the opponent; this must be done when we see the judges moving about us and wishing to know what we would answer regarding these things; for in this method it is possible to reason through everything without danger; for while the truth of the matter itself is present, those listening will agree with those who question from the opposite side.</p>
+<p>One must also bring forward the causes for the questions [and the answers] by which we question him, for example, "if someone were to ask you: why then? For is this reasonable or natural, to answer or to be well-disposed toward the city? And indeed it appears sweeter and more precise in this way." You should use this tool also everywhere.</p>
+<p>Therefore, these are the methods of questioning: to question the things admitted, to lead the person being questioned into an absurdity, and to question then when you are about to turn him to the opposite, and to question by intertwining false things with true things, and not to complete the syllogism through many questions, and to question him when we see also the judges moving about us, and to question with the addition of the cause.</p>
+</div>
+<div type="textpart" subtype="fragment" n="2" xml:base="urn:cts:greekLit:tlg4026.tlg003.kit-eng1">
+<head>CONCERNING THE ANSWER.</head>
+<p>The methods of these are either to pursue the answers to completion or, having caught them, we shall question them; but if it is necessary to answer, we shall answer adding the cause, and we shall expand the ambiguous things both by the argument and before the conclusion, † when the questioning leads toward the opposite, if one brings the solution immediately and, possessing the conclusion himself, solves it, not pretending that he himself counter-questions the conclusion.</p>
+<p>These, therefore, are the methods; for the sake of example I shall arrange them according to each one. For I said "we shall either pursue the answers entirely," should they have something difficult, such as it is said that Callias once said that he would answer if the questioner gave him as much time as he himself had spent preparing the question, "or let us question them having caught them" regarding things that are easy to answer, for example when he questions me what I would have done, 'not this, but this', such as "I would not have slandered my friends, but I would have worked."</p>
+<p>But if it is necessary or in any case to answer, it is necessary to add some cause to the answer, such as when Hyperides, having been questioned by Aristogeiton whether he wrote that the slaves were free, said that it was so that the free men might not be enslaved.</p>
+<p>As for the ambiguous things, such as "I did this, but not that," one should expand them by the argument and add the causes, such as "I did this for this reason," and generally to provide brevity and conciseness in the answers, † but those things of precise definition are to be avoided. |</p>
+<p>But if the questioning leads toward the opposite, it is necessary to bring the solution either before the coming question or simply before the syllogism is concluded by the questioner; for it is almost not clear immediately from the one questioning what his intent is; so that, having caught it, one should bring forward the cause, otherwise he will take away the opportunity.</p>
+<p>It is also possible to use the conclusion as a question without pretending that the questioner has brought forward a conclusion, but rather to answer regarding the other premises and regarding the conclusion as if questioning.</p>
+<p>Furthermore, they recall concerning Lakon, who was being held accountable for the ephorate: having been asked, while the co-rulers were still captured, whether it seemed that the ephors had been driven away justly, he said [that they had]. And upon being asked again, whether he had shared in the action with them, [he said], “I have shared.” When they said, “Would you not then justly perish also?” he said, “Not necessarily; for those who took the money did these things, but I [did so] from a matter of opinion.” Not pretending that a conclusion had been brought forward, he solved the syllogism logically. From this, the same thing is to be guarded against with those who question, [that one should] surround the truth of the matters as much as possible, lest the conclusion itself [should] other things... having once syllogized; for if, after the answer of this ephor, the second syllogism had been brought forward by the accuser... “it is evident therefore, that you also ought to die,” he would not have had the opportunity to answer and be saved.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

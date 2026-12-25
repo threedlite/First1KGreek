@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Mensurae marmorum ac lignorum (development)</title>
+<author>Didymus Alexandrinus</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0357.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,317 source words in 5 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1317"/><measure type="passages" quantity="5"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Heronis Alexandrini geometricorum et stereometricorum reliquiae</title>
+  <editor>
+	<persName>
+	 <name>Frederick Hultsch</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0357" xml:lang="lat">Didymus Alexandrinus</author>
+  <imprint>
+   <publisher>Weidmann</publisher>
+	<pubPlace>Berlin</pubPlace>
+	<date>1864</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/stream/heronisalexandr00hultgoog#page/n288/mode/2up">The Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0357.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0357.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b61b5b0b3bf0d7342187390fb1a24380064be391772b3e28b98507ee470a52f6, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units c64d5068263fd726, chunks a66bc69d4412fa9c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0357.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>Of Didymus Alexandrinus, the measures of marbles and of all kinds of woods.</p>
+<p>The measurement of marbles and of woods being necessary, we shall first assume the difference of the cubits and next we shall arrange their measurement; for the things written to us, whether in cubits, or in feet, or even by other measures, are understood in three ways according to the linear, the areal, and the stereometric. Linear, therefore, is that of which the length alone is measured simply, for it is length; areal is that under both length and width, for it is surface; stereometric is that under both length and width and depth, for it is the surface of these; for indeed all cubic things are solids, and solids are not as those that are areal; and since these are thus, it is necessary to come to the instruction and sequence of the measurement of marbles and woods and remaining things.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A marble of length thirteen feet, width four feet, thickness six fingers. To find its solid: do thus: the length upon the width becomes fifty-two; these upon the thickness become three hundred and eighteen fingers; always divide these by sixteen because the foot has sixteen fingers; they become nineteen and a half; of so many cubic feet shall be the marble.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A marble of length six feet, width five feet, thickness one foot. To find how many cubic feet the marble is: do thus: the length upon the width becomes thirty; these upon the thickness, that is, upon the one, thirty; of so many cubic feet shall be the marble.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A round wood, of which the length is sixteen feet and the circumference is thirty fingers. To find its solid: do thus: the thirty of the circumference upon itself becomes nine hundred; of these the twelfth becomes seventy-five; these upon the sixteen become one thousand two hundred; of these the four hundred and twenty-four, so that they may be feet. And the remainder into eight, so that they may be fingers; so that the wood is six cubic feet, six fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A semi-round wood, the length of which is thirteen feet, the width fifteen fingers, the thickness or height eight fingers. To find its solid: do thus: the thirteen of the length upon the fifteen of the width become one hundred ninety-five; these upon the eight of the height become one thousand five hundred sixty. From these indeed remove the four; the remainder is one thousand five hundred fifty-six; of which the one hundred seventy-two becomes six; the remainder into one hundred seventy-two becomes two four; so that the wood is six cubic feet, two four fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A square wood having each side twenty cubits. To find its diagonal: do thus: the twenty upon itself become four hundred. These twice become eight hundred; of which the square side becomes twenty-eight and a seventh; of so many cubits shall be the diagonal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A square parallelogram wood, of which the length is twelve cubits and the width five cubits. To find its diagonal: up do thus: the twelve of the length upon itself become one hundred forty-four; and the five of the width upon itself become twenty-five; together one hundred sixty-nine; of which the square side becomes thirteen; of so many cubits shall be the diagonal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A square wood, of which the length is twenty feet, the width sixteen fingers, and the thickness twelve fingers. To find its solid: do thus: the twenty of the length upon the sixteen of the width become three hundred twenty; these upon the twelve of the thickness become three thousand eight hundred forty; of which the one hundred seventy-two becomes twenty; of so many cubic feet shall be the wood.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A triangular wood, of which the length is twenty-four feet, the width twelve fingers, and the thickness ten fingers. To find its solid: do thus: the twelve of the width upon the ten of the thickness become one hundred twenty; and of these the four becomes thirty; these upon the twenty-four of the length become seven hundred twenty; of which the one hundred seventy-two becomes four; and the remainder into one hundred seventy-two become eighteen; the wood shall therefore be four cubic feet, eighteen fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A triangular wood, of which the length is 12 feet, the width 10 fingers, and the thickness 6 fingers. To find its solid: do thus: the 12 of the length upon the 10 of the width become 120; these upon the 6 of the thickness become 720; of these always hollow out the 3rd; the remainder is 480; of which the 172.8 becomes 2; and the remainder into 7.2 becomes 12; as the wood is to be 2 cubic feet, 12 fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>A semicircular wood, of which the length is 12 feet, and the circumference 16 fingers. To find its solid: do thus: the 16 of the circumference upon themselves become 256; of which the 6th becomes 42.66...; these upon the 12 of the length become 512. Of which the 172.8 becomes 2; and the remainder into 7.2 becomes 16; as the wood is to be 2 cubic feet, 16 fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The cubit has 6 palms, 24 fingers, 1.5 Ptolemaic feet, and 1.51... Roman feet.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The Ptolemaic foot has 4 linear palms, 16 surface palms, 25 solid palms.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The Roman foot has 3.3 linear palms, 11.9 surface palms, and 37.27 solid palms.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>Again the cubit has 1.5 Ptolemaic linear feet, 2.4 surface feet, and 3.47... solid feet.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>Again the cubit has 1.51... Roman linear feet, 3.56... surface feet, and 5.51... 256... 286... Roman solid feet.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The cubit has 24 linear fingers, 506 surface fingers, and 1,964 solid fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The Ptolemaic foot has 16 linear fingers, 256 surface fingers, and 409.6 solid fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The Roman foot has 13.3 linear fingers, 175.99... surface fingers, and 270.327... solid fingers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>And the Ptolemaic foot also has a ratio to the royal cubit, according to linear measure as 2 to 3, according to surface measure as 4 to 9, and according to solid measure as 16 to 81.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If therefore anyone says that 100 linear cubits make how many linear feet; always make these three times and divide by 2; which is 300; they become 150; and half of those becomes 75.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many linear feet, how many linear cubits; do the reverse; twice 100 becomes 200; of which the third becomes 66.66...</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, surface cubits, how many surface feet; do thus; nine times 100 becomes 900; divide by 4; they become 225.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many surface feet, how many surface cubits; the reverse.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many solid cubits, how many solid feet; do thus; eighty-one times 100, 8100; divide these by 16; they become 506.25.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many solid feet, how many solid cubits; the reverse.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>The Roman foot has a ratio to the royal cubit, according to linear measure as 5 to 9, according to surface measure as 25 to 81, and according to solid measure as 125 to 529.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If therefore anyone says that 100 linear cubits are how many Roman linear feet; make nine times 100; they become 900; and divide by 5; they become 180;</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many linear feet, how many linear cubits; do the reverse.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, 100 surface cubits are how many Roman surface feet; make eighty-one times 100; they become 8100; and divide by 25; they become 324.</p>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however, so many surface feet, how many surface cubits; the reverse.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>Since therefore the wooden measurements have other concepts, and another agreement is this which has been said concerning the writings, and since each kind of each kind has its own difference, having made the lists we shall perform the precision concerning these things. Of every measure and that called the rule, the foot, the surface stone cubit, whatever that kind leads, and by whatever it is compared, it makes that comparison.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If therefore we place a linear cubit upon a linear cubit, make one surface cubit.</p>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however a cubit upon a palaistēs, make one palaistēs, which is 6/24 of a cubit.</p>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however a cubit upon a finger, make one common finger, which is 24/24 of a cubit.</p>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however a palaistēs upon a palaistēs, make one surface palaistēs, which is 36/24 of a cubit.</p>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however a palaistēs upon a finger, make 144/24 of a cubit.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If therefore the two intervals are in cubits, upon one another, and so many are surface cubits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however the length is by cubits and the width by palaistēs, upon one another, [take] of these the 6/24, and so many become surface cubits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however the two dimensions are by palaistēs, upon one another, and of these take the 36/24, and you will have surface cubits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however the length is by cubits and the width by fingers, upon one another, and of these the 24/24, and so many are surface cubits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however the length is by fingers and the width by them, and of these taking the 576/24 you will have surface cubits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0357.tlg001.kit-eng1">
+<p>If however the length is by palaistēs and the width by fingers, of these the 144/24, and so many are surface cubits.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

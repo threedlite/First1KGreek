@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistula (development)</title>
+<author>Mithridatis Epistula</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0039.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 352 source words in 2 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="352"/><measure type="passages" quantity="2"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/176/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0039.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0039.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2fbfbad7174b48e120ba9aaa4eef1517e9af940dca78cd19d4f49d4fb7c95cf5, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units d57731606e5bcc6f, chunks 8236199bd6e850e5, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0039.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0039.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0039.tlg001.kit-eng1">
+<head>MITHRIDATES KING GREETS MITHRIDATES HIS NEPHEW.</head>
+<p>I have admired the letters of Brutus many times, not only for the sake of power and brevity, but also as having the character of a commanding mind; for they seem to think that nothing is beautiful unless it also possesses greatness of soul. As for me, I do not deem it worthy to dispute in this document the things I think concerning such discourses; but since you report that they are difficult to answer, I thought it necessary to make a trial of the counter-composition and to procure discourses such as each of those who sent them was likely to answer. But the projection was difficult to find because of the ignorance then concerning both the fortune and the purpose regarding the cities; however, I did not devote my impulse to this, but having selected some things from histories, and having understood others from the second and third letters to be indicated concerning the former, I have not least joined also the catalog from invention.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0039.tlg001.kit-eng1">
+<p>(2) But by nature it turns out somewhat difficult to hit upon a success in another's matter, when it is also hard to proportion one's own. Brutus, therefore, having sent as is likely ten thousand letters to a man warring against many nations, whether his own or those of some of the experts hired for these things, issued only those written elegantly because the few were barely sufficient for the correction. When, then, he himself was unable to imitate himself in all things, how is it possible for us to be made like another and to harmonize with the purpose according to ourselves?</p>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0039.tlg001.kit-eng1">
+<p>(3) But hope is somehow a sweet passion, not only alluring by success, but also flattering the failure, because of which you will most justly be pleased that no one else is left. For that has not escaped me either, that what I write to many men and peoples would likely possess one character, while that which, in conversing over many things, if it changes the type, will seem to have strayed from the goal, and if it adheres to the same form, it will appear both improbable and fleeting.</p>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0039.tlg001.kit-eng1">
+<p>(4) Furthermore, in addition to these things, it must be kept in mind that while some consider it proper for a leader to send things characterized by haughtiness to his subjects, for us, the arrogant imitation brings recognition as fools, and that which is humble no longer corresponds to a similar response. Nevertheless, however, having precalculated that the difficult things were so many, I did not any less undertake the work, having composed a short exercise for myself, and for you not a great possession, but for the many perhaps something contemptible; for it is easy to observe that things which are marvelous before the attempt are simple after the knowledge resulting from the completion.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

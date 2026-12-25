@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>34 works (development)</title>
+<author>Libanius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2200.tlg00520.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 139,530 source words in 555 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="139530"/><measure type="passages" quantity="555"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                <biblStruct>
+                    <monogr>
+                        <editor>
+                            <persName>
+                                <name xml:lang="lat">Richardus Foerster</name>
+                                <addName xml:lang="deu">Richard Foerster</addName>
+                            </persName>
+                        </editor> 
+                        <author ref="urn:cts:greekLit:tlg2200">Libanius</author>  
+                        <title xml:lang="lat">Declamationes XIII-XXXX</title>
+                        <imprint>
+                            <publisher>B.G. Teubner</publisher>
+                            <pubPlace>Leipzig</pubPlace>
+                            <date>1911</date>
+                        </imprint>
+                        <biblScope unit="volume">6</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/operarecensuitri06libauoft">Internet Archive</ref>  
+                </biblStruct>
+            </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2200.tlg00520.opp-grc1.xml, edition urn:cts:greekLit:tlg2200.tlg00520.opp-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4cab3ee591443145e8f9f7c331cb76445293b4a620d31243d8db45cda0511241, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dc494e549a2a242c, chunks 4e74bd2a6e4f6239, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<div n="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<head>XX.</head>
+<p>After the events at Chaeroneia, Philip demanded Demosthenes. The people requested five days for deliberation. During these, Demosthenes considers it right to die.</p>
+<p>&lt;Demosthenes&gt;.</p>
+<p>I had wished, O men of Athens, ⟦RIV 817⟧ to die in a certain way; this did not happen for me, to end my life previously at the battle, for it would have been seen that Demosthenes departed from life thus, fighting and having become useful to you not only through words, but also through the body; but since the ends of affairs are not accustomed to meet according to our opinions, I have come before you wishing to die by prior announcement; let this therefore be for me from you, to be buried among you instead of those who have lived as citizens.</p>
+<p>To the people, therefore, I reproach nothing, for it requested a reasonable delay from the Macedonian and until now is deliberating, but both these things are terrible. For both to be handed over to Philip is the most difficult of all, and to live thus being pitied, I assume, is to be left without any good fortune. | For what &lt;could&gt; result from this, or for me to live among you by a decree?</p>
+<p>I have come not agonizing about crowns nor about gifts, but requesting that this be granted to me from you in a portion of the greatest philanthropy, to die. For affairs have reached such a state that one considers the judgment of death a gift. And I think Philip will be gladdened having learned my misfortune. For he wishes not to see, but for Demosthenes to die, so that other things, and this death, will reveal Philip as a friend to you. For it is necessary for you to dissolve the hatred toward him after I have ended.</p>
+<p>Give me therefore leave to pass briefly through the things concerning those who have lived as citizens for me and to accuse Demosthenes as Demosthenes, as it is possible, both otherwise and since affairs have met you in this way.</p>
+<p>I became meddlesome from the beginning, and such as no other of the orators, and while the people wished to live in peace and to enjoy the spectacles and the processions of the Dionysia, I forced a war, having adopted a purpose that was another's and which in no way belonged to me. For what of the virtue of Miltiades belonged to me? And what of the achievements of Themistocles? And what, if anything noble was done by these men, and &lt;I&gt; chose this path, which was profitable neither for myself nor for you?</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>And while it was necessary to emulate the choice of Euthycrates and Lasthenes among those now well-regarded by the Macedonian, I, the most awkward of all, hated those who had died as venerable men instead of the gods, those who had died instead of the City, Marathon &lt;and&gt; Salamis instead of the victors, and while you often wished to dissolve the hatred toward Philip, I myself became an obstacle, making it necessary for you to be numbered in the array of the Thessalians and Dolopians and to suffer the diseases of the Messenians and the Euboeans.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But these things were not enough for me, nor did I make the limit of my citizenship up to these things, but seeing the man walking toward Attica, that he might become a friend to you, and having moved for this reason with all his power, that he might benefit the people of the Athenians with those benefits which he was accustomed to provide, I persuaded you indeed to take up the war, and having advanced seven hundred stadia into Attica, I made the meeting with him, making it necessary that here, at the borders, near Piraeus, near Marathon, the old trophies be erased by new ones, and having rushed in while the shrines were neglected and unadorned, it was necessary for the matter to provide leisure for the war to the Macedonian.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>Therefore we have fallen and the people has suffered such things as it has never before used, neither during the Median wars nor in the war of Decelea. For what is the misfortune in Sicily compared to the suffering at Chaeronea? And what are the slips in the Hellespont compared to the errors in Boeotia? When have a thousand died? And now two thousand are captives. It is terrible and insurmountable. Such were the most noble of the citizens who inhabited the city of the Athenians, and you, having been unfortunate for one day, as if having been defeated in the whole struggle, you think basely and you groan and you weep, not bearing the misfortunes.</p>
+<p>8. But one fortunate thing has happened to you among the evils. Philip prescribes for you good and brilliant prescriptions. Those things which must be approved instead of the greatest gifts. He has endeavored to rid you of a rhetor who is disturbing, who deals in war instead of peace, continuously inciting you toward things that were not fitting. He wishes to console the city regarding the sufferings at Chaeronea. Receive this consolation.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>And receive it, for why must one not speak the truth? You requested five days, a long deadline. For it was necessary to deliberate and to set forth a consideration regarding these things, and not immediately upon the reading of the letter to provide the requester as a prisoner, but to be fast in war, and in the matter concerning the citizens to be slow. I have therefore come to the council chamber, that I may arrive before your decree gives the answers. I depart while the city is still being governed democratically. But let Philip not take me from the Athenians as a captive. Those who were captured previously are sufficient.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>I have indeed come having persuaded myself, holding my conduct lawful and the will of death brilliant. This is enough to have gone before. For the one who does wrong, having been examined and judged, must endure the punishment, but the one who is unfortunate only wishes it. For me the discourse is not about a gift, for me it is not about a proclamation, that you might contradict and hinder, or that you might bewitch and envy one whom it is not pious to envy.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>A great change, as it seems, has occurred in the affairs of the Athenians; not even to die is permitted having decided to do so, but they slander our misfortunes. Where then shall anyone turn? Where shall he take refuge? Among whom shall this philanthropy be found? If anyone is worthy of living, they say that he must die; if he has lived as a citizen worthy of death, they will urge him to live.</p>
+<p>This gift perhaps was permitted to be received from Philip. For even if in other things he is unlucky and gloomy, he at least gives this mercy to those who choose to depart from life. But it is necessary also to state the reasons. Do you not hear? First, I have grown old living as a citizen and I have followed all the Greek misfortunes and have become a spectator of terrible affairs. But the good citizen must, when the fatherland is prosperous, cling to life and love to live, but when a change has occurred in affairs, leave life as quickly as possible.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>Furthermore, I myself have erred in many things. For why must I not speak the truth to you? And why shall I not speak openly about the final day? The people of the Athenians wished to be friends with Macedonia and to yield the hegemony to them. Did he not see that permitting these things to be done was wrong? Why then, O most wicked of all men, Demosthenes—for you gave me the opportunity to fine myself and to make an accusation of those who lived as citizens with me—why then, O Demosthenes, were you unsettling the people? And why did you stir them up untimely toward such ambitions, saying "you are the masters of the sea"? Do you not wish to enter into the triremes? Do you not wish to fight at sea? Do not use foreign power; make the citizens enter into the roll of those who fight. And is it not more beautiful to watch these than to fight? Do not distribute the resources of the soldiers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>O the audacity. You do not permit the Athenians to enjoy luxury, but you lead them out from the Dionysia to the sea, and while they are reclined in the theater and at such festivals, you compel them to meddle in the affairs of the Greeks. Philip is destroying the constitutions of the Thessalians. What do you care for the misfortunes of those in Thessaly? He is establishing tyrannies in Euboea. Do you then weep for the Euboeans being tyrannized? He is dispersing the Phocian nation; for it is better for them to dwell in villages than always in cities. He is being handed over to the Amphictyony. Conceal it. No one will judge you on account of the arms of Philip. Lead away the sacred trireme of Attica. For Lysander previously fought against many of our triremes. He plots against the Athenians. You alone know these things &lt;and&gt; you predict them; it is far better to emulate Philocrates, to imitate the political conduct of Aeschines and Demades, to take captives, ransoms, gold. These men are well-regarded and are thought to love the people of the Athenians. And if one of them should whip an Olynthian woman, he is wondered at. And if he should drink excessively in friendship with Philip, he is praised among you.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But you suffer and groan over the things that are happening. Do you not then groan at home and remain hidden while grieving? Why then, having come into the assembly, why into the theater, do you rebuke the Athenians, calling them idle and sluggish and defeated by small matters and lured by the theatrical fund and resembling those who are sick? You dared to say these things to Athenians, to shame them, to revile them. Was it not necessary for you to die immediately the death of Cyrsilus upon wicked words?</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>You dared, O most wretched of all, to say to the Athenians: "You have departed from the position upon which your ancestors left you." And again: "You are like mandrakes, having rotted, leaning down to Philip." You reviled Philip, the benefactor of all, the barbarian savior of Greece, saying that from where he comes one cannot even buy a noble slave. So now the slave, the barbarian, gives orders to the Athenians. You have fashioned the most beloved man into an enemy to himself and to the city. You cared for Doris and Serrion. For those villages are indeed very marvelous. He wailed for Thrace as if Attica were being besieged. You weep for everything, Demosthenes, for the Illyrians, for the Triballi, for Amphipolis, for Potidaea. So these things have exhausted your tears. Philip masters you.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But it was necessary that the complete sum of misfortunes should happen to the Athenians, the disaster concerning Chaeronea. For until these times you have lived, a man of diligence, who ought to have perished during the earlier times. For if you are not able to bear the burden of the Macedonian nor to see the Greeks perishing gladly, but instead you suffer and are grieved, after the first city having captured you, a close associate. And you expect to be afflicted by all public evils. It was necessary to have perished before the Phocians, before the misfortune of the Olynthians, before the enslavement of Euboea. You would have gained the greatest gain; you would have departed from living unseen by so many difficult misfortunes. But you remained through all things loving your life. In this way you were truly effeminate and cowardly. You die slowly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>It was not enough for you to see that old constitution being destroyed, but you brought the fortune of the Athenians to this point so that Boeotia might be added to the previous misfortunes. Philip is walling Elatea. Never mind, the village is Phocian. It is near Thebes. You are making it a Boeotian matter. Let the Thebans perish with the Phocians, and let the Athenians hear the terrible things within rather than see them.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But you are afraid and you fear lest Philip should reach as far as Attica. What is surprising? For previously they brought [the war] while besieging the Lacedaemonians. Philip is not more difficult than Archidamus. But it is necessary to lead out the army. You allowed yourself to make fine speeches to the city, to be slow, to hesitate, to make preparations, to beg the allies, to make war after a common council of the Greeks, to send to the Pythian [priest], to ask what he advises the Athenians to do, for he did not advise us regarding the Medes what it is necessary to do, but it was necessary to make the gods advisors by means of some new oracle, if the city is to be free.</p>
+<p>20. Through me the city suffered misfortune, through me, I admit, the greatest misfortune. On behalf of all the Greeks it stood in battle alone at Chaeronea. For Themistocles also erred previously in leaving the city after persuading the Athenians. But you did not even fear this example, but you sent so many soldiers into Boeotia. Is it not therefore reasonable that we suffered misfortune?</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>Who would bring the sight of a thousand dead? Who would bring the misfortune of two thousand captives? Some have died and others dwell in the prison of Philip. But those who have perished are more fortunate. I bless these more because of their end. They have died winning with free bodies. They did not see Philip having conquered, they did not see the city being defeated. And they prevailed over the souls, but they renounced the bodies. On this ground you lived, O Demosthenes, that you might say funeral orations for those who died, that you might honor the virtue of those lying there. Are these things not sufficient for a proclamation, are the crimes not the greatest, not worthy of ten thousand deaths?</p>
+<p>22. But see now also the summary of your misfortunes. Philip sends terrible and difficult commands to the Athenians. He does not ask for triremes now, for that would have been the terrible thing, nor to tear down walls, but the demagogues of the city, the freedom of speech of the Athenians, the assembly, the rostrum. He seizes the freedom of speech of inhabited Athens and says: let no one speak, let no one act as a demagogue. Let the people be voiceless. And you endure these things, for why would a man intending to die hesitate to punish you also?</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But when a king asked for land and water, you proclaimed that man, and before the sun could set, you ordered him to leave Attica; but when Philip asked for the greatest possession of the Athenians, you were defeated by the commands. For you asked for five days, not showing mercy nor using philanthropy, but having spent one in grief, you handed over a Macedonian in this way.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>I did not recognize the assembly, I did not recognize the responses. Thus the people of the Athenians deliberate. For whether you asked for the days hating, let me reach your hatred, or whether pitying, having come to one, I shall announce your philanthropy and confirm your opinion. Demosthenes deliberates for one day concerning himself.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>I am already dead by calculation. I have said farewell to all, to my household, to my friends, to the daughter whom I leave alone. You have caused me to be buried by the hands of this woman. I dread that even she, praying to you in the council chamber, will make a new plea: have mercy on my father, grant him this favor instead of Byzantium and Chersonnesos and the decrees which he administered, instead of the envoys whom he sent, instead of the walls which he constructed, instead of the sea which he fortified, instead of ships, instead of allies. Having taken him, kill him. But shall I await your judgments and learn the end of the opinion and expose your secrets? It is better to arrive, it is more profitable to precede.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>But these people tell stories about me and say "the people will not want my body and it is not possible that they will hand me over to the Macedonians." Why then did he not answer immediately nor express his own opinion at once? But to think worthily of the fathers, are five days necessary? And what would I be useful for to him remaining here? What one thing shall I say having gone? What counsels shall I devise? Shall I incite you again to the battles? For it is not possible that Demosthenes, still breathing, will depart from this order.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>but even if we should be defeated ten thousand times while fighting, I shall demonstrate that my resolve is undefeated. I shall say: sail, even if you do not sail; I shall say: make war, even if you remain at peace. The passion concerning Chaeronea has provoked me. It has made me more daring and more bold in my speeches. I possess this premise of hatred. And even if the young men are unwilling to make war, I shall attempt to draw up the fathers of those who perished at Chaeronea.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>Therefore, so that you may no longer hear these words, but be delivered from the one who is distressing you, the one who is destroying you, kill him. Grieve Philip. He will be grieved by Demosthenes having perished in Athens &lt;and&gt; having been buried there. For I would not wish to see this sight nor behold that spectacle, myself being led by the bodyguards and walking the road to Macedonia through the Gates, which I closed, through the Phocians, for whom I wept. I do not wish to see the empty villages of those who were captured. For such things will happen to me: Philip will behold me bound, he will lead me into the prison of the captured, which he did not touch.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>He will say these things: those others I took at Chaeronea, this one from Athens; those others from battle, this one from a decree. And even if he should kill me immediately, the horror is by far more moderate; but now, for I know the cruelty of the barbarian and his intemperance and his licentiousness and his hatred, he will fill the body with new tortures according to each speech; he will degrade the leader of the Athenians. Let him be tortured on behalf of Byzantium. Let someone burn him on behalf of the Gates, let someone consume him on behalf of the Chalcidians. He made many speeches on behalf of the Olynthians. &lt;Lasthenes will see,&gt; Euthycrates will see me bound. They will reproach me for my goodwill toward you; they will praise themselves for their betrayal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>How could anyone bear these horrors, how could anyone endure the magnitude of the evils? That above all will be most painful, if Philip, standing there, should say: O most wretched of all, Demosthenes, you did not seem to the Athenians nor worthy of farewells. They envied you even a necessary death. Do not, by the goddess Athena, O men, let any of these misfortunes be done, but vote for death yourselves.</p>
+<p>31. But as I depart from my speech, I wish to call upon all the rhetoricians. For I am exiting life and I undertake this endless journey if chance and the divine spirit should have cast the lot, but for you I leave Athens inhabited, the Piraeus full of ships. No one of the Macedonians is stationed there. The harbor is empty of enemy triremes. You possess both a wall, you possess also allies. There are also funds for you. Before all these things, consider that one thing: you have won one battle. The city of the Athenians is populous. They were not only three thousand. From here many envoys have sailed out, from here many alliances have come to be.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>After my death you will read my public speeches. For I leave for you possessions more precious than money, the speeches against the Macedonians. There you will see everything, the virtues, the achievements. You will be persuaded by me after my end, even if while I was living you gave little heed. As for me, even if now I am unfortunate and seem to have stumbled in the eyes of the many, I shall attain the prizes that are fitting.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg2200.tlg00520.kit-eng1">
+<p>The myth-writers do not say these things without reason nor do they invent the words, but as having become divinely inspired they deduce the truth. There is a certain place consecrated to those who spend their life purely, both judgments and courts. To that place Demosthenes will arrive, the place where they say Aristides is, where Miltiades, where Themistocles, where Theseus, where the ancient heroes.</p>
+<p>34. I shall have a trial before those men concerning my achievements. To Theseus I shall speak these words: you indeed settled the city of the Athenians inhabited according to demes, but I preserved it safe. You, Miltiades, won the battle at Marathon. You tell me of the work of one day, but I for a long time stood in array against the advance of Philip. And you, Themistocles, succeeded at Salamis. The sea of Attica was near and the village seen nearby &lt;from&gt; a, but I as far as the Hellespont and the &lt;Persian&gt; places left the courage of the Athenians as a thing to be praised. And you, Aristides, assessed the tributes for the cities and the allies, but I delivered the cities themselves from the arms of Philip; you all while campaigning and toiling, but I while honoring your achievements.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

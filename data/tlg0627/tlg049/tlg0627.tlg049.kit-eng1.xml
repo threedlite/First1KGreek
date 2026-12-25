@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg049.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+                        <author>Hippocrates</author>
+                        <editor>Émile Littré</editor>
+                        <imprint>
+                            <publisher>Baillière</publisher>
+                            <pubPlace>Paris</pubPlace>
+                            <biblScope unit="volume">9</biblScope>
+                            <biblScope unit="pp" from="204" to="220">204-220</biblScope>
+                            <date>1861</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://hdl.handle.net/2027/pst.000022913487?urlappend=%3Bseq=214">HathiTrust</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg049.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg049.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 1a7dca70ddc5ec6eb0972482c802a44c0a65c8a2028878312708298d551e36e6, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg049.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<head>ON THE PHYSICIAN</head>
+<p>For a physician it is a primary requirement to appear well-proportioned and well-fleshed in accordance with his existing nature; for the many demand that those whose bodies are not thus well-disposed should not be trusted to care well for others. Furthermore, he should keep the things around him clean, wearing suitable clothing and fragrant ointments, as they possess an unsuspecting scent; for it happens that the sick are pleasantly disposed toward all these things. And the prudent man must observe these things concerning the soul: not only silence, but also that his whole life be very orderly, for this possesses the greatest goods in terms of reputation; and that his character be beautiful and good, and being such, both venerable and philanthropic toward all. For that which is rash and commonplace is despised, even if it be very useful. Moreover, he must consider the matter of power; for those things which are rarely found among their own kind are loved. As for demeanor, he should not frown from the face; for he seems to be arrogant and misanthropic, while he who gives way to laughter and is excessively cheerful is considered frivolous. Such a thing must be guarded against not least of all. He must be just toward every conversation; for justice assists in many things. And for a physician, there are not small exchanges with those who are sick; for they make themselves subordinates to the physicians, and he comes into contact with women of every age, virgins, and those with the greatest possessions. Therefore, he must behave with self-control toward all these things. Thus, then, should the soul and the body be disposed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>As for the instructions concerning the medical art, through which it is possible to be skilled, they should be surveyed from the beginning, from which a man should also begin to learn; for those things treated in a surgery are almost [the things] of those learning. First, however, it is necessary to have a suitable place, and this will be so if neither air coming into it disturbs nor sun or brightness causes distress. Light that shines from afar is not distressing to those treating, but it is not likewise for those being treated; therefore, in any case, such light most of all must be avoided, because of which it happens that the eyes fall ill; for it has been instructed that light should be such; this, so that the rays in no way come opposite to the face; for it disturbs the vision of one who is weak; and every sufficient pretext [is enough] to disturb weak eyes; therefore, this manner should be used for the light. As for the benches, they should be level in their heights most of all, so that they may be consistent with one another. He should use brass for nothing except the instruments; for it seems to me to be a kind of ornamentation that is burdensome to use such utensils. Water must be provided for those being treated that is potable and clean. And he should use sponges that are clean and soft, for the eyes linens, and for wounds sponges; for these seem to help well of themselves. All the instruments must be well-adapted for the use in their size and weight and thinness.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>As for all things brought in, it is necessary to take care that they are consistent; most especially the most frequent, if he is to converse with the sick person in part; these are bandages and drugs and the linens concerning the ulcer and the poultices; for for the greatest time these are in the places around those who are sick. And the removal of these after this, both cooling and cleansing, and the drawing of the waters, is of a little bit of time; and where it is necessary to consider more or less; for the use of both of these has a great difference between being timely and not having happened.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>There is a proper bandaging of the medical art, from which the person being treated [must] benefit; and these two benefit most, which it is necessary to use: to press where it is necessary and to bandage without tension; and concerning the times of the season, when it is necessary to cover and when not, to be mindful, lest the patient be forgotten, as to which of these in some cases it is necessary to use; and to reject rhythmic bandagings and those for show that benefit nothing; for such a thing is burdensome and entirely pretentious, and often it causes an equal harm to the person being treated; for the one who is ill seeks not adornment, but that which is advantageous.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>Concerning surgeries, as many as are by incision or cautery, the fast or the slow is equally praised; for there is a use for both of them. For in those cases where the surgery is through a single incision, it is necessary to make the division fast; since it happens that those being cut feel pain, the painful thing must remain for the shortest time, and this will be when the incision has happened fast. Where it is necessary for the incisions to be many, the surgery is to be used slowly; for that which is fast makes the pain continuous and great; but that which is interrupted has a certain respite from the pain for those being treated.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>The same could be said concerning the instruments; and as for the knives, to use those both sharp and broad we do not command equally for all things; for there are certain parts of the body which have the flow of blood fast, and it is not easy to restrain them; these are both the varices and certain other veins; the incisions of such must be narrow; for it is not possible for the flow to become excessive; and it is advantageous sometimes to make a removal of blood from such. And for the safe places and around which the blood is not thin, to use broader knives; for the blood would flow, but otherwise in no way; and it is very shameful not to achieve from the surgery that which one desires.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>We say that two types of cupping-glasses are useful; for when a fluid is contained far from the visible flesh [is], its circle must be small, and it itself pot-bellied, the part toward the hand not elongated, nor heavy; for being such, it happens that it pulls straight, and the detached humors are well drawn toward the flesh; but for pain [through] the flesh being more widely scattered, the other things similar, but the circle large; for thus you will find it leading from the greatest parts to the place that is distressing; for it is not possible for the circle to be large, unless the flesh is brought together from a greater place. Being heavy, it flows also toward the upper places; but toward the lower it must rather [make] the removal, and often it happens that the diseases remain. For those with fluids that are attached and are far from the upper places, the wide circles draw out many things along with the other flesh; it happens therefore that the moisture drawn from here is added to the humor brought together from below, and the things that trouble remain, while things that are not at all distressing are removed. As for the size of a cupping-glass, what is useful one must consider toward the parts of the body to which it may be necessary to apply. And when it strikes, it must be pulled from below; for the blood of the operated places must be visible; otherwise one should not even strike the circle that has been pulled; for the flesh of the afflicted person is more tense; and with the curved knives, let them not be narrow from the tip; for sometimes humors come slippery and thick, therefore there is a danger of resisting the incisions, when they are cut narrow.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>But the veins on the arms must be guarded by the grips; for the covering flesh is not well joined to the vein in many people; for the flesh being slippery, it does not happen that the incisions of both coincide by themselves; for it happens that the vein is blown out when covered, and the flow of blood is hindered, and for many people pus also is formed because of this; such surgery seems therefore to bring two harms, pain to the one who is cut, and much discredit to the one who cuts; and the same is ordered to happen in all cases.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>The instruments necessary in the medical office, and those concerning which the learner must be skilled, are these; for it is necessary for anyone to use tooth-rakes and grape-rakes; for their use seems to be simple.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>Concerning tumors and ulcers, as far as they are greater diseases, the tumors must be handled with the greatest skill to be able to dissolve them, and to prevent their consolidations; and having obtained these, to direct toward the surface in the shortest way, and to make the consolidation of the tumor smooth throughout; for if it is uneven, there is a danger of the ulcer being ruptured and becoming difficult to treat; and it must be smoothed out falling equally, and neither be divided beforehand nor be left to be ruptured spontaneously; and those things that are able to be cooked out smoothly have been spoken of in other works.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>The ulcers seem to have four courses, one toward depth; these are the syrinx-like ones and those that are under the skin, and hollowed within; and the other is toward height, those that protrude above the flesh; a third is toward width; these are those called herpetic; a fourth course is [toward fusion]; this alone seems to be a movement according to nature. These therefore are such co-occurrences of flesh; and all are common to that which fuses; and the signs of these have been made clear in other works, and how they are to be treated with care; and through which the thing fusing will pass, and the thing filling, whether becoming hollow, or making the course toward width, has been spoken of appropriately concerning these in other works.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>Concerning poultices, thus: of the cloths that are applied, wherever the use according to the disease seems to be precise, [and] the cloth being applied fitting for the ulcer, one should use the poultice at the place of the ulcer in a circle; for this use of a poultice is skillful and is able to benefit most; for it seemed that the power of those things wrapped around helps the ulcer, and the cloth protects; while the poultice benefits the parts outside the ulcer. The use of these, therefore, must be such.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>Concerning times, when each of these is to be used, and the powers as one must learn them from those things written, such things have been omitted, since it is more advantageous for the medical care and it is already far advanced for that of the art.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0627.tlg049.kit-eng1">
+<p>Included among these is also the surgery concerning the extraction of arrows of wounds occurring in war. In the activities within the city, the use of these is somewhat brief; for in all time civic armies and warlike ones occur seldom; but it happens that such things occur most often and most continuously concerning foreign armies. The one intending to perform surgery, therefore, must campaign and must have followed foreign armies; for thus he would be trained for this need. That which seems to be more technical concerning these things will be spoken of; for the weapons remaining and the signs having been provided is the greatest part of the art and of the surgery for these things; for this being the case, a wound-healer would not be left ignorant when he performs surgery improperly; but only the one experienced in the signs would rightly attempt it. Concerning all these things, it is written in other works.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Bruti Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1803.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 3,871 source words in 70 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="3871"/><measure type="passages" quantity="70"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/178/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1803.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1803.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 3a4551c98a93ffac6f5dcdf0d0a42b79bede9c719942c645bd53fd09fb336d60, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 9ed11b640a1ba5de, chunks e5ec729e3def82d8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1803.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>1. Brutus to the Pergamenes.</head>
+<p>I hear that you have given money to Dolobella. These things, if indeed you gave them willingly, you admit to acting unjustly; but if unwillingly, prove to me that you were willing to give.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>2. The Pergamenes to Brutus.</head>
+<p>Money to Dolobella, while we were still prosperous, we were compelled to provide; but you asked us as those wishing to give, when the willing [contribution] was difficult to fulfill in our distress.</p>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>3. Brutus to the Pergamenes.</head>
+<p>Having not sent us the money in the time we ordered, you have gained nothing other than the appearance of being compelled to provide these things. Thus you have been harmed from two sides, both by having to endure the expense in equal measure (for you will give so much more poorly as you are unwilling) and by being deprived of that which it would have been reasonable to receive instead of those who had assisted; for it is not necessary to reward the boldness of willing subjects by those who would not provide these things to us except after necessity.</p>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>δ′. The Pergamenes to Brutus.</head>
+<p>If the procurement had been easy, we would not have waited for slowness to cast away the favor. For what indeed is the benefit to those who might even refuse if they were forced, if after hesitation they should be harmed in both things, both by giving the expense and by losing the reward? But know that speed is a work of resources, whereas time is a matter of diligence to overcome a pressing scarcity. Is it not indeed just that the misfortune of those who have stretched themselves beyond their power should be borne as less than that of those who would not have hastened except under abundance?</p>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ε′. Brutus to the Pergamenes.</head>
+<p>The ambassadors have brought your money, as it is more in relation to the weakness which you allege, and as it is little in relation to the need which we were requesting. Take care therefore that you may not be able to do more than you pretend to do, and wish to do less than you are able.</p>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ϛ′. The Pergamenes to Brutus.</head>
+<p>We have sent you money, even if it is less than your need, but nevertheless more than our own promise; for indeed we were avoiding having less than we wished, and we have struggled to provide more than we were able.</p>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ζ′. Brutus to the Pergamenes.</head>
+<p>Dolobellus is for us an enemy, but for you a friend, for whom in every way and against us you are assisting. What would happen to those who take the same side as he, if not that they should suffer as equals to enemies? For neither should repentance be granted to those who do not repent before they are completely exhausted.</p>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>η′. The Pergamenes to Brutus.</head>
+<p>You are the cause of the friendship toward Dolobellus from long ago, sending to us late; for it is necessary to flatter his commands before we have that toward which we may incline. But do not take away repentance for the future, even if it be slow, but rather when they are able, correcting what was done in ignorance.</p>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>θ'. Brutus to the Pergamenes.</head>
+<p>Your ambassadors delivered a decree of yours to me at Abdera while I was supervising the army from Italy; and having received it, I blamed you for the slowness (for I would have wished and it was necessary that the Pergamenes should think these things from long ago), but I praised the eagerness toward other things and the gift of the two hundred talents, by which, having heard long ago that fifty were to be given to Dolobellus, you have shown yourselves.</p>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>15. The Pergamenes to Brutus.</head>
+<p>And we were thinking more quickly those things which were fitting, and now not slowly but as soon as it was possible for us we are completing the reasonable things. Therefore, those in the territory, having given no more than fifty talents to Dolobellus, we are bringing together for you four times that amount, so that you may learn how much voluntary assistance surpasses those who have been forced into wealth unwillingly.</p>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>11. Brutus to the Rhodians.</head>
+<p>Having captured the Xanthians who had departed from us, we slaughtered them in their prime, and we burned their city; but to the Patareans, having added them to us, we gave a remission of the tributes, having granted them to be free and autonomous, and for the repair of the things which had been ruined among them by time we granted fifty talents. Therefore, for you deliberating about yourselves, it is available to see with the eye whether it is necessary to choose us as enemies as the Xanthians did, or as friends and benefactors as the Patareans did.</p>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>12. The Rhodians to Brutus.</head>
+<p>Not because you were heavily influenced by the Xanthians who were freed will we now also imitate the Patareans who were accepted into servitude, but rather, having avoided the fortune of the former, we shall test whether we possess nobility, and having disapproved of the opinion of the latter, we shall not need the grants from you, considering liberty accompanied by dangers to be more honorable than autonomy for the sake of gain.</p>
+</div>
+<div type="textpart" subtype="epistle" n="13" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>13. Brutus to the Coans.</head>
+<p>Rhodes indeed has already been enslaved to Cassius, a city perceiving its own power more insolently than more securely, and all Lycia is subject to us, some of it exhausted by war, and some having benefited from necessity for that which was unavoidable; for it voluntarily took what it would shortly thereafter not wish. Therefore you also choose whether, having been forced by war, you will become slaves, or having voluntarily received us, you will become friends.</p>
+</div>
+<div type="textpart" subtype="epistle" n="14" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>14. Coans to Brutus.</head>
+<p>Neither the capture of the Rhodians would have astonished those who do not think of the flesh, nor did the prosperity of the Lycians persuade after flattery; for hope and fear are most untrustworthy among friends, and contemptibly so among those who have become estranged. But we, approaching you from above, are burdened by one thing, if we should seem to have become the possession of either a threat or a promise. Therefore hold us as an example of friendship toward others rather than expect others on our account.</p>
+</div>
+<div type="textpart" subtype="epistle" n="15" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>15. Brutus to the Coans.</head>
+<p>There is no benefit from either the sea without ships or from uncultivated land. Therefore exert yourselves concerning the vessels as if you were lacking in these things, since you will profit nothing more from the sea than those of the mainland.</p>
+</div>
+<div type="textpart" subtype="epistle" n="16" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>16. The Coans to Brutus.</head>
+<p>And there is agriculture when time also hinders navigation, but those possessing these things by nature are deprived of neither land nor sea; for it is not the same thing as not to have possessed at all as that which may sometimes be lacking for use although it has been well-prepared.</p>
+</div>
+<div type="textpart" subtype="epistle" n="17" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>17. Brutus to the Pataraeans.</head>
+<p>I have learned from Hermodorus the Samian merchant that Damasippos, the admiral of the Rhodians, fleeing after the conquest of the Rhodians, has arrived at your greatest harbor with two cataphracts. Now, as for his having landed there, I consider it to be no fault of yours; but if, having landed, you allow him to flee further away from your land, I shall recognize in you both injustice and cowardice.</p>
+</div>
+<div type="textpart" subtype="epistle" n="18" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>18. The Pataraeans to Brutus.</head>
+<p>If Hermodorus had announced to us more quickly than to you concerning the admiral, Damasippos would not have escaped while departing, as he did when he sailed in unnoticed, but he would have become a part of the capture of the Rhodians. Now, however, forgive the end of the ignorance, to the beginning of which you also have given a devaluation; for it is neither a work of injustice to have received one who was hidden, nor of weakness to have been ignorant of one who was slipping away.</p>
+</div>
+<div type="textpart" subtype="epistle" n="19" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>19. Brutus to the Caunians.</head>
+<p>While acting as ambassadors you pretend to be well-disposed toward us, but your deeds prove that you have been diligent in nothing of what was necessary. See, therefore, lest we also, having been persuaded through deeds of hostility rather than seeking the pleasure from words, should be brought to be as enemies to you.</p>
+</div>
+<div type="textpart" subtype="epistle" n="20" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>κ′. Caunians to Brutus.</head>
+<p>It is no wonder if, acting as ambassadors for the sake of goodwill, we are found more deficient in the services than the need requires; for that is the work of those who are diligent, but this is of those who are weak. Therefore, it is necessary, observing rather the disposition from eagerness than the deficiency in the deeds, to consider as friends those who are diligent even in things which we are not able to do.</p>
+</div>
+<div type="textpart" subtype="epistle" n="21" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>21. Brutus to the Lycians.</head>
+<p>Whatever mechanical instruments of wall-fighting or naval-fighting you have at Caunus, send them to Cassius, my co-ruler, who is storming Rhodes, more quickly than thirty days from whichever day you receive this letter, lest we be compelled to use those which we have prepared against you in accordance with those people.</p>
+</div>
+<div type="textpart" subtype="epistle" n="22" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>22. Lycians to Brutus.</head>
+<p>One response to a sharp command is to assist readily. Therefore we shall strive to reach the deadline from you for the works, since you also, by your threats, have reached the promise from us. May the instruments, however, not appear useless because of antiquity, just as you will find those of the Rhodians to be useless for other reasons.</p>
+</div>
+<div type="textpart" subtype="epistle" n="23" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>23. Brutus to the Lycians.</head>
+<p>Your engines after the war, as the proverb says, were brought in. But we praise you at least; for you did not fall short of the deadline which we commanded, and Cassius arrived.</p>
+</div>
+<div type="textpart" subtype="epistle" n="24" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>64. Lycians to Brutus.</head>
+<p>And it happens for you to conquer more quickly than hope, and for us to be of service not slowly to the command, if you intend to receive the allies more so from the times whenever you may order than from the times whenever Cassius may hasten.</p>
+</div>
+<div type="textpart" subtype="epistle" n="25" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>65. Brutus to the Lycians.</head>
+<p>The Xanthians, having overlooked my benefit, have made their fatherland a grave of folly, but the Patareans, having trusted themselves to me, lack nothing as they pursue the respective matters of liberty. It is therefore possible for you also either to choose the judgment of the Patareans or the fortune of the Xanthians.</p>
+</div>
+<div type="textpart" subtype="epistle" n="26" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>26. The Lycians to Brutus.</head>
+<p>With the Xanthians indeed we sympathize in the misfortune, which they hold as a testament to their folly in not even being able to repent, but with the Patareans we have agreed prudently and also fortunately, as they chose those things which were destined to be advantageous to them. We ourselves do not think so foolishly as to choose the misfortune of those who have been broken by enmity, while it is possible to prosper by being numbered among friends.</p>
+</div>
+<div type="textpart" subtype="epistle" n="27" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>27. Brutus to the Lycians.</head>
+<p>Those of you who have received the Xanthians who escaped will be persuaded of nothing less than the Xanthians; but as for the Patareans and the Myreans and the Corycians and the Phaselians, even if they wish to receive them having something else to do well, I permit it, so that they may rightly feel that they have willed well for themselves in choosing us as friends rather than enemies, seeing the Xanthians.</p>
+</div>
+<div type="textpart" subtype="epistle" n="28" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>68. The Lycians to Brutus.</head>
+<p>We ourselves did not know how to receive the Xanthians, whether we are likely to share in the misfortune rather than to alleviate their calamity for them; and they also seem, having left those who helped us not at all, the Patareans and Myreans and Corycians and Phaselians, to flee to those who will be more secure helpers. For you have made it clear, O Brutus, that you drive the fugitives out of Lycia not through anger, but teaching through kindness to whom it is more pleasant to grant them favor.</p>
+</div>
+<div type="textpart" subtype="epistle" n="29" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>108. Brutus to the Coans.</head>
+<p>Those sent to the alliance among you have reported to me that your ships are only now being constructed; but if you are preparing for the time of the war, I do not know what use you will have for the preparations. For what is more powerful than untimely strength, the complete weakness of which is uselessness?</p>
+</div>
+<div type="textpart" subtype="epistle" n="30" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>λ′. The Coans to Brutus.</head>
+<p>We know our own times, that one must prepare far in advance of the need; but it is not easy to discern those of the allies, unless someone announces them long before. However, do not consider the preparation to be useless because of the slowness; for even if it is lacking for the present, it is nonetheless preserved, pure, for the future.</p>
+</div>
+<div type="textpart" subtype="epistle" n="31" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>104. Brutus to the Coans.</head>
+<p>The services of subordinates, as far as they appear, are for the most part shared by flattery and fear, but that they obey eagerly whatever we may command demonstrates much stability. Therefore, you also, concerning the things for which we wrote, consider whether all your other services should be received out of necessity or out of goodwill. For your continuous readiness for the needs will appear as a sufficient proof of stability.</p>
+</div>
+<div type="textpart" subtype="epistle" n="32" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>32. Coans to Brutus.</head>
+<p>The proof of goodwill is not the continuous serving, for this is the work of strength alone, but the not hesitating in whatever times one may be able. And we, if we were likely from the omissions to distrust the former diligence, we would have thought in vain that the earlier things also had been corrupted; for it is not probable that then our friendship toward you was formed, which fear, while absent, would have flattered in any case, and flattery, while present, would have belied.</p>
+</div>
+<div type="textpart" subtype="epistle" n="33" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>133. Brutus to Dama.</head>
+<p>There is need of weapons and money. Either send or indicate.</p>
+</div>
+<div type="textpart" subtype="epistle" n="34" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>34. Damas to Brutus.</head>
+<p>It is the task of those in want to send, but of those struggling to show.</p>
+</div>
+<div type="textpart" subtype="epistle" n="35" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>135. Brutus to the Cyzicenes.</head>
+<p>Send the arms from Bithynia as far as the Hellespont, either by land or by sea, for you yourselves will perceive the ease of their transport. But if they should come to us more slowly than is necessary, or even fall into the hands of the enemy, we shall consider ourselves wronged by you.</p>
+</div>
+<div type="textpart" subtype="epistle" n="36" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>136. The Cyzicenes to Brutus.</head>
+<p>To send the arms both by land because of the enemies and by sea because of the winter storms is difficult, especially since you have joined battle on the opposite side, in terms of speed and safety. Nevertheless, we shall not be lacking in any diligence, provided that you do not add those things which will happen by chance to those who have assisted without hesitation.</p>
+</div>
+<div type="textpart" subtype="epistle" n="37" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>56. Brutus to the Cyzicenes.</head>
+<p>The arms were transported and in the time which we desired. Since this service has therefore occurred in a time of need, we give back to you Proconnesus together with the workshops in it.</p>
+</div>
+<div type="textpart" subtype="epistle" n="38" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>138. The Cyzicenes to Brutus.</head>
+<p>Neither did we hasten for the hope of gain which you sent, nor were we about to be sluggish in the remaining matters, having been praised without reward. Nevertheless, while being worthy of gifts, we shall rejoice in your testimony more than in the quarries of the Proconnesians.</p>
+</div>
+<div type="textpart" subtype="epistle" n="39" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>134. Brutus to the Cyzicenes.</head>
+<p>Your ambassadors encountered me as I was departing for the war and were beseeching to be present in the alliance, citing weakness and the lack of public funds. It was therefore just, since the need was already pressing, even if you had not given previously, to send now. For the time would have valued your contribution more. But since you seem to have anticipated the worse things of the war with hope, regarding your weakness which you cite I rejoice (for I would have been angered on the contrary hearing that you were strong while being bad), but I consider your men no longer allies, but assistants and reluctant participants. And it has by no means escaped you how terrible it is to share in the victory from the war, if it should happen, for those who have betrayed themselves in every way to our weakness.</p>
+</div>
+<div type="textpart" subtype="epistle" n="40" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>μ′. The Cyzicenes to Brutus.</head>
+<p>It seemed that our diligence was trusted, not only from those things in which we have often assisted, but also having been witnessed by the gifts from you. Since however the times do not all agree with those according to choice, why must a former weakness be counted as a part of enmity? For on the contrary, the fact that those who served correctly should be long-delayed is to be considered a sign of a single greatness of soul, and it will be an undervaluation of forgiveness to be grateful. And you also said that you were prepared for our weakness, as if that which we may lack would not also be lacking to you. Therefore, whether you wished the men to be allies or assistants (for we shall not differ concerning names), take them away; but we, if we had despaired of your hopes for the war, would not have been treating them by acting as ambassadors. Now however, wishing the best things concerning you and by Zeus expecting them, even if we should be driven away from the triumphs as enemies, we shall at least share in the joy as friends.</p>
+</div>
+<div type="textpart" subtype="epistle" n="41" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>145. Brutus to the Smyrnaeans.</head>
+<p>The eagerness of subjects, while being continuous, indeed demonstrates stability toward their leaders, but if even the time when one is ready to serve is lacking, weakness is proven more concerning the person himself than his intention to serve. Therefore, strive to fulfill as many things as I sent to you for the war, lest if you now appear bad, you shall still be considering that which you previously provided as a testimony; for it is not necessary to seem to possess equal things without having always appeared similar.</p>
+</div>
+<div type="textpart" subtype="epistle" n="42" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<p>146. The Smyrnaeans to Brutus.</p>
+<p>It is the work of goodwill to be able continuously, but of opportunity not to suffice at times; and the services are made deficient not only by the weaknesses of those who were commanded, but also by the continuity of the commands. We, however, even if long ago we performed our liturgy because of fear, would not now dare to refuse. But everything has happened quite the opposite; for the intention was indeed zealous then, but the weakness is undervalued now. So it is absurd if the services shall be compared more by the deficiencies than the deficiency shall be comforted by the services.</p>
+</div>
+<div type="textpart" subtype="epistle" n="43" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>133. Brutus to the Myreans.</head>
+<p>The Xanthians, having sailed, were begging to be captured by us, and it was, I think, difficult for those sharing in the hope of war to flee the passions and, being captivated by the pleasure from victory, to use an equal degree of deviation toward that which is painless. And therefore we deemed these to be completely favorable for destruction, and we announce to the others, if they do not immediately receive us, that our judgment will not be more lenient than the fortune of those ones.</p>
+</div>
+<div type="textpart" subtype="epistle" n="44" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>134. Myreans to Brutus.</head>
+<p>Nor should the Xanthians have failed of safety, which perhaps they themselves would have granted to their opponents, if they had prevailed; for just as the equal hope of winning removes [the difference] among those warring, so also the suffering of defeat comes into a common pity because of the human condition; and toward the remaining ones, let your kindness be a preparation for goodwill; for a threat produces hatred even toward one's own people because of the alienation from fears, but hope, having been trusted to even the diverse, leads them toward goodwill.</p>
+</div>
+<div type="textpart" subtype="epistle" n="45" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>135. Brutus to the Myreans.</head>
+<p>Your alliance has already arrived for us who have conquered. Therefore, while it is not better indeed not to arrive at all, yet for the assistance of the war you were equally useless; for slowness in war is equal to the ineffectiveness of not arriving at all.</p>
+</div>
+<div type="textpart" subtype="epistle" n="46" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>135. Myreans to Brutus.</head>
+<p>We have joined you, having conquered the war, more quickly than the alliance from us was able to arrive, although it had been sent out with haste; nevertheless, regarding the goodwill, we ourselves did not come ineffective; for it is not equal, in comparison to the one who has not moved at all, that one should fall short by even one thing while being ready for the remaining things.</p>
+</div>
+<div type="textpart" subtype="epistle" n="47" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>136. Brutus to the Milesians.</head>
+<p>Nor is it excusable for a city to lack money; for from far off it is necessary to guard against poverty; but that in so great a multitude you should not have men fighting bravely, know completely that you are not lacking in resources but are being tested in the saving faculty. But if neither what you practice toward virtue nor what you prepare for strength [is sufficient], know that you are unjustly called a city.</p>
+</div>
+<div type="textpart" subtype="epistle" n="48" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>Milesians to Brutus.</head>
+<p>To lack both money and soldiers is shameful, not for those who are not in need in their own private affairs, but much more for those who, even if they were prosperous at home, are dependent on others because of the insufficiency of other things. We, however, both for the sake of our judgment and of the fortune toward this place, consider ourselves to be a city to the extent that even if we do not suffice for others, at least we have no need of those nearby.</p>
+</div>
+<div type="textpart" subtype="epistle" n="49" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>137. Brutus to the Milesians.</head>
+<p>If indeed there are arms for you in common, you err by not using these, for the single strength of arms is the using; but if you also neglect their preparation, if you would be blamed even if possessing them you did not use them, how much more blameworthy are you not even possessing them?</p>
+</div>
+<div type="textpart" subtype="epistle" n="50" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ν′. The Milesians to Brutus.</head>
+<p>Not the arms are the strength of men, but the men are [the strength] of the arms; for those are indeed useless without these, whereas these are able both to procure them and to use them. Therefore, neither if arms are absent is there a deficiency for those who are able to procure them, nor do they happen to be useful to those who, even if they possess them, are not able to use them.</p>
+</div>
+<div type="textpart" subtype="epistle" n="51" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>Brutus to the Trallians.</head>
+<p>If indeed you think that by permitting Dolobellan to camp in your territory you do me no injustice, you do not think correctly; but if you believe that whatever we take away from our own enemies we shall cede to you as being your own, you seem to me to be immediately mistaken. Either therefore deal with him as your own, or entirely do not claim to be wronged by us in the taking away of whatever he may possess of Dolobellan, but rather that we do not deem it worthy to cede it to you.</p>
+</div>
+<div type="textpart" subtype="epistle" n="52" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>122. The Trallians to Brutus.</head>
+<p>And Dolobellan is encamping in our territory, and let everyone who struggles with him know that he shall not possess it as won by the spear; for if we, being allies of a Roman general, did not achieve the recovery of our own, we have already announced it as a prize of war to those brought against him, but whoever should force his way in against our will, we shall show by deed that Dolobellan would not encamp unless they were willing.</p>
+</div>
+<div type="textpart" subtype="epistle" n="53" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>23. Brutus to the Trallians.</head>
+<p>And previously I sent to you, that you err in observing Dolobellan camping in your territory, and know this present thing: if indeed you concede it to him as his own, you would not even have it if you were deprived by us of those things which you have set forth to him as others', having made them for us as our own; but if you allow him to camp in your territory as a friend, having begun to share with him the fortune in the war, you shall not appear as unwilling enemies to us.</p>
+</div>
+<div type="textpart" subtype="epistle" n="54" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>54. The Trallians to Brutus.</head>
+<p>We made known to you previously concerning Dolobellus, and now know that he camps neither in his own land, for it is ours, nor if some other person were to take it away, would we agree to have it against our will, because he might seize the things permitted by us. But if we think that we share in the fortune of the war with him, it is more preferable for those in power to act with their hands than to appear as unwilling enemies to the Romans, having produced an ally.</p>
+</div>
+<div type="textpart" subtype="epistle" n="55" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>125. Brutus to the Trallians.</head>
+<p>It was reported to me that Menodorus, your citizen, guest and friend of Dolobellus our enemy, had previously failed to persuade you while camping in your territory, and now is advising how you might receive both him and his army into the city. Now, as I do not ignore that it will be of no benefit to Dolobellus, even if you should be brought by Menodorus to do these things and still more than these, or even if some other person should persuade you, nor indeed do I think that Dolobellus holds friendship and guest-friendship toward Menodorus, yet it is not so that I intend to lie in wait for the faults of each individual in order to punish some. However, so that you may be forced to commit nothing unworthy, I order you to banish Menodorus from his own fatherland for the sake of gain, if indeed he intended to gain anything by selling his fatherland, and as for Dolobellus, neither to receive him into the city, nor to drive him from the land, but to defend yourselves with arms if he uses force; or else, if you disobey, I shall not consider that you were persuaded to be led forward in these things by Menodorus, but that you yourselves wished to give the occasion for these things to Menodorus.</p>
+</div>
+<div type="textpart" subtype="epistle" n="56" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>55. Trallians to Brutus.</head>
+<p>Menodorus was not leading Dolobellus and his army before us to be received by the city, just as he had not previously persuaded us to see him encamping. But even if he had done these things, we consider that we ourselves seem to have provided the occasion for such prudence to Menodorus; for we would more quickly acknowledge the alliance toward the Romans than you invoke the hospitality of Dolobellus toward those who are with us, for whom, even if there will be no profit from the concord toward one another, as you say, the clear conscience resulting from trust would indeed be great. However, nothing regarding arms or a place of refuge is attached to the matters; for Menodorus was with Dolobellus, by Zeus, not as one forbidden to sell out his fatherland, but not even considering that the beginning of an injustice toward a friend is established for the sake of advantages. And if you consider it noble, as it indeed is noble, never to wait to defend oneself against those erring, think much more that it is necessary not to stand before the slanders, but to maintain the judgment upon that which shall happen, since you will seem not to be disposed hostilely toward whichever neighbors you blame, but to bring the cause upon those toward whom you have enmity.</p>
+</div>
+<div type="textpart" subtype="epistle" n="57" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>57. Brutus to the Trallians.</head>
+<p>Whatever money Dolobellus deposited with Menodorus, his own guest, if indeed he made other deposits, having collected them from his children who received his estate after his flight, send them back to me; but if you say that they do not exist, [send] the men themselves with children and wives; for it is not just for the friends or even guests of my enemies to profit from our leniency any further than to suffer nothing.</p>
+</div>
+<div type="textpart" subtype="epistle" n="58" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>158. The Trallians to Brutus.</head>
+<p>Neither is it likely that Dolobellus stored up deposits in the most expensive times of the war, nor was it possible for Menodorus, departing from his fatherland, to leave at home the provisions for his flight. However, to send back to you either the money that does not exist or the innocent people is impossible in the one case and unjust in the other; for it is not fitting for our own citizens, because of your enemies, to be without profit until misfortune, if we are to be persuaded, [regarding] the betrayal on our part.</p>
+</div>
+<div type="textpart" subtype="epistle" n="59" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>104. Brutus to the Bithynians.</head>
+<p>Let it seem difficult to no one if we collect much while being in need of much; for we render back the works of these things. But if you are burdened by the multitude of the contributions, it is necessary to remember how many labors are consumed along with those things given by us. For it is clear to everyone that he who uses the preparations of war toils more than he who prepares them; moreover, while for each of you there is the necessity of care for his own home, for us there is the necessity of providing for all.</p>
+</div>
+<div type="textpart" subtype="epistle" n="60" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ξ′. Bithynians to Brutus.</head>
+<p>It has already happened to you to be in need of as much as it remains for us to be well-supplied with; but you would know through how many the preparations are collected from which you yourself, consuming them, toil. Indeed, to contribute on behalf of others with pain seems without profit, but to use the preparations of others is easier with benefit. And if you said that you suffer on behalf of many, you must also procure from more; for it is not possible for us, caring for ourselves alone, to be sufficient for the contributions on behalf of all.</p>
+</div>
+<div type="textpart" subtype="epistle" n="61" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>145. Brutus to the Bithynians.</head>
+<p>I have sent Akylas, my friend, to you to prepare for me fifty round ships and two hundred long ships, and I understand that you are providing as many as these also for Dolobella. Therefore you will do rightly if you provide sailors and rowers for these ships, until they are delivered back to me, providing to Akylas also the provisions for these for four months. For regarding the woods necessary for the shipbuilding and the transport of these to the sea and the craftsmen, I know well that you will neglect nothing nor leave Dolobella wanting.</p>
+</div>
+<div type="textpart" subtype="epistle" n="62" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<p>62. The Bithynians to Brutus.</p>
+<p>If Dolobella has snatched away anything, he has already left this as well for you to take easily. For since those who were forced to provide fifty and one hundred ships for him were not able to provide more, how would it be possible for us to supply the same for you out of poverty, and especially together with rowers and woods and shipbuilders, which are difficult to bring in even once, but twice impossible? As for provisions, not even Dolobella promised us that he would be able to provide them, even if he should order it. Therefore forgive us for refusing you, as we were unable to refuse him.</p>
+</div>
+<div type="textpart" subtype="epistle" n="63" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>63. Brutus to the Bithynians.</head>
+<p>Acylas wrote to me that a certain great laxity exists in you regarding the assistance for the ships, but I blamed him severely for his lack of perseverance, as he is persuaded by letters to me concerning you, which he does not cease to send after every single thing, that there is a need for money rather than for ships, even if there is a need together with the embassies sent to him; for it is not possible for those to be completed through these things. I would gladly remind you both now and hereafter not to struggle with us unwillingly but willingly, both in these things and in all other things alike; for from the present things it is easy to infer concerning those things as well.</p>
+</div>
+<div type="textpart" subtype="epistle" n="64" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>64. Bithynians to Brutus.</head>
+<p>Acylas seems not so much an accuser of us for the scarcity as a witness to the weakness. For if indeed he knew us to be truly negligent, he would not have sent to you now to compel the scarcity concerning it, nor in any other way would he be about to act as ambassador for us according to the one serving the sender. Now however Acylas understood the impossibility of the need, and you, thinking that you would resolve the difficulty through threat, are distressed both unjustly and uselessly; for neither hope nor fear is the cause of contributions, but the ability.</p>
+</div>
+<div type="textpart" subtype="epistle" n="65" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>155. Brutus to the Bithynians.</head>
+<p>Those who serve us by sending do not gain those things which they are unwilling to provide (for this very thing would be dear to them) but they cast off the gratitude toward them, which would be owed to them by us. Having therefore prepared the ships, send them in the manner we have ordered, together with the oarsmen and the owed payment for provisions, or you will be compelled not to be distressed over these things, but to know us for the sake of whatever we may leave behind.</p>
+</div>
+<div type="textpart" subtype="epistle" n="66" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>66. Bithynians to Brutus.</head>
+<p>Those who compel those who are not able to assist do not benefit from the things which they command (for it would be pleasant not to fall into need, even those who are under threat), but they are harmed by appearing not to be equitable; for they will be driven by necessity toward destitution, even if they did not recognize the poverty through philanthropy. We, therefore, would more quickly fall into want if we were to provide beyond our strength, or if we were to refuse to provide while having the means; but you, if you think you will obtain more from us through force, be aware that you will provide for us not for the sake of whatever you may leave behind, but for the sake of whatever you may be able to use.</p>
+</div>
+<div type="textpart" subtype="epistle" n="67" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>66. Brutus to the Bithynians.</head>
+<p>I have all the ships, as many as I needed, in the sea, provided to me by Macedonians and Lesbians and Phoenicians. You, therefore, since you fell short because of the winters that fell suddenly, collect for me four hundred talents for their boarding; for I believe that the winter has been the cause of none of these things for you, while you were willing to be troubled.</p>
+</div>
+<div type="textpart" subtype="epistle" n="68" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>65. Bithynians to Brutus.</head>
+<p>Winter indeed hindered our naval alliance, and the naval preparation exhausted the money, so that we have been spent at great cost, if not for you, then certainly for ourselves. Since the need has been fulfilled by others, we ask for forgiveness, being slow because of fortune, and lacking because of the expenditure; for it is not possible for us to make ships into money as a ship is made from money.</p>
+</div>
+<div type="textpart" subtype="epistle" n="69" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>89. Brutus to the Samians.</head>
+<p>Your deliberations are short in words, your services slow. What end of these things do you conceive?</p>
+</div>
+<div type="textpart" subtype="epistle" n="70" xml:base="urn:cts:greekLit:tlg1803.tlg001.kit-eng1">
+<head>ο′. Samians to Brutus.</head>
+<p>To deliberate timidly is security, but to assist slowly is weakness; the one end of both these things is forgiveness.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

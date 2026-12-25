@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Vitae Pindari et varia de Pindaro</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4170.tlg001a.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,462 source words in 8 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1462"/><measure type="passages" quantity="8"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <author>Scholia in Pindarum</author>
+                            <title xml:lang="lat">Scholia in Olympionicas</title>
+                            <editor>A. B. Drachmann</editor>
+                            <imprint>
+                                <pubPlace>Leipzig</pubPlace>
+                                <publisher>Teubner</publisher>
+                                <date>1903</date>
+                            </imprint>
+                        </monogr>
+                        <series><title level="s" xml:lang="lat">Scholia Vetera in Pindari Carmina</title>
+                            <biblScope n="volume">1</biblScope></series>
+                        <ref target="https://archive.org/details/scholiaveterainp01drac/page/n31/mode/2up">Internet
+                            Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4170.tlg001a.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4170.tlg001a.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f86cfbab86a751069f46e1591489e86e64ec0518280254b28998cc144785e459, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0770553a38ea7d6f, chunks aa83e72fecf29ec8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4170.tlg001a.kit-eng1">
+<div n="urn:cts:greekLit:tlg4170.tlg001a.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg4170.tlg001a.kit-eng1">
+<head>Life of Pindar.</head>
+<p>Pindar the poet was a Theban from Cynocephalae; it is a Theban village; he was the son of Daiphantus, or according to some, Pagondas. Others genealogize him as the son of Scopelinus, and some say that Scopelinus was his father and, being an aulete, taught him the art. His mother was Cleodice; others write Cleidice. While Pindar was a child, as Chamaeleon and Istros say, while he was hunting around Helicon, he was brought to sleep by great fatigue, and while he was sleeping, a bee perched upon his mouth and made honey-combs. Others say that he saw a dream as if his mouth were full of honey and wax, and he turned toward poetry. As for his teacher in Athens, some say Agathocles, and others Apollodorus, who, departing while presiding over circular choruses, entrusted the teaching to Pindar while he was a boy, and the latter, having arranged it well, became renowned. Having said that Athens (fr. 76) was a contention of Greece, he was fined by the Thebans one thousand drachmae, which the Athenians paid for him. He was not only a gifted poet, but also a man beloved by the gods. For Pan the god appeared between Cithaeron and Helicon hearing a paean of Pindar; therefore he also composed a song to the god in which he acknowledges the favor of the honor given to him, the beginning of which (fr. 95) is: "O Pan, Pan, guardian of the meadows and solemn adyta of Arcadia." But Demeter also, appearing to him in a dream, reproached him because he had not sung hymns to her alone of the gods; and he composed a poem to her, the beginning of which (fr. 37) is: "Potnia Thesmophore golden." Moreover, he erected an altar to both the gods before his own house. When Pausanias, king of the Lacedaemonians, was attacking Thebes, someone wrote upon the house: "Do not burn the roof of Pindar the musopoet"; and thus it alone remained unpillaged, and it is now the prytaneion in Thebes. Furthermore, in Delphi, the prophet, intending to close the temple, proclaims every day: "Let Pindar the musopoet come for the dinner to the god." For indeed he was born during the festival of the Pythians, as he himself says (fr.</p>
+<p>193) "The Boubomoi is a five-year festival, in which I first was laid in swaddling clothes, beloved." And it is said that envoys departing for Ammon asked for the best thing among men for Pindar, and for him to die in that year. Moreover, he attributed to the times that he was younger than Simonides; for indeed both of them remember the deeds of the other. For Simonides (fr. 83) had written about the naval battle at Salamis and Pindar (fr. 272) remembers the kingdom of Cadmus. But also both had been with Hiero, the tyrant of the Syracusans. Having married Megacleia, he had a son Daiphanthus, of Lysitheus and Callinice, for whom he also wrote a daphnephoric song; and two daughters, Protomache and Eumetis. And he had written seventeen books: hymns, paeans, two of dithyrambs, two of prosodion; two of maiden songs, and three are also reported which are inscribed as separate maiden songs; two of hyporchema, encomia, threnodies, four of epinicians. And this epigram is reported upon his death: "Indeed Protomache and Eumetis, clear-voiced, wept for you, Pindar, daughters, long-haired, when they arrived from Argos, carrying the remains within the lock of hair from the foreign funeral pyre."</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg4170.tlg001a.kit-eng1">
+<head>Sayings of Pindar.</head>
+<p>Pindar the composer of melodies, having been asked by someone what he considers to be the fastest, said: slander.</p>
+<p>And having come to Delphi and being asked what he has brought for sacrificing, he said: a paean.</p>
+<p>Having been asked again why Simonides departed to Sicily to the tyrants, but he himself does not wish to, he said: because I wish to live for myself, not for another.</p>
+<p>And having been asked why one does not give his daughter to the one prospering, he says that one must not only fear the one prospering, but also the one who will act well.</p>
+<p>Having been asked again by someone why, while writing songs, he does not know how to sing, he said: for shipbuilders also, while constructing rudders, do not know how to steer.</p>
+<p>He said that those who speculate about nature pluck an incomplete fruit of wisdom (fr. 209).</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

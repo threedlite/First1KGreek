@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Acta Joannis (recensio) (development)</title>
+<author>Acta Joannis</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0317.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,493 source words in 11 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2493"/><measure type="passages" quantity="11"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Acta apostolorum apocrypha</title>
+       <editor>
+        <persName>
+         <name xml:lang="lat">Maximilianus Bonnet</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg0317" xml:lang="lat">Acta Joannis</author>
+       <imprint>
+        <publisher>Mendelssohn</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1898</date>
+       </imprint>
+       <biblScope unit="volume">2.1</biblScope>
+      </monogr>
+  <ref target="https://archive.org/stream/actaapostolorvm00tiscgoog#page/n201/mode/2up">The Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0317.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0317.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2cb76cbbcb6770e2a9b0a29ffa542a7171acda60d7d55f011edd8c2532f757ac, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 38522bdb8b28a8e4, chunks 1ef2bc014c7a3a39, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg0317.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<head>Acts of the holy apostle and evangelist John the theologian.</head>
+<p>[…] they reported to the king thus:</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>"To the Emperor Caesar Augustus, victor and trophy-bearer; let it be known to you that a certain John by name, by race a Jew, of the religion of the Galileans, having taken hold of Asia, and indeed even your servant city Ephesus, has turned away all and overturned them from the ancestral religion, drawing all after him, so that there has become a strange name and another nation; and if you do not hasten to extinguish this man quickly, you will lose both the nation and the land."</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And King Hadrian, having heard these things, sent swift messengers, soldiers, to bring the apostle before him. And the soldiers, hastening, seized Ephesus. And indeed, asking "Where is it said that John the Galilean is?" they pointed out your cell to them. And they, having approached, found the theologian and say to him: "Are you John the Galilean?" He says, "Yes, I am." And they, seeing the virtue of the man, both his humility and quietness, and at the same time the comeliness of his face, honored the man more; and with modesty they say to him: "The king of the Romans calls you; come, go with us." And the theologian, having received this message, rose quickly and, taking his cloak, he placed in it dates as if two hands; and having gone out, he says to them: "Come, and let us go."</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Immediately therefore, the soldiers having taken John, and permitting us to follow, we went with haste. And having traveled a journey of seven days, John partook of no food. And seeing him remaining without food, the soldiers were afraid lest, perhaps from the great fasting, having become weakened, he might be deprived of life and bring upon them a pitiful death from the king; they were urging him, pressing upon him to partake of food. But the theologian, wishing to heal them, taking from the dates which he had tied in his cloak, ate before them. The soldiers therefore, seeing him partaking of food, having become cheerful, made their journey toward Rome with diligence.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And now, having reached Rome, they presented the apostle to the king. And the apostle, having entered before the king and having approached him, kissed him upon the chest and the head. And the king said to him: "How is it that you have kissed me? For I am a man; but you, as I hear, desire all men to worship and revere you as a heavenly god." And the theologian said to the king: "Since it is written 'The heart of the king is in the hand of the Lord'; and again 'The hand of the Lord is upon the head of the king,' for this reason I have kissed your chest and your head."</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And the king, having received the answer of the theologian with pleasure, said to him: "A report has come to me concerning you, that you have put the whole nation, and especially the Ephesians, out of themselves with certain fantasies and by using magical devices; but also you proclaim another god and worship him apart from the gods who are revered among you; nevertheless, I shall put to the test and I shall know if the god whom you proclaim will help."</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Then, having summoned a certain magician, a distinguished worker of the devil, the king says to him: "Prepare for me such a poison that he who touches it should become dead." Having heard these things from the king, the magician, having departed, made that which was commanded of him by the king and brings it to him, and the king says: "Let it be given to John the Galilean." And the magician, having filled the cup, gives it to the theologian. And he, having received the drug and having sealed it and having invoked your Lord Jesus Christ, drank it as if with great pleasure.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>But since he suffered nothing, the king and the magician and all those with them remained astonished and marveling how the theologian remained unharmed from the drug. Then the king began to reproach the magician as not having prepared for him a proven poison. But the theologian says to the king: "King, know that the poison indeed is proven; but Christ and my god, who said to us that even if those believing in him drink something deadly, it shall by no means harm them, he himself makes both this and all the machinations of the devil and of his servants invisible and unproven." "And if you wish, king, to learn the truth of the things being said, command a prisoner to be brought in from among those you have in the prison; and let us test the energy of the poison." And the king, having heard these things from the theologian, did it quickly and brought one prisoner and says to the magician: "Having filled the cup from the poison, give it to him to drink." But the theologian says: "Not so, but having mixed the vial which I drank with water let it be given to him; and let us see what the outcome will be." And the magician, having mixed the cup with water and having given it to the man, he immediately upon drinking expired.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Having seen this, both the king and all those with him were greatly afraid. Then the theologian says: "Since I have become the cause of death for this man, it is necessary for me now, having prayed, to raise him." And standing for one hour and having prayed, he raised the dead man before the king and all those being with him.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Then, seeing this, the king and those with him feared the god of heaven, and many believed in the god and in the apostle. But the king, seeing that he finds a reasonable cause against you, says to the apostle: "Since I received an accusation against you and there are royal laws that the accused should not go out unpunished, I command you to be taken away to a certain island called Patmos until a time." And the theologian says to him: "Do what you wish."</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And the king sent you to the island,</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>having spent a three-year period in Patmos[...] and when the life of this king of the Romans had departed according to the times of the exile of John, immediately the apostle, because there was no ship on the island which would set sail toward the mainland, having taken hold of a piece of cheap wood called cork and having placed this upon the waves of the sea and having mounted himself upon the wood and having allowed himself to be carried along, he was hurrying in a straight course toward the shore of the city of the Milesians. And the sea, seeing the apostle and beloved disciple of the Lord, like a dutiful servant having smoothed its waves, strove to bring him to the land with all reverence.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>15[...] And when he had disembarked from the sea on a certain shore, as if from eight stadia of the city of Miletus, he found there a small village. And having entered into it, and having sat upon a rock, as it was the habit of the apostle to do in all the nations where he taught, he did so also in this village, and he enlightened all those dwelling in it through his teaching.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>16[...] Then having risen from there, he was traveling toward the city of the Ephesians. And while he was traveling, he entered also into the city of the Milesians; and having performed many miracles also there by the grace of the holy spirit, he made many of those there disciples of Christ and citizens of heaven. But some of the malicious, having risen up and having brought many temptations upon the apostle, even having given him a poison of death to drink, they prevailed nothing against him; for he, having immediately vomited the drug, remained unharmed, and afterward he pursued his way rejoicing.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>17[…] And the men of that village where the apostle arrived having come out from the sea, having risen up, they erected a small shrine of the theologian, having taken in the middle the rock where, having sat, the apostle pointed out to them to worship and glorify Christ the true god of us. And that rock did not cease to ooze from time to time a myrrh of fragrance for the demonstration and faith of all the faithful. When we had come into Ephesus, all the people went out to meet the apostle.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>30-37 After three days John manifested himself to the Ephesians and began to teach them. And some were persuaded by the things being said by him, while others, sneering, withdrew.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>38-41 When therefore all had gathered in the feast of the filthy Artemis and were performing the sacrifices—for her temple having been overturned by John while we were in exile, these had again rebuilt it—but John in their feast stood upon a high place and was teaching the crowds to depart from the loathsome sacrifice. And they did not endure to hear him, saying: "Who brought you here, mage? Do you wish to overturn also this temple, which we built with much labor, in the manner that you had done previously?" But John said to them: "Not only is your temple left desolate, but you and your children shall be delivered to total destruction, if you do not acknowledge the truly existing god, our lord Jesus Christ." Having been filled with anger and having brought him down, striking, they dragged him mercilessly. And while the apostle of Christ was lying upon the ground, he prayed saying: "Lord Jesus Christ, let the sanctuary of the filthy Artemis fall and cast uprightness into the hearts of this people, to acknowledge you the true god and whom you sent, your only-begotten son Jesus Christ savior of the world."</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And immediately there occurred an earthquake and a terrible thunder, and the temple of Artemis was overturned upside down, and all the idols were crushed, and a multitude of the people died from the fear. But the remaining ones, having seen what happened, said: "Woe to us; until when do we provoke the god who endures our wickedness? Lest perhaps in our unbelief he send us and our city to total destruction." And coming all together with one mind, crying out and saying: "By no means let us perish, servant of the god, but pray for us. Now we have known that you were sent from god for our salvation, and great is the god whom you proclaim, and there is no god except him."</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Then having risen, the apostle, having blessed them and having taught sufficiently each day, he baptized thousands and hundreds.</p>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And all brought their idols and crushed them before the face of John. And John, having come and having prayed also over the dead people, raised them up. And there was no longer a stumbling block among them, but the whole city from the small to the great became Christians, not only that, but also the whole surrounding region; and John was building temples and appointing priests and bishops and elders, and healing every disease and every infirmity among the people.</p>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Thus also in the city of the Smyrnaeans, after you had departed, all the idols were crushed by the power of Christ. And having consecrated temples, the apostle of Christ, and having catechized them, he baptized everyone and all that coastal region, leaving there Bucolus the president and Polycarp his disciples and Andronicus.</p>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And there were there two priests of Artemis, happening to be brothers in the flesh. It happened then that one of them died; and the other, running to John, said within himself: "Surely, with me believing and having saved my own soul, John will not refuse to raise my brother the dead." And when he had approached John, he said to him: "Did you not conceive these things, child? Truly, and you have made a good resolve." But trembling and horror seized the priest because the apostle of Christ thus spoke his thoughts to him so easily.</p>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Then, having taken hold of his hand, he ascended to where the corpse of the deceased was, with a great crowd surrounding, and having held with his hand, he said: "Arise, you who sleep, in the name of Jesus Christ the Nazarene." And immediately the priest arose healthy. And while the crowd wondered and cried out: "Great is the God of John," John, having taken hold of them and having catechized them, baptized them into the name of the Father and of the Son and of the Holy Spirit with a much greater crowd. But we remained in the surrounding regions for four years, baptizing and appointing priests and healing every disease and every infirmity, all having believed from sea to sea; and after these things we returned to Ephesus glorifying God.</p>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>After therefore some days, according to a divine revelation, John went out to a certain village for a visitation of the brothers. And there was there a certain youth, a local, being admonished many times by his own father lest he take the wife of the co-worker; but having been moved by diabolical envy, not bearing the admonition of the father, having kicked him, he suddenly made him dead upon the ground. Seeing this man, John said: "O Lord, for this cause did you call me here today?"</p>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And the youth, seeing the untimely death of his father, expecting to be seized and killed in return, not bearing the grief that had come upon him, running in the house with a sickle he intended to slaughter the woman, and then himself in this way. Having seen this one therefore running, and having known by the spirit, John said to him: "Stand still, demon, and announce to me why you run." And the boy, trembling and weeping, related to John that he, the wretched one, has become a murderer of his father; and behold, because of the great affliction, I am about to destroy also the woman whom I committed adultery with and myself.</p>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>"But if you can do anything, help us, disciple of Christ; for if you raise this one, from henceforth I will depart from evil."</p>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And John having said to him, "Did you not pity even the cries of your father, wretched one?" having looked up toward heaven and sighed, he said: "Lord, this work is yours alone."</p>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And having taken the hand of the one who had died, he said: "In the name of Jesus Christ the son of God, arise." And immediately he arose.</p>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>But the boy, seeing the unexpected revival of his father and his own salvation, taking the sickle, he cut off his own parts; and running into the house, into the sight of his adulteress, he threw them saying: "Because of you I have become a murderer of my father and of both of us; and behold, you have the causes of these things. For God had mercy on me to recognize him through his servant John."</p>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>Having heard these things, John, and having been grieved, said to him: "Wretched one, the demon who induced you to murder your father, he himself induced you to do this. For it was necessary for you not to destroy their places, but the intent from your soul; for the organs are not harmful, but the mind that descends with sin. Repent therefore, miserable one, for the unlawful audacity which you have committed." And the boy, groaning and trembling, besought the apostle of Christ, having received forgiveness for the things he had sinned. Which having received, the apostle of Christ brought him into the city; and having instructed and baptized him, together with his father he brought him to the church; and the boy was always with us serving, so that all were marveling and glorifying God.</p>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>56[…] Now on one of the days, as John was sitting, a partridge, having flown down and come, was dusting itself before him. John, seeing it, was marveling. A certain priest, being one of the listeners, having come and entered to John, saw the partridge dusting itself before him; and having been scandalized within himself, he said: "Such a man and of such standing delights in a partridge dusting itself?" But John, having known his thought by the spirit, said to him: "It was better, child, that you should see a partridge dusting itself and not be polluted by shameful and profane deeds. For He who awaits the turning and the repentance of all brought you here for this reason; since I have no need of a partridge dusting itself; for the partridge is your soul."</p>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>57[…] Having heard these things, the elder, and seeing that he had not escaped but everything in his heart was known, the apostle of Christ said to him, falling on his face upon the ground, crying out and saying: "Now I know that God dwells in you, blessed John; and blessed is whoever did not tempt God in you; for he who tempts you tempts the untemptable." And he besought him to pray for him; and having instructed him and given rules, he dismissed him to his house, glorifying the God over all.</p>
+</div>
+<div type="textpart" subtype="chapter" n="106" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And as he knew his departure through a revelation of the Lord, it being the Lord's day, being with the brothers after the divine and awesome mystery and the breaking of the bread with all gathered, he said: "Since, O my children, the time of my life is short and few, and I am about to go to my Lord, be strengthened in the faith and love of Christ; and those things which you saw being performed by me and received, do not forget them, so that I also in the resurrection of the Lord may say: Behold, I and the children whom God gave to me. Remember how many insights, gifts of healings, governances, knowledges, fellowships, faiths, teachings, gifts of healings God provided to you through me."</p>
+</div>
+<div type="textpart" subtype="chapter" n="107" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>and become kind and merciful, building one another up, conducting yourselves in all self-control and dignity. These things I say to you, brothers; already I go toward the work lying before me; and even if I be left from you in the body, yet in the spirit I shall not be left. Hold the pledges of our God; hold the earnest money of his goodness; hold him in the midst of you always, while you conduct yourselves well.</p>
+</div>
+<div type="textpart" subtype="chapter" n="111" xml:base="urn:cts:greekLit:tlg0317.tlg002.kit-eng1">
+<p>And after he had said these and more, and while the people were wetting the ground with tears, he said to Eutychus and to Oueron: "Child Eutychus, I appoint you with God as first-seat and shepherd of this people; see, child Oueron, how you are about to shepherd the flock […]"</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

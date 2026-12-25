@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Eutocius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4072.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 40,559 source words in 193 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="40559"/><measure type="passages" quantity="193"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="fre">Archimède</title>
+  <editor>
+	<persName>
+	 <name>Charles Mugler</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg4072" xml:lang="lat">Eutocius</author>
+  <imprint>
+   <publisher xml:lang="fre">Les Belles Lettres</publisher>
+	<pubPlace>Paris</pubPlace>
+	<date>1972</date>
+  </imprint>
+  <biblScope unit="volume">4</biblScope>
+ </monogr>
+  <ref target="http://digital.slub-dresden.de/werkansicht/dlf/106437/1/0/">SLUB Dresden</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4072.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4072.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 6d98f63d341fb3a283c969085f7d626e667e51521746dbb39f9546ac38b1297b, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+)" n="paragraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+  <cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 48bf0239ff46feb5, chunks aed973e5bbed8c1d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg4072.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:1">
+<head>COMMENTARY OF EUTOCIUS OF ASCALON ON THE MEASUREMENT OF THE CIRCLE BY ARCHIMEDES.</head>
+<p>It would be beneficial for the one fulfilling my aim, should he encounter those things written by Archimedes which are in need of clearer and shorter explanation, to perform the necessary elaborations within them in the most possible continuous manner, as is truly worthy of the wish of us in those things written previously concerning the sphere and the cylinder, to be acquainted with those things which are greater and in need of more care. Now it would be as if we turned immediately to the small book written by Archimedes lying before us, having the inscription Measurement of the Circle, in which we know the intention of the man from the inscription itself; for he wishes to demonstrate to what straight line segment a circle would be equal, a matter sought long ago by the philosophers lesser than him. For it is clear that this is the thing being sought, which Hippocrates of Chios and Antiphon, having sought, discovered for us those paralogisms, which I believe are known accurately by both those who have examined the Geometrical History of Eudemus and those sharing in the Aristotelian wax tablets. But this book is, as Heracleides says in the life of Archimedes, necessary for the needs of life; for it shows that the circumference is three times the diameter and yet exceeds by a part smaller than a seventh but greater than ten seventy-sevenths. This, therefore, he says has been demonstrated nearby, having found for himself through certain helices a straight line equal to the given circumference of the circle.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:2">
+<head>On the first theorem.</head>
+<p>The first theorem seems to present no difficulty even to those who have exercised themselves in mathematics concerning quantity, since the statements of Archimedes are clearly set forth and the conclusion saves the proposition without omission.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:2">
+<p>It seems to some that he makes use, for the proof, of a thing not yet demonstrated. For, having set forth a right-angled triangle, he says: let one of those about the right angle be equal to that from the center, and the other to the circumference; but to take a straight line equal to the circumference of a circle has not yet been demonstrated even by him, nor has it been handed down by another. One must nevertheless consider that nothing outside what is appropriate is written by Archimedes. For that the circumference of the circle is some magnitude is, I think, evident everywhere, and this is among those measured by one dimension, and there is also a straight line of the same kind; so even if it has not yet appeared possible to obtain a straight line equal to the circumference of a circle, that there is nevertheless something by nature a straight line equal to it is sought by no one. That which is therefore proposed even to Archimedes is this: that the right-angled triangle having the sides as previously mentioned is equal to the circle; so he who sets forth what is proposed would be judged to have committed no misuse, but would rather seem marvelous to those who, by placing a clear and easy discovery upon these oversized problems, do so in this way.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:2">
+<p>As has been said, no investigation is necessary for the first theorem. For that the triangle POR is greater than half of the AZOM figure, and that it is possible simply to circumscribe a rectilinear figure about the given circle, so that the segments between the circumferences of the circle and the sides of the circumscribed rectilinear figure are smaller than the given area, has been clearly stated in those things written to us concerning the first of the "On Sphere and Cylinder".</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<head>On the third theorem.</head>
+<p>In this theorem we are continuously commanded to find the square side of the given number. Now to find this exactly is impossible for a number that is not a square; for a number multiplied by itself produces some square number, but a number and a fraction becoming upon themselves no longer produce a full number, but also a fraction. How one must find the potential side near to the given number has been stated by Heron in the Metrica, and has been stated by Pappus and Theon and others more numerous explaining the Almagest of Claudius Ptolemy, so that it is not necessary for us to seek concerning this, since it is available for those fond of learning to derive it from those.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>And the angle under GEZ is a third of a right angle | For if, having bisected the circumference of the hexagon and having taken half of it at G and joining EZ, the angle under GEZ will be a third of a right angle. For the circumference taken at G, being half of that of the hexagon, is a twelfth of the circle. So also the angle under GEZ, being at the center, is a twelfth of the four right angles; it is therefore a third of a right angle.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EZ therefore has the ratio which TS has to RNY in relation to ZG | That EZ is double ZG is evident from this: for if, having projected ZG onto G and having placed an equal one to it, we join from E, the angle at E will be constituted as a half of a right angle. And it is also a half at Z; therefore GEZ is half of an equilateral triangle, and because the base of the equilateral, being equal to EZ, is cut in two according to G, EZ is double ZG.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>And it has a ratio to GZ which sxe has to rng | For since EZ is based on ts, if we multiply it by itself, there will be M gchls. And GZ is rng; so that the [square] from it will be M gyth. Since therefore that from EZ is equal to those from EG, GZ, if from the M gchls which is from EZ we subtract the M gyth existing from GZ, there will remain that from EG, Mskz, of which the square side is sxe and still a smallest and imperceptible fraction; for the power of the sxe differs from the exact by units b. And the multiplications are based [as follows]:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EZ ts, ZG rng, and the sxe</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>on ts, on rng, on sxe</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M ao, M et, M M b a</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>aols e bf rn M b gch t</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M gchls t rnth atke</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M gyth</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>remaining that from EG together Mske</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Mskz, it differs therefore by m</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>b for the exact.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Let therefore the [angle] under ZEG be bisected by EH; it is therefore as ZE is to EG, so ZH is to HG, because of the third theorem of the sixth book of Euclid's Elements. And composing as both together ZE, EG to EG, ZG to GH, and alternately as both together ZE, EG to ZG, EG to GH. But both together EZ, EG is greater than phoa; for ZE is based on ts, and EG is sxe and still of some fraction; so that they are greater than phoa. And ZG is rng; therefore both together ZE, EG has a greater ratio to ZG than phoa to rng; so that also EG to HG has a greater ratio than phoa to rng.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Therefore EH to HG has in power the ratio which M thyn has to M gyth. This will be brought together thus: for since it has been accepted that EG to GH has a greater ratio than phoa to rng, if one were to suppose EG to be phoa and GH to be rng, then that from EG would be M Ϛ ma, and that from GH would be M gyth, and both together being equal to that from EH will be M thyn. The square side of these is phfa h' approximately; for the square from phfa h' differs from the exact by m ka Ϛ ie' approximately. Therefore EH to HG has in power the ratio which M thyn has to M gyth, and in length the ratio which phfa h' approximately has to rng. The multiplications are set forth:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EG phoa HG rng phfa h'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>times phoa times rng times phfa h'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M ef M et M M efxb ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M e dsho e bph rn M e hrf ia d'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>phoa t rnth phfa h'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M Ϛ ma together M gyth xb ½ ia d' h' xd'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>from these is brought together that from together M thyke ½ d' xd'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EH M thyn. It therefore differs from the</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>exact by m ka Ϛ ie'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>approximately.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Again, the distance from HE to EG is twice the distance from TH to E; therefore EG to GT has a greater ratio than that which arxb h' has to rng. For it happens through the bisection of the angle that as HE is to EG, so is HT to TG. And by combining them as both HE, EG are to EG, HG is to GT, and by alternation as both HE, EG are to HG, EG is to GT. And EG is phoa and still some fraction, and EH is phfa h' and still some fraction; they are therefore greater than arxb h'. And HG is rng; therefore both HE, EG to HG has a greater ratio than arxb h' to rng.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Therefore TH to TG has a greater ratio than that which arob h' has to rng. For since it has been demonstrated that EG to GT has a greater ratio than arxb h' to rng, if someone were to suppose them to be thus, the amount from EG would be M phld ½ xd', and that from GT would be M gyth. Therefore that from ET, being equal to those from EG, GT, would be M gsmg ½ xd', of which the square side is approximately arob h'; for there remains from the exact power that from it m xs' ½. The multiplications are set forth:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EG arxb h' TG rng arob h'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>times arxb h' times rng times arob h'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MMM brke M et MMM brke</p>
+</div>
+<div type="textpart" subtype="paragraph" n="31" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MM Ϛ sib ½ e bph rn MM zsib ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="32" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M Ϛ gchrkz ½ t rnth M z dsmrh ½ d'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="33" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>bsrkd d' together M gyth bs rmd d'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="34" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>rkeib ½ z' ½ d' xd' rke rib ½ h ½ d' d' xd'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="35" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M phld ½ xd' together M gwoz xd'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="36" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>that from ET equal to those from EG, GT therefore differs from the exact</p>
+</div>
+<div type="textpart" subtype="paragraph" n="37" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M gsmg ½ xd'</p>
+</div>
+<div type="textpart" subtype="paragraph" n="38" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>amount m xs' ½.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="39" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Still, the one under THEG to EK is half; therefore EG toward GK has a greater ratio than βτλδ δ΄ toward ρνγ. For again, because of the bisection of the angle under THEG, it is as THE toward EG, so TK toward GK. And having added them, as both THE, EG toward EG, and THG toward GK; interchange as both THE, EG toward THG, and EG toward GK. And since it has been shown that THE is ᾱροβ η΄ and still some fraction, and EG is ᾱρξβ η΄ and still some fraction, both THE, EG are therefore greater than βτλδ δ΄. And THG is ρνγ. Therefore both THE, EG toward THG have a greater ratio than βτλδ δ΄ toward ρνγ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="40" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EK therefore toward GK has a greater ratio than that which βτλθ δ΄ has toward ρνγ. For again, since EG is βτλδ δ΄ and GK is ρνγ, there will be the one from EG M ηψκγ ιϚ΄, and the one from GK M γυθ. And equal to these is that from KE; it will therefore be M βρλβ ιϚ΄, of which the square side is nearest βτλθ δ΄; for there remains from it of the exact μ μᾱ ½. And the multiplications are set forth:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="41" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EG βτλδ δ΄ GK ρνγ βτλθ δ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="42" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>times βτλδ δ΄ times ρνγ times βτλθ δ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="43" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MMM ηφ M et MMMΜ ηφ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="44" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MM θ ᾱ σοε ε βφ ρν MM θ βψοε</p>
+</div>
+<div type="textpart" subtype="paragraph" n="45" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M θϠ ρκζ ½ τ ρνθ M θϠ σοζ ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="46" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>η ᾱσ ρκ ιϚ ᾱ together M γυθ M η βψ σο πᾱ βδ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="47" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>φοε ζ ½ ᾱ ιϚ΄ φοε ζ ½ βδ΄ ιϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="48" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M ηψκγ ιϚ΄ together M βϥ ½ ιϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="49" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>from these is gathered that from</p>
+</div>
+<div type="textpart" subtype="paragraph" n="50" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>therefore it remains of the exact</p>
+</div>
+<div type="textpart" subtype="paragraph" n="51" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>EK M βρλβ ιϚ΄ μ μᾱ ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="52" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Still, the one under KEG is double that under EL; the EG therefore has a greater ratio to GL than dchog ½ to rng. For again, because of the bisection of the angle, it is as KE to EG, so KL to LG; and having added them, as both KE, EG to EG, so KG to GL; interchangeably, as both KE, EG to GK, so EG to LG. And KE is btlth d' and still some fraction, and EG is btld d' and still some fraction; therefore both KE, EG are greater than dchog ½. And KG is rng; therefore both EK, EG to KG have a greater ratio than dchog ½ to rng. And as both KE, EG to KG, so EG to GL; and EG therefore has a greater ratio to GL than dchog ½ to rng.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="53" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Since then the one under ZEG, being the third, is the twelfth part of the four rights, and the half of this is the one under HEG, the one under HEG would be the twenty-fourth. And the half of this is the one under THEG; so that it is mh'. And the half of this is the one under KEG; therefore it is ϥϚ', of which the half being the one under LEG, it is ρϥβ'.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="54" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Let it be, he says, equal to it the one under GEM, and let ZG be projected onto M; therefore the one under LEM is double that under LEG, ϥϚ' of the four rights; so that also LM is the side of the polygon circumscribed about the circle having ϥϚ sides.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="55" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Since then it has been shown that EG to LG has a greater ratio than dchog ½ to rng, and AG is double EG, and LM is double LG, AG therefore to LM has a greater ratio than dchog ½ to rng; conversely therefore LM to AG has a lesser ratio than rng to dchog ½. And since LM is the side of a polygon having ϥϚ sides, the perimeter of the polygon is therefore M dchph; for ϥϚ multiplied by rng makes this. The perimeter of the polygon therefore to the diameter AG has a lesser ratio than M dchph to dchog ½. The perimeter of the polygon is therefore triple the diameter of the circle and still exceeds by m κξζ ½. These things are less than the seventh part of the diameter by one unit's seventh part; for seven times κξζ ½, which is dchob ½, is less than the diameter m ᾱ. Since then the polygon is less than triple and still exceeding by a seventh, and the perimeter of the circle is less than that of the polygon, the circumference of the circle is therefore by much triple the diameter and still exceeds by less than a seventh part.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="56" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Next, constructing the remaining part of the theorem, he says: let there be a circle about the diameter AG, and let that under BAG be a third of a right angle. This will be so if, having taken GB equal to that of the hexagon from Γ, we join AB; for the angle subtended on the circumference of the hexagon is half of a right angle at the center, and a third at the circumference.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="57" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Since then the angle under ABC is right, and that under BAG is a third, the angle under AGC is therefore a half. If then, having extended GB onto B and having taken an equal length from A and joined them, the triangle will be equilateral, and because the AB perpendicularly bisects the base, AG is double GB. If therefore again we take AG ᾱφξ, GB will be ψπ, and that from AG will be M γχ, and that from GB M ηῡ. And if we subtract that from GB from that from AG, there will remain as a remainder that from AB M εσ, of which the square side ᾱτνᾱ is nearest; for that from it exceeds the accurate m ᾱ. Therefore he says: AB has a smaller ratio to BC than ᾱτνᾱ to ψπ. And the multiplications are set forth:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="58" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>AG ᾱφξ GB ψπ ᾱντᾱ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="59" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>by ᾱφξ by ψπ by ᾱντᾱ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="60" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MMM MM Ϛ MMM ᾱ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="61" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MMM M Ϛ Ϛυ MMM ετ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="62" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MM γχ together M ηυ MM ε βφν</p>
+</div>
+<div type="textpart" subtype="paragraph" n="63" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>ᾱτνᾱ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="64" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M γχ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="65" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M εσᾱ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="66" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>if we subtract that from BC from that</p>
+</div>
+<div type="textpart" subtype="paragraph" n="67" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>the accurate exceeds</p>
+</div>
+<div type="textpart" subtype="paragraph" n="68" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>from GA, there remain M εσ. m ᾱ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="69" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Let the angle under BAG be bisected by AZH. Since then the angle under BAH is equal to that under HGB, for they are situated on the same circumference, but also to that under HAG, the angle under HGB is therefore equal to that under HAG. And the angle under AHG is common and right; and the remaining angle under HZG is therefore equal to the remaining angle under AGH. The triangle AHG is therefore equiangular to the triangle GHZ; therefore as AH is to HG, so GH is to HZ and AG is to GZ. For in equiangular triangles the sides are proportional, and those subtending the equal angles are homologous.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="70" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>But as AG is to GZ, so both together GAB is to GB; and as both together BAG is to GB, so AH is to HG. For since the angle under BAG has been bisected by AZ, as BA is to AG, so BZ is to ZG. And composing them, as both together BA, AG are to AG, so BG is to GZ; and alternatingly, as both together BA, AG are to BG, so AG is to GZ. And AB is lesser than atna, and AG is aphx, and BG is psi-pi; therefore both together AB, AG have a lesser ratio to BG than beta-sigma-iota-alpha to psi-pi; and AG therefore has a lesser ratio to GZ than beta-sigma-iota-alpha to psi-pi. And as AG is to GZ, so AH is to HG; and AH therefore has a lesser ratio to HG than beta-sigma-iota-alpha to psi-pi. Because of these things, that from AH will be M gamma-sigma-kappa-alpha, and that from HG M eta-upsilon. And equal to them is that from AG; and it therefore will be M beta-tau-kappa-alpha; of which the square side gamma-iota-gamma 1/2 delta exceeds most nearly that from them of the accurate power mu tau-xi-eta iota-sigma. Because of these things, therefore, he says that AG has a lesser ratio to GH than gamma-iota-gamma 1/2 delta to psi-pi. The multiplications are set forth:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="71" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>AH beta-sigma-iota-alpha HG psi-pi gamma-iota-gamma 1/2 delta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="72" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>by beta-sigma-iota-alpha by psi-pi by gamma-iota-gamma 1/2 delta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="73" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M M beta MM digamma MM theta alpha-phi psi-nu</p>
+</div>
+<div type="textpart" subtype="paragraph" n="74" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M theta-sigma M digamma sigma-upsilon M rho-lambda-epsilon beta 1/2</p>
+</div>
+<div type="textpart" subtype="paragraph" n="75" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>theta-lambda-theta alpha 1/2 1/2 delta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="76" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M theta-rho-iota together M eta-upsilon</p>
+</div>
+<div type="textpart" subtype="paragraph" n="77" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>alpha-phi epsilon alpha 1/2 delta eta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="78" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>beta-sigma-iota-alpha</p>
+</div>
+<div type="textpart" subtype="paragraph" n="79" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>psi-nu beta 1/2 1/2 delta eta iota-sigma</p>
+</div>
+<div type="textpart" subtype="paragraph" n="80" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M gamma-sigma-kappa-alpha</p>
+</div>
+<div type="textpart" subtype="paragraph" n="81" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M beta-chi-pi-theta iota-sigma</p>
+</div>
+<div type="textpart" subtype="paragraph" n="82" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>those from AH, HG M beta-tau-kappa-alpha</p>
+</div>
+<div type="textpart" subtype="paragraph" n="83" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>exceeds the accurate</p>
+</div>
+<div type="textpart" subtype="paragraph" n="84" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>mu tau-xi-eta iota-sigma.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="85" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Bisected by AT under AG | For because of the bisection of the angle and the similarity of the triangles and the proportion of the sides, the sum of HA, AG to HG is as AT to TG. And it was assumed that AH is less than beta-shimi-alpha, and AG is less than gamma-riggamma 1/2 delta; therefore the sum of HA, AG is less than epsilon-shikdelta 1/2 delta. And HG is psi-pi; therefore the sum of HA, AG to HG has a lesser ratio than epsilon-shikdelta 1/2 delta to psi-pi; so that also AT to TG has a lesser ratio than epsilon-shikdelta 1/2 delta to psi-pi. So that AT to TG has a lesser ratio than upsilon-nu-epsilon 1/2 delta to xi; for each is a part iota-gamma of the other; and four times these, AT to TG has a lesser ratio than alpha-omega-kappa-gamma to sigma-mu; for this is why he says that each is delta iota-gamma of the other. And since AT is alpha-omega-kappa-gamma, that from it is M gamma-tau-kappa-theta. And TG is also sigma-mu and that from it is M zeta-chi; and that from AG is equal to those from AT, TG; therefore it is M-shiktheta; of which the square side is alpha-omega-lambda-eta theta ia; for that from it exceeds the accurate mu tau-kappa-alpha nearly. So that AG to TG has a lesser ratio than alpha-omega-lambda-eta theta ia to sigma-mu. And the multiplications are assumed:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="86" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>AT alpha-omega-kappa-gamma TG sigma-mu alpha-omega-lambda-eta theta ia</p>
+</div>
+<div type="textpart" subtype="paragraph" n="87" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>by alpha-omega-kappa-gamma by sigma-mu by alpha-omega-lambda-eta theta ia</p>
+</div>
+<div type="textpart" subtype="paragraph" n="88" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M M gamma M eta M M M eta ria theta-phi iota</p>
+</div>
+<div type="textpart" subtype="paragraph" n="89" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M M digamma beta-upsilon M M M delta-zeta digamma-upsilon pi-eta eta ob eta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="90" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M zeta-chi</p>
+</div>
+<div type="textpart" subtype="paragraph" n="91" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M M digamma upsilon-xi M M delta-sigma sigma-mu gamma gamma beta eta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="92" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>gamma beta-upsilon-xi-theta theta-ia</p>
+</div>
+<div type="textpart" subtype="paragraph" n="93" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>tau-lambda-beta eta digamma-upsilon sigma-mu xi-delta eta eta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="94" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M gamma-tau-kappa-theta theta theta theta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="95" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>equal to these is that from AG ria theta eta gamma gamma eta pa phi-theta</p>
+</div>
+<div type="textpart" subtype="paragraph" n="96" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>It is MϠκθ. ϥ ι οβ η β η η ϥθ΄ ρκα΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="97" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M ασν nearly</p>
+</div>
+<div type="textpart" subtype="paragraph" n="98" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>it therefore exceeds the accurate μ τκᾱ nearly.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="99" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Still, the angle under ΘΑΓ is bisected by ΚΑ | Again therefore, because of the bisection of the angle and the similarity of the triangles and the proportion of the sides and the combined and alternate, it is as the sum of ΘΑ, ΑΓ is to ΓΘ, so ΑΚ is to ΚΓ. But the sum of ΘΑ, ΑΓ is less than γχξα θ ια΄, since ΘΑ is under αωκυ, and ΑΓ is αωλη θ ια΄. And ΘΓ is also σμ; therefore the sum of ΘΑ, ΑΓ to ΘΓ has a lesser ratio than γχξα θ ια΄ to σμ; so that also ΑΚ to ΚΓ has a lesser ratio than γχξα θ ια΄ to σμ. And since of the γχξα θ ια΄ the ια μ΄ is αζ, and of the σμ it is ξϚ, ΑΚ therefore to ΚΓ has a lesser ratio than αζ to ξϚ. And that from ΑΚ is Μ δμθ, and that from ΚΓ is δτνϚ, to which being equal that from ΑΓ is Μ ηυε; of which the square side is αθ Ϛ΄, for that from it exceeds the accurate μιβ γ΄ λϚ΄ most nearly. ΑΓ therefore to ΓΚ has a lesser ratio than αθ Ϛ΄ to ξϚ΄. And the multiplications are assumed:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="100" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>ΑΚ αζ ΚΓ ξϚ αθ Ϛ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="101" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>by αζ by ξϚ by αθ Ϛ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="102" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Μ ζ΄ γχ τξ Μ θρξϚ΄ ½ Ϛ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="103" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>τξ λϚ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="104" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>ζμθ θπα α ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="105" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together, δτνϚ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="106" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together Μ δμθ ρξϚ ½ Ϛ΄ α ½ λϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="107" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together Μ ηυιζ γ΄ λϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="108" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>equal to these is that from ΑΓ which is</p>
+</div>
+<div type="textpart" subtype="paragraph" n="109" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>exceeds the accurate</p>
+</div>
+<div type="textpart" subtype="paragraph" n="110" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Μ ηυε.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="111" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>μ ιβ γ΄ λϚ΄.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="112" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Still, the angle under CAG is bisected by AL | For the same reasons, it is as if the sum of KA and AG to KG is as AL to LG. And AK is less than αζ, and AG is less than αθ Ϛ΄, and KG is ξϚ. Therefore the sum of KA and AG to KG has a lesser ratio than βιϚ Ϛ΄ to ξϚ. And AL therefore to LG has a lesser ratio than βιϚ Ϛ΄ to ξϚ. And since AL is assumed as βιϚ Ϛ΄ and that from it is δϡκη λϚ, and LG is ξϚ and that from it is δτνϚ, and that from AG is equal to these, it will therefore be Μ θσπδ λϚ΄; of which the square side is βιζ δ΄ most nearly; for that from it exceeds the accurate by μιγ ½ κ΄. So that AG to GA has a lesser ratio than βιζ δ΄ to ξϚ. And the multiplications are assumed:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="113" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>AL βιϚ Ϛ΄ LG ξϚ βιζ δ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="114" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>by βιϚ Ϛ΄ by ξϚ by βιζ δ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="115" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>MMM βτλγ γ΄ γχ τξ MMM δφ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="116" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>τξ λϚ</p>
+</div>
+<div type="textpart" subtype="paragraph" n="117" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M ρξα ½ Ϛ΄ together δτνϚ M ροβ ½</p>
+</div>
+<div type="textpart" subtype="paragraph" n="118" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>M βξ λϚ α M δο μθ α ½ δ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="119" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>τλγ γ΄ α ½ Ϛ α λϚ΄ φβ ½ α ½ δ΄ ιϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="120" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>together M δϡκη λϚ΄ together M θσϥζ ½ ιϚ΄</p>
+</div>
+<div type="textpart" subtype="paragraph" n="121" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>being equal to these, that from AI exceeds the accurate</p>
+</div>
+<div type="textpart" subtype="paragraph" n="122" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>it is M θσπδ λϚ΄ μιγ ½ κ΄.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="123" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>Since therefore AG to GL has a lesser ratio than 217 4 to 66, then conversely LG to GA has a greater ratio than 66 to 217 4. And since the GB circumference is the sixth of the circle, HG is therefore the 12th part, and TG the 24th, and KG the 48th, and LG the 96th; so that the LG straight line is the side of a polygon having 96 sides. And LG is 66; therefore the perimeter of the polygon to the diameter of the circle has a greater ratio than 6336 to 217 4. These are triple and yet exceed by 484 4, which is greater than ten seventy-thousandths; which is 157 1/2 6 most nearly, and the tenfold of these is 1570; therefore the circumference of the circle is much greater than triple and ten seventy-thousandths.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="124" xml:base="urn:cts:greekLit:tlg4072.tlg002.kit-eng1:3">
+<p>As it was possible, therefore, the numbers stated by him were clarified moderately; but it must be known that Apollonius of Perga also demonstrated this in the *Ocytokion* through other numbers, bringing it to a closer approximation. This seems to be more accurate, but it is not useful for the purpose of Archimedes, for we have said that he has as his purpose in this book to find the approximation for the needs of life. Thus, not even Sporus of Nicaea will be found to have an opportune ground for bringing a complaint against Archimedes as not having accurately found to which straight line the circumference of the circle is equal, from which he himself says in the *Kerioi*, speaking of his own teacher, Philo of Gadara, to have brought to more accurate numbers than those stated by Archimedes, saying both the 7th and the 81st; for they all appear to have ignored his purpose. And they have used also the multiplications and divisions of the myriads, which are not easy to follow for one who has not been guided through the *Logistica* of Magnus. If indeed anyone wished entirely to bring it to a lesser [value], he would have had to do this following those things stated in the *Mathematike Syntaxis* of Claudius Ptolemy through the degrees and minutes and the straight lines in the circle, and I would have done this, if I did not, as I have said many times, understand that it is not even accurately possible through the things stated here to find a straight line equal to the circumference of the circle, and if anyone cares for the approximation even by a small amount, those things stated here by Archimedes are sufficient.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

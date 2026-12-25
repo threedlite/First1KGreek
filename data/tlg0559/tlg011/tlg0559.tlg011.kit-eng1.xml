@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>10 works (development)</title>
+<author>Hero of Alexandria</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0559.tlg011.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 102,577 source words in 424 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="102577"/><measure type="passages" quantity="424"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Heronis quae feruntur sterometrica et de mensuris</title>
+       <editor>
+        <persName>
+         <name>Johan Ludvig Heiberg</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg0559">Hero of Alexandria</author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1914</date>
+       </imprint>
+      </monogr>
+      <series>  
+       <title xml:lang="lat">Heronis Alexandrini opera quae supersunt omnia</title>
+       <biblScope unit="volume">5</biblScope> 
+      </series>
+      <ref target="https://hdl.handle.net/2027/mdp.39015017390389?urlappend=%3Bseq=294">Hathi Trust</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0559.tlg011.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0559.tlg011.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 16918f22b4a84372174c5c641827e01ec56e89c211135ea6c1c1fcb1f9372a9b, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8473bb7197f28745, chunks e17fadbcbe73eb35, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div n="urn:cts:greekLit:tlg0559.tlg011.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:1">
+<head>ON MEASUREMENTS.</head>
+<p>There are three kinds of measurements: linear, planar, and solid. Linear is therefore everything measured according to length; planar is that which is measured in length and width; and solid is that which brings together the summation of feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of lime.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:2">
+<p>Let us measure a pit of lime thus: let the length be 15 feet, the width 7 feet, and the depth 3 feet; multiply the depth by the width: there result 21 feet; these by the length: there result 105 feet. Of so many feet shall be the solid of the pit of lime.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a well.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:3">
+<p>Let us measure a well thus, of which the depth is 20 feet, the diameter of the void 4 feet, and the thickness 1 foot; double the thickness: there result 2 feet; add these to those of the void: there result 6; multiply: there result 16; from these subtract 1/4; there remain 15. Multiply the 4 of the void by the 4: there result 16 feet; from these subtract 1/4; there remain 12 feet. Again subtract the same from the 15: there remain 13; multiply the 13 feet by the depth, that is, by the 20: there result 260 feet. Of so many feet you will find the well.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a square stone.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:4">
+<p>Let us measure a square stone thus, of which the length is 5 feet, width 3 feet, thickness 2 feet; the 2 by the 3: there result 6; these by the 5: there result 30 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a round stone.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:5">
+<p>Let us measure a round stone thus, of which the length is 15 feet, the perimeter 4 feet; make 4 by 4, there result 16; subtract from these 1/4, there result 4 feet; these 4 by the length: there result 60 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a square beam.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:6">
+<p>Let there be a square beam, of which the length is 20 feet, the width 16 fingers, and the thickness 12 fingers. Do thus: multiply the width by the thickness: there result 192 fingers; these by the length: there result 3840 fingers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a round beam.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:7">
+<p>Let us measure a round beam thus, of which the length is 12 feet and the diameter 16 fingers; these 16 fingers by themselves; there result 256 of which 4 is subtracted; there remain 252; these by the length; there result 3024; divide these by 252; there result 12 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a mouse-shaped beam.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:8">
+<p>Let us measure a mouse-shaped beam thus, of which the length is 12 feet, the width 11 fingers, the middle 9 fingers, and the thickness 7 fingers; do thus: a square; half of the 7 is 3.5; these by the 9; there result 31.5; these by the length; there result 378 fingers which are 12 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of an equilateral beam.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:9">
+<p>Let us measure an equilateral beam thus, of which the length is 12 feet and the perimeter 36 fingers; do 36 by 36; there result 1296; of which the 1/12; there result 108; these by the length; there result 1296 fingers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a raft.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:10">
+<p>Let us measure a raft thus: let the thickness be 15 cubits, the width 20 cubits, and the length 100 cubits. Do thus: the thickness by the width; there result 300 cubits; these by the length; there result 30,000 cubits.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a column.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:11">
+<p>Let us measure a column thus, of which the length is 15 feet, the greater diameter 4 feet, and the lesser 2 feet; add the 4 and 2; there result 6; of which the half is 3; double these and do 6. Because the 4 subtracted from the 2 is added to 4; there result also the above 6; there result 12; add these to the 15; there result 22 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a wall.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:12">
+<p>Let us measure a wall thus, of which the length is 20 feet, the height 12 feet, thickness 2 feet; do the thickness by the height; there result 24 feet; these by the length; there result 480 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a tympanum.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:13">
+<p>Let us measure a tympanum thus, of which the base is 14 feet, and the vertical 7 feet, and the thickness 2 feet; do thus: multiply the 7 by the 14; there result 98; subtract from these the 4; there remain 94 ½; multiply the 2 by the 94 ½; there result 189 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a round shield.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:14">
+<p>Let us be to measure a round shield, of which the diameter is 19 feet. Let us do 19 by 19; there result 361; subtract from these the 4; there remain 357 feet. Likewise also for a half-shield we shall find 67 ½ feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a tower.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:15">
+<p>Let us measure a tower thus, of which the height is 60 feet, and inside the diameter is 20 feet, the thickness 2 feet; double these; there result 4; add the 20; there result 24 feet; these by themselves; there result 576; take the 4 of these; there remain 572. Do the 20 feet of the void by 20; there result 400; take from these the 4; there remain 396; subtract these from the 572; there remain 188 feet; these by those of the height; they are gathered as 11,340 feet. The tower is of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a vault.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:16">
+<p>Let it be thus: a vault having the circumference according to the south, that is the crown, 20 feet, and having under the belly 18 feet, and the descent of the vault 24 feet; to find the solid of the vault. Do thus: add the 20 feet at the top and the 18 feet under the belly; together there result 38 feet; the half of which; there result 19 feet […].</p>
+<p>multiply the length by the width; there result 24 feet […].</p>
+<p>measure thus, if the flooring has 20 cubits and the height 33 cubits, the walkway 26 cubits, the path 93 cubits; add the cubits of the flooring and of the walkway and of the height and cast these upon the path, and you will find the truth gathering 576 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a ship.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:17">
+<p>Let us measure a ship thus: let there be a ship having length 100 cubits, width 12 cubits, and depth 4 cubits; to find how many modii the ship is. Do thus: multiply the length by the width; there result 1,200 cubits; multiply these ten times and multiply the results again by the 4 cubits of the depth; and you will find the ship containing 48,000 Italian modii of grain. But if someone says Castresian modii, resolve the modii into xestes and calculate the modius of grain as 24 xestes; there result 12,400 myriads of grain modii. The foot receives 2 modii of grain.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another measurement of a ship.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:18">
+<p>Let us measure a ship thus, if it has 100 cubits in length, and the diameter of the prow is 6 cubits, of the stern 6 cubits, of the belly 7 cubits, height 4 cubits: add the prow and the stern; there result 12 cubits; add the 6 and the 7; there result 13; the half of which; there result 6.5. These by the depth; there result 26 cubits; these by the length; there result 2,600 cubits. The cubit contains 3 artabae; there result 7,800 artabae. The artaba has 24 modii […].</p>
+<p>The cubit contains 81 Italian modii, 13 modii […].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a kolymbos.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:19">
+<p>Let us measure a kolymbos thus: let there be a kolymbos having length 100 feet, width 20 feet, and depth 4 feet; to find how many metretes the kolymbos contains. Do thus: multiply the length by the width; there result 2,000 feet; multiply these by the depth; there result 8,000; say that the kolymbos receives this many metretes; for 1 foot receives one metretē.</p>
+<p>And the metretē contains 7 choes, and the chous contains 9 xestes; there result 13.5 myriads.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of cisterns.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:20">
+<p>Let there be a cistern, into which two conduits enter; one fills it in one hour, and one fills it in four hours. In how many hours do they together fill the cistern? Do thus: one and four are five; set the cistern as twelve feet; divide the twelve by five; and you will find that they fill it in two and three-fifths hours.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>The measurement in another way.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:21">
+<p>Into a cistern there flowed through an opening seven parts, and there was an outflow of eleven parts, and it held one hundred tiles; say, in how many days the cistern was filled. Do thus: multiply the things said to you, namely seven and eleven; they become seventy-seven; add the one hundred to the seventy-seven; they become one hundred seventy-seven. Now set seven and eleven; they become eighteen; the eighteen of the one hundred seventy-seven; they become nine and seven-tenths days. As it is evident, the cistern was filled in nine and seven-tenths days.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a kolymbethra.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:22">
+<p>Let us measure a kolymbethra thus, of which the diameter of the circle has twenty-five feet, depth seven feet; multiply the diameter twenty-five by twenty-five; there result six hundred twenty-five feet; from these subtract the one-fourth [of the area], three hundred twelve and a half; there remain three hundred twelve and a half feet; these by the depth; there result two thousand one hundred eighty-seven and a half feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Weight of water.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:23">
+<p>We determine the weight of water by means of a foot-measure and pipes. The foot has a length of 17 fingers and 13 ounces; they become 207 fingers and 343 ounces. And the solid foot receives, according to the formulation and tradition of the mechanics, 3 modii, 80 fingers, and 17 xesta. From these is found the difference of the pipes, how much water each of them receives. A pipe of 13 fingers has an area of 427 fingers; they become 4.815 feet, 63 ½ ounces, 1.415 modii. And one of 11 fingers has an area of 94.514 fingers; they become 4.18 feet, 114 ounces, 0.546 modii. And one of 7 fingers has an area of 38.25 fingers; they become 7.14 feet, 25 ounces, 0.512 modii. And one of 6 fingers has an area of 28.3 fingers; they become 10.8 feet, 17 ounces, 3 modii. And one of 4 fingers has an area of 12.5 fingers; they become 100 feet, 7 ounces, 7 modii.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a theater.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:24">
+<p>Let us measure a theater thus: let there be a theater, of which the greater circumference is 100 feet and the smaller is 40 feet; to find how many people it holds. Do thus: add the greater circumference and the lesser; they become 140 feet; the half of these; they become 70 feet. We counted the tiers of the theater and found them to be 100; multiply the 100 by the 70; they become 7,000; the theater holds so many men, that is, 7,000.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>In another way the calculation.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:25">
+<p>Let there be a theater, of which the greater circumference is 100 feet, and the lesser is 80 feet; to find how many people sit. Do thus: the 100 by the 80; they become 8,000; so many men sit.</p>
+<p>It must be known that one man sits per 1 foot, that is, in 17 fingers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a hippodrome.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:26">
+<p>Let us measure a hippodrome thus, so that we may know how many men it holds. Let it have a length of 200 feet; double these; they become 400. Count the tiers of one part; in the example let it have 50. Double these also; they become 100; the 100 by the 400 become 40,000; as it is evident, that we must say the hippodrome holds 4 myriads.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of the foot.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:27">
+<p>It is necessary for us to find what foot upon foot brings together. Do thus: the foot has 16 fingers; take these again; they become 16 upon the 16; 256; resolve these into the 16; they become 16 fingers, 1 foot. We have therefore one foot from our saying once 16 and another foot from the multiplication of 16 upon 16. Thus, foot upon foot becomes 1 ½ upon the 1 ½ thus: subtract 16 and the ½ 7; they become 24; upon themselves; they become 576; the 1/16th of these; they become 36 fingers, which are 2 ¼ feet. ¼ upon the ¼: do thus: ¼ of the 16; they become 4; and ¼ of the 16; they become 4; together they become 4 and 4, 8; cast 8 upon 8; they become 64; cast also the foot, that is the 16 fingers, upon the 16; they become 256. Observe then now the 64, what they become of the 256; we say 1/4; as it is evident that the ¼ upon the ¼ becomes 1/4. 2 upon 2: do thus: twice 16 is 32; upon 32; they become 1024; the 1/16th of these; they become 64. Resolve into the foot, which is into the 16 fingers; they become 4 16 64; as it happens that two upon two feet are 64 fingers; they become 4 feet. 2 ½ ¼ ⅞ 1/16 upon the 2 ½ ¼ ⅞ 1/16: do thus: twice 16 is 32, the ½ of the 16 is 8, the ¼ of the 16 is 4, the ⅞ of the 16 is 2, the 1/16 of the 16 is 1; together 45; these upon themselves; they become 2025. Arrange these into the 16 thus: ten times 200, 1, six times 20 10, ten times 10 5, six times 10 11, ten times 7 6, six times 7 35, remaining 1; they become 219 fingers, 13 ½ 1/16 feet. Let it therefore suffice for the demonstration of the precision of the foot.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a larger semicircular section.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:28">
+<p>Let it have a diameter of 13 ½ feet, width 2 ½, height 7 4; they become 165 feet thus: thirteen times 13 is 169; and the ½ of the 13 is 6 ½; they become 175 ½ feet. And the width 2 ½ upon 2 ½; they become 6 ¼; and the height 7 4 upon 7 4; they become 50 ½; together they become 165 feet. To find the air: do thus: the diameter upon itself, these eleven times; they become 2285 feet; of these the 1/7th; they become 326 ½ feet; these upon the width; they become 816 ¼ feet. And the remainder of the height, the ½ of the foot, upon the diameter, these upon the width; they become 17 feet; together 833 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:28">
+<p>And the besalikon: add the diameter and the thickness; they become 16 feet; these eleven times; they become 2816; of these the 1/7th; they become 402 ¼ feet. And the remainder of the height having subtracted that which is from the rational, that is the 6 ½ 4 feet, there remains to you ½ of a foot. Add these, since from here and from there there are remainders of ½ of the foot; it becomes 1 foot; mix with the 402 ¼; they become 403 ¼ feet; these upon the width and upon the thickness 1 ½; they become 605 ½ feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another measurement of a larger semicircular section.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:29">
+<p>Let there be a section and let it have the base of 24 feet, and the height of 16 feet, which is larger than a semicircular section. Do thus: add base and height; they become 40 feet; these upon the 16 of the height; they become sixteen times 40, 640; of these the ½; they become 320; add to them also the 1/7th; they become 45 5/7; together they become 365 5/7 feet. The area is of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:30">
+<p>Measurement of a section smaller than a semicircle, of which the base is 18 feet, and the height is 4 feet. Do thus: add base and height; they become 22 feet; of these the ½; they become 11; these 11 upon the height; they become 32 feet. And again take the ½ of the base; they become 6 feet; upon itself; they become six times 6, 36; of these the 14th; they become 2 ½ 14 feet; add these to the 32; they become 34 ½ 14 feet. The area is of so many.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>In another way the calculation.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:31">
+<p>Do the height and the base; they become 22 feet; of these the ½; they become 11; these upon the height; they become 32 feet; add the 15th; they become 34 feet. The perimeter we shall find thus: add the half of the diameter and the height; they become 15; these upon the 22; they become 50 feet; of these the 14th; they become 15 ½ 7 14 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a section larger than a semicircle.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:32">
+<p>Let there be a section and let it have the base of 20 feet, and the height of 12 feet; to find its area. Do thus: since it is larger than a semicircle, I shall complete the circle and I find the height of the smaller section thus: I take the ½ of the diameter; they become 15 feet; these upon itself; they become 100 feet; these I divide by the 12 of the height; they become 8 1/3 feet; these I add to the 12; they become 20 1/3; I take away from these the 12; there remains for me 8 1/3; let this be the height of the smaller section. Now I find the area of the whole circle; they become 705 ½ feet, as has been demonstrated; and of the smaller section I find, as I have previously taught, and I take it away from the whole circle, and the remainder let it be the area of the larger section, as I have said.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of another section.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:33">
+<p>Let there be a section and let it have the base of 40 feet, and the height of 15 feet; to find its perimeter. Do it thus: always add the diameter and the height; they become 55 feet; subtract from these universally the 4th; they become 13 1/2; the remainder is 67 1/2; to these add universally the 4th; they become 84 7/8; add them together; they become 80 1/2 4 7/8 feet. Such will be the perimeter of the section. But we subtracted 4 and we added 4, because the height is a 4th part of the base.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of another section.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:34">
+<p>Let there be a section having a base of 24 feet; to find its perimeter. Do it thus: the base eleven times; these beside the 22; they become 24 feet. And the area: 24 […] of which the 27th; they become 57 feet; […] and it is from a rational number.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a circle.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:35">
+<p>Let there be a circle, of which the diameter is 24 feet; to find the perimeter. These once thrice and the 7th; they become 74 feet. And the area: these 24 upon themselves; they become 576 feet; these eleven times; they become 6336 feet; of which the 14th; they become 452 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a sphere.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:36">
+<p>Let there be a sphere having a diameter of 24 feet; to find its volume. Do it thus: the 24 upon themselves; they become 576 feet; these again upon the 24; they become 13824; of which the 21st let it be the volume. To find its surface. Do it thus: the diameter upon itself; these eleven times; they become 6336 feet; of these the 14th; they become 452 feet; these four times; they become 1808 feet; because the sphere makes the area of 4 circles.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>In another way the measurement.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:37">
+<p>The diameter upon the perimeter; and it is the surface of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a quarter-sphere shell.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:38">
+<p>Let there be a quarter-portion of a shell, of which the diameter is 15 ½ digits, and the height is 6 digits, and the thickness is 1 digit, and the center is 5 ½ digits. Do it thus: add the diameter and the thickness; they become 16 digits; these eleven times; they become 176 digits; again these eleven times; they become 1936 digits; of these the 14th; they become 138 ?? 7 20. These upon the thickness 1 digit; they become 138 3 4 7 20 25 80, which is the solid of the bowl. Now add the excess of the height; do it thus: the 16 of the diameter together with the thickness become 17 4; of which the 7th; it becomes 1 ?? 7 20 25; together they become digits 18 (??) 4 7 20 25. These upon the 1 digit; they become digits 18 6 14 25; these upon the excess of the height of the 14; add these to the 138 (??) and the other small parts. Subtract the deficiency of the center making the 6 digits thus: the diameter eleven times; of which the 7th; they become 18; from which the 3 4; remaining is 17 4; these upon the width; add also the two thicknesses; they become digits 24 16; these upon the 6 digits; they become digits 9; subtract from the 239; remaining are digits 230.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a pyramid.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:39">
+<p>Let there be a pyramid upon a square, of which the base is 24 feet, and the slopes are 18 feet; to find the solid of the pyramid. I do it thus: I take from the base of the pyramid a square; they become 576 feet; and the 18 of the slope upon themselves; they become 324 feet; take the ½ of those from the base, the 288; remaining is the excess 138 feet; of which the square side becomes 6 feet; let this be the height of the pyramid. To find the solid. Of the height the 3rd; they become 2 feet; these upon the area of the base; they become feet 1152. So much is the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another measurement of a pyramid.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:40">
+<p>A pyramid is placed upon an equilateral triangle. Let us measure it thus: for let each side of the base be 30 feet; upon themselves, they become 900; the 3rd of these, and those upon themselves, become 100. From these subtract the 3; remaining is 97; of which the square side becomes 10. So much is the height. And the area: [...] the 3rd of the triangle of the base; these upon the height. So much is the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a square pyramid.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:41">
+<p>Let us measure a pyramid upon an equilateral square thus: the slopes are 16 feet, and the base is 18 feet; to find its height. Multiply one side of the base; these twice; of which the 4th. And one of the slopes upon itself; from these subtract; remaining are 64. So much is the height. And the solid: the 18 upon themselves; these upon the height; of these the 3rd. So much is the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a broken square pyramid, that is, an incomplete one.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:42">
+<p>The sides of the top are 4 feet, and the slopes are 15 feet, and the sides of the base are 25 feet; to find the solid. Subtract the top from the base; remaining is 21; of which the ½, upon themselves; and the slope; subtract the 244; remaining is 81; so much is the height of the four-footed. And again subtract the top; of which the ½, upon themselves; they become 244; from which the 81 of the four-footed; remaining is 163; of this the square side; so much is the height. And the solid: add the top and the base; of which the ½ is 14.5; upon themselves; take the top from the base; of which the ½, upon themselves; of these the 3rd, they become 45; add to the 585; they become 630; these upon the height; they become 12,865 feet. So much is the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:43">
+<p>Measurement of an isosceles cone, of which the diameter is 14 feet, and the side is 10 feet. Do it thus: taking the perimeter, the 44, multiply upon the 10; of which the ½; they become 220. So much is the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:44">
+<p>Measurement of a truncated cone, of which the lower diameter is 19 feet, and the upper is 5 feet, height 7 feet; to find the surface. I seek first the slopes, without which the surface is not possible. From the greater diameter I subtract the lesser; and we take the ½; they become 7, which is the base of a right-angled triangle, of which the perpendicular is 7 feet; so that the hypotenuse is 9 4/7, which indeed is the slope. And I add each time the two diameters; they become 24; these upon the slope, as they become 56; these eleven times; of these the 7th part; they become 353 ½ 14/11 feet. So much shall be the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another measurement of a sphere.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:45">
+<p>Let the surface be of a segment of a sphere having the diameter 24 feet, and the perpendicular 5 feet. I do it thus: the ½ of the base; these upon themselves; and the perpendicular upon itself; having mixed them they become 169 feet; these four times these eleven times; of these the 14th; they become 826 7/11 feet. So much is the surface. The solid we shall find thus: the base upon itself; from these I subtract the 4th part; remaining is 432 feet. To these 432 I add the part (??); they become 580; together 740. So much is the solid. Of this solution we have not found a more accurate one.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another general measurement of a sphere.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:46">
+<p>The regular surfaces have been measured; but the irregular ones are divided into triangles or into segments, as the shape may admit. If indeed it is not flat, but irregular, as a statue, to wrap it with a cloth or paper and to measure it extended.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:47">
+<p>General measurement of a sphere, of which the base is 24 feet, and the perpendicular is 16 feet. I take the ½ of the base; upon itself thrice; these upon the perpendicular; they become 1 1532 feet; and from the perpendicular add the cube of the 16; they become 6 816 feet; these eleven times; they become 60 myriad 4576; divide these 60 myriad 4576 by 181; they become 3 myriad 255 7/181. So much is the greater segment of a sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a greater segment of a sphere.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:48">
+<p>Of a greater segment of a sphere, of which the perpendicular is 20 feet and the base is 20 feet, the whole sphere is completed. The ½ of the base; upon itself; divide these by the perpendicular; they become 6 feet; therefore the perpendicular of the smaller segment that has been added will be 6; as the whole is 30 feet. Measure then a circle, of which the diameter is 30 feet; they become 704 feet; these upon the diameter; they become 21120 feet; the 14th of these; they become 1508; from these subtract the area of the smaller segment of the 1508; they become 70 feet. Therefore the greater segment will be 1117 feet, and the smaller (??) feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:49">
+<p>Measurement of a tetrasirion, of which the diameter is 9 ½ feet, and the perpendicular is 7 feet, and the length is 13 feet. Add the diameter and the length; the ½ of these; these upon itself; and these again eleven times; they become 1170 ½ feet; the 14th of these; they become 83.8. These upon the perpendicular; they become 587.4; and to these add the 14th; they become 147.58; as it is to be 544 ½ in height. If however you wish to find its capacity, add the diameter and the length; the ½ of these; they become 11.2; these thrice and the 7th; they become 30.4; these upon the perpendicular; they become 212.8 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a hexagon.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:50">
+<p>But if the hexagon has a diameter of 11 units, length of 11 units, perpendicular of 5 units, how much is the solid of the air? Do it thus: these upon itself; these nineteen times; the 21st of these. And the surface of the capacity: the diagonal upon itself; these eleven times; the 14th of these. Such is the surface of the hexagon.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of a hexagon.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:51">
+<p>Concerning the subtraction of the air within, if it has length of 6 feet, width of 6 feet, perpendicular of 3 feet excluding the thickness of the rim, do it thus: multiply the length by the width; they become 36 feet; these by the perpendicular; they become 108 feet; these twice; they become 216; the 3rd of these; they become 72 feet; and you find the lagōnas.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of an octagon.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:52">
+<p>Let it be to draw an equilateral and equiangular octagon. make a square figure and look at its diagonal; and when you have found the ½ of the diagonal, take from corner to corner, and you find how to set the sides.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Another measurement of an octagon.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:53">
+<p>Let it be an equilateral and equiangular octagon having the side 24. these upon themselves; these by the 109th; these divide by the 6th; so much is the area. and the perimeter: thrice the diameter of the circle; and the 14th; and you find the side accurately.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Measurement of areas.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:54">
+<p>Let it be an area of an isosceles triangle. let us measure thus: the half of the base by the length of the altitude, and you will find the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:55">
+<p>An area of a scalene triangle let us measure thus: the left altitude having 355 akainas, and the right altitude 311 akainas, and the base 6 akainas; add the two altitudes, and the ½ of these by the ½ of the base; and you will find the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:56">
+<p>A round area like a threshing floor let us measure thus, of which the perimeter is 540 akainas, and the diameter 171 akainas. do it thus: the 3rd of the diameter by the circumference; and you will find the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:57">
+<p>Let us measure an area, which has a square and from it two triangles; the square separately and the triangles separately in two figures.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="58" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:58">
+<p>An area of a hexagon let us measure thus: the middle square and the middle triangles, as also the remaining ones, similarly also areas of octagons; and without the triangles.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="59" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:59">
+<p>Let us measure an area varying in width in four places thus: it has the width 20 akainas, and the middle part 35 akainas, further 22 akainas, and the narrow part 7 akainas; having added all these together, divide by a fourth; and you will find 13 ½ 4. These again upon the length; and you will find the truth. The akaina has 23 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="60" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Concerning weights.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Talent. This consists of 150 litras, and according to the fineness in the coinage, having been cut into a lepton it is divided into 6 leptons, which are called assaria, which is translated from the Hebrew as diminished. And the silver one was 15 assaria. And those denarii were 2, the ones cast by the widow into the treasury, which were also called two leptons; for the assaria were very thin.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Centenarium from the centum of the Romans, which is 100.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Litras however are from the Hebrew; for li is said to me, while tra is the difference.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The ounce has 2 staters, and in Hebrew it is called chouza. And the stater is ½ of a Go, and two didragma, which are called epikephalaia, and according to the Roman dialect capitia; for they call the head kapoud. And the didragmon is two dragmai.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Siklon from the shekel of the Hebrew, which is a rhopē; and it has two called leptons, which are 2 dragmai.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And two didragma are two sikloi according to the holy siklon, which make one stater.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The stater or holkē constitutes a measure of 2 didragma.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And the siklon is called kodrantēs, and it is translated from the Hebrew as kodrantēs, that is, a bond.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The siklon itself is 4 of the Go, and ½ of the stater, and has 2 dragmas; for the dragmē is 18 of the Go. And the dragmē is also called holkē.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And the hair of the shearing of Absalom was a holkē of 250 sikloi, which is 30 la and 1 siklon, or 2 ½ litras and one siklon.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Obolos. This is an eighth of the Go made from iron. And this was an arrow; for before the coming of Christ, because their life was spent in wars, they had need of them against the opponents, and through such things they performed the administrations, each giving 5 arrows or 11 and buying some other thing with bread. And this is, according to the holkē, an 8th of the Go. And there was also another obolos, a coined currency from silver, which was very thin, and an eightieth of the Go; and the didragmon is 20 oboloi, which is a 4th of the Go.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And the chalkos is stamped silver, whence among the Alexandrians the silvers are called chalkina.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And an 8th of the Go is the dragmē.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Mna instead of the manē; for in Hebrew the silver is called manē. The Italian one is 100 staters, that is, Go 1000, A 100 and a half; and the Theban one is 60 staters, that is, 2 ½ litras.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And there were many types of silvers in the past, which they called nummoi from Noumma, from which also the nomisma.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>And the miliarision is the silver one, which is a soldier's gift of 100; for militia is the military service.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The phollis fills 90 silvers; and it is called among the Romans thylakos.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Marēs is a Pontic measure of 2 hydriai, and the hydria among them is 11 xestōn, so that the kypros is 20 Alexandrian xestōn.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The kypros is a measure of 2 modioi, and it is said to be among the Pontics 5 choinikōn; and the choiníx is 2 xestōn, so that the kypros is 10; for the great modios among them is 24 xestōn.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Litra among the Romans is translated libra, which is etymologized among them as equality or rather isokanonia; and it has 27 onkiai. And the name of the Go passed from the Greek from the onkos.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The litra is 70 grammata, and each gramma is 6 keratia; these are bones from the horns of goats, and this bone, if it be perfect, makes a weight of 2 good-grained barleys, so that the litra is 5,400 grains of barley, 900 keratia, 70 grammata, 18 onkiai; and the onkia is 40 grammata.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>In another way again the onkia is divided among the Hebrews into 2 statēres, and the statēr has 2 sikloi, and the siklon has two lepta, and the lepton is a weight of 1/8 of the Go.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Among some also the obolos is a coin from the [idea] that the world is governed by the kings according to this. We call it silver because it is fashioned from silver. And there is a large one, which was called argyrous, of 100 denarii, and each denarius is 60 assaria.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>The silver is called manē among the Hebrews.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:60">
+<p>Xestēs is from the Greek [word] from the act of refining large measures into fineness.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="61" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1">
+<p>Concerning measures.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A koros is 30 modioi; and among the Hebrews it is called a chor.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A lethek is 15 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A gomer likewise is 15 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A baton is a measure of 5 xestoi.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A mnas is ten modioi of wheat or barley; it has been taken from the Roman medioum, which is the middle.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>Medimnos. The Salaminians [say] 5 modioi, and the Sicilians 8 ½.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A saton is a heaped modion, among the Hebrews in the feminine, and among the Greeks neither. And there is a heaped modios among the Hebrews, and because of the heap the 1/4 of the modion that is the overflow is called sa, that is, a taking or a lifting. A modion among the Hebrews is 22 xestoi.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>A kabos is sometimes the 1/4 of the modion, sometimes the 1/5, and sometimes the 1/6. And kaba is in Hebrew the cut, and because the modion is cut into small parts it was so named; but among the Greeks it was called kabos because of the wideness.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>Choenix and hyphei are one measure, but it has been called by a double name, in the Hebrew in the masculine, and in the Greek in the feminine. It is the 1/8 of the modion according to the Cypriots, which is for them a modion of 17 xestoi and a potērion. And the hyphei from the Hebrew itself is called ophēn, which is the measure of 2 drakes of the hand.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>Drax is the handful of one hand.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>An artabe among the Hebrews is 22 xestoi, and likewise also the metrētēs is 22 xestoi according to the holy measure, both the liquid metrētēs and the artabe of the produce. And artabe was called from the ortob of the Egyptians, which is well gathered.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>Three measures is the small gomer, which is 6 xestoi, so as to be the 1/10 of the artabe.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg011.kit-eng1:61">
+<p>Three measures of semidaleh. Each of these three measures contained a gomer, and the gomer was a tenth of the large measure, that is, of the artabe, which becomes 6 xestes and 5; so that by the same measure of the gomer there were again three measures, which became from 20 and 15 xestes. And this measure has this manner: for the manna or gomer was provided in a measure, which is according to the priesthood a third tenth, and according to the symbol of the name, since every tenth […] becomes an iota of a measure, which is the name of bread iou, in which measure the three measures coming together in one provided the consubstantiality of that holy triad.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>6 works (development)</title>
+<author>Scholia in Euclidem</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5022.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 29,166 source words in 123 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="29166"/><measure type="passages" quantity="123"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Euclidis Data cum Commentario Marini et Scholiis Antiquis</title>
+  <editor>
+	<persName>
+	 <name xml:lang="lat">Henricus Menge</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg5022">Scholia in Euclidem</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1896</date>
+  </imprint>
+ </monogr>
+<series>
+<title level="s">Euclidis Opera Omnia</title>		 
+ <biblScope unit="volume">6</biblScope>
+</series>
+  <ref target="https://hdl.handle.net/2027/coo.31924102028986">HathiTrust</ref>
+</biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5022.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5022.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2ef6dbb803574baefa6eb705f13276a4396b8b77c0d42331a355322e2f339b1e, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+  <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 95af334d318704b2, chunks f2742c23a2f4ef76, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg5022.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="scholia" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Of the given things, some are given by position, some by magnitude, and some both by position and by magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The given is spoken of in four ways; for it is said to be given either by magnitude or by form or by ratio or by position. And what each of these signifies, he himself teaches clearly. Generally, however, it is called given that which it is possible both to find equal to and to procure.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The treatise on the given things is to be supposed as lying in one plane, just as also the first six books of the Elements.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Given are those things which are defined, that is, those whose ends have been given either by intellect or by sense; for by these we are able to procure equals similarly either by intellect or by sense. And it is possible for a given thing to be both expressible and incommensurable, as Pappus says at the beginning of the work on the 10th of Euclid: "the expressible is indeed given, but not always is the given also expressible."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>So that it may be defined by magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>So that it may be defined both by place and by magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>These are to be heard as being on one plane.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>For that which remains after the subtraction is greater than that which is subtracted.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The former before it from the greater, but here from the lesser.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The 6 given to the 4 is greater; for to the two; and the 4 given to the 6 is lesser; for to the two again being given.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The "either in ratio" instead of the "from which in ratio." But it has the reference toward the greater; for by so much do two magnitudes not have a given ratio, by as much as one exceeds the other given to some magnitude, of which having been subtracted, the given ratio of the two magnitudes is also found. For if the "either in ratio" is lacking, having subtracted the exceeding part from the greater, the remainder toward the other is equal. But if the "either in ratio" is added, having subtracted the exceeding part, the remainder toward the other is no longer equal, but has some ratio. Therefore one magnitude is greater than the other by as much as to make a ratio. If then the excess be given, and the ratio is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>For that which was added would have disturbed the relation of the given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>They say these to be the three terms of Apollonius.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>That is to say, immobile, so that it may be agreed with me what the angle is.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>It must be known that where the philosopher says magnitudes given absolutely, he means to be given by magnitude.</p>
+<p>The ratio of how much is consequential, but the position is not through how much, but through the being situated.</p>
+<p>[R. 6, 2] and that which is because of the inversion of the term is also given. Similarly also the D; for the same has been provided for it in given magnitudes Γ and Δ.</p>
+<p>"For the same" because of the terms; for a ratio is said to be given by which we are able to provide the same.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Of the given magnitudes, also the ratio toward one another is given; but no longer, if the ratio toward one another of the magnitudes is given, are these magnitudes in any way given. For often the ratio of them is given, but they themselves are not given.</p>
+<p>This is in some way the inverse of that which precedes it. For indeed it is not to be said generally that it is the inverse. For the inverse, being general, would have been: if magnitudes have a given ratio toward one another, the magnitude is given. But some, miswriting the theorem, hasten to show it as the inverse of that which precedes it and they say something such as: if certain magnitudes have a given ratio toward one another, the magnitude is given.</p>
+<p>And let the [of Γ] be given and the ratio of Γ toward Δ be given because of the inversion of the term. And the ratio of Α toward Γ is given because of the first. And the ratio of Β toward Δ is also given because of the inversion of the term. For Δ has been determined equal to Β in a given ratio.</p>
+<p>Therefore equal [is] because of the ninth of the fifth. But it is necessary to know that to say the equals and the same is one thing. For that which is equal to something is also the same as that according to equality. It does not invert; for that which is the same as something is not necessarily equal to it; for it is possible also to happen to be the same according to quality.</p>
+<p>If he says that it is therefore given, it is evident that he says it is given to the magnitude itself. If it is given by the form, he says that it is therefore given by the form. If it is given by the position, he says that it is therefore given by the position. Very rarely, if it is given by the magnitude, does he say that it is therefore given by the magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>24. Therefore the whole [is] because if equals are added to equals, the wholes are equal.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>25. And this is in some way the inverse of that which precedes it; for the strictly inverse would have been if a given magnitude be divided into any parts, and each of those into which it is divided is given.</p>
+<p>26. Therefore the remainder [is] because if equals are subtracted from equals, the remainders are equal.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>For example, the 15 toward itself has the sesquialteral ratio 1.5, and toward the remaining 5 it has the triple ratio.</p>
+<p>This is like having the inverse ratio given.</p>
+<p>Let the same be provided for itself ] for it is possible, given three magnitudes, to find a fourth proportional.</p>
+<p>Therefore the ratio of Delta Zeta ] for of the given magnitudes the ratio toward one another is given.</p>
+<p>Therefore to the inverse ] by means of definition 5, the inversion of a ratio is the taking of the antecedent toward the excess by which the antecedent exceeds the consequent.</p>
+<p>Therefore also the ratio ] for we have provided the same to it as that of Delta Zeta toward Zeta Epsilon.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>33. Therefore that of Delta Epsilon toward Epsilon Zeta ] for that of Alpha Gamma toward Gamma Beta is the same to itself.</p>
+<p>34. Therefore the ratio of Delta Zeta toward each –9] for that of Delta Zeta toward each of Delta Epsilon, Epsilon Zeta has been provided as the same to itself.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>35. Therefore also the ratio ] by means of 6 of the Givens.</p>
+<p>36. Therefore also each having been given ] by means of 2 of the same. For since a certain magnitude Alpha Beta having been given has a ratio toward each of Alpha Gamma, Gamma Beta as toward some others, therefore also each of those has been given as some other thing.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Those which are to the same are the same and to one another they are the same.</p>
+<p>Again, since ] for since the ratio of Gamma toward Beta is given, therefore also the ratio of Beta toward Gamma is given.</p>
+<p>Therefore by an equal ] it is a ratio by an equal: in a continuous proportion where there are more and others equal in number, when as the first is to the last in the first magnitudes, so the first is to the last in the second magnitudes.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>As one possessing from abundance demonstrating the same, if the ratio of the proposed toward the fortuitous magnitudes be the same, that also the fortuitous shall have a given ratio, it is appropriate to exercise the problem upon this.</p>
+<p>R. 16, 18 Here the first part of the proposition was passed over.</p>
+<p>Here begins the second part of the proposition. The second part of the proposition is again subdivided. Therefore the first part of the subdivision was passed over here.</p>
+<p>And the sum of both ] that is, also having been added, it is greater than in ratio.</p>
+<p>Let there be a magnitude the 10 and another 20, and let the 5 be given, and the sum of both the 15; the 10 to the given 5 is either greater than or in ratio. Let there be subtracted equals of the given 5, the 10 toward the 20 given, as for example now of the 2 ratios, as it has also been stated in the terms.</p>
+<p>This is the scholion of the 10th theorem, where this sign Ƒ is the mark.</p>
+<p>For example, let magnitude AB be, by hypothesis, 20, while BC is by hypothesis 10; let it be greater than or in ratio to the given. And let AD being 5 be given. If therefore from the AB of the 20 I subtract the given AD the 5, the remainder DB the 15 has a given ratio toward the BC the 10 because of that which was stated in the terms; for it is greater than or in ratio to the given. This indicates and demonstrates subsequently, that also the whole AC toward the same BC is greater than or in ratio to the given.</p>
+<p>But now let the whole AG be given as greater than or in ratio to the same GB. Now that which is given is either equal to AB or less or greater. If therefore that which is given is equal to AB, while AG is by hypothesis for example eta, and the same BG is delta, if from the AG of the eta I remove the given AB for example delta, the remainder BG the delta has a given ratio toward the same BG the delta, the whole AG of units kappa. And the whole AG is units iota-epsilon, and BG is eta, and AD is two. It has a given ratio because of that which was stated in the terms. Similarly it also demonstrates, and that the remainder is AB. For if from the AG I remove the BG, the remainder is AB. It demonstrates therefore, that also the remainder AB, being given, is greater than or in ratio to the same GB. For after the removal, also the AG is given, the remainder DB has a given ratio toward the BG. Again let the whole AG be given as greater than or in ratio to the same GB, and let that which is given be less than AB, namely AD, and let it be beta. If therefore while AG is by hypothesis for example iota-epsilon, and BG is eta, if from the AG of the iota-epsilon I remove the AD the beta, the remainder DG the iota-sigma has a given ratio toward the same GB the eta because of that which was stated in the terms. Similarly it also demonstrates subsequently, that also the remainder AB the rho has a given ratio toward the same GB the eta.</p>
+<p>and for this reason also the remainder AB the iota is greater than or in ratio to the same BG of the eta having been given; for if I remove from the AB of the iota the given AD the beta, the remainder DB the theta has a given ratio toward the BG the eta; for it is the equal. Again let the whole AG be greater than or in ratio to the same GB having been given; and let that which is given greater than AB be AE and let it be id. If therefore while AG is by hypothesis for example ie, and BG for example eta, if from the AG of the ie I remove the AE the id, the remainder EG the delta has a given ratio toward the same GB the eta because of that which was stated in the terms. Similarly also through this he demonstrates that also the remainder AB together with BE; for BE is, toward which the other BG has a given ratio; it is given; for the whole AE is given.</p>
+<p>Therefore the remainder of DB –5] this scholion is of the 10th theorem, where this sign is R. How does it say: therefore is the ratio of DB toward BG given? For since the ratio of DG toward GB is given, there will be the ratio of DG also toward DB given because of the 5th, so that the ratio of each of DB, BG toward DG is given; and because of the 7th also the ratio of DB toward BG is given.</p>
+<p>Therefore the GA of the GB ] for since the ratio of GD was demonstrated given toward the GB, let the AD given from the beginning be added again; therefore the whole GA having been given is greater than the GB or in ratio.</p>
+<p>The given ] for if the given is equal to AB, the remainder BG has again a ratio given toward the same BG. For I am able to procure something equal to it in the equal ratio, as in the definitions.</p>
+<p>Therefore the ratio of the remainder ] for EG is given because of the 4th theorem. And since each of AG, AE is given, and the ratio of them toward one another is given because of the 1st; so also that of AG toward GE; but that of AG toward GB; and therefore that of BG toward GE.</p>
+<p>And with the following ] that is to say with BE, toward which BG has a ratio given.</p>
+<p>Toward which BG, that is to say toward BE.</p>
+<p>For BG has a ratio given toward BE; therefore AB with BE is given, the whole AE.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>And it is also of the whole AG ] because of the 12th of the 5th; as one of the antecedents is toward one of the consequents, so all the antecedents are toward all the consequents. For the antecedents are both GD and AD, and the consequents are both DB and DE. As therefore AD is toward DE, so the whole AG is toward the whole EB. For the whole AG is the two antecedents both DA and GD, and the whole EB is the two consequents then ED and DB.</p>
+<p>For since it is as AD is toward DE, so GD is toward DB, and alternately as AD is toward DG, so ED is toward DB, and adding them together as AG is toward GD, so EB is toward DB, and alternately as AG is toward EB, so GD is toward DB, and the ratio of GD toward DB is given, therefore the ratio of AG toward EB is also given. Rather it is more brief to say it thus: as one of the antecedents is toward one of the consequents, that is to say as GD is toward DB, so all the antecedents are toward all the consequents, AG toward EB.</p>
+<p>This scholion is of the 11th theorem, where this sign ⊙ is. Just as we say the things of theta are greater than the things of delta by a unit or double, so we also say the greater or given in ratio; for example, the ratio of DB toward BG being given, if AD is given, AB toward BG is greater than or in ratio; for since the ratio of DB toward BG is given and AD is existing as given, that which is also given and explicit, even if irrational, therefore not the whole AB toward BG has a ratio; for because AD is irrational, AB cannot have a ratio toward BG. Therefore AB is greater than DB, whose ratio toward BD is given, with AD being given. Similarly, just as we say the things of zeta are smaller than those of delta by a unit or double, so we also say the smaller or given in ratio.</p>
+<p>Let the same be to itself – 7] scholion on the 11th theorem ??; in the 11th theorem, having taken the AB magnitude of the sum of both AG being given greater than or in ratio and subtracting the given magnitude AE and wishing to show that the same AB is also greater than or in ratio when BG is given, he says: for let it be as AG toward EB, so AD toward DE. If therefore we wish to make as AG toward EB, so AD toward DE, having constructed, we shall make thus: for let AG be projected onto Z, and let GZ be equal to AE, and let it be as ZB toward BE, so the equal to ZG—that is, AE—toward ED; for it is clear that in making as ZB toward BE, so AE toward some other, we shall make it toward one smaller than BE; let it therefore be toward ED. Since then it is as ZB toward BE, so AE toward ED, having added, it is as ZE toward EB, so AD toward DE. But ZE is equal to AG because GZ is equal to AE. Therefore it is as AG toward EB, so AD toward DE.</p>
+<p>Scholion. As the sum of both AE, BG toward AG, so AE toward AD. And conversely and as AG toward the sum of both AE, BG, so DA toward AE and having reversed as AG toward EB, so AD toward DK being given.</p>
+<p>It will be then also of the remainder GD ] for since it is as AG toward EB, so the subtracted AD toward the subtracted DE, and therefore the remainder GD toward the remainder DB is as AG toward EB; and if the ratio of AG toward EB is given; therefore also that of GD toward DB is given.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>If there be three magnitudes ] whether they be given or not.</p>
+<p>And the remainder AE ] for if a given magnitude is subtracted from a given one, the remainder will be given.</p>
+<p>But if BD be greater than AG, having taken from BD equal to AG and having done the same things, we shall show GD to be given greater than AB or in ratio. For this is made clear in the proposition; or the one is given greater than the other or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>62. Therefore the remainder of DZ — 26, 1] as in the terms; for it is composed given greater or in ratio.</p>
+<p>63. And the remainder of HB ] for if it be as whole to whole, so subtracted to subtracted, then remainder to remainder will also be as whole to whole.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>R. 26, 17] whether AE, GZ be equal or unequal.</p>
+<p>Therefore the ratio of EA –22] for of the given magnitudes the ratio to one another is given.</p>
+<p>Therefore also the ratio of HB –7] because of the 12th of the 5th and because of the converse of the term. Since the ratio of AB to GD is given and it is the same as that of HA to ZG, the ratio of HB to ZD is likewise given.</p>
+<p>But if we make it as AB to GD, so AE to that from G as to Z, ZD will be found to be given greater than EB or in ratio.</p>
+<p>This is in a way the converse of that which precedes it. For having shown that if given magnitudes are added to those having a given ratio, now by subtracting the same from the same he shows the same thing.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>69. And the remainder of HB –24] and it is clear that also the ratio of the remainder of HB to the remainder ED is given because of the 19th of the 5th of the elements.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>70. Converse of the 15th.</p>
+<p>71. And since it is as the AE ] for since it is, as AE to GZ, so AH to GD, it is clear that also the ratio of the remainder of EH to the remainder ZD is given because of the 19th of the 5th of the elements, and in all such cases because of the scholion especially of the 10th theorem, where this is the sign</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>There shall be also of the remainder of EB ] if it be as whole to whole, so the subtracted to the subtracted, and the remainder to the remainder shall be as whole to whole.</p>
+<p>R. 44, 5] for because of the 5th of this, GD and toward GD the ratio is given.</p>
+<p>R. 44, 6] conclusion; so that of GD to each of GZ, ZD the ratio is given; and of AB to GZ the ratio is given; and therefore of AB to GZ the ratio is given and toward ZD.</p>
+<p>So that of all toward all ] so that also of AB to AE and EB parts of it the ratio is given, and again of AE toward all and it is of EB toward all.</p>
+<p>Since therefore the ratio of GZ to ZD having been given was joined, and there lies also the ratio of EB to ZD having been given, then the ratio of GZ to EB is also given because of the 7th. Again, since the ratio of AE to EB is given, as was shown, and there lies also the ratio of EB to ZD having been given, then the ratio of AE to ZD is also given because of the 7th. And since AE and EB have a ratio given to one another, and the whole AB has a ratio given to each of AE and EB because of the 6th; similarly also GD has a ratio given to each of GZ and ZD. And since AB has a ratio given to GD, and GD has a ratio given to each of GZ and ZD, then AB has a ratio given to each of GZ and ZD because of the 7th. Similarly also GD has a ratio given to each of AE and EB; so that all have ratios given to all.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Let it be taken of D and Z ] two given straight lines to find a proportional mean.</p>
+<p>And having been given that which is under D and Z ] for since we learned in the definitions, that rectilinear figures are said to be given in kind, of which both the angles are given according to one and the ratios of the sides to one another are given, if we make a right-angled parallelogram ABGD having AB equal to D and BG equal to Z. We have each of the angles given because of their being right; for every right angle is given; for a right angle does not differ from a right angle. And it is clear that also the ratios of the sides are given; for the ratio of AB to BG is given, since also the ratio of D to Z is given. And because of this, that which is under D and Z is given.</p>
+<p>Therefore E is given ] for if the square has been given to me, since also the parallelogram AG equal to it has been given, also the straight line producing it has been given. And in another way: since the four sides of the square are equal, it is clear that the straight line producing it has been given; for they themselves were defined as equal; so that E has been given.</p>
+<p>And its converse is true.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>81. I say that — point –18] it is clear, that by position; for points are given only by position.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>82. A, B are given by position; for points are given only by position.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>83. For if the point B should be moved either inside or outside, the straight line would not be given in magnitude; but if it should be moved either above or below, it would not be given by position.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>84. For the exterior angle of every triangle is equal to the two interior and opposite angles.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>If a straight line is given by position, it is also given in magnitude; if in magnitude, not yet also by position; for it is able to be moved.</p>
+<p>Therefore by position ] because of the definitions. For a circle is said to be given by position and in magnitude, not the center given by position, and that from the center in magnitude.</p>
+<p>A circle is said to be given by position and in magnitude, of which it is given etc., as in the definitions.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>88. Converse of the 32nd.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>89. As ZH is to HE ] for whether therefore ZE, LN are parallel or whether they are not parallel, if we join EN, it will be as ZH is to HE, so NX is to XE, and as NX is to XE, so NM is to ML, so that as ZH is to HE, so NM is to ML.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>90. Therefore it is given ] since the KE, EZ are given, their ratio to one another is given because of the 1st. Similarly also the ratio of the EZ, ZK is given; and further the ratio of the ZK, KE is given. Again, since the KE, EZ are given by position, therefore they always occupy the same place. And because of this, the [figure] under KEZ is given in magnitude. Similarly also the [figure] under EZK is given in magnitude; and further the [figure] under ZKE is given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>91. Therefore the DZE triangle is given ] since each of the DE, EZ is given, their ratio to one another is also given because of the 1st. Similarly also the ratio of the EZ, ZD is given; and further the ratio of the ZD, DE is given. And each of the D, E, Z angles is also given in magnitude. Therefore the DEZ triangle is given in form, as in the definitions.</p>
+<p>92. Therefore also the ABC [triangle] is given ] since it was shown that the ABC, DEZ triangles have proportional sides, and the ratio of the sides of the ABC triangle to one another is given, and its angles are given; for they are equal to those of the DEZ triangle; therefore it is given in form, as in the definitions.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>93. Therefore the DHE semicircle is by position ] for since the DE lies given by position and in magnitude, it is evident that, if the circle be cut in two, the half is the center of the circle, that is, it is given from the center by position and in magnitude, so that also the circle [is given] because of the definition.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>94. Let it not be ] for if it were assumed to be right, it is immediately given in form because of that which precedes it.</p>
+<p>95. The ratio of BA therefore ] because of the inversion of the term of the Given because of the m. For since, of those whose angles are given and the ratios of the sides to one another, those are given, and therefore of the given, both the angles and the ratios of the sides to one another are given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>96. And since it is as BA ] as in the s of the Elements; if the angle of a triangle be cut in two, and that which cuts it be brought upon the base, the things of the base and those following. If that under BAG be cut in two, as GA to AB, GD to DB; and having composed them as both together GA, AB to AB, GB to BD; and alternately as both together GA, AB to GB, AB to BD.</p>
+<p>97. And as both together therefore BAG ] for as one of the leading to one of the following, so all the leading to all the following.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>98. For if the angle of a triangle be cut in two, the things of the base of the triangle will have the same ratio to the sides of the triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>99. So that also of AB ] for since of AB to GD a ratio is given, and also the ratio of GD to H is given, it is therefore evident that the ratio composed from the two given ratios is also a given ratio; or also because of the h, which is moreover better.</p>
+<p>100. As AB ] for as the a to the c, so the form from the a to the similar and similarly drawn from the b.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>101. AZ is given ] for every square is given in form because its angles are also given; for all of them are right; and the ratios of the sides; for all of them are equal; for there is a ratio not only of unequal things, but also of equal things. And since the square is laid out; for it is written: I am able to procure one equal to it; and for this reason it is given also in magnitude, both the square itself and each side of it.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>102. R. 96,1] each given in form by itself.</p>
+<p>103. Of DB ] for it is contained in the conditions; for they are given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>For it was shown in the scholium among the first scholia of the preceding, where this mark R is, that, if a to b has a given ratio, and if c is also given, and it happens that as a is to b, so c is to some other d, they no longer have an alternating ratio given, which is why here also he did not find their ratio given from the alternating, but otherwise, as he now says.</p>
+<p>It is therefore as GD ] if three straight lines are proportional, as a is to c, so the form from the first to the similar and similarly drawn from the second.</p>
+<p>And of GD therefore ] scholium. For it was shown, that, if three straight lines are proportional, and a to the third has a given ratio, it will also have a given ratio to the second, in the 25th. Or also thus: since the composed ratio is given, and each of the ratios placing it is given; for each is the same.</p>
+<p>And A is similar to B ] instead of: and A, B are given in form; for similar figures are those straight-lined which have both the angles equal to one another respectively and the sides about the equal angles proportional; so that those which are similar are given in form; but those given in form are not always similar.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>108. So also of EA ] for since two forms EB, BD given in form have a given ratio to one another, and their sides will also have a given ratio to one another.</p>
+<p>109. And the breadth of the parallelogram is 8–9] the true breadth of the AGHB parallelogram is indeed AH being perpendicular to AB; but of this AGHB parallelogram, as with these four straight lines AB, BH, HG, GA, the length being AB, the breadth will be AG; for among the presented four straight lines he seeks the breadth, not the true breadth of the area; for that which is beside the four, such as AH, is another thing.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>ED is therefore given –18] for ED is half of AD having been given.</p>
+<p>EZ is therefore also given ] for it is similar to DG having been given.</p>
+<p>And it is equal to AG, KH ] for since EG is equal to GZ, let GD be added as common; then the whole KD is equal to the whole BZ. But KD is equal to AK, since AE is also equal to ED; for it has been cut in half. And AK is therefore equal to BZ. Let KB be added as common; then the whole AG is equal to the gnomon, that is, to BK and BZ. Let KH still be added as common; then AG, KH are equal to EZ.</p>
+<p>And ED is also given ] for ED is half of AD having been given.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Therefore about the same diameter ] for it was shown in the Elements, that similar parallelograms are about the same diameter.</p>
+<p>And it is equal to KL ] and similarly by the same scholium before the theorem.</p>
+<p>And it is also by the form ] for GB underlies as given by the form.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>117. For it is similar to AB ] that AB is similar to AH is evident; for of every parallelogram one alone is the gnomon. For a gnomon is any one of the parallelograms about the diameter together with the two completions, which, being added, makes it similar, having been added to a parallelogram, the resulting thing [being] by the original parallelogram and the gnomon. Similarly, even if a gnomon of a parallelogram be removed; for it is about the same diameter, as in the fourth book of the Elements.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Since the angle under ZGB is given ] for AZGB underlies as given by the form.</p>
+<p>Therefore the parallelogram ZB is given ] that the parallelogram ZB is given is evident. For since the ZGB angle is given, therefore the GZB angle is also given; for upon the parallel ZB, GB a straight line GZ has fallen making the interior and on the same sides two right angles equal, of which the one under ZGB is given; and therefore the remaining one under GZH is given; so that the remaining two are also given. And since the ratio of GZ to GB is given, and ZG is equal to HB, and GB to ZH, and the ratio of the sides is given.</p>
+<p>The ratio of ZB to GD is given –4] for since the ratio of the parallelogram ZB to the form AZBG is given, and the ratio of the form AZBG to GD is given, and through an equal the ratio of ZB to GD is given.</p>
+<p>For it is equal to that under KGB ] for since GB is parallel to LH, and a straight line GK has fallen upon them, the alternate angles are equal to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>122. It is necessary to add as a theorem that the quadrilaterals also will have a ratio given to one another; for this will be used hereafter. That it is true, however, is evident. For if each of EB, ZG has a ratio given to ABG, it is evident that EB, ZG will also have a ratio given to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The twelfth theorem in the second book is compared to the present theorem; but the thirteenth again to the one after this, namely the 25th, and seek them there.</p>
+<p>From where it is, that as AD is to DB, so the [rectangle] under AD, BG is to the [rectangle] under DB, BG: let some straight line ab lie, and let ad be equal to AD, and db be equal to DB, and let dz be drawn to right angles, and let dz be equal to BG; and let the figure ath be completed as a parallelogram. Since then it is, that as ad is to db, so az is to dth, and az is the [rectangle] under ad, dz, that is, the [rectangle] under AD, BG; for BG is equal to dz, and ad to AD, and dth is the [rectangle] under dz, db, that is, the [rectangle] under DB, BG; for zd is equal to BG, and db to DB, it is therefore as AD is to DB, so the [rectangle] under AD, BG is to the [rectangle] under DB, BG.</p>
+<p>But of the [rectangle] under AD, BG ] let BZ be drawn at right angles from the point equal and parallel to AD, and from the point A let AE be drawn equal and parallel to DG, and let EG be joined. And since the parallelogram BE is double the triangle; for they are on the same base and within the same parallels; and the parallelogram is contained by ZE, EG, and EG is equal to AD, and ZE to BG, for this reason the parallelogram has a ratio to the triangle, so that the double parallelogram also has a ratio to the triangle, which is that twice the [rectangle] under AD, BG given has a ratio to the fourfold triangle. For DG is greater than the [rectangle] under GB, as in the 2nd of the Elements.</p>
+<p>And the twice under DB, BG ] is in the 12th theorem of the 2nd of the Elements concerning obtuse-angled triangles.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>So that also of the [rectangle] under GBD ] and it is as BD is to DA, so the [rectangle] under GB, DB is to the [rectangle] under GB, AD.</p>
+<p>From where, that it is as BD is to DA, so also the [rectangle] under DB, BG is to the [rectangle] under BG, AD? Let some straight line ez lie, and let ed be taken off from it equal to BD, and dz equal to DA, and let hd be drawn at right angles being equal to BG. Since then it is as ed is to dz, so eh is to hz, and eh is the [rectangle] under ed, dh, that is, the [rectangle] under BD, BG, and hz is the [rectangle] under zd, dh, that is, the [rectangle] under BG, AD; for dh is equal to BG, and dz to DA; therefore there is a ratio and the following things.</p>
+<p>And it is twice the [rectangle] under GB, BD [–18] as in the second of the elements in the thirteenth theorem in acute-angled triangles.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>As for the ratio of AB to BD ] again and here, if we take a straight line eh equal to AB, and hz equal to BD, and eh perpendicular to them being equal to AG; and let the figure be completed; it will be as eh is to hz, that is, as AB is to BD, so the eth is to thz, that is, the [rectangle] under the th e, that is, the [rectangle] under BAG, to the thz, that is, to the [rectangle] under the th e, hz, that is, to the [rectangle] under AG, BD; for eh is equal to AB, and eth to AG. And hz is equal to BD.</p>
+<p>Of the [rectangle] under AG, BD ] for if from B we draw a line parallel to AG and make a parallelogram, there will be a given ratio of the [rectangle] under BD, AG to the ABG triangle; for it is double.</p>
+<p>The theorem has been written as if the angle under BAG were acute. If however it be right, from there the ratio of the [rectangle] under BA, AG to the BAG triangle is given; for it is double it. If however the angle under BAG be obtuse, let BE be the perpendicular when GA is extended. Thus E is given; for it is right; but also the angle under BAE, since the one adjacent to it is underlying; and therefore the remaining angle under EBA is given. Therefore the triangle EBA is given in form; therefore a ratio of EB to BA is given. But as EB is to BA, taking AG as the mean, thus the ratio of the [rectangle] under EB, AG to the [rectangle] under EA, AG is the given ratio of the [rectangle] under EB, AG to the [rectangle] under BA, AI. And a ratio of the [rectangle] under EB, AG to the ABG triangle is given; for it is double; for if through A and G we draw lines parallel to EB and further through B to EG, it becomes evident; and therefore a ratio of the [rectangle] under BA, AG to the BAG triangle is given.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>133. If a straight line be drawn from an isosceles triangle, as it happens, onto the base, the [rectangle] from the drawn line together with the [rectangle] under the segments of the base is equal to the [rectangle] from one of the equal sides.</p>
+<p>Let then ABC be isosceles having AB equal to AC, and from A onto BC let a straight line, as it happens, be the AD. I say that the [rectangle] from AD together with the [rectangle] under BD, DC is equal to the [rectangle] from AC.</p>
+<p>AD upon BC is either perpendicular or not. Let it first be perpendicular. And since a certain straight line BC is cut in two according to D, the [rectangle] under GD, DB is therefore equal to the [rectangle] from BD. Let the [rectangle] from AD be added as common; the [rectangle] under GD, DB together with the [rectangle] from AD is therefore equal to the [rectangle] from AD, DB. But to the [rectangle] from AD, DB is equal the [rectangle] from AB; the [rectangle] under GDB together with the [rectangle] from AD is therefore equal to the [rectangle] from AB.</p>
+<p>But let AD not be perpendicular, and let AE be drawn from A upon BC as a perpendicular. And since a certain straight line is cut into equal parts according to E, and into unequal parts according to D, the [rectangle] under GDB together with the [rectangle] from DE is therefore equal to the [rectangle] from BE. Let the [rectangle] from AE be added as common; the [rectangle] under GDB together with the [rectangles] from AED is therefore equal to the [rectangles] from AEB. And equal to the [rectangles] from AED is the [rectangle] from AD. The [rectangle] under GDB together with the [rectangle] from AD is therefore equal to the [rectangles] from AE, EB. And to the [rectangles] from AE, EB is the [rectangle] from AB equal. The [rectangle] under GDB together with the [rectangle] from AD is therefore equal to the [rectangle] from AB.</p>
+<p>134. For the DAG DBE triangles are equiangular.</p>
+<p>135. And since it is as BA ] for AG is parallel to BE.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>136. And it is also equiangular –4] for since the [rectangle] under AEB is equal to Z, but the [rectangle] under AEB to Theta, and Theta is therefore equal to Z; likewise also the remaining.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>137. Since each of those under DAG, AKD is given ] since DB is parallel to AG, and a straight line AD fell upon them, the interior angles under BDA, DAG are equal to two right angles. And that under BDA is given and the remaining part under DAG leaving for the right angles is given. And that under AKD being equal to that under KDB being alternate is also given.</p>
+<p>138. For in general, if one angle of a parallelogram is given, then the remaining are given. For one having been given, necessarily also the adjacent will be given, so that of those given the opposite will also be given.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The converse of two theorems before it.</p>
+<p>The converse to the two together, both to the sixty-eighth and to the 69th theorem.</p>
+<p>R.132,4] therefore DB is also on a straight line with BM. For since AN is parallel to DM, the alternate angles under DBG, BGM are equal to one another. Again since MB is parallel to AG, those under MBG, AGB are equal to one another. Therefore those under AGB, BGN are equal to those under DBG, GBM. But those under AGB, BGN are right; therefore also those under DBG, GBM are right. If indeed toward some straight line and toward the point on it and those following, as in the 1st of the Elements.</p>
+<p>And it is also equiangular ] for since AB is laid equiangular to EH, that under AGB is equal to that at Z; but that under AGB to that at N, the exterior to the interior; and therefore that at N is equal to that at Z. Similarly also the remaining.</p>
+<p>And that under KGB having been given is also [given] ] for that given at Z is equal.</p>
+<p>For in general again, if two angles of two quadrilaterals are equal, the parallelograms will be equiangular.</p>
+<p>Therefore the ratio of GL to ZT is given ] more truly because of this; for since that under KGB is equal to that at Z, and sides about equal angles have a given ratio, because of what has now first been demonstrated, the ratio of GL to ZT is given in the 20th theorem.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>146. Those led upon themselves ] are in common in a given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>And it is also equiangular ] for that if two sides of a parallelogram are extended, and a parallelogram is completed, the parallelograms will be equiangular. Let AB be a parallelogram, and let AG, DB be extended, and let the GT parallelogram be completed; I say that the AB, GT parallelograms are equiangular. For since AD, GB, KT are parallel, that under AGB is equal to that under GKT, and that under KGB to that under GAD, so that they are equiangular.</p>
+<p>To which AG ] let AG have a given ratio for the sake of ratio to Delta or to some such other thing. As therefore EZ is to GK, so EZ is to that to which AG has a given ratio, that is, b to GK.</p>
+<p>R. 140, 8—9] from where, that AG has a given ratio to GK? We shall show it thus; for since EH is equal and equiangular to GT, as GB is to ZH, so ZE is to GK; I say that AG has a given ratio to GK. For not, but if it were possible, let AG have a given ratio to some other Delta. And since it is assumed that as GB is to ZH, ZE is to that to which AG has a given ratio, then as GB is to ZH, so ZE is to Delta; and it is also, as GB is to ZH, ZE is to GK; therefore Delta is equal to GK. And AG has a given ratio to Delta; and therefore it has a given ratio to GK being equal to it.</p>
+<p>Since it was agreed that as EZ is to GK, so EZ is to that to which AG has a given ratio, such as to Delta, and those things which have the same ratio to the same thing are equal, then GK is equal to Delta. And AG has a given ratio to Delta; so that AG also has a given ratio to GK.</p>
+<p>It is therefore as GB is to ZH ] and it is to be shown thus. Since as GB is to ZH, so EZ is to Delta, to which AG has been given a ratio, it will be also as GB is to ZH, so EZ is to Delta, to which GL has been given a ratio. And the former construction will be consistent; and the following is to be shown thus.</p>
+<p>The ratio therefore of the GM parallelogram –2] for since the sides of GM, EH about equal angles those at G, Z are such that it is as GB is to ZH, so EZ is to that to which AG has a given ratio, as to LG, because now the first 80th has been shown, the ratio of GM to EH having been given.</p>
+<p>Do not invert; for it is not true.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The inverse of that which precedes it.</p>
+<p>The 84th theorem is more general than the 85th.</p>
+<p>It is therefore as GB ] because of the 84th now first having been shown.</p>
+<p>That as GB is to ZH, so EZ is to that to which AG again has a given ratio, instead of to that which is equal to itself, we shall show thus. For let a parallelogram GX be drawn similarly to the one above, equal to EH, alongside GB, and let it lie such that GN is in a straight line with LG; therefore MB is also in a straight line with BX. And since of AB to EH a ratio is given; for it is assumed; but AB is equal to GM, and EH to GX, therefore of GM to GX a ratio is given; so that of GL to GN a ratio is also given; and of GA to GL a ratio is given because the triangle AGL has been given; therefore of AG to GN a ratio is given. And since GX is equal to EH, and is also equiangular, it is therefore as GB is to ZH, so EZ is to GN. And it is also as GB is to ZH, so EZ is to that to which LG has a given ratio, that is to say to AG, because of the 84th now first having been shown. It is therefore as GB is to ZH, so EZ is to either of AG, GN; therefore AG is equal to GN.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>158. Of AB ] for the triangle ABG has been given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>159. And of BH therefore ] for since of ABG to DEZ a ratio is given, and also of ABG to BH a ratio is given, therefore of BH to DEZ a ratio is given. Again since of BH to DEZ a ratio is given, and also of ET to DEZ a ratio is given, therefore of BH to ET a ratio is given.</p>
+<p>160. And it is evident that also, if we do not describe a square from EZ, but from some other, such as ZX, and toward that, such as ZX, the ratio of BG is given.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>161. R. 150, 18–20] But ZH is equal to EK; therefore a ratio of GD to EK having been given, because of this also a ratio of GE to ET is given because of the inverse of the 1st of the 6th book of Euclid.</p>
+<p>162. R.152,5–6] For since a ratio of ET to ZL is given, but a ratio of ET to GE is given, therefore a ratio of GE to ZL is given. And ZL is equal to BZ; for it is a square; therefore a ratio of GE to ZB is given. But a ratio of ZB to ED is given; for it is assumed; therefore a ratio of GE to ED is given. And ED is equal to GM; for they are opposite; therefore a ratio of GM to GE is given. Similarly indeed also the remaining sides. And since E is given; for it is right; so that also the remaining toward B are right, G, and those opposite; therefore GD is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>The inverse of this is most true, and he used it as he proceeded.</p>
+<p>It is therefore as AG ] that in general this happens upon a similar triangle. Let the triangle be BAG, and from B let the perpendicular BD be drawn to AG, and through Theta let the parallel ThetaE be drawn to AG. It is therefore as AG is to GB, so ThetaE is to EB, and alternately as AG is to ThetaE, so GB is to BE. And it is also as GB is to BE, so DB is to BM, and by equality as AG is to ThetaE, so DB is to BM, and alternately as AG is to DE, so ThetaE is to MB.</p>
+<p>Thus HE is to ML. For the triangles are equiangular, and the sides under the equal angles are corresponding. AG is corresponding to HE; for they subtend equal angles, those under ABG, TLE; and BD is equal to LM; for these also are corresponding and subtend equal angles.</p>
+<p>How is ZK equal to LM? Since it is assumed that as AG is to BD, so HE is to ZK, and as AG is to DB, so HE is to ML, and therefore as HE is to ML, so the same HE is to ZK. But those which have the same ratio to the same are equal to one another; therefore LM is equal to KZ.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Therefore the ADB ] is given since the three angles of the triangle ABD are equal to two right angles, of which the one under ADB is right, therefore the remaining ones under DAB, ABD are equal to one right angle. Since then, being right, the one under ADB is given, and those under DAB, ABD, being equal to one right angle, are given, of which the one under DAB is given, and therefore the remaining one under ABD is given. For if from a given thing a given thing is subtracted, also the remainder is given.</p>
+<p>How is that which is contained by BG, AE double of the ABG triangle? Let DAZ be drawn through A parallel to BG, and let DB, ZG be drawn through B, G parallel to AE; therefore the DG parallelogram is contained by GB, BD; and BD is equal to AE; therefore the DG is the rectangle contained by BG, AE and is double of the ABG triangle. For if a parallelogram has the same base as a triangle and is within the same parallels, the parallelogram will be double of the triangle; therefore the AG parallelogram is double of the ABG triangle. Similarly then we shall show that also that which is contained by AG, BD is double of the ABG triangle; and the doubles of the same are equal to one another; therefore that which is contained by BG, AE is equal to that which is contained by AG, BD.</p>
+<p>And of the BG to AE ] for as the ratio from BG to that which is contained by BG, AE, that is to say CG to CR, so is BG to AE; and the ratio from BG to that which is contained by BG, AE has been given; for so it was shown a short while ago; therefore also the ratio of BG to AE is given.</p>
+<p>And let it be written upon ZH ] because of the 13th of the 3rd book of Euclid.</p>
+<p>Given in relation to AE. For if we draw through G, B parallels to EA, and similarly also through A parallel to BG, the parallelogram will be a rectangle because the angles each become equal to that under AEG; therefore the parallelogram will be given, and the ratio of BG to GM will be given, that is to say to EA; for GM is equal to EA.</p>
+<p>That the line drawn through K parallel to ZH touches the circumference is evident; for indeed, if we circumscribe a segment about the triangle ABG, the segments will be similar, and since it is, as BG is to EA, so ZH is to HK; and EA touches; so also that through K.</p>
+<p>For since each of the sides of the triangle ZHT has been given, the ratio of ZT to TH has been given because of the 1st. Again, since the ratio of AB to BD has been given, as has been demonstrated, and the ratio of AG to BD has also been given; for just as it has been demonstrated that the ratio of BG to AE is given, so also the ratio of AG to BD will be shown to be given; and therefore the ratio of BA to AG is given because of the 7th. Since then the angles under BAG, ZTH are equal, and the ratio of BA to AG is given, and that of ZT to TH, they are therefore given in form.</p>
+<p>The placement of this theorem lies in the first margin, where this sign is: ??. 175. Placement regarding the 20th theorem ??. For it says in the 20th theorem: let the straight line HK be drawn from point H to ZH at right angles; and let it be, it says, as BG is to EA, so ZH is to HK, and let the parallel to ZH through point K be the line KT. Someone will say that the line drawn through K parallel to ZH will neither touch nor cut the segment ZTH, but will fall outside. Let it therefore fall outside, if possible, and let it be the line KI, and let ZH be cut by BG similarly at point L, and let it be as BE is to EG, so ZL is to LH, and let the straight line LΘI be drawn from point L to ZH at right angles, and let IZ, IH, ΘH, ΘZ be joined. Since then it is, as BE is to EG, so ZL is to LH, and by adding therefore it is, as ΓB is to BE, so HZ is to LZ; conversely therefore it is, as EB is to BΓ, so LZ is to ZH. But as BΓ is to EA, so ZH has been to LI; therefore by equality it is, as BE is to EA, so ZL is to LI. And the angle under BEA is equal to the angle under ZLI. Therefore the triangle ABE is similar to the triangle IZL; therefore the angle under BAE is equal to the angle under ZIL. For the same reasons then also the angle under ΓAE is equal to the angle under HIL; therefore the whole angle under BAG is equal to the whole angle under ZIH. But the angle under the light is also equal to the angle under BAG; for it was assumed thus because the angle under ZTH is in the segment ZTH; and the angle under ZTH therefore is equal to the angle under ZIH; which is absurd. Therefore the parallel to ZH drawn through point K will not fall outside the perimeter of ZTH. Similarly, even if someone should assume it to be inside.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>176. But as for that under A, G [–12] for if three straight lines are proportional, the [rectangle] under the extremes is equal to the [rectangle] from the middle because of the 17th of the 6th of the Elements.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>177. And that under A, D toward that under A, E. Let some straight line AB be given, and let there be taken AG equal to E and GB equal to D, and let GE be drawn from G perpendicular to AB being equal to A. Since then it is as AG is to GB, so the [rectangle] under AG, GE, that is the [rectangle] under A, E toward the [rectangle] under EG, GB, that is the [rectangle] under A, D, it is therefore as E is to D, so the [rectangle] under A, E toward the [rectangle] under A, D.</p>
+<p>178. This says that, if there are four straight lines and they have this relation to one another; how then do they have it? so as to take three of them, whichever he would wish, and to take also a fourth being proportional to the three taken; it shall be as the fourth, namely the one taken toward the third, namely the one with it third, so the second, namely the one after the taken second, toward that to which the first has a given ratio, namely toward the one being fourth after the taken, toward which the first, namely the straight line from the beginning, has a given ratio being second to it.</p>
+<p>Let these straight lines be A, B, G, D, and let A be 20, and B be 12, and G be 7, and D be 6. Now take three of them, whichever you wish, for example A and B and G; and take also another proportional to these, namely E, and let it be 4; so that it has a proportional ratio to them, namely the double ratio. Thus the fourth, namely the one taken—for it is counted fourth after the three that were taken—has toward the third, namely G, which is counted third after the one added, a sub-double ratio. Now he wishes the second also to have it thus toward that to which the first has a given ratio; for the one being second after the one added has toward B, namely the one being fourth after the one added, toward which the first from the beginning has a given ratio as toward a second, the same ratio, namely the sub-double ratio. For the second after the one added, which is 6, toward the fourth after the one added, and second as toward the first from the beginning, namely B being 12, is sub-double.</p>
+<p>And even if you do not take these straight lines but others of the four, whichever you wish, you will find these to preserve the handed-down order according to my recent application; or, if you wish, let them be such as those lying in the passage of the book through numbers. But indeed from the numbers thus: and simply let him take any three of the four from the beginning, and you will find that the theorem accords according to the explanation mentioned above.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>179. Remaining then is DB ] for BG is greater than the straight line DG being given of BA, as in the conditions.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>180. And the angle under ABD is given ]</p>
+<p>as a straight line standing upon a straight line makes angles, namely two right angles or equal to two right angles.</p>
+<p>181. And the remaining is therefore BC ] for both AB, BC are given as underlying, and AB is equal to DB, and they are given; so that DBG is also given; therefore the whole DG is given. If then from the given DG the given DB be subtracted, also the remaining is given.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Therefore the remaining of that under DGB ] for that which is given is greater or is in ratio, when the remaining, after the given has been subtracted, has a given ratio to the same, as in the conditions.</p>
+<p>As for that under ABG p 170, 4] for if we make BD straight with AB, it is evident; for as the parallelograms are to one another, so also are the bases.</p>
+<p>For if a straight line such as BC be cut, as it happens, according to D, that from the whole is equal to that which is contained by the whole and each of the segments in a right-angled figure, as in the second theorem of the second book of Euclid.</p>
+<p>And having added therefore –19] for if a ratio is given of both BGD to BD, having added, a ratio is therefore given of both BGD together with BD to BD; but both BGD together with BD are two CBs.</p>
+<p>Or CB to BD ] for if we make CB straight with BA and BD equal to BE, it is evident, as CB is to BD, so that under GBD is to that from BD, that is, EG to DE; for as the bases, so the parallelograms.</p>
+<p>And of that under GBD ] since each of CB, BD is given, and that under them has a given angle; for it is right-angled; that under GBD is given, as in the conditions. And also that from BD is given; for it is square; therefore a ratio of that under GBD to that from BD is given because of the first.</p>
+<p>Therefore AB is also given ] for since a ratio of GB to BA is given, a ratio of BD to BA is given. And BD is given; therefore AB is also given. Thus each of AB, BG is given.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>189. And that under AEG is also given ] because of that in a semicircle; for AEG is situated receiving a given angle according to the condition.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>190. Since each of B, D has been given ] for B is given from the start, and D because the circle has been given by position.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>191. And it is right ] because of 18 of the 3rd book of the Elements.</p>
+<p>192. Therefore that on DG ] because of the converse of the 16th theorem of the 3rd book of Euclid.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>193. Therefore that under ZA, AE is given –11] these have been demonstrated in the scholium above, where this sign is ?? .1)</p>
+<p>194. And it is equal ] as has been demonstrated in the 3rd book of Euclid in the 31st theorem.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>Of the lower ] that is, of that under the one drawn and taking the segment receiving the given angle.</p>
+<p>For the same reasons then ] for that under BAD, being half of that under BAG which is given, is given.</p>
+<p>Therefore it is as BA ] because of the 3rd theorem of the 6th book of the Elements.</p>
+<p>And therefore as both together BAG , –17] for as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents.</p>
+<p>And that under AGE is also ] for they are situated on the same circumference of AB and are in the same segment BDGA.</p>
+<p>Therefore it is as AG –23] for about equal angles the sides are proportional.</p>
+<p>How is it that as AG is to GE, so is the sum of BA and AG to BG? Since in the triangle BAG the angle under BAG has been cut in half, it is as BA is to AG, so BE is to EG, as in the 6th of the Elements. Setting it as as the sum of BA and AG is to AG, so BG is to GE; and by alternation as the sum of BA and AG is to BG.</p>
+<p>How is it that as the sum of BA and AG is to BG, so AD is to DB? It was shown that it is as AG is to GE, so AD is to DB, and that as AG is to GE, so the sum of BA and AG is to BG; and therefore as the sum of BA and AG is to BG, so AD is to DB; for the magnitudes are in the same ratio.</p>
+<p>How is the triangle BED isogonal to the triangle AEG? The angle at G is equal to the angle at D; but also by the vertex the angles under BED, GEA and therefore the remaining angle under DBE is equal to the angle under EAG because the segment DG subtends them both.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:scholia">
+<p>From where, that the line led to it at right angles falls as upon E and not upon H or within? And to speak more clearly: given H as center and BH as diameter, with NHX being at right angles, it is to be shown that the line led from A at right angles to AD falls neither upon H nor within H. That it will not fall outside the circle is evident; but if not, it will be in a straight line with AD; let it fall anywhere inside the semicircle, as upon K; and let KH being joined be extended to Theta or anywhere. Let also ATheta be joined; KTheta is a diameter, KATheta is a semicircle; therefore the angle under KATheta is right; but the angle under DAK is also right; therefore they are equal to one another, the greater to the lesser; which is absurd. Therefore the line led at right angles to AD will not fall upon the things inside the circle as upon K, A, B; therefore it falls upon those as upon E.</p>
+<p>The ThetaA is a diameter ] for AE has been brought at right angles to AD, and EZ is parallel to AD; therefore the angles under DAE, AEZ are equal to two right angles; so that the angle at E is also right; therefore it is in a semicircle; therefore ATheta is a diameter.</p>
+<p>R. 186, 7] for it lies thus; and D having been given and the circle given by position.</p>
+<p>Therefore, he says, it is equal, as ZH is to HD, and TZ to AD; for the triangles ADH, HZT are equiangular; for since AD, ET are parallel, the alternate angles under ADH, HZT are equal. And for the same reason also those under DAT, ATZ are equal to one another; and those at H being opposite are equal; therefore it is, as HT is to HA, ZH to HD. But TH is equal to HA; therefore ZH is also equal to HD. Similarly also TZ is equal to AD.</p>
+<p>Therefore it is given ] that which is under EZT is given because of the qb'.</p>
+</div>
+</div>
+<div type="textpart" subtype="book" n="appendix" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<head>APPENDIX SCHOLIORUM.</head>
+<p>It is given ] for since each of the AE, BG straight lines is given by position, the angle under AED is given in magnitude, as in the terms; for I am able to procure one equal to it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>R. 198, 1] that they always occupy the same place. ~ for the straight lines containing them are given by position.</p>
+<p>For BH, HD always occupy the same place.</p>
+<p>That is to say to HB ] for HB, HD are equal; for they are from the center of the circle; and from the beginning HD was set equal to EZ.</p>
+<p>Therefore ZTheta is also equal to ThetaH ] if a straight line parallel to one of the sides of a triangle cuts the sides of the triangle proportionally, it is therefore as EZ is to ZTheta, so BH is to HTheta; and EZ is equal to BH; therefore ZTheta is also equal to HTheta.</p>
+<p>And the angle under ThetaHZ is given –9] for the angle under BHD at the vertex is given to it, as was shown above.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>7. As ThetaE is to EK ] because of the 4th of the 6th; for the KZE, EThetaH triangles are equiangular, the sides lying under the equal angles are proportional.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>8. And it is given ] for since the angle at A is given, and the angle at A is equal to the Delta, Gamma angles, the exterior is equal to the two interior and opposite, and the Delta, Gamma angles are also equal, so that the Delta, Delta angles are given.</p>
+<p>9. For it is a half p. O0, 12] for since the angle under BAG is equal to the two interior and opposite under ADG, DGA being equal to one another, the angle under ADG is therefore a half of the angle under BAG.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>10. And it is double of it ] for the angle at Delta is equal to the one at Gamma; and the one under BAG is equal to the two interior and opposite; so that it is double of the one at Delta alone. And those are also equal to one another because AD is equal to AG and the triangle is established as isosceles.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>Let it be given ] in magnitude; for thus he always takes it, speaking indefinitely.</p>
+<p>It is therefore as A is to B ] for we have learned that, if four straight lines are proportional, and the rectilinear figures from them are similar and similarly described, they will be proportional.</p>
+<p>And the remaining sides therefore ] since the ratio of Gamma Delta to E Zeta is given, and A is also similar to B, and the sides of similar figures are proportional to those to which these are proportional, those also will be given.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>14. It is therefore given in form ] for we have learned in the definitions that rectilinear figures are said to be given in form whose angles are given etc.</p>
+<p>15. For the same reasons then ] as in the scholion of the 22nd, for by describing a square similarly from each we shall show it.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>So also that under E Gamma Delta ] scholion. From those taken with the same Gamma Delta we shall use the proof in the 14th. Setting out immediately the alpha beta and let alpha gamma be equal to E Gamma, and gamma beta to A Zeta and at right angles from gamma let gamma delta be equal to Gamma Delta and the following as in the 14th theorem.</p>
+<p>Scholion. For as E Gamma is to A Zeta, so is that under E Gamma Delta to that under A Zeta, Gamma Delta.</p>
+<p>But that under AZ, GD toward the AGD triangle ] for it is, he says, double of it. How? let some straight line etheta be laid out, and let etheta be equal to GD, and let ekappa be drawn to AZ at right angles, and let the ktheta parallelogram be completed, and let thetak be the diagonal instead of AD; therefore that under thetaeta, ekappa is the ktheta, and thetak is through it; therefore it is double of the ketheta triangle; for it is upon the same base etheta and in the same parallels etheta, klambda; and the thetak parallelogram is equal to that under AZ, GD, and the ketheta is equal to the AGD triangle; therefore that under AZ, GD is double of the AGD triangle.</p>
+<p>How is that under AZ, GD double of the AGD triangle? We shall show it thus. Let AH be parallel to GD through A and let HTheta be parallel to AZ through H. Therefore there are two parallelograms ATheta, AD (for AG is also parallel to BD) upon the AH and in the same parallels AH, ZD; therefore the ATheta parallelogram is equal to the AD parallelogram. And since that under AZ, AH is the ATheta, and AH is equal to GD, and therefore that under AZ, GD is the ATheta, and the ATheta is double of the AGD triangle, since also the AD; therefore that under AZ, GD is double of the AGD triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>And it is of the twice under BAG ] for by the 65th the ratio of that under BAG toward the triangle is given; so also the twice.</p>
+<p>Therefore those from the BAG –12] were shown in the 2nd of the elements in the 13th theorem.</p>
+<p>Therefore those from the BAG ] were shown in the 2nd of the elements in the 4th theorem.</p>
+<p>That is to say, to the twice under both of the GAD –18] for if we take the ba one straight as uncut, and the dag one both itself and cut according to the a, the [area] under both the uncut ba and each of the segments da, ag becomes equal to that under both of the dag and the ab because of the 1st of the second book of the elements; so that also the twice under the ba, ad together with the twice under the ba, ag is equal to the twice under both of the gad and the ab.</p>
+<p>And of that under both of the DAG ] for if we make the DA in a straight line as the DAG with the AD and through the A we set up the AD perpendicular to the DG, namely while the DA remains equal to the DA, and the AG to the AG, and the BA to the BA, the thing being said will be clear; for as the bases [are], so also are the parallelograms being under the same height.</p>
+<p>And of the twice under both of the DAG ] let the de be a straight line, and let the da be equal to the DA, and the ag to the AG, and from the a let the ab be set up perpendicular to the dg, and let the ab be equal to the AB. Since therefore the ratio of the dag to ga is given, as the dag is to ga, so is that under dag, ab to that under ga, ab, and therefore a ratio is [given] of that under dag, ab to that under ga, ab. And there is also a ratio given of that under the ga, ab to the abg triangle because of the 65th theorem; and therefore a ratio is given of that under dag, ab to the abg triangle because of the 8th theorem.</p>
+<p>And as for that under BA, GZ –22] for if we complete the parallelogram under ba, ag as the ah, and through z we draw a line parallel to ab, then if we subtract that under baz, there remains the zh parallelogram, which is under ba, zg; for zk is equal to ba.</p>
+<p>For if from the twice under BAG we subtract the twice under BAZ, the remainder is the twice under BA, ZG.</p>
+<p>So also of that under EG, AB ] for if we conceive ZG on the straight line of EG and the common height BA, the said thing will be evident; for as the EG base is to the GZ base, so the EA parallelogram, that is the one under EG, BA, is to the AZ parallelogram, that is the one under ZG, AB.</p>
+<p>But that under AB, GE to the ABG –8] because GE is perpendicular being projected upon BA and the one under BA, EG becomes double the ABG triangle.</p>
+<p>For if through G we draw a line parallel to EB and through A, B we draw lines parallel to EG, it will be evident. For that under EG, AB is the AB, and the AB is double the ABG triangle, and because of this it has a given ratio to the ABG triangle.</p>
+<p>For if through G we draw a line parallel to EB and through A, B we draw lines parallel to EG, it will be evident; for that from A is equal to EG, as the scholion above has it.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>32. How am I able to construct the one under DEG equal to the one under ADG without those of Apollonius? Thus. For since the one under AGD is equal to the one under ADG, the one under BGD is greater than the one under ADG. Let therefore the one under BDE be equal to the one under BGD, and let BG be extended. And the angle at B is common both to the 1/2BG triangle and to the DBE. Therefore the remaining one under BDG is equal to the remaining one under DEG.</p>
+<p>33. How however is it possible in general from a given point such as a upon a given straight line such as bg to drop a straight line making an angle equal to the given one under dez? We shall show it thus. For the one under dez is either right or acute or obtuse. If therefore it is right, it is evident; for I draw from a the perpendicular ah; and e will be equal to h. But let the one under dez be acute. And let there be drawn a perpendicular from d upon ez, namely dtheta, and from a upon bg, namely ah, and let there be constructed at the straight line ah and at the point a upon it an angle under hak equal to the one under edtheta; therefore the remaining one under dez is equal to the one under akh. But let the one under dez be obtuse. Since ze is extended, the one under del will be acute. Let therefore dl be a perpendicular, and let the one under hak be equal to the one under lde. Therefore the remaining one under del is equal to the one under akh, so that also the adjacent one under dez is equal to the adjacent one under akg. This is what is under the EGB –7] for if a straight line is cut, as it happens, the rectangle contained by the whole and one of the segments is equal to both that under the segments and to the square from the aforementioned.</p>
+<p>35. It is equal to that from BD –8] for if three straight lines are proportional, that under the first and third is equal to that from the second.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>How is it possible to make it so that as the A parallelogram is to the B parallelogram, so K is to L? Let a third proportional be taken of Gamma Delta, Epsilon Zeta. Therefore it is as the first is to the third, so that from the first is to that from the second, the similar and similarly written; and for the remainder let it be as happened with straight lines, as the first is to the third, so K is to L.</p>
+<p>Therefore A to B ] as has been demonstrated in the 5th book of Euclid in the 23rd theorem.</p>
+<p>But also K ] if there are two straight lines, and a certain one straight line is taken, the one of the former has to the other the ratio composed both from that which the first has to the external one, as it happened, being taken, and that which the taken one has to the other.</p>
+<p>Therefore the composed ] it lies as the A is to the B, so K is to L; so that also K to L has the ratio composed from the sides, of that which Gamma Delta has to Epsilon Zeta and Theta Gamma to Epsilon Eta.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<head>To the lemma above.</head>
+<p>40. How is it given whether the angle B lying under ABG is obtuse or acute? You will find the small lemma at the end, where this sign α?? is.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>Therefore it is given that which is under ADZ ] for since AZ, ZD are given, and the whole AD is given by the 3rd, so that each of AD, AZ is given. And it is evident that that which is contained under them is given, as in the conditions; for the ratio of AD to DZ is given, since each of AD, DZ is given by the 1st, and the angles are given; for they are right.</p>
+<p>R. 226, 10] for if we draw a diameter, the remaining things are evident, as in the 34th theorem in the 3rd of the Elements; for all intersecting straight lines have that which is under the segments equal to that from the tangent.</p>
+<p>For each of them is equal to that from the tangent of the circle.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>How is that which is under AGB double each of those under AGD, GBE? In the preceding theorem, bisect that which is under AGB. Since therefore that which is under AGB is outside the triangle GEB, it is equal to those under GEB, EBG; and those under GEB, EBG are double that which is under EBG; for they are equal to one another, since also side EG is equal to side BG; therefore that which is under AGB is also double that which is under GBE. And it is also double that which is under AGD; therefore that which is under AGD is equal to that which is under GBE.</p>
+<p>That is, to that which is under ABD ] for the same segment AD lies under them.</p>
+<p>And since it is equiangular ] for that which is under GAB is equal to that which is under GDB, and also that which is under ZBD is equal to that which is under AEB because that which is under GBE is equal to that which is under GEB, since also side GB is equal to GE, and that which is under GBE is equal to that which is under DBZ; so that also the remainder, namely EBA, is equal to that which is under BZD.</p>
+<p>For since the angle under ZGB is equal to that under GBE, it follows that the whole under ZBE is equal to the two under ZBG, ZGB, that is, to that under DZB.</p>
+<p>Since therefore the AGB is together equal ] again the magnitudes become proportional, the AGB, AB, BD, DZ.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5022.tlg002.kit-eng1:appendix">
+<p>49. And the angle under ABD ] for since the ABGD quadrilateral is in a circle, the opposite angles under ABD, DGA are equal to two right angles. But also the angles under DGA, DGZ are equal to two right angles. Subtracting the common DGA, the under ABD is equal to that under DGZ.</p>
+<p>50. And in the same way as before we shall show ] for since, as it is said in the construction of the 43rd theorem, when the A angle is cut in half and the segments of the base have the same ratio as the sides, it followed that as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents, that is, as AB is to BE, so is the BAG together to BG; but since the ABE triangle is equiangular to the GED triangle, it is as AB is to BE, so is GD to DE; therefore it is also as the BAG together is to BG, so is GD to DE. The under the first and fourth, that is, the under the BAG and the ED together, is therefore equal to the under the second and third, the under the BG, GD; and the under the BG, GD is given; for each of the BG, GD is given because of the 80th; for BD takes the segment BAGD having the given angle under BAD, and GD the segment having the given angle under DAG; therefore also the under the BAG and the ED together is given.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

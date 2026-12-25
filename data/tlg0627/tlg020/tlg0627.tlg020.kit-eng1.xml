@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg020.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+                        <author>Hippocrates</author>
+                        <editor>Émile Littré</editor>
+                        <imprint>
+                            <publisher>Baillière</publisher>
+                            <pubPlace>Paris</pubPlace>
+                            <biblScope unit="volume">6</biblScope>
+                            <biblScope unit="pp" from="72" to="86">72-86</biblScope>
+                            <date>1849</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://hdl.handle.net/2027/ucm.5321352149?urlappend=%3Bseq=80">HathiTrust</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg020.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg020.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0256d87d180e143536b1866a52f38614e3bd38b34eebc0c0f6735103e47da392, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg020.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<head>ON HEALTHY DIET.</head>
+<p>Laymen ought to diet thus: in winter, to eat as much as possible, to drink as little as possible, and for the drink to be wine as unmixed as possible, and the foods to be bread and all the side-dishes roasted, and to use vegetables as little as possible during this season; for thus the body would be most dry and warm. When spring takes hold, then it is necessary to drink more drink, wine more diluted and in small amounts, and to use softer and fewer foods, and removing the bread to add porridge, and to remove the side-dishes according to the same proportion, and of all the roasted things to make them boiled, and already to use a few vegetables of spring, so that the man will enter into summer using softer foods and boiled side-dishes and boiled and raw vegetables; likewise also with the drinks, as most diluted and most abundant, but so that the change is not great, using them little by little. And in summer to be nourished by soft porridge and by diluted and abundant drink and all boiled side-dishes; for it is necessary to use these things when it is summer, so that the body may be cool and soft; for the season is both warm and dry, and makes the bodies scorched and parched; it is therefore necessary to protect oneself with these suitable things. According to the same proportion, as from winter into spring, so also from spring into summer he shall transition, removing foods and adding to the drink; and thus doing the opposite things, transition from summer into winter. And in autumn again making the foods more abundant and drier and the side-dishes according to proportion, and the drinks fewer and more unmixed, so that both the winter will be good and the man will make use of more unmixed and few drinks and as many and driest foods; for thus he would be most healthy and chilled least; for the season is very cold and moist.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>But for those of the fleshy and soft and ruddy types, it is beneficial indeed to use drier dietary regimens for the greater part of the year; for the nature of these types is moist. But those who are rough and lean and ruddy and black must live for the greater part of the time on a moister diet; for such bodies happen to be dry. And for those young in body, it is beneficial to use softer and moister dietary regimens; for the age is dry, and the bodies have hardened. The elders must spend the greater part of the time in a drier manner; for the bodies in this age are moist and soft and cold. It is necessary, therefore, to make the dietary regimens in accordance with the age and the season and the habit and the place and the types, opposing those things which are established and the heats and the winters; for thus they would be most healthy.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>And one must travel quickly in winter, and quietly in summer, unless one travels because of the heat; and it is necessary that the fleshy ones travel more quickly, and the lean ones more quietly. As for baths, one must use many in summer, and fewer in winter, and the rough ones must bathe more than the fleshy ones. One must wear clean garments in winter, and oil-soaked ones in summer.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>But the thick ones, and those who wish to become lean, must perform all their labors being fasting, and attempt the foods still panting from the toil and not having cooled down, and have drunk wine that is aged and not very cold, and prepare the side-dishes with sesame or sweets and other things of such a kind; and let the accompanying side-dishes be more abundant, for thus they would be filled from the smallest amounts; but also to eat only bread and to bathe and to sleep on a hard bed and to walk naked as much as is possible most. But those who, being lean, wish to become thick, must do all other things opposite to those I have mentioned, and perform no labor fasting.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>As for those who vomit and those who use enemas of the belly, they ought to use them thus: to vomit during the six winter months, for this time is more phlegmatic than the summer, and the secretions occur around the head and around the area above the diaphragms; but when there is warmth, they ought to use enemas, for the season is more scorching, and the body is more choleric, and there are heavinesses in the loins and in the knees, and heats occur, and in the belly twists; it is therefore necessary to cool the body and to lead the things that are gaseous downward from these areas. Now let the enemas be saltier and thinner for those who are thicker and moister, and fattier and thicker for those who are drier and more constricted and weaker; and the fatty and thick enemas are those from milk and from boiled water of chickpeas and other such things; but the thin and salty ones are brine and sea-water and such things. As for the vomitings, they ought to be made thus: as many as of men are thick and not lean, let them vomit fasting, having run or having traveled quickly in the middle of the day; let there be a half-cotyle of crushed hyssop in a vessel of water, and let him drink this down, pouring in vinegar and throwing in salt, however it may seem most pleasant, and let him drink first more slowly, then more rapidly. But let those who are thinner and weaker make the vomiting from foods in such a manner: having bathed in warm water, let him first drink a cotyle of unmixed wine, then let him eat all kinds of foods, and let him not drink during the food nor after the food, but let him wait until he has walked as many as ten stadia, then having mixed three wines, let him drink, giving them to be harsh and sweet and sour, first more unmixed and by little and over a long time, then more watered and more rapidly and in large amounts. And whoever was accustomed to vomit twice of the month, it is better for him henceforth to make the vomitings on two days rather than across fifteen; but some do quite the opposite. As for those for whom it is favorable to vomit up the foods, or those whose bellies are not easily cleared, for all these it is beneficial to eat many times of the day, and to use all kinds of foods and side-dishes prepared in every way, and to drink double and triple wines; but those who do not vomit up the foods, or who have moist bellies, for all these it is beneficial to do the opposite of this manner.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>As for children, the infants ought to be bathed in warm water for a long time, and they ought to be taught to drink watered wine and not cold at all, giving that which least distends the belly and will provide a natural evacuation; these things are to be done so that the spasms may seize them less, and they may become larger and of better complexion. As for women, they ought to be dieted by the drier of the methods; for indeed the dry foods are more suitable for the softness of the female flesh, and the less refined side-dishes are better for the uteri and the nourishments of pregnancy.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>Those who exercise ought, in winter, both to run and to wrestle, and in summer to wrestle a little, not to run, but to walk much in the cool. Whoever becomes exhausted from running, these ought to wrestle; but whoever becomes exhausted from wrestling, these ought to run; for in this way the body of the one who is exhausted would be most thoroughly warmed and mixed and rested through the exertion. Those who, while exercising, are seized by diarrhea, and whose evacuations are food-like and undigested, for these it is necessary to remove no less than a third part of both the exercises, and for them to use half of the foods; for it is indeed clear that the belly is not able to mix so as to digest the quantity of the foods; and for these let the foods be bread as lean as possible, soaked in wine, and let the drinks be as few and as diluted as possible, and let them not use walks after the food; and it is necessary to eat only one meal during this time; for in this way the belly would be most thoroughly mixed, and would prevail over the things being eaten. This manner of diarrhea occurs in bodies most especially those with dense flesh, when a man is compelled to eat meat, his nature being such; for the veins, having become dense, do not take up the foods being eaten; and this nature is indeed acute, and it turns toward either side, and health flourishes for a short time in bodies of such a manner. But those of the thinner types and the coarser ones accept the eating of meat, and endure exertions more, and for them healths become more lasting. And whoever belches the foods upward, and for whom the hypochondria become bloated as if the foods were undigested, for these it is beneficial to sleep for a longer time, and it is necessary to compel their bodies with other exertion, and for them to drink wine more diluted and in greater quantity, and to use fewer foods during this time; for it is indeed clear that the belly, because of weakness and coldness, is not able to digest the quantity of the foods. Those who are seized by thirst, for these it is necessary to remove both the foods and the exertions, and for those drinking the wine to drink it watered and as cold as possible. Those who have pains of the viscera either from exercise or from some other exertion, for these it is beneficial to rest without food, and to use as drink that which, having entered the body in the least quantity, will pass through as the greatest quantity of urine, so that the veins which are formed through the viscera may not be stretched by being filled; for from such things both tumors and fevers arise.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>And for those who have diseases arising from the brain, numbness first seizes the head, and he urinates sparingly, and suffers all those things which occur in strangury; this person suffers this for nine days; and if water or mucus flows through the nostrils or through the ears, he is freed from the disease, and ceases from the strangury; and he urinates without difficulty, much and white, should twenty days pass; and from the head the pain departs from the man, but to him looking at the light, the radiance is harmful.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg020.kit-eng1">
+<p>A man, who is prudent, must, having considered that for men health is of the greatest value, know how to be beneficial in the diseases by his own judgment.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

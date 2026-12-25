@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Socrates Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0636.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,993 source words in 16 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2993"/><measure type="passages" quantity="16"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/608/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0636.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0636.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 84463b33515bd73e41b8791b23f533e3051fb02fc8e551ef63682d9976a06c50, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 96cec8a3b3a49433, chunks 4647e242d907fefd, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0636.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<head>α′.&gt; To Socrates.</head>
+<p>You do not seem to me to understand my opinion well (for you would not have sent a second letter and promised to give more), but rather, as is the case with the sophists, you seem to suspect Socrates to be some kind of dealer in education, not simply refusing to write what was previously requested, but demanding more than what was then given by you. Now therefore you promise excesses and think that you will attract me by the quantity of what is given, that I, having abandoned my habits in Athens, will come to you, I who consider it not at all good to trade in the discourses of philosophy, which is also very foreign to me.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>For from the time that I approached it, the god having commanded me to philosophize, I shall be found to have taken nothing from anyone, but we conduct our discussions in public, always listening and being present in the same way, and neither do I philosophize by enclosing myself, as Pythagoras is reported to have done, nor do I go among the crowds and collect silver from those wishing to listen, which others did previously and some of those among us do. For I see that I possess the things that are sufficient from myself, and as for the things sold for property, I find no one more trustworthy than those who would give them to me to deposit.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>For if I should consider them worthless, I would not seem to think rightly if I deposited with them; but with good men it is possible for me to receive without giving anything; for they will not be faithful guardians of silver, but they will be faithful to gratitude, nor would they deem it right to deprive one of what was given, whereas those who gave the silver, having previously taken a dowry from us, will behold us in want. In a single summary, it is likely that being friends they would prefer many things of their own for us, but not being friends they would seek to further deprive us of some of our own. As for myself, I do not have the leisure to guard silver.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>And I also marvel at those of the others who say that they prepare for their own sake, but appear to be driven by profits, and neglecting education, they attend to money-making. Indeed, for their possessions they are admired, but for their lack of education they are ridiculed, and in all other things they are called blessed except for themselves. And how is it not strange that while it seems shameful to one to think so toward a friend, and that one would not wish to live being an appendage to others and a parasite of another's goods, that one who has suffered this same thing regarding money should not be ashamed? Or do we not know that these men are honored because of wealth, and when their fortune falls, they spend their whole life in dishonor?</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>Consequently, they neither rejoice when they are honored (for they are not honored for themselves), nor do they grieve much more when they are dishonored, for they are the very thing that is dishonored and for the reason why they are overlooked. First, therefore, you did not assume correctly if you think Socrates would do anything with silver, which he did not even manage well with a dowry; and in addition to this, you did not consider that here I possess many things, and the greatest of all, the needs of the fatherland. And do not marvel if we say that we fulfill certain needs for the fatherland, since I am examined neither in generalships nor at the rostrum.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>For first, I think that each is to be examined according to how he is able to be useful; but whether he does more or less is not up to him, but the one has its cause in other things, and the other entirely in himself. Furthermore, it is necessary not only for those who will advise in so great a city, nor for those who will lead by land or by sea, but also for those who will supervise those going for the interests of the city; for there is nothing surprising that, because of the magnitude of the burdens lying upon them, some of them fall asleep, who, when being awakened, will be in need of someone as if they were blind.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>toward which things indeed God has appointed me. It happens, therefore, that I reasonably wish to withdraw from him, but he does not allow me to depart. He is to be believed more; for it is probable, as a matter of health, that he knows better than I. Since he also spoke to one wishing to go to you, telling him not to go, and having sent your second messenger, he forbade him. I fear to disobey him, and I consider Pindar to be wise in this matter, who says: "and when God has shown the beginning, each is indeed commanded to take the straight path of virtue in his affairs, and the ends are more beautiful"; for it is almost thus that the matter stands for him.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>Many things have been said by many other poets concerning the gods, and that those things done according to the will of these result in a misfortune, but those according to God are profitable to those who have acted. I see also the wisest of the Greek cities using the god at Delphi as a counselor, and however many, obeying this, act, they become for their own benefit, while however many disobey, for the most part they are harmed. I would not be surprised if you were to distrust me speaking concerning the daemon; for already others, not a few, have been so disposed toward me.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>Most of them distrusted me in the battle at Delos; for I was present then with the army and fought along with the general body of the city that had gone out. And in the flight, when we were all fleeing together, and as we had come upon a certain pass, it happened to me that the accustomed sign occurred. I therefore stepped forward and said, "Men, it does not seem to me that we should proceed this way; for the voice of the daemon has come to me." Now the majority, moved toward anger as if I were playing at an inopportune time, walked straight ahead, but a few certain ones were persuaded and turned away with me in the opposite direction. And proceeding homeward we were saved, but as for the others, some one of them arriving said that they had all perished; for they had fallen upon the cavalry of the enemy returning from the pursuit. Against whom they first fought, and later, being surrounded by them who were more numerous, they yielded and, having been completely captured, all perished. He himself, reporting these things, arrived wounded, saving only his shield.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>Moreover, I have privately forewarned many of those about to depart, the god teaching me. And you said that you would give a part of the kingdom and you urge me not to walk as one beginning to rule, but rather as one ruling over the others and over you yourself. I, however, do not say that I have learned how to rule, and not knowing, I would not rather accept ruling as a king or steering as a pilot without knowing how. But I know that, if other men were similarly divided, I would be the inferior in the misfortunes of life. Now, however, the boldness of those who do not understand, attempting things which they are not equal to, leads them into this turmoil. Whence it has also made fortune still greater, increasing the power of the latter by the folly of the former.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>And indeed I do not ignore that it is more likely to be more illustrious and to be looked upon more if one is a king than a private citizen. But just as I would not choose to be seated on a horse being inexperienced in horsemanship, but it would be more advantageous for me to be a pedestrian, even if I were much lower than the horseman, so also I think concerning kingship and private life, and I would not, having been stirred by desire for greater things, strive for more conspicuous misfortunes. And those who first told the myths concerning Bellerophon seem to have alluded to something similar to this.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:1">
+<p>For I think it is not that he desired a higher position, but that he strove for greater matters than according to his own capacity; after these things misfortunes happened to him; for having fallen from the horse, he lived the remainder of his life shamefully and reproachfully, having gone out into the wilderness because of those who were insulting him in the cities and having lost his bearings, not as we are accustomed to say, but the boldness upon which the life of each man is based. Therefore, let these things be understood in the way that is pleasing to the poets; but you already hear my second point, that I do not change from those things there to these things here, appearing to be better. But it does not please God either, whom until now I use as both counselor and guardian of myself.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:2">
+<head>β′.&gt; Socrates to Xenophon.</head>
+<p>You do not ignore the manner in which Chaerephon is esteemed by us, and having been appointed by the city as ambassador to the Peloponnese, he may soon arrive among you. Now, the matters of hospitality are easy for a philosophical man, but those of the journey are precarious, and especially because of the disturbances now existing there. Having taken care of these things, you will save that man, a friend, and be most pleasing to us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:3">
+<head>γ′.&gt; Socrates.</head>
+<p>Mneson the Amphipolitan was introduced to me in Potidaea. This man is now coming to Athens to the people, having fallen out with the households; for indeed things there have already been set in motion, but it is not yet clear; however, I think they will not need much time. By taking hold of this man, you will make him worthy and you will benefit both cities, the one of the Amphipolitans, so that having seceded it may not risk suffering something irrecoverable, and our own, so that he may not also have dealings concerning it, as now indeed we lack little in avoiding things concerning Potidaea.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:4">
+<head>4.&gt; Socrates.</head>
+<p>Having met Critobulus, I was urging him toward philosophy, but what seems to me is that he will be more inclined to set out toward political affairs. He will therefore choose the education suited to those things and will select as his tutor the best of those who exist. Now, almost at this time, the most proven men are visiting Athens, and many of them have a familiar relationship with us. These things, then, concern him; as for my own, Xanthippe and the children are well, and I myself am doing as if you were present.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:5">
+<head>ε′.&gt; Socrates to Xenophon.</head>
+<p>It was being reported to us that you were in Thebes, and that Proxenos was to be found going toward Asia as Cyrus had set out. If indeed you are pursuing affairs successfully, God knows, for already some of those there are attempting to criticize these things; for they say it is not worthy for Athenians to help Cyrus, because of whom the empire was taken away from them by the Lacedaemonians, nor for them to fight on his behalf having been fought against because of him. I would therefore not be surprised if, upon the collapse of the government, they attempt to sycophant you of their own accord, but I consider that by however much more brilliant the place there will be to go, the more strongly these people will press; for I am not ignorant of the natures of some.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:5">
+<p>We, since we once gave ourselves to this, let us become good men, remembering also those other things which we were accustomed to say concerning virtue and placing that we should not be ashamed even of the race of our fathers to be spoken of in the best manner by the poet. But know that war relies most especially upon two of these, endurance and lack of love for money; for because of the latter we are friends to our own, and because of endurance we become fearsome to our opponents. Of both of these you have examples at home.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<head>ϛ′.&gt; To Socrates.</head>
+<p>I have taken care of the strangers as you urged, and I have sought out one of our companions who will speak for them in the community, who said he would serve more readily because he also wishes to show favor to you. Regarding the making of money and regarding the things you wrote while hesitating, it is perhaps not at all absurd to reproach some, if first, while others are striving for wealth, I choose to live as a poor man, and second, since it is possible for me to receive many things from many, I voluntarily refuse not only the gifts of friends while they are living but also whatever they might leave me upon dying; and that one so differing is not considered marvelous by others when he is enraged.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>It is necessary not only to observe this but also the other life of ours, and if we seem to differ concerning the use of money, not to marvel that we also stand apart concerning the means of acquisition. For me, it is sufficient to use the simplest food and the same clothing for both summer and winter, and I do not use sandals at all, nor do I seek political reputation except as much as comes from being temperate and just; but those who do not lack anything in luxury concerning their diet, and seek to put on various garments not only of the same year but even of the same day, and indulge much in secret pleasures.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>And in the manner that those who have corrupted their natural complexion adorn themselves with acquired colors, so also those who have lost true reputation from virtue, which it is likely for each person to possess, flee into that which comes from pleasing others, inviting the praise of the masses through public entertainments and feasts. From this, I think it happens rightly that they must need many people; for neither are they able to live on a little, nor do those nearby wish to receive them unless they bring the payment for the praise. For me, life is well-situated toward both these things. And if anything of the truths escapes me, I would not claim otherwise; for I know clearly that the better men say these things to be superior, while the many say those other things.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>Often also, concerning the god, reflecting within myself as to in what way he might be happy and blessed, I see him surpassing us in needing nothing; for he was of a most brilliant nature, not having it ready to enjoy that which needs many things. Yet it is likely to be wiser whoever likens himself to the wisest, and to be more blessed whoever is most closely made like the most blessed. And if wealth were able to make this, one would indeed need to choose wealth; but since virtue alone seems to prepare it, it is easy, having left that which is the actual good, to pursue that which seems so.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>As for the honors, that they do not fare thus better, no one would easily persuade; but concerning the children, whatever you said it is necessary to provide for, how I think about them is possible for all men to learn. I consider one principle of happiness to be thinking well, and he who has not attained the mind, but trusts in gold and silver, first does not possess that which he thinks he has acquired as a good, then he is so much more wretched than others by as much as he who, if not now, will soon think again having been compelled by poverty, while he, neglecting the true utility of those things which by opinion of being blessed [are held], and being corrupted by luxury, has already happened to be deprived of the good hope for the future in addition to the truly human goods.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>For it is not possible for such a person to be saved toward virtue, being held by the flattery of men to converse with dangerous people, and being held by the enchantment of pleasures, which, striking the soul through every sense, quietly drive out everything that is beautiful or temperate within it. What necessity then is there for children to leave the cause of folly rather than of education, having shown not only by words but also by deeds that they place their hopes in themselves, and that if they have not become good, it is not even left for them to live, but having been wasted by hunger they will end piteously, paying a penalty fitting for idleness?</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>Indeed, the law commands that a child be nourished by parents until puberty. But you, perhaps some political man would say, being indignant toward his own sons desiring to inherit, do you imagine that you will not let them go even when he is not dying, but that even while he is dying you will request nourishment for the living and not be ashamed of living a life more inactive than death? But as for my things, you deem them to be superfluous and for others even after death, but your own things will not suffice for you even for living.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>That man, therefore, will perhaps use these words harshly toward his own children, conducting himself with paternal and political boldness at once; but my words happen to be more moderate in speech, yet in deed they do not seem to stand far from those of the wealthy. Wherefore I shall not leave gold to my own children, but a possession more precious than gold, moderate friends; for while guarding them, they will not be left wanting in any of the necessities, but if they have handled the matters concerning friends badly, it is evident that they will manage money much worse.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>But if, seeing the scarcity of some, I seem to you to have been foolishly disposed, first I shall say that not all men are alike toward their friends (for there are those who provide for them even after they have died), then that it is likely for our own to be such, having come along with us not greedily, and enjoying the benefit from us not only now but also then no less. Therefore, it is likely that the returns for a short-lived favor are short, but those of long-lived benefits produce a return equal to the benefit.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>As for my own, I conjecture that they will appear more beautiful as they prosper in their companions. For this reason I do not collect fees from them, because I have no fitting exchange for philosophy other than friendship, and because I have not feared for my own things as the sophists have; for those which grow old become new and tend rather to be rekindled toward old age, whence they are most loved then by those who have learned them, and the father who begot them is longed for. Thus, while living he finds honor, and having died he is granted memory; and even if he has left behind some of his own, they care for this as a son or a brother, manifesting all goodwill toward him, having been joined to him by a certain other kind of kinship than that according to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>Therefore they are not able, nor would they wish, to leave him aside while he fares badly, just as we are not able to overlook those who are appropriate according to birth. For that which is kindred in the soul, as if a brother had been born from the same father, compels us to help the son of the one who has died, reminding him of the father and placing the insignificance of that one as our own dishonor. See then, if I seem to you still either to manage my own things badly or to be insignificant regarding the children so that they may lack nothing of the necessities after I have died, he who leaves to them not money but those who will care for the money and for them.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:6">
+<p>Yet no one is reported to have become better by means of silver until this day, but a proven friend happens to be more desirable even than proven gold, because he serves not all those who reach for it but the better of friends, and he treats not only the needs of life but also the soul of the one who has acquired him and contributes most toward the account of virtue, without which nothing of human things profits. The precise matter concerning these things we shall examine when we meet each other in person; but regarding those things you seek now, it is sufficient to have answered moderately through the things that have been said.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7">
+<head>ζ′.&gt; To Socrates.</head>
+<p>As for you, it is not surprising that you write concerning the things of which you write, for you hold the same opinion which you held while present with us, and now while absent you still guard the thirty; but it happened to me, immediately after your departure, to be suspected, and a certain rumor passed among them that these things would not have been done without Socrates. And not many days later, having been summoned back into the assembly, I went and they were blaming me concerning these things, and while I was defending myself, they ordered me to go to Piraeus and to seize Leon. And the opinion of them was to kill that man and for themselves to have the money, and to make me a partner in the crime.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7">
+<p>While I was refusing and saying something to this effect, that I would never willingly be characterized by a deed as unjust, Charicles being present and becoming privately indignant, he said, "Do you think, O Socrates, that you can suffer no evil while conversing so arrogantly?" And I said, "By Zeus, indeed ten thousand things, O Charicles, but certainly not nothing so great as that which I would suffer if I should commit an injustice." Consequently, not one more of them answered, and it seems to me that they do not differ similarly from that time.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7">
+<p>Concerning you, those present were reporting that matters proceed according to opinion until now; for they were saying that the Thebans received you as refugees courteously and are urging with all eagerness to seize whoever they are able. And some of those here were troubled by these reports and that also the news from Lacedaemon was reported as more hopeless. For those coming from there with the ambassadors were saying that the Lacedaemonians had encountered wars having stood together in great numbers, and that the ephors, hearing about the disturbance here, were indignant, not saying to them that they had handed over the city to the Lacedaemonians for destruction (for this indeed would have been for them to have done by seizing it, if they had wished, with the Corinthian and Theban allies then entering), but rather how they themselves might govern appropriately being an oligarchy and managing the public affairs better than under the democracy.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7">
+<p>If therefore these report these things truthfully and your affairs are as they say they are, there is great hope that after the Thebans have arrived, and provided the Lacedaemonians do not help those others, the matters here will be easily settled. At the same time, many of the locals now keep silence because they are afraid; but if anything certain appears to them from elsewhere, they will leave the things here in haste. For in general nothing healthy of the state is left to them, but everything has been ruined by many and continuous injustices. And already the part concerning you has broken off completely, and the other part, if it were to take hold of a small external occasion, will follow the same course as yours, so that, if it was ever otherwise for you, it has now become clear that the greatest evil of all for cities is the wickedness of the rulers.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7">
+<p>These, indeed, seem to have been so deceived concerning what is advantageous, that they are unwilling to stop even while seeing the affairs being ruined, but they think they will settle them by the same means by which they were previously disturbed, committing exiles and confiscations of property and unjudged deaths. And they do not see that a physician of diseases would be wicked who employs the same treatment as the cause that brought the illness on. But the matters of these are beyond remedy, while you, taking care of your own, will act correctly; for there was one hope also for those here, that if you should act according to reason, they would be delivered from a very heavy and difficult tyranny.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7b" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0636.tlg001.kit-eng1:7b">
+<head>ζ′*. Socrates to Plato.</head>
+<p>Criton is very insistent in advising us to seek safety by flight; he has come to believe that living is of so great a value, that for the sake of living he considers it right for us to live badly, and then, seeing me bound, he grieves, as if our being bound were our own doing, and not the injustice of those who have bound us. Indeed, it is better to die for the faults of others than to be saved by one's own.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

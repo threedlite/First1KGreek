@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>8 works (development)</title>
+<author>Vitae Homeri</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1805.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,082 source words in 39 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9082"/><measure type="passages" quantity="39"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Homeri Opera</title>
+            <editor>Thomas W. Allen</editor>
+            <imprint>
+              <pubPlace>Oxford</pubPlace>
+              <publisher>Clarendon Press</publisher>
+              <date>1912</date>
+            </imprint>
+            <biblScope unit="volume">5</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/homeriopera05home/page/98/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1805.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1805.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 98911370b69425bf56fba0f61fd764eeb545097820cd5796822d0ccfc24d1e74, fetched 2026-11-11; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts sections.</p>
+        </cRefPattern>
+      </refsDecl>
+     
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cce8ed691408d4c3, chunks 02c5b82a90348396, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1805.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg1805.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg003.kit-eng1">
+<head>The times, life, character, and recording of the poems of Homer.</head>
+<p>There have been many epic poets; of these, the greatest are Homer, Hesiod, Peisandros, Panuasis, Antimachus. Now as to Homer, of what parents or of what fatherland he was born, it is not easy to declare; for neither has he himself said anything, nor have those who spoke about him agreed, but because his poetry does not explicitly indicate anything about these things, each person, with much liberty, assigned him to whom he wished. And for this reason, some proclaimed him a Colophonian, and some a Chian, and some a Smyrnian, and some an Ietan, and others a Cumaean; and generally every city claims the man, from which he would reasonably be called a citizen of the world. Now those who declare him a Smyrnian say that his father was Maion, and that he was born at the river Meletos, from which he was also named Melhesigenes; and having been given to the Chians as a hostage, he was called Homer. Others say that he happened to receive this name from the clouding of his eyes; for the blind are called homēroi by the Aeolians. But Hellanicus and Damastes and Pherecydes trace his lineage back to Orpheus; for they say that Maion, the father of Homer, and Dion, the father of Hesiod, were descendants of Apellidos son of Melanopus son of Epiphrades son of Chariphemus son of Philoterpes son of Idmonides son of Eukleos son of Dorion son of Orpheus. Gorgias the Leontine traces him back to the Muses. Concerning his death, a certain story is reported such as this. They say that the god took him away while he was using these words concerning safety: " there is the island of Ios, mother of the fatherland, which will receive you dead; but guard the riddle of young men." They say then that, having sailed to Ios, he spent time with Kreophylos, and having written the capture of Oichalias, he granted it to him, which now is carried around as being of Kreophylos. And sitting upon a certain shore, having seen fishermen, he addressed them and questioned them with these words: " men, hunters from Arcadia, do we have anything? "</p>
+<p>one of them happened to say, "those whom we catch we leave behind, those whom we do not catch we carry." Since he did not attempt to discuss the riddle—because having gone down for a fish they committed a sin, and having destroyed as many as they caught of the destroyers they leave them behind, but those who escaped them, these they carry away—thus that man, having been disheartened, is understood to be departing while taking the meaning of the oracle, and thus having slipped, he fell upon a stone and met his end in the third [day/manner]. But indeed these things are subject to much inquiry; so that you may not be inexperienced even of these, for this reason I have turned to these matters. But as for those who reported him to be blind, to me they seem to have had their intellects stunted; for a man saw so many things as no one ever did before. And there are those who handed him down as the grand-nephew of Hesiod, being ignorant of poetry; for they are as far removed from belonging to that lineage as poetry stands apart from them. Moreover, they did not coincide in time with one another, and wretched are those who fashioned this riddle: "Hesiod dedicated this to the Muses on Helicon, having won in Chalcis with a noble hymn against Homer." But for they were led astray from the Days of Hesiod; for it signifies something else. Concerning the times, some, such as Aristarchus, say that he was born according to the colonization of Ionia, which lags behind the descent of the Heraclidae by sixty years, and the matter concerning the Heraclidae lags behind the Trojan events by eighty years; but those such as Cratas bring him back to the times of the Trojans. He appears to have left life as an old man; for the unsurpassable accuracy of the matters presents an advanced age. And having traversed many parts of the inhabited world, he is found from the great experience of the places. To this it must be assumed that there was also a great possession of wealth; for long journeys abroad require many expenditures, and these in those times were neither easily for all who sailed without danger nor were men yet easily mixing with one another. He wrote two poems, the Iliad and the Odyssey, which Xenon and Hellanicus take away from him. The ancients, however, also attribute the Cycle to him. And they add to him also certain plays, the Margites, the Battle of Frogs or the Battle of Mice; the Seven-Fold Goat, the empty Cercopes.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

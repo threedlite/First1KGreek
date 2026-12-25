@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>De barbarismo et soloecismo (development)</title>
+<author>Anonymi de Barbarismo et Soloecismo</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1129.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,357 source words in 7 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1357"/><measure type="passages" quantity="7"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+        <monogr>
+          <author xml:lang="lat">Ammonius</author>
+          <title xml:lang="lat">De differentia adfinium vocabulorum</title>
+          <editor>Ludwig Caspar Valckenaer</editor>
+          <imprint>
+            <pubPlace>Leipzig</pubPlace>
+            <publisher>Ioannis Augustus Gottlieb Weigel</publisher>
+            <date>1822</date>
+          </imprint>
+        </monogr>
+        <ref target="https://archive.org/details/ammonivsdediffe00valcgoog/page/176/mode/2up">Internet Archive</ref>
+      </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1129.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1129.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 939701ad9eae8723071fdc340bb10ecafea3dfd76c15d2c7c0ee879e7ed5679b, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+     <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts section.</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units b9d99c4dd80edc12, chunks 9bb52f0eb61c9c1a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1129.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1129.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1129.tlg001.kit-eng1">
+<head>ON BARBARISM.</head>
+<p>Barbarism is a word erred either concerning the letters or concerning the accents. It differs from Solecism; for whereas Barbarism occurs in the word, Solecism occurs in the discourse. Barbarism occurs in the word concerning a superfluity of a letter, concerning a deficiency, concerning an exchange, concerning pitch, concerning duration, concerning aspiration. And we say that those who use words of a foreign race barbarize; as if someone were to call the neck-cloth a *Kervikarion*, and the hand-cloth, a *Mappan*.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1129.tlg001.kit-eng1">
+<head>ON SOLECISM.</head>
+<p>Solecism is an expression erred concerning the syntax of words. It differs from Figure; for whereas Figure has a certain reasonable cause established for the sake of propriety, Solecism does not have it. And Solecism occurs in discourse, concerning superfluity of wording, concerning deficiency, concerning exchange, concerning kind, concerning gender, concerning article, concerning number, concerning case, concerning person, concerning tense, concerning mood, concerning inflection. It is called Solecism because it has a solecic and barbarian pronunciation; for the ancients called the barbarians solecic. For Anakreon says, "And lull a solecic sound." And Hipponax, "And if they take the solecic ones, they pass Phrygians into Miletus milling grain."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1129.tlg001.kit-eng1">
+<head>OTHERWISE CONCERNING BARBARISM ACCORDING TO EXTENT.</head>
+<p>The virtues of discourse are six. Hellenism, Clarity, Precision, Conciseness, Good Composition, Propriety. And the vices opposed to these are likewise six. Barbarism, Obscurity, Imprecision, Verbosity, Bad Composition, Impropriety.</p>
+<p>Hellenism, therefore, is healthy diction and an undistorted weaving together of the parts of discourse one after another. Barbarism, however, is diction that has erred according to the habit of those who speak Greek.</p>
+<p>Barbarism differs from Solecism; for whereas Solecism harms the order of the discourse, Barbarism harms the words of the diction.</p>
+<p>Barbarism occurs according to nine modes: by addition, by subtraction, by exchange, by transposition, by coalescence, by division, by accent, by time, by breathing.</p>
+<p>According to Addition, therefore, those who say Sokrāten, Demosthēnen, commit barbarism. For compounds ending in n do not take the n upon the accusative, whenever it is present in neither toward the ending, or a verb appears at the end.</p>
+<p>According to Subtraction: as if someone were to say ton Hermē; for it is necessary to say ton Hermēn.</p>
+<p>According to Addition: saying ton diphron, driphon; and to pherō, phernō; and Mytilēnaion, Mitylēnaion; for from Myton the founder, Mytilēnē is called.</p>
+<p>According to Exchange, those who say ēdynamēn instead of edynamēn; and ēboulomēn instead of eboulomēn. For whatever verbs begin with a consonant in the present tense, these according to the imperfect begin from e. legō, elegon; pherō, epheron; likewise mellō, emellon; boulomai, eboulomēn; and dynamai, edynamēn.</p>
+<p>According to Coalescence, as Menander says, "The other of the two Dioskouroin," instead of saying, ho heteros; for such coalescence occurs upon neither article, when a name beginning from a vowel is brought to it, as I say to heteron, thateron; but upon the masculine in no way.</p>
+<p>According to Division, as when Hesiod says, "Magnēs and Diktēn and opposite Polydeukea." For those whose accusative ends in n are not divided; for the accusatives ending in a are divided, Demosthēnea, for Demosthēnē and Diogenē.</p>
+<p>According to Accent those barbarize who say, ean boulōmai, and ean archōmai. For it is necessary to say, ean boulo-mai, and ean archo-mai; since the subordinate clauses agree in accent with their corresponding indicative ones, pheromai, ean pherōmai; legomai, ean legōmai; so also ean boulo-mai, and ean archo-mai. Likewise also concerning accents those barbarize who say akraton with a proparoxytone accent; for it is necessary to say akraton with a proparytone accent; for the privative alpha placed before two-syllable names ending in os raises the accent; for example kakos, akakos; phthartos, aphthartos; therefore also kratos, akratos.</p>
+<p>According to Quantity those barbarize who say pinakōis with a long vowel; for it is necessary to say pinakis with a short vowel, as thyris, sanis.</p>
+<p>According to Breath those barbarize who say aurion with a rough breathing; for it is necessary aurion with a smooth breathing; since it is spoken in relation to the aura, which likes to arise early from the rivers. "Aura then from a river cold blows early before." Moreover, it is also joined through the smooth element. "Neither to be postponed until tomorrow, nor until the day after." For if it were rough, the joining would in any case have to be through the theta.</p>
+<p>Akurologia is that which errs concerning the thing signified; and akurologia is also a part of kakia. As with Callimachus concerning the perished infants, "They emptied mothers, and made light the wombs." The opposite, however, they made them heavy having destroyed the infants nourished by them. And with Aeschylus, "We see the Aegean sea blooming with the dead."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1129.tlg001.kit-eng1">
+<head>ON SOLOECISM ACCORDING TO EXTENT.</head>
+<p>Soloecism is an unsuitable weaving together of the parts of speech contrary to the habit of those who speak Greek.</p>
+<p>And they soloecize according to various ways: concerning genera, concerning numbers, concerning cases, concerning kinds, concerning the general and the specific, concerning passions, concerning activities, concerning tenses, concerning persons, concerning the moods of verbs, concerning articles, concerning pronouns, concerning prepositions, concerning adverbs, concerning conjunctions.</p>
+<p>Concerning Genera: as in Homer, "A gift to you and I, child dear, this I give," instead of, dear child.</p>
+<p>Concerning Numbers: as in Hesiod, "Of her were three heads," instead of, they were.</p>
+<p>Concerning Cases: "Zeus glory-best, greatest, black-clouded, dwelling in the ether, Helios, who all things beholdest and all things hearest," instead of, O Helios.</p>
+<p>Concerning Kinds: as if someone were to place a positive instead of a comparative, for example, "divine of goddesses," instead of the most divine. And "of women more feminine," instead of the feminine. And, "most just of Centaurs," instead of just.</p>
+<p>Concerning General and Specific: as in Homer, "father of men and of gods." For men is a species, but humans is a genus.</p>
+<p>Concerning Passions: as if someone were to say, "I am being built a tower," instead of I build.</p>
+<p>Concerning Activities: as in Homer, "Cities dwell," instead of they are inhabited. And, "flow with blood, O earth," instead of it was flowing.</p>
+<p>Concerning Persons: as in Homer, "For all others indeed as many as gods are in Olympus, to you they are persuaded, and we have been subdued each," instead of they have been subdued. Concerning Tenses: as in Euripides, "And someone having taken a thyrsus struck upon the ground, whence a spring of moist water leaps out," instead of leaped out.</p>
+<p>Concerning the Inflections of verbs: as if someone were to exchange optatives for indicatives, or imperatives for infinitives, or anything else of such a kind, as in Homer, "Soon again to the army come with Trojans and Achaeans, and to test, as if —— the high-hearted Achaeans," instead of "he tests," as he also previously said "come." And, "A multitude I would not tell, nor name," instead of "I should not have told."</p>
+<p>Concerning the Clauses: as if someone were to use subordinate clauses instead of main clauses. For example, "A story which indeed now healthy having been spoken let it be," instead of "the story indeed"; and again he used main clauses instead of subordinate clauses, "He caught a story, which indeed is completed," instead of "which indeed." And, "that whom the prudent one welcomed," instead of "who whom."</p>
+<p>Concerning the Pronouns: as if someone were to take an uncombined pronoun instead of a combined one. As in Homer Zenodotus marks, saying, "to one" instead of the combined "to you." Or if someone, while speaking in the first person "you (plural)," were to place a pronoun fitting the third person in the second person. As in Hesiod, "Come, O daughters of Zeus, speak, praising your (third person) father," instead of "your (second person)."</p>
+<p>Concerning the Prepositions: "Having ascended to a fir tree," instead of "a fir tree." And, "He fell in Lemnos," instead of "into Lemnos."</p>
+<p>Concerning the Adverbs: "and inside they took the spoils," instead of "within." And in Euripides, "Much indeed among mortals and not nameless Goddess am I called Cyprus, and inside the heaven," instead of "within." And, "An old man is being sold here," instead of "in this place." And, "Yes by this scepter," instead of "by this." And when someone uses a prohibitive instead of a negative. For example, "Not by my strength Poseidon the earth-shaker," instead of "not by mine."</p>
+<p>Concerning the Conjunctions: when someone does not employ the one *men* and the other *de*, or another equivalent pair. Or when he does not employ the disjunctive *ētoi* with the *ē*. Or if someone were to use the *ē* as a pro-tactic and the *ētoi* as a hypo-tactic, saying, "either this, or else this"; for it is necessary to do the opposite, to place the *ētoi* first and the *ē* second, saying, "or else this, or this."</p>
+<p>They also commit solecism concerning that which is called the mixed; whenever it contains two or more kinds of those things already mentioned. As in the case, "five scattered stones they were." And he commits solecism also, he who, pointing to the child, says "this one."</p>
+<p>Solecism and Barbarism are intertwined with one another in this way: for Solecism occurs concerning multiple words woven together inappropriately, and it alters the thing signified. For example, "They inhabit a city," instead of "they are inhabited"; but Barbarism occurs concerning a single word, and is an error of the sound alone. For he who says *perispōmenōs* instead of *eugenēs* preserves the thing signified, but errs according to the pronunciation, using a rounded sound instead of a sharp one.</p>
+<p>Barbarism is so named according to its opposition to Hellenism, since the correctly formed word is called Hellenism, and because everything shifted away from the customary word is called Barbarian. Solecism, because it is an injury to correct speech; for the sequence of speech is injured; or because the ancients called the barbarians Solecians. As Hipponax says, "And the Solecians, if they capture them, they impale them." Thus, by nature, Barbarism is a Solecism.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

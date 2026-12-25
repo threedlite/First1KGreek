@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Pythagoras</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0632.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 212 source words in 2 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="212"/><measure type="passages" quantity="2"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/600/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0632.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0632.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ad34f9aa89c4b58ad3484656367aacf1b1b3c301af9b90274019a86ee8b3382f, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0f5a34ba876d7e2c, chunks 11e3d5d452b99f6a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0632.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg0632.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0632.tlg002.kit-eng1">
+<head>1. Pythagoras to Anaximenes.</head>
+<p>And you, O most noble, if you were in no way superior to Pythagoras in lineage and fame, you should have departed from Miletus as a migrant; but now the nobility from your father has surpassed you, and it would have surpassed me had I resembled Anaximenes. But if you, the most foolish, should abandon the cities, the world will be removed from them, and the things from the Medes will be more dangerous to them. Nor is it always a good thing to speak of the heavens, but to be a singer of songs for the fatherland is better. And I also do not tell all the stories concerning my own people, but also in wars, which the Italians bring against one another.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0632.tlg002.kit-eng1">
+<head>β′. Pythagoras to Hiero.</head>
+<p>My life is secure and quiet, but yours in no way approaches mine. A moderate man and one who is deficient in the Sicilian table adds nothing for himself. Pythagoras has all things sufficient for the days, however they may come; but the service of a ruler is heavy and burdensome to the one not accustomed. Self-sufficiency is great and secure; for he has neither the one who will envy nor the one who will plot against him. Therefore it also seems that the way of life is closest to God. A good disposition is not produced by luxuries nor by delicacies, but by want leading toward the virtue of a man; but varied and unrestrained pleasures enslave the souls of weak men, and most of all those which you enjoy. Therefore, having surrendered yourself to such things, you hover and are not able to be saved; for the reason from you does not oppose the unfortunate things. Do not therefore call Pythagoras to live with you; for neither do physicians choose to dwell together with those who are sick.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

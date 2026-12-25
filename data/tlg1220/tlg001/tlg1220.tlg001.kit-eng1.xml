@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Batrachomyomachia (development)</title>
+<author>Batrachomyomachia</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1220.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,149 source words in 8 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2149"/><measure type="passages" quantity="8"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Homeri Opera</title>
+  <editor>
+	<persName>
+	 <name>Thomas W. Allen</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg1220" xml:lang="lat">Batrachomyomachia</author>
+  <imprint>
+	<publisher>Clarendon</publisher>
+	<pubPlace>Oxford</pubPlace>
+	<date>1912</date>
+  </imprint>
+  <biblScope unit="volume">5</biblScope>
+ </monogr>
+  <ref target="http://hdl.handle.net/2027/ucw.ark:/13960/t2b86578j">Hathi Trust</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1220.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1220.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 d1b449a4a92da27ed750f1da5668a7f566e0b71d6b0033b048420df4d9bcd3ed, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(\w+)" n="line" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:p//tei:l[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 75bee2f990f75c47, chunks c32d99e67ae8b8b2, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1220.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1220.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<head>BATRACHOMYOMACHIA</head>
+<p>
+<l n="1">Beginning with a chorus of the first page from Helicon</l>
+<l n="2">I pray that it may come into my heart for the sake of a song,</l>
+<l n="3">which I have placed new in my tablets upon my knees,</l>
+<l n="4">a story of endless length, a work of Ares clanging with war,</l>
+<l n="5">praying to be able to tell to all men of wide-thought</l>
+<l n="6">how mice, having excelled among frogs, fought,</l>
+<l n="7">imitating the deeds of Giants, the earth-born men,</l>
+<l n="8">as the story was among mortals; such it has its beginning.</l>
+<l n="9">A mouse once, having loosened the danger of a thirsty helmet,</l>
+<l n="10">placed his chin near the lake for a drink,</l>
+<l n="11">delighting himself in honey-sweet water; and him beheld</l>
+<l n="12">the lake-grace, much-famed, and she uttered such a word:</l>
+<l n="13">"Stranger, who are you? From where have you come upon the morning breezes? Who begot you?</l>
+<l n="14">Speak all truthfully, lest I perceive you to be lying.</l>
+<l n="15">For if I should know you as a friend, I will take you to my house worthy;</l>
+<l n="16">and I will give to you many and good gifts of hospitality.</l>
+<l n="17">As for me, I am King Physignathus, who by the lake</l>
+<l n="18">am honored as leader of frogs all my days;</l>
+<l n="19">and father Peleus nourished me, having mixed</l>
+<l n="20">in affection with Hydromedusa by the banks of the Hebrus.</l>
+<l n="21">And I see you to be both beautiful and strong, surpassing others,</l>
+<l n="22">to be a scepter-bearing king and a fighter in wars;</l>
+<l n="23">but come, declare your lineage more quickly."</l>
+<l n="24">Then Psicharpax answered him and spoke:</l>
+<l n="25">"Why do you seek my lineage? It is evident to all,</l>
+<l n="26">both to men and to gods and to the winged ones of the sky.</l>
+<l n="27">I am called Psicharpax; and I am the son</l>
+<l n="28">of Troxartas the father, of great speech; and my mother now is</l>
+<l n="29">Leichomyle, daughter of King Pternotroktus.</l>
+<l n="30">She gave birth to me in a hut and nourished me with mortal things,</l>
+<l n="31">with figs and nuts and with all kinds of food.</l>
+<l n="32">How then can he make me a friend, who is in nature nothing like me?</l>
+<l n="33">For you, life is in the waters; but for me</l>
+<l n="34">is whatever it is the custom of men to eat; nor does it escape me</l>
+<l n="35">thrice-baked bread from a well-rounded oven,</l>
+<l n="36">nor a thin-layered cake having much sesame-sprinkling,</l>
+<l n="37">nor a slice from the haunch, nor white-robed livers,</l>
+<l n="38">nor newly-made cheese from sweet milk,</l>
+<l n="39">nor good honey-cake, which also the blessed long for,</l>
+<l n="40">nor whatever cooks prepare for the feasts of wide-thought men,</l>
+<l n="41">adorning pots with all kinds of seasonings.</l>
+<l n="53">I do not eat radishes, nor cabbage, nor gourds,</l>
+<l n="54">nor do I feed upon green leeks, nor upon celery;"</l>
+<l n="55">For these are your foods, those who dwell by the lake.</l>
+<l n="56">Having smiled at these things, Physignathus spoke opposite:</l>
+<l n="57">"Stranger, you are very weary in your stomach; there are also for us</l>
+<l n="58">many wonders to be seen in the lake and upon the earth.</l>
+<l n="59">For Cronion gave amphibious pasture to frogs,</l>
+<l n="60">to leap along the earth, to cover the body in the waters,</l>
+<l n="61">to dwell in dwellings divided by double elements.</l>
+<l n="62">If you wish to learn these things also, it is easy;</l>
+<l n="63">walk upon my back, and hold me so that you may not slip,</l>
+<l n="42">never did I escape the bad sleeplessness of war,</l>
+<l n="43">but immediately after the battle, going, I was mixed among the foremost warriors.</l>
+<l n="44">I did not fear a man, even one bearing a great body,</l>
+<l n="45">but going upon the bed I bite the tip of the finger,</l>
+<l n="46">and I seize the heel, and no pain reached the man,</l>
+<l n="47">the sleep of the slumbering did not escape the biting of me.</l>
+<l n="48">But I dive for all the things that are feared throughout the whole courtyard,</l>
+<l n="49">the circle and the weasel, who bring me great grief,</l>
+<l n="50">and the snare that is humming, where fate sets a cunning bait;</l>
+<l n="51">most of all I avoid the weasel, she who is the best,</l>
+<l n="52">she who searches for the hole-dweller along the hole.</l>
+<l n="64">so that you may reach my house being delighted."</l>
+<l n="65">Thus he spoke and was giving his back; and he walked most quickly</l>
+<l n="66">having hands upon the neck of the tender one with a hollow grip.</l>
+<l n="67">And at first he rejoiced when he saw the rushing neighbors,</l>
+<l n="68">thinking he would enjoy himself with Physignathus; but when indeed</l>
+<l n="69">he was washed by purple waves with many tears,</l>
+<l n="70">he blamed his useless change of mind, and he plucked his hairs,</l>
+<l n="71">and he pressed his feet against his stomach, and in him the heart</l>
+<l n="72">trembled from terror and he wished to reach the earth;</l>
+<l n="73">and he groaned terribly from the coldness of fear by necessity.</l>
+<l n="74">First he shaped his tail upon the waters as if it were an oar</l>
+<l n="75">of rowers, and praying to the gods to reach the earth,</l>
+<l n="76">he was washed by purple waters, and he cried out much;</l>
+<l n="77">and such a story he spoke, uttering from his mouth:</l>
+<l n="78">"Not so upon the back did the bull carry the burden of love</l>
+<l n="79">when he led Europa across the wave unto Crete,</l>
+<l n="80">as the frog, stretching out the back-covering, led to his house</l>
+<l n="81">lifting a pale body in the white water."</l>
+<l n="82">A water-snake suddenly appeared, a bitter sight</l>
+<l n="83">for both; and he held his neck straight above the water.</l>
+<l n="84">Having seen this, Physignathus dove, not understanding much</l>
+<l n="85">what kind of companion he was about to leave perishing.</l>
+<l n="86">But he dove into the depth of the lake and escaped with his black head.</l>
+<l n="87">He, however, as he was released, fell immediately on his back upon the water,</l>
+<l n="88">and he clenched his hands and, perishing, he struggled.</l>
+<l n="89">Many times he sank under the water, and many times</l>
+<l n="90">kicking he rose up; but it was not possible to escape fate.</l>
+<l n="91">The hairs, being wet, pulled a greater weight upon him;</l>
+<l n="92">and perishing in the waters he uttered such words:</l>
+<l n="93">"You will not escape deceitfully after doing these things, Physignathus,</l>
+<l n="94">having thrown a shipwrecked man from your body as if from a rock.</l>
+<l n="95">You would not have been better than I on land, worst of all,</l>
+<l n="96">in pankration and in wrestling and in the race; but having deceived me,</l>
+<l n="97">you have thrown me into the water. God has an avenging eye.</l>
+<l n="99">Having said this he breathed his last in the waters; him however saw</l>
+<l n="100">Leichopinax, resting upon the soft banks;</l>
+<l n="97a">a penalty and a just retribution he will find who will pay back</l>
+<l n="98">the penalty you will pay, O mouse-army, nor</l>
+<l n="100a">and indeed the swiftest messenger of fate came to the mice,</l>
+<l n="101">and he let out a terrible cry, and running he brought news to the mice.</l>
+<l n="102">As they learned the fate, a great anger seized them all.</l>
+<l n="103">And then they commanded their heralds before dawn</l>
+<l n="104">to proclaim an assembly in the halls of Troxarthes,</l>
+<l n="105">the wretched father of Psicharpagos, who in the lake</l>
+<l n="106">floated on his back with a dead body, nor by the banks</l>
+<l n="107">was he already visible, but he had reached the middle of the sea.</l>
+<l n="108">As they came hurrying together at dawn, first stood up</l>
+<l n="109">Troxarthes, being angry for his child, and he spoke a story:</l>
+<l n="110">"O friends, if indeed I alone have suffered many evils</l>
+<l n="111">from frogs, the bad experience has happened to all.</l>
+<l n="112">I am wretched since I have lost three children.</l>
+<l n="113">And the first one was killed, having been snatched</l>
+<l n="114">by a most hateful eel, catching him from outside the marsh.</l>
+<l n="115">The other again wretched men dragged to fate</l>
+<l n="116">having discovered a wooden trick with new arts,</l>
+<l n="118">he who was third, beloved by me and by the modest mother,</l>
+<l n="119">this one Physignathus drowned, having dragged him to the bottom.</l>
+<l n="120">But come, arm yourselves and let us go out against them,</l>
+<l n="121">having adorned our bodies in cunning armor.</l>
+<l n="117">which they call a trap, being more destructive for mice.</l>
+<l n="122">Having said these things he persuaded them all to arm themselves.</l>
+<l n="123">And Ares of war diligently helmeted them;</l>
+<l n="124">first they fitted greaves upon two thighs,</l>
+<l n="125">having broken green beans, and having exercised well,</l>
+<l n="126">which they themselves, staying up through the night, had carved.</l>
+<l n="127">and they had breastplates of reed-stalks from the hips,</l>
+<l n="128">which they had made skillfully, having wrapped them in leather.</l>
+<l n="129">The shield was the center-boss of an oil-lamp; and the spear</l>
+<l n="130">was a long needle, a work of Ares entirely of bronze;</l>
+<l n="131">and the helmet was the husk of a chickpea upon the temples.</l>
+<l n="132">Thus the mice were armed; as for the frogs, when they perceived this,</l>
+<l n="133">they came out from the water, and having arrived in one place,</l>
+<l n="134">they deliberated on the council of the evil war.</l>
+<l n="135">While they were considering where the disturbance was or what the rumor,</l>
+<l n="136">a herald came from nearby carrying a staff in his hands,</l>
+<l n="137">Embasi-chytrus, son of Tyroglyphus, of loud voice,</l>
+<l n="138">announcing the evil fate of war, and he said such things:</l>
+<l n="139">"O frogs, the mice, having threatened you, have sent</l>
+<l n="140">to say that you should arm yourselves for war and battle.</l>
+<l n="141">For they saw in the water Psicharpagus, whom</l>
+<l n="142">your king Physignathus has killed. But fight,</l>
+<l n="143">you who among the frogs have been born most excellent."</l>
+<l n="144">Having said this he departed; and the word, having entered</l>
+<l n="145">into the ears of all, disturbed the minds of the unseasonable frogs;</l>
+<l n="146">and while they were blaming him, Physignathus, standing up, said:</l>
+<l n="147">"O friends, I did not kill a mouse, nor did I see</l>
+<l n="148">him perishing; rather he drowned while playing by the lake,</l>
+<l n="149">imitating the leaps of the frogs; and the worst</l>
+<l n="150">now blame me, the innocent; but come, let us seek a council</l>
+<l n="151">how we may destroy the cunning mice.</l>
+<l n="152">For I shall say what seems best to me.</l>
+<l n="153">Having adorned our bodies in armor, let us all stand</l>
+<l n="154">at the edges by the lips, where the place is steep;</l>
+<l n="155">and when they, having rushed, come out against us,</l>
+<l n="156">seizing the helmets of whoever comes almost opposite,</l>
+<l n="157">let us immediately throw them into the lake along with those.</l>
+<l n="158">For thus, having drowned the non-swimmers in the waters,</l>
+<l n="159">we shall immediately set up the mouse-killer here as a trophy."</l>
+<l n="160">Having said this he persuaded them all to arm themselves.</l>
+<l n="161">With soft leaves they covered their shins,</l>
+<l n="162">and they had breastplates from the husks of beautiful green plants,</l>
+<l n="163">and they well fashioned the leaves of cabbages into shields,</l>
+<l n="164">and a long sharp reed was a spear for each;</l>
+<l n="165">and indeed the horns of small snails covered their heads.</l>
+<l n="166">Having arrayed themselves they stood on high banks,</l>
+<l n="167">shaking spears, and each was filled with spirit.</l>
+<l n="168">And Zeus, having called the gods into the starry heaven,</l>
+<l n="169">and having shown the multitude of the war and the strong fighters,</l>
+<l n="170">many and great and carrying long spears,</l>
+<l n="171">as a host of Centaurs comes or of Giants,</l>
+<l n="172">laughing sweetly he says: who of the immortals are helpers to the frogs</l>
+<l n="173">or to the mice? and to Athena he said:</l>
+<l n="174">O daughter, will you perhaps go to help the mice?</l>
+<l n="175">for indeed according to your temple they all always leap,</l>
+<l n="176">delighting in scratching and with all kinds of bindings.</l>
+<l n="177">Thus spoke the son of Kronos; but Athena said to him:</l>
+<l n="178">O father, never would I go as a helper to the mice who are suffering,</l>
+<l n="179">since many evils they have worked upon me,</l>
+<l n="180">damaging my head-bands and lamps for the sake of oil.</l>
+<l n="181">This has worn away my mind as if they had ruined it.</l>
+<l n="182">They gnawed my robe which I had woven with care</l>
+<l n="183">from fine linen and I had spun a long warp,</l>
+<l n="170a">as the host of frogs roared just like giants</l>
+<l n="170b">and the mice were like the high-necked centaurs</l>
+<l n="184">and they made it ragged; and the one who is a jumper stood over me</l>
+<l n="185">and does me harm; and this is a terrible thing to the immortals.</l>
+<l n="186">For having used it I spun it and I do not have the means to retaliate.</l>
+<l n="187">But not even so will I wish to be helpers to the frogs.</l>
+<l n="188">For they themselves are not steady in mind, but previously me,</l>
+<l n="189">as I was coming up from the war since I was exhausted by toil,</l>
+<l n="190">desiring sleep, they did not cease shouting,</l>
+<l n="191">nor to let me close my eyes a little; and I remained sleepless,</l>
+<l n="192">my head aching, until the rooster crowed.</l>
+<l n="193">But come, let us gods cease from helping these ones,</l>
+<l n="194">lest some of you be wounded by a sharp-pointed missile;</l>
+<l n="195">for they are fierce fighters, even if a god should come against them;</l>
+<l n="196">and let us all from heaven delight in watching the fight.</l>
+<l n="197">Thus she spoke; and to her the other gods were persuaded,</l>
+<l n="198">and they all again entered as one into one place.</l>
+<l n="199">And then the gnats, having great trumpets,</l>
+<l n="200">sounded a terrible blast of war; and from heaven</l>
+<l n="201">Zeus the son of Kronos thundered, a portent of the evil war.</l>
+<l n="202">First Hypsiboas Leichenoras struck with a spear</l>
+<l n="203">standing in the front ranks into the middle of the belly at the liver;</l>
+<l n="204">and he fell breathless, and he dusted the soft meadows.</l>
+<l n="205">And having fallen he groaned, and the armor rattled upon him.</l>
+<l n="206">But Troglodytes after him struck with a javelin Peleion,</l>
+<l n="207">and fixed a strong spear in the chest; and the fallen one</l>
+<l n="208">black death seized, and the soul flew from the body.</l>
+<l n="209">And Embasichytrus killed Seutlaion having thrown a spear,</l>
+<l n="210">and Artophagus struck Polyphonos in the belly;</l>
+<l n="211">and he fell breathless, and the soul flew out.</l>
+<l n="212">But Limnocharis, when he saw Polyphonos perishing,</l>
+<l n="213">struck Troglodytes across the tender neck, having come upon him</l>
+<l n="213a">by a millstone-shaped rock; and darkness covered his eyes.</l>
+<l n="214">And grief seized Okimides and he struck with a sharp reed,</l>
+<l n="215">but he did not draw out the spear from the opposite side; as he thought,</l>
+<l n="216">Leichenoras was shaking with a bright spear</l>
+<l n="217">and he threw, and he did not miss, but hit the liver; as he thought,</l>
+<l n="218">he fell upon deep banks while fleeing Costophagos.</l>
+<l n="219">But he did not cease from the fight in that way but struck him;</l>
+<l n="220">and he collapsed, he did not nod, and the lake was dyed</l>
+<l n="221">with purple blood, and he himself was stretched out by the river,</l>
+<l n="222">groaning with fat chords in his cheeks.</l>
+<l n="223">And he killed Tyrophagos upon the same banks.</l>
+<l n="224">But Kalaminthios, seeing Pternoglyphon, came into fear,</l>
+<l n="225">and he fled into the lake, having thrown away the shield.</l>
+<l n="226">And the blameless Borborocoites killed Litraion,</l>
+<l n="228">having struck with a tile upon the crown of the head; and the brain</l>
+<l n="229">dripped from the nostrils, and the earth was stained with blood.</l>
+<l n="230">But Leichopinax killed the blameless Borborocoites,</l>
+<l n="231">having thrust with a spear; and darkness covered his eyes.</l>
+<l n="232">But Prassaios, seeing him, dragged him by the foot being dead,</l>
+<l n="233">and in the lake he drowned him, grasping him by the tendon with his hand.</l>
+<l n="234">But Psicharpax avenged his fallen comrade</l>
+<l n="235">and struck Prassaios in the middle of the liver in the chest,</l>
+<l n="236">and he fell forward, and the soul fled to Hades.</l>
+<l n="237">But Krambobates, seeing him, threw a mud-fish upon him,</l>
+<l n="238">and it grazed the forehead and blinded him slightly.</l>
+<l n="239">Then that one was angered, and having taken with a thick hand</l>
+<l n="240">a huge stone lying on the ground, a weight of a plow,</l>
+<l n="227">and Hydrocharis killed King Pternophagos,</l>
+<l n="241">with it he struck Krambobates below the knees; and all</l>
+<l n="242">the right leg was broken, and he fell on his back in the dust.</l>
+<l n="243">Kraugasides avenged him and again advanced upon him,</l>
+<l n="244">and struck him in the middle of the belly; and all within him</l>
+<l n="245">was pierced by the sharp reed, and everything poured out upon the ground</l>
+<l n="246">while he was being dragged by a thick hand under the spear;</l>
+<l n="247">But Troglodytes, when he saw on the banks of the river,</l>
+<l n="248">that he was withdrawing from the war, gasping, and was faring piteously,</l>
+<l n="249">he fled into the ditches, so that he might escape a terrible destruction.</l>
+<l n="250">Troxarthes struck Physignathos on the extremity of the foot.</l>
+<l n="252">But Prassaios, when he saw him fallen forward half-dead,</l>
+<l n="253">came through the front ranks and threw a sharp reed.</l>
+<l n="254">nor did it break the shield, but the point of the spear glanced off;</l>
+<l n="255">nor did the divine Origanion, imitating Ares himself,</l>
+<l n="256">cast the delicate, faultless and four-handled [weapon],</l>
+<l n="257">who alone among the frogs excelled throughout the battle.</l>
+<l n="258">Then he rushed upon him; and he, when he saw it, did not remain.</l>
+<l n="251">At last he emerged from the lake, and he was faring piteously</l>
+<l n="259">against the strong heroes, but he sank into the depths of the lake.</l>
+<l n="260">Now there was a certain boy among the mice, Meridarpaξ, distinguished from others,</l>
+<l n="261">the dear son of faultless and prudent Knaisonos;</l>
+<l n="262">they were going home, and he urged the boy to take part in the war;</l>
+<l n="263">this one threatened to seize the generation of frogs.</l>
+<l n="264">And he stood nearby, desiring to fight with strength,</l>
+<l n="265">and having broken the middle spine of a nut into two parts,</l>
+<l n="266">he placed them as a barrier across both their openings.</l>
+<l n="267">And they, quickly becoming afraid, all fled along the lake.</l>
+<l n="268">And he would have completed it, since his strength was great,</l>
+<l n="269">if only the father of men and gods had not quickly perceived it.</l>
+<l n="270">And then Cronion pitied the frogs who were being destroyed,</l>
+<l n="271">and having moved his head, he uttered such a voice:</l>
+<l n="272">"O goodness, I see this great marvel with my eyes;</l>
+<l n="261a">Meridarpaξ the bold, imitating Ares himself,</l>
+<l n="261b">who alone among the mice excelled throughout the battle,</l>
+<l n="262a">he himself stood boasting along the lake;</l>
+<l n="273">Meridarpaξ does not slightly strike me, who along the lake</l>
+<l n="274">wanders as a snatcher among the frogs; but let us most quickly</l>
+<l n="275">send Pallas, war-calling, or even Ares,</l>
+<l n="276">who will restrain him, although he is strong in battle."</l>
+<l n="277">Thus spoke Cronides; and Ares answered with a word:</l>
+<l n="278">"Neither the strength of Athena nor that of Ares</l>
+<l n="279">is sufficient for Cronides to avert a dire destruction from the frogs.</l>
+<l n="280">But come, let us all go as helpers; or let your weapon</l>
+<l n="284">be moved; for thus he will be captured who is the best,"</l>
+<l n="282">as once you also slew Capaneus, a savage man,</l>
+<l n="283">and great Enceladus and the wild hosts of Giants.</l>
+<l n="285">Thus he spoke; and Cronides, having cast the bright thunderbolt,</l>
+<l n="286">first I thundered, and it greatly shook Olympus.</l>
+<l n="289">he frightened all of them, having cast [it], both frogs and mice;</l>
+<l n="290">but not so did the army of mice desist, but rather still more</l>
+<l n="291">it hoped to ravage the race of spear-bearing frogs,</l>
+<l n="281">let the titan-slaying, savage-working [weapon] be moved,</l>
+<l n="281a">you slew the Titans, the best and most prominent of all,</l>
+<l n="287">then afterwards the terrifying thunderbolt, the weapon of Zeus,</l>
+<l n="288">he cast it with force; and it flew from the hand of the king,</l>
+<l n="292">unless Cronion should pity the frogs from Olympus,</l>
+<l n="293">who then immediately sent helpers among the frogs.</l>
+<l n="294">They came suddenly, back-shelled, crooked-lipped,</l>
+<l n="295">side-walking, twisted, scissor-mouthed, shell-skinned,</l>
+<l n="296">bone-growing, broad-backed, glistening on their shoulders,</l>
+<l n="297">blunt, lip-sinewed, looking from their chests,</l>
+<l n="298">eight-footed, two-clawed, handless, those who are called</l>
+<l n="299">crabs, who with their mouths were cutting off the tails of the mice</l>
+<l n="300">and also feet and hands; and the spears were broken.</l>
+<l n="301">The cowardly mice pointed out these and no longer remained,</l>
+<l n="302">but turned to flight; and the sun was already setting,</l>
+<l n="303">and the single-day rite of war was completed.</l>
+</p>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Philip II, King of Macedonia</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0048.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,456 source words in 13 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2456"/><measure type="passages" quantity="13"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/460/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0048.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0048.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 aab83c36fd27d50fbcc74911f8129e7bed4bb7c6c4aa007cd7fc404a2b20f64f, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 5f66965f2338bff2, chunks 3bdd950ae4c53e0c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0048.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:1">
+<head>α′.</head>
+<p>Philip, King of the Macedonians, sends greetings to the council and the people of the Athenians. Know that we have passed within the Gates and have dealt with the matters concerning Phocis by ourselves, and as for those of the towns that voluntarily agreed, we have placed garrisons within them, and those that did not obey, having taken them by force and having removed the men and slaves, we have dismantled them. Hearing also that you are preparing to help them, I have written to you so that you may not be further troubled concerning these things; for as for you all, it does not seem moderate to me that you, having agreed to a peace, should similarly act in opposition, and these things not even having been included by the Phocians in our common agreements. Therefore, if you do not abide by the things agreed upon, you will prefer nothing over arriving while committing an injustice. β'.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<head>β′.</head>
+<p>Philip greets the council and the people of the Athenians. Since, although I have sent ambassadors to you many times so that we might abide by the oaths and the agreements, you made no change, I thought it necessary to send to you concerning the things in which I believe I am being wronged. Do not marvel at the length of the letter; for since there are many crimes, it is necessary to declare clearly concerning all of them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>For first, when Nicus the herald was seized from my territory, you did not reprimand those who acted unlawfully, but you imprisoned the wronged man for ten months; and the letters which he brought from us, you read upon the bema. Then, while welcoming the triremes of the Byzantines and those of the robbers who were willing, you care for nothing, while the agreements say explicitly that those doing these things are enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Furthermore, around the same time, Diopeithes, having entered the territory, plundered Krobyle and Tiristas, and he ravaged the adjacent Thrace; finally, he came to this point of unlawfulness, so that having seized Amphilochus, who had come as an ambassador for the prisoners, and having imposed the utmost pressures, he ransomed him for nine talents; and he did these things with the approval of the people.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Yet to act unlawfully toward heralds and ambassadors seems impious toward all others, and most especially for you. Thus, when Anthemocritus took Megara, the people had come to this, so that they made them a matter of secret rites, and as a memorial of the injustice, they placed a statue before the gates. Yet how is it not strange that, while having suffered these things and thus hating those who did them, you now appear to be doing them yourselves?</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Callias, therefore, your general, took all the cities dwelling in the Pagasitic Gulf, being subject to you but allies to me, and he destroyed all those sailing to Macedonia, judging them to be enemies; and for these things you praised him in the decrees. So I myself am at a loss as to what could be any newer, if you should agree with me to make war; for even when we were openly differing, you sent out robbers, and you destroy those sailing as if they were us, you help the opponents, and you treat my territory badly.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Apart from this, you have arrived at such lawlessness and hostility, so that you have even sent ambassadors to the Persian to persuade him to make war against me; which is the thing anyone would wonder at most. For before he took Egypt and Phoenicia, you decreed, should he innovate in any way, to call upon me and all the other Greeks likewise against him;</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>but now there remains so much hatred in you toward me, that you converse with him concerning an alliance. However, the old men, your fathers, as I understand, reproached the Pisistratids as bringing the Persian upon the Greeks; but you are not ashamed of doing these things, which you used to accuse the tyrants of performing,</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>but toward others also you write in the decrees, commanding me to let Terin and Kersobleptes rule Thrace as being Athenians. I however know these men neither to be participating with you in the agreements concerning the peace, nor to be inscribed on the stelae, nor to be Athenians, but Terin to be campaigning with me against you, and Kersobleptes, while desiring privately to swear the oaths to the ambassadors from me, having been prevented by your generals, who declare him an enemy of the Athenians.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>However, how is this equal or just, that when it suits you, you say he is an enemy of the city, but when you wish to slander me, the same man is proven by you to be a citizen, and upon Sitalces having died, in whose citizenship you shared, immediately to make friendship with the one who killed him, but on behalf of Kersobleptes to choose war against us, and knowing these things clearly, that of those receiving such gifts, no one cares for any of your laws or decrees?</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Not indeed, but if it is necessary, leaving all other things aside, to speak briefly, you gave citizenship to Evagoras the Cyprian and to Dionysius the Syracusan and to the descendants of those men. If therefore you persuade those who expelled each of them to give back the governments again to those who fell out, you shall obtain from me also Thrace, of which Terin and Kersobleptes were rulers. But if you do not deem it worthy even to accuse those who seized power over those men, yet you harass me, how would I not rightly defend myself against you?</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Concerning these things, however, having much to say and still possessing just arguments, I choose to leave them aside; but I say that I help the Cardians, having become their ally before the peace, while they, not wishing to come to judgment, though I requested it many times, and they not a few times; so how would I not be the most worthless of all, if, leaving my allies, I should care more for you, who in every way harass me, than for those who always remain certainly my friends?</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>If therefore it is necessary not to leave even this aside, you have come to such a degree of greed, that whereas previously you accused me of the things mentioned before only, now, saying that the lowest of the Peparethians have suffered terrible things, you have ordered the general to obtain justice from me on behalf of those, whom I indeed punished more severely than was proper, but who, having seized Halonesos without any peace, gave back neither the place nor the guards after I had sent many times on their behalf.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>You, however, concerning the things by which the Peparethians wronged me, you considered nothing of these, but the punishment, knowing precisely that I took away the island neither from those nor from you, but from the robber Sostratus. If therefore you yourselves say that they surrendered it to Sostratus, you admit to sending down robbers; but if he held it against your will, what terrible thing have you suffered by my taking it and providing the place safely for those sailing?</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>While I was showing such foresight for your city, and giving the island to it, the rhetors were not allowing it to be received, but were counseling that it be received in such a way that, if I should remain subject to the order to have another's property, I admit it, but if I should not have preferred the place, I might become suspect to the multitude. Having known these things, I would have preferred to be judged concerning these matters with you, so that if my side should be known, the place might be given to you by me, but if your side should be judged, then I shall give it back to the people.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>But while I was requesting these things many times, you did not attend to them, and the Peparethians seized the island. What then was it necessary for me to do? Not to take justice from those who had excessively violated the oaths? Not to punish those who were thus arrogantly behaving insolently? For even if the island had been of the Peparethians, why was it fitting to demand it from the Athenians? But if it is yours, how is it that you are not angry with them for seizing another's property?</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Toward this we have advanced to hostilities, so that, wishing to launch the ships into the Hellespont, I was forced to send them via Chersonnesos with the army, while the cleruchs were fighting against us according to the decree of Polykrates, and you were decreeing such things, and the general was both calling upon the Byzantines and announcing to all that you order him to fight, should he find an opportunity. Suffering such things, nevertheless I refrained from the city and the triremes and the territory, being able to take most or all; and I have remained calling you to come to a judgment over those things for which we accuse one another.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>However, consider whether it is more beautiful to differ by arms or by words, and whether they themselves should be the arbiters or to have some others as such; and calculate that it is unreasonable for the Athenians to have compelled the Thasians and the Maroneians to be judged by words concerning the Strymon, but not to resolve themselves with me concerning those things over which we dispute in this manner, moreover knowing that if you are defeated you will cast away nothing, but if you prevail you shall take those things which are now under us.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Of all things it seems to me to be most irrational that, after I sent ambassadors from the whole alliance so that they might be witnesses, and wishing to make just agreements with you on behalf of the Greeks, you did not even receive the speeches concerning these things from those acting as ambassadors, while it was possible for you either to rid yourselves of the difficulties by suspecting something against us, or to openly refute me, being the most worthless of all.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>To the people, therefore, these things were advantageous, but to those who speak they were not profitable. For those experienced in the government among you say that peace is war for them, and war is peace; for whether competing with the generals or slandering, they always obtain something from them, and furthermore, being reviled upon the rostrum by the most well-known of the citizens and the most distinguished of those from outside, they acquire reputation from the multitude as being democratic.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>It is therefore easy for me to cease the blasphemy, preferring very small things, and to make them speak praises on our behalf. But I would be ashamed if I showed the goodwill toward us from these men by purchasing it, who toward others have reached such boldness that they also attempt to dispute with us concerning Amphipolis, concerning which I think I speak much more justly than those who make counter-claims.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>For whether it concerns those who held it from the beginning, how is it not justly that we possess it, Alexander the ancestor first having seized the place, whence also he set up a golden statue of a man at Delphi as a first-fruit from the captured Medes? Whether someone should dispute these things, but it is a matter of becoming the masters of those who came later, this justice also exists for me: for having besieged the city, I took the place after you had been cast out and had been resettled by Lacedaemonians.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Indeed, we all inhabit cities either having received them from ancestors or having become masters through war. You, however, having neither taken them first nor possessing them now, and having remained in the places for the shortest time, make counter-claims for the city, and this while you yourselves have placed the most firm trust on our behalf; for many times, while I was writing in the letters concerning it, you recognized that we possess it justly, then having made the peace while I held the city, and here an alliance upon the same agreements.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Indeed, how could any other possession be firmer than this one, which on the one hand was left to us from the beginning by the ancestors, again on the other had become mine through war, and thirdly was conceded by you, who had entered into the dispute and to whom nothing belonged?</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:2">
+<p>Therefore, these are the things I charge. As for the fact that, while they existed before and because of my caution were already attacking the affairs more readily and were harming as much as you were able, I defend you along with the just, and having made the gods witnesses, I shall take account concerning those things regarding you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:3">
+<head>3.</head>
+<p>Philip, King of the Macedonians, sends greetings to the council and the people of the Athenians. The ambassadors from you who came to me, Kephisophon and Demokritos and Polykritos, were conversing concerning the release of the ships, of which Laomedon is the admiral. Now, in all respects, you seem to me to be in great honesty, if indeed you think me unaware that these ships were sent out with the pretext of sending grain from the Hellespont to Lemnos, and of helping the Selymbrians who are being besieged by me, not having been included in the treaties lying commonly between us for the sake of friendship. And these things were arranged with the admiral without the people of the Athenians, but by certain magistrates and others who are now private citizens, who in every way wish that the people should take up war instead of the friendship now existing toward me, and are much more eager that this be accomplished than to help the Selymbrians. And they assume that such a thing will be advantageous to them; however, it does not seem to me to be useful either to you or to me. Therefore, I release to you the ships now captured, and for the future, if you wish not to permit those in charge among you to govern maliciously, but rather reprimand them, I too shall strive to safeguard the peace. Fare you well.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:4">
+<head>δ′.</head>
+<p>Philip, King of the Macedonians, sends greetings to the council and the people of the Athenians. I am not unaware that from the beginning you have held a preference against us, and what effort you make, wishing to summon the Thessalians and the Thebans, and furthermore even the Boeotians; it is better that they, thinking and not wishing to impose their own preference upon you, stand according to what is advantageous. Now, having sent ambassadors and a herald to me upon your return, you remember the treaty and you ask for the cessations, having been in no way wronged by us. I, however, having heard the ambassadors, agree with those who entreat me and I am ready to make the cessations, if indeed, having sent away those who do not advise you correctly, you should deem them worthy of the appropriate dishonor. Fare you well.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:5">
+<head>ε′.</head>
+<p>Philip, King of the Macedonians, sends greetings to the council and the people of the Thebans. I received your letter, by which you renew concord and peace to me. I hear, however, that the Athenians offer all kinds of courtesies to you, wishing that you should become consenting with those whom they entreat. Previously, therefore, I regarded you as likely to be persuaded by their hopes and to follow their preference; but now, having recognized that you seek peace with us rather than to follow the opinions of others, I have been gratified and I praise you much more, especially for having deliberated more securely concerning these things and for holding the matters toward us in goodwill; which I hope will be no small help to you, if indeed you remain upon this intention. Fare you well.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:6">
+<head>ϛ′.</head>
+<p>Philip, King of the Macedonians, greetings to all the Peloponnesians in the alliance, to the magistrates and to the councilors and to the other allies. Since the Locrians called Ozolae, dwelling in Amphissa, commit an offense against the sanctuary of Apollo which is in Delphi and, coming into the sacred land with arms, they plunder, I wish with the god to help you and to defend against those who violate some of the things among men that are pious. Therefore, you shall meet with your arms in Phocis, having provisions for forty days, of the current month of Loios, as we lead, as the Athenians do, by ration; but as the Corinthians do, from the land. And against those who have not met, we shall use the penalties lying with us by tokens. Fare you well.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:7">
+<head>ζ′.</head>
+<p>Philip greets Aristotle. Know that a son has been born to me. Therefore I have much gratitude to the gods, not so much on account of the birth of the child, as on account of his having been born according to your age; for I hope that he, having been nourished and educated by you, will be worthy both of us and of the succession of affairs.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0048.tlg001.kit-eng1:8">
+<head>8. Olympias.</head>
+<p>I accept your prudence and your foresight of what is advantageous, since you have judged and are testing that the one related by nature is not affectionate by nature, but by virtue. For I believe that in this way, without us being excessively negligent of the beautiful, you will compel the zeal for undertaking beautiful things. It is a treasure of virtue, bringing something pleasant to life as a whole, not to grant affection to the lineage, but to bestow philanthropy upon the merit of the lineage. For that which often, being related by nature, is accustomed to immediately insult even the nature of those who have begotten it, while that which has shared in no kinship has sometimes, through the law beyond nature, increased nature. Therefore, consider nothing unworthy of the lineage and of the goodwill toward us. Furthermore, maintain also the order concerning life, and do all things worthy of Philip and not foreign to Olympias. For the hesitation of the mind is toward not seeing something; there exists a mass of necessary evils and an envy of good things; for without intellect and understanding neither do actions bring profit, nor do powers stand as useful. Therefore it is necessary first to consider the use rather than the acquisition of goods, and then to act having made use of the greatest and most numerous favorable omens. For not possessing wealth does not bring so great a harm, but to make bad use of those things which one has destroys a life truly provided for in all things. Having therefore these things according to intellect, consider both by night and by day what is advantageous for the additions to the hegemony. For it is necessary that the rule receive the most and greatest increase, when the house is home to virtue, and the one ruling over it does not lack nobility. As for other things, provide for what is advantageous.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

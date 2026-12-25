@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>16 works (development)</title>
+<author>Theophrastus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0093.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 196,804 source words in 777 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="196804"/><measure type="passages" quantity="777"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <author>Theophrastus</author>
+            <title xml:lang="lat">Theophrasti Eresii opera quae supersunt omnia</title>
+            <editor>
+              <persName><name>Friedrich Wimmer</name></persName>
+            </editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date type="printing">1862</date>
+            </imprint>
+            <biblScope unit="volume">3</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/theophrastieresi03theouoft/page/50/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0093.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0093.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c794110298c0044be69a08727b94f9b5d2f57b778505bb74f4b37ea2eabbe4b9, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts chapter and section</p>
+        </cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts chapters</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 7640f2a8c0b278f4, chunks 25fc88f72305fa6d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0093.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>The nature of fire possesses powers most distinct from those of the simple elements. For air and water and earth undergo natural changes only into one another, but fire produces nothing of itself. Fire, however, is by nature to produce and to destroy itself; it produces the lesser from the greater, and destroys the greater by the lesser. Furthermore, most of its origins are as if by force; for either by the striking of solids such as stones, or by pressure and twisting such as that of fire-drills, and whatever movements it has such as those of things being burnt and melted, or from the air itself by rotation and pressure in the clouds. For indeed the movements are violent through which torches and thunderbolts occur. And however many other ways we have observed, whether occurring above the earth, or on the earth, or under the earth. For many of them would seem to be by force.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>But if not this, then at least that is evident that it has most numerous origins, none of which exists for the others, nor is the method at all familiar, but for all of them, as has been said, there is a certain natural change and origin. Therefore, from those things it is not in our power to produce anything. For even when we dig water, we do not produce it, but we bring into view that which has been distributed by gathering it together.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>This appears to occur not in one way alone but in very many. And this difference would seem to be the greatest. For some things are by themselves and with nothing in a substrate, whereas fire—at least that which is apparent to the sense surrounding us, whether it be counted as the same light or not—if indeed the light is apparent as in air at least this and in water, but if not, then at least the fire of the flame and of the ember is in a substrate; for the one is burning smoke, and the other something earthy and solid. Similarly also those things in the celestial bodies being burnt out and those in the earth; for all are either a combustion of such-and-such air, or of air together with moisture and earthiness, or of all or of the two. Simply, always and everything burning is as in its genesis and fire in the form of motion, and in coming into being it is somehow destroyed, and at the same time as the burnt residue remains, it itself perishes.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>For this was also that which is said by the ancients, that fire always seeks nourishment as not expecting to remain itself without matter. And it seems absurd first to say it and to call it a kind of principle if it cannot be without matter; for it is neither so simple, nor prior to the substrate and the matter, unless some such nature exists in the first sphere itself so as to be unmixed heat and pure. But in such a way it would no longer burn; for this is the nature of fire. Unless, however, there are more and different kinds, and the first is pure and unmixed, while that around the sphere of the earth is mixed and always according to genesis. And whether the principle arises from that one by its genesis, or from the substrates when in such-and-such motion and disposition toward one another it arises, as we have just been saying, or from both?</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>For this kind of motion and alteration toward that of the hot also leads in some way to nature; for the sun is the creator of all these things. Again, if the nature of the sun were some form of fire, this would have the greatest and largest difference, being a kind of principle and reaching over all things; for both the light from this and the generative heat in animals and plants [arise]. Furthermore, the capacity of this earthy and burning fire to be produced through this [is possible]; for many, including those who burn, assume that the radiance is from the sun.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>But if it is not fire nor the light of fire, this is indeed marvelous and requires an account; but if the heat is not by this and through this, then that is evident as being in some substrate, both the fire and the sun's heat. Yet this too is absurd again if the principle and the first [thing] are in a substrate; for the hot and the power of this are a principle. For this is more common, extends over more, and is more sovereign than alteration and physical genesis. But fire, as has been said, is generative of itself but destructive as toward all others, from which it is also evident that the nature of fire and of the hot are different.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>We call it fire when, in the earthy and airy [elements], a caustic heat is produced from dry exhalation, which it is not possible to exist in moist things, except as we say it burns flesh. But these things seem to lead us toward a greater investigation of the substrates, which seeks the first causes.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>For it seems that they take the hot and the cold as being like certain affections, not principles and powers. At the same time, the nature of those things called simple is a kind of mixture and exists within one another. For just as it is not possible for fire to be without air or some moist thing and earthy thing, so neither the moist without fire nor the earth without moist. The sign is this: for the one is solidified through compression, and the other would not hold together if the moist were left out entirely and in every way. Therefore these things seem common and in need of a definition as to how exactly the simple things ought to be spoken of.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:1">
+<p>But those things prior to these, having been mixed, have greater investigations, as we have said. That point is evident from everything: that the nature of fire has most peculiar and most numerous powers, just as was discussed at the beginning of the discourses. For the very fact that it is manifold and distributed in all places indicates a peculiarity of its nature. For indeed nothing else is so manifold, nor irregular in its powers, nor different in its nature itself, nor has it reached into all places and been apportioned among them. Leaving therefore the greater and the prior things, we must attempt to speak concerning the lesser things, beginning from its genesis by itself and its destruction.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>Concerning these, one should take into account what was said slightly before, which is also evident to sense: that its nature and the whole are somehow in a substrate, being altered and suffering. For if this is posited, both genesis and destruction would be successful. For it generates by always producing more of that which is caustic and made similar. It happens also for a certain loss of it to occur when the moisture of those things previously fired is consumed. It destroys when the greater is placed near the lesser, whether by removing the nourishment or thus exhausting the principle and wasting it away by prevailing. For neither is anything caustic without moisture, nor, while this exists, if it does not have the power being worked upon.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>Similarly, however, extinction occurs by means of suffocation. For here also, having been gathered together, because the heat does not flow away, it withers and dries out the principle, as if producing a certain pressure and a choking. Therefore, the name "to be suffocated" is not used blindly regarding fire; for in general, air having been condensed would be able to do this, and even more and more quickly if it had been heated. For through the same and similar causes, in the sun fire burns less than in the shade, and lamps appear as fire burning less and are extinguished entirely if they are placed above the flame; for here also the greater withers and obstructs the principle.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>Conversely to this, for the same and analogous cause, things being burned are burned up more quickly in winter than in summer; for summer makes the fire weaker, just as the sun and the light of the fire itself do, whereas winter gathers together the coldness of the surrounding air, and everything having been gathered together is strong; therefore also the light in the lamps appears to be greater. In general, power having been composed and gathered is stronger in every respect, just as weight is; for it becomes greater.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>Many such things can be observed regarding the heat, for example, that the oil-rubbing rooms and the baths are hotter in winter than in summer, and in north winds than in south winds; for in winter the heat is contracted and is enclosed by the surrounding air. And bodies also ripen the fruits more and are generally stronger in winters, because the heat has been gathered together and surrounded.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>From this cause also, the cold in some places seems to do the same thing as the heat, both simply and in extremes; for they say that the frosts ripen the fruits, and that both the heat and the cold burn, not speaking truthfully. For the cold burns and ripens in this way, not primarily but by chance, because it contracts and brings together that heat which is working there; and being greater, it is more strong.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>The same cause explains also why they pour cold water on those who have fainted, since the affliction is cold; for it brings together and prevents the heat from escaping, the pores being blocked and the surrounding area pressing down; for it is necessary for this to be gathered and recalled. Therefore also some order that the breath be held for those who are fainting; for the interior is warmed at the same time, and the falling sweat releases the fainting. And warm things are cooled less in the shade than in the sun because that which stands around is colder; for the heat is more compressed.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>And the waters from the earth are warmer in winter than in summer for the same cause; for some also bubble up more. But water being heated does not bubble over in the same way in summer, or rather it is heated as it were, because bubbling over is a casting up of bubbles; these cannot be lifted in the same way because of the coldness of the surrounding air; for this presses and as it were cuts off, therefore they also collapse quickly and at the same time become smaller in both number and size; in summer the opposite occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>That it is powerful to bring together and gather the heat is evidenced also by the melting and the breaking of those things which are thin and cast; tin and lead already are to melt in the Pontus when there is ice and winter is early, and copper to break. This is evident as being because the moisture is breathed into by the contracting and converging heat. For the air breaking through causes the rupture.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>And under snow there is a fermentation of the earth, and a generation of certain animals in the snow itself, and simply the change of all things in the earth, beginning from the waters. Since the exhalation and the steam are greater not only because of the appearance but also because of the gathering of the heat and because of the counter-pressure while the earth is being moistened. This, therefore, is evident in many things, that it is more powerful when gathered and becomes weaker when dispersed.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:2">
+<p>And one thing among those under this is also the remaining of the fire having been hidden; for the ash covers and prevents the air falling upon it from without from extinguishing, for the cold extinguishes, and prevents the outflow of the fire from occurring; for in this way it is withered as the moisture is consumed; nor does it allow light, if there is any, to gather together as in the case of the suffocating, but rather to have a sufficient passage. But that which seems to be opposite to this, because not having been hidden it is destroyed more quickly whether by those removing the ash or by those taking it away, is not opposite; for because of its smallness it is able neither to prevent the air from falling upon it nor again to go into the outflow to such an extent as to defend itself and prevail against that which falls upon it, which if it were naked it would do more; so it is naturally consumed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>For there are more destructions of fire; one as if a natural one from the consumption of the moisture and simply of the combustible; for then it as if wastes away and withers. And those from without. Of these, one kind are those by like things which we mentioned a little before. Others are by cold and moisture, which seem more common than those by the like; for opposites are by nature destructive of opposites. Therefore also the falling cold extinguishes the ash-covered fire.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>And the moisture, being both warm and cold, penetrates and destroys the source; since even that which is by nature combustible, as the fatty is, is destroyed when flowing over in greater quantity than is sufficient. Also that of the flaming […] and by a magnitude of wind; for this also is extinguished being destroyed, and not as if prevailing by the greater motion but in some way being destroyed and there the source.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>Therefore also when something is placed over the lamps they are extinguished less; and those which they now make of copper, which they use upon the lamps, the whole is not even extinguished unless a wind arises in an improper place; for having no passage for infiltration it does not touch the source; and as long as this remains, just as a spring of water remains, so also the flame.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>It is also extinguished if someone covers it over everywhere and if he gives no breath of air; for this reason also they hide it in ash, being cautious of this; for being prevented from flowing out, it is pressed within itself. And if someone presses down torches or coals as also lamps, they are extinguished; since that which is in large lamps is extinguished for some such reason; for the air, being thick and motionless, it suppresses and presses as if it were something solid which the fire is not able to pass through; for it seeks a void toward which and in which the flame is.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>For this reason also the air causes suffocation to those working because it is both thick and calm; for it does not give way to the exhalation. Therefore also they make ventilation shafts so that it may be thinned by motion and, while changing, may give space. That the thick air is difficult to breathe is evident both when stated simply, but moreover they testify that the misty and murky air is so. And one might assume such causes for these.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>That the destruction of the source is the most primary cause for extinction is also evident from there. For burning pitch is not extinguished by water, but oil extinguishes it because it penetrates more finely toward the source; although it is most combustible. But whenever it seizes and presses this, it has extinguished it, just as also lamps when flowed over in greater quantity; and again vinegar is more extinguishing than water for the same reason, being the warmest of the liquids; for it enters in most and most abundantly so as to touch the source. For it is not because it is cold that the cold thing extinguishes in every case—this is clear since even boiling water does—but because it closes off and captures the source.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>When both are combined, therefore, the moist and the cold, they destroy more; for destruction occurs to opposites by means of opposites. For fire is hot and dry. Nevertheless, each when separated is also destructive. For air, in that it is cold, extinguishes, and water, in that it is moist. And these seem to occur as certain natural opposites by means of opposites, but that which happens by itself is contrary to nature; yet it is not contrary to nature for the lesser power to be dominated by the greater.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>But things that are naturally destructive also destroy by means of excesses; since until a certain point, while receiving symmetry, they increase, such as the moist, which makes the burning thing itself, and the cold, which compresses it and makes it stronger. And the wind, by its motion, fans and invigorates the fire. Therefore also lamps consume more oil in winds; and woods are burned up more quickly when the motion becomes more intense and greater, whereas that which is greater and asymmetrical extinguished it.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>And for this reason the lamp is extinguished when blown upon, but woods and coals are ignited; for the former cannot receive symmetrical wind, while the burning thing, possessing also a combustible nature, does not need the breath from without. For that which is in the lamp, being thin and dry, draws to itself the moisture and the oil itself which is burning. But the coal and the wood are unable to burn unless they are blown upon because of the earthy and solid nature; for the pores of all such things are dense, which the wind penetrates and makes a path for the fire, and it happens more so in whatever proportion, greater or lesser, it falls upon them.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:3">
+<p>For this reason, sometimes breaking the coals and bringing them close to one another, they blow upon them. For from small things coming together, as if in streams, the flame also arises. Therefore also the fire-sticks by friction do this same thing. And taking thin embers for the woods, they blow upon them. And the coal itself, when blown upon, is ignited more and more quickly, just as in the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>This, therefore, would not seem to be without reason, that spirit cooperates with spirit, for fire is as it were a nature of spirit. But since the combustible and the fiery are greater and always differing, for this reason also their powers are different and not such that one can do what the other does, for example, the coal to illuminate as the flame does, nor this and the lamp similarly, nor likewise that of the green and the raw; but by how much it is purer, by that much more, not having earthy or watery matter opposing it, from which smoke and the exhalation arise.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>For this reason also the flame of the green is redder than that of the dry, because the former has more of that through which, by differing, it takes on the color, just as the sun when the air is thick. The coal, however, does not produce a flame except a small one because it does not have much moisture having been exhausted; for this flame is produced by firing.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>Given the mentioned irregularity, it is already reasonable that some things heat the less hot more and faster, just as the flame of the reed heats the water and the humans more than that from the woods; yet the hottest fire overall is that from the most solid, and the coal heats in a basket being most solid. And the heat of the sun is blackened by bodies, but that of the fire is not.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>Of all these and such things, one might attribute the cause to thinness and thickness; for that of the reeds heats the flesh and the water most quickly because of the thinness and density. For it is thin because it is light, and dense because it is continuous. The thin is penetrative, and the heating occurs through contact and mixing; and the flame overall is more penetrative than the coals, and at the same time the flow is greater and more concentrated.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>But perhaps the whole of each is not heating because of these same things; or if it is, they do not have it in exactly the same way nor is each alike, but the coal is the most solid, and the flame is the thinnest and densest. Therefore the flame heats some things more because of these things, but then it does not burn them in the same way because it is thinner and weaker; for the fire in the earthy and solid is hottest, not flowing away in the same way but being contained, and having the caustic quality because of heat.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>Solid bodies are more caustic when heated because of hardness, just as iron, copper, stone, and potsherd which by nature are almost coldest, for in them the heat is most contained and preserved, so that they are reasonably most caustic to the flesh. At the same time, the flow of the flame also produces a certain change, which is why those moving their hands in the flame are not burned acutely; for the motion of the hand being faster and at the same time changing the parts prevents the burning; for it does not burn unless it remains at the same place for a time.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>For this reason also those walking in the sun are burned less than those sitting, and those running even less than these. At the same time, perhaps the rushing of the air resulting from motion produces a certain cooling along with these things. And it also has great differences for meltings and for boilings and other such things relative to the underlying materials, for instance, by how much the heat is softer or not hard, or then by how much it is more intense and more concentrated; for from the soft and fluid things the heat is softer, and from the hard and dense things it is more intense.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>For this reason also physicians burn boils with chaff; for the heat from this is most soft. Similarly it is in cauterizations and in ointments; for they seek the heats from such things. Almost all other arts are likewise according to proportion. Those which are as a softening or a melting or even a certain dissolution little by little, pursue that which is thin and soft. Those which are as a more violent use, as in the art of the coppersmith, pursue that which is most intense. For this reason also they take the coals that are most earthy and most dense, and some they make compressed for the sake of the strength, and further they use the natures; for in this way the heat is more intense and more concentrated when the spirit is condensed.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>In this kind then is also that problem that the sun blackens the flesh, but fire does not. For it happens that the heat of the sun, being thin and soft, is introduced little by little into the pores and as if it evaporates and burns the surfaces, for which reason it is painless enough to be endured; but that of fire, being thicker and more intense, penetrating more, makes a redness immediately upon the rising of the blood, and afterwards does not remain; however, if someone uses this more intensely and burns through, it blackens; for those things burned by fire and all things burned through are black.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:4">
+<p>For this reason also the blisters have in some places a certain such color as when fire is extinguished, just as in coals; for nothing is black without moisture, but when everything is burned through, it is white and ashy, just as also the bones. As for that which is said concerning pottery, that fire blackens the pottery but does not blacken the flesh, it is either not true or not similar; for a certain mixture blackens, namely the unlit fuel and the smoke that carries up the pottery, just as also the woods and the walls; since it happens in a similar way also to the coals. For the smoke sinks in, carrying up much earthy matter; and at the same time not all the moisture is burned away because it does not penetrate. And for this reason they are heavier than the others; for when such an exhalation is carried up, it is drawn by the breath and penetrates far. For this reason also it makes heavy the heads and all the bodies. These then are these causes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:5">
+<p>If however the heat is placed entirely in heterogeneous things, such as wet and dry, the difference becomes even greater; for each of them cannot do many things that the other does, without the heat seeming to be weaker; for example, boiling water, being hotter according to the saltness, is not less than the flame, yet it does not melt quickly. And again, fire cannot draw out the moisture little by little, nor condense and thicken it, but because of the dryness it makes the pores dense, just as the ears.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:5">
+<p>In the same way also if something else needs to be softened or thickened by soft heat, the moisture, being mixed, softens. For this reason also when the air is nearly dry, it burns the fruits; and where by nature this happens always more, unless the soil helps by flowing through and providing moisture or dews fall; in this way they receive both nourishment and digestion at the same time.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:5">
+<p>For toward such things, heat is useful in moisture and with moisture, but for meltings the moist is useless. The cause is that the meltable, being by nature of water, requires dry heat for dissolution; for the like is impassive under the like. At the same time, also the asymmetry of the pores opposes receiving it; for it is large-parted. It is not possible for the heat to enter having been separated without the moist; and it is still weaker so as to penetrate the pores while those on the outside are dense and continuous. For this reason, dry heat is suited for meltings, and it itself taking a certain symmetry; for if it is greater, it burns away; and those things it burns away entirely before bringing them to dissolution.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:5">
+<p>Some things, however, require such heat as occurs in that which is thinner than water, just as the linens and the warps that are to be boiled; for these, being warmed through by the steam, receive the boiling while the alkaline substance is simultaneously mixed in, which is also useful for strength. Some of the edible things also will be boiled thus, those wishing to escape the moist, whence the name "steaming" is not poorly placed. For they enclose the steam by wrapping and surrounding it, so that this is a third distance from the first and a third genesis; for the moist becomes hot from the dry, but this from the moist; except that the former is somehow mixed with the fire, while this is separately secreted and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>The heat existing in animate bodies, being mixed with more things and in a manner peculiar, becomes as it were living and already generative of like things. Yet prior to this is that from the sun. For this also is generative of animals and plants, not being unmixed with the air but rather occurring within this very air, having a certain proportion of softness and fineness for the purpose of generating, not like that of fire which is hard and scorching. Therefore also seeds, when scorched, do not sprout, but when warmed by the sun—for some say concerning Babylon and still the hotter places that they leap upon the field just as those that are scorched—they generate and sprout. Thus fire or the hot has such differences and such kinds, both in itself and with others and being mixed in others.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>From this cause, perhaps, that perplexity is also resolved as to why the belly melts coins but boiling water, being hotter, does not melt them; for indeed the moist, as was examined, is altogether a hindrance to melting, and at the same time, because of softness and bulk, it is unable to cut or penetrate the pores. The heat in the belly is drier and more earthy, since the moist is always separated and recedes toward the bladder.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>And again, why of those things burned in fire the residue becomes dry, whereas the stone in the […] circle from which they make funeral urns, and wherever such a thing is elsewhere, vanishes everything and makes ash within itself. For here also the heat differs; for since the stone works by the heat and being hot by nature, it is a sign that dust comes from it. Of the hotter thing, however, it is to divide both quickly and into fine parts; for the hotter and more kinetic, such as the flame, is quick, and the more finely-parted into small things because it penetrates through everything. Such is the heat in the stone.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>since the air that is enclosed in the containers also does this and dissolves everything into ash, but more slowly after being heated; but the heat in the stone is weaker than that of fire but finer, while that of the air which is enclosed together is hotter but less fine; so that the one divides more quickly and the other divides into finer parts more slowly.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>since that which is more corporeal and denser, having been heated, is hotter, because of this wherever the air is thick and most turbid, frosts and heat-waves occur more, so that some places are coldest and most heat-wave-prone; for the air, having been heated and retaining the heat within itself because of the thickness, burns the place. Such breaths are very many; and if a most hot wind also falls upon it bringing air, they burn.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:6">
+<p>for the same reason also of those things to be boiled the thicker ones are hotter, just as milk and generally the liquids of water; and if you place something upon the water it is heated more quickly than plain water; for it opposes and prevents the heat from escaping outward, like those things that are put on as lids, and having been heated at once it transfers the heat. For everything having density is able to do this because of the retaining. For generally, as is often said, that which is fine and fluid, itself not remaining and furthermore being small-parted, does not burn in the same way; but that which has the opposite condition burns more because of the accumulation and becomes stronger and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>Of the flame the middle is always whitest and purest, but the lower and the furthest are more reddish and blackish. This is most apparent in lamps because this is most unmixed with the fumes; for that which is at the mixture itself and at the lamps, since the fumes are carried toward this, naturally blackens more; but toward the tip a confluence occurs, as it were, of that which is already ending and at the same time seizing the air; for all the power and the carriage of the flame is upward, why also the smoke is carried most by this.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>Perhaps that is not badly [stated], unless it be truer that neither in the way it is produced is it yet [the same], nor in the way it is destroyed is it still similar; for from below it is produced and from above it is destroyed by the air, while the middle is as it were pure and clear. Therefore also through this [part] things are seen through, but the things above obstruct, both because of the converging into a point and because of the motion.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>It is questioned why the shape of the flame is pyramidal. And Democritus says that the extremities themselves, by being cooled, are brought together into a small space and finally are tapered. Others among the ancients [say] that it is constricted by the motion of the incoming spirit—for the part above the flame is weaker and in the greatest motion—but not by being cooled, for if it were by being cooled, those below would need to become likewise; and others neither one nor the other of these, but rather are tapered by the motion or the cooling.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>The motion of the incoming air is entirely ridiculous to these [people]; for the fire is moved by it and moves the air more than it is moved by that by pushing; since even when there is clear weather the sharpness of the flame is no less. Furthermore, the swirling is absurd, as if some hollow and numerous things were watching. This must happen equally from all sides, and rather when the spirit is greater. Now in the gusts of wind the flame is most sharply cut off, as if not being obstructed by the spirit which obstructs the upward carriage but instead it is enveloped and thrown aside.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>This, therefore, besides not being true, is not very intelligible. But if fire is in some carriage and flow, and always of flowing things the termination is into a lesser [amount] provided there is no other inflow, it is necessary that while extending into the larger space and maintaining the continuous, it narrows more. So this could be the cause of the flame regarding its formation; for the beginning from below is strongest and greatest, and after these things it is always lesser and, as it diminishes, weaker, while preserving the continuous.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>which is evident in the case of waters, which would waste away if other streams did not flow in from outside. For when the source is abundant and concentrated, the nearest part is the greatest, then always lesser and lesser, and finally it fails; but if a place being concave or otherwise uneven should cause a concentration or a dispersion into a greater [amount]. This is not the case regarding the air and the flame; for the former is uniform, and the flame is carried by itself but not through the curvature of the places.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:7">
+<p>A similar and perhaps no less appropriate thing occurs in the case of plants; for their growth also reaches toward the thin and toward the sharp, happening by the carriage of the warm until, having taken other beginnings within themselves, it produces the growth of the buds and branches. But if the surrounding environment also obstructs something and removes it as is likely, it does this not in the manner of being moving but in the manner of being cold. Clearly, more is removed and it prevails more over that which is weaker and extended further. And regarding the shape sufficiently</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>Destructions are produced by more of the fire; one should attempt to refer each of these separately, for example such things as these. Why do those things which burn the flesh not burn the belly nor the mouths in the same way? Why do some, taking lamps into their mouths and extinguishing them, not be burned? Why do those who press more strongly upon skewers that have passed through fire be burned less? For this reason also those who walk through fire say that they do this with the other things for which they prepare; and why are burns restored by the warm and does it prevent blisters from arising?</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>For all these things, even if something similar to this falls into those causes, pertain either to the lesser being destroyed and withered by the greater and to the compressing and withering of the origin. For this is what the mouths and the belly and the pressing do; for it does not allow to flow away, and that which does not flow away burns less; for in this is the power; since these, both by pressing and by shifting the coals, extinguish them by the counter-pressure.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>But the powers of the liquids are more extinguishing by penetrating most especially into the origin, as was said concerning vinegar. If however something slippery is mixed with it at the same time, it is even more so; for one is able to make a way through, and the other is as if it smears and coats. Therefore they say that it is most extinguishing if someone mixes vinegar of egg with the white; for the one is slippery and the other penetrating; and that this helps most especially against the fires of the machines.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>If however, along with such moisture, the cold is also added by nature and this cooperates toward the extinguishing, which is also the case concerning the salamander; for the animal is cold by nature and the flowing moisture is slippery. And having at the same time a certain thickness of this kind, so that it reaches further. A sign is also that the waters become destructive and the fruits if it is mixed into them, and more so when it is dead.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>Furthermore, the slowness of the flow also cooperates; for by remaining for a longer time, it extinguishes more. And the extinguishing does not occur if the fire is of any size, but if it is proportionate to the nature and the power, and if it does not linger over it, it is rekindled again. Consistent with this is also that things which are slimy are not burned, which is why some people smear themselves with such things so as not to suffer; for indeed the slime is cold and slippery, so that because of the thickness it does not accept [the fire] and because of the cold it extinguishes. Therefore, these are the causes of these things.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:8">
+<p>As for the fact that burns are not raised, if something else of this kind occurs, the greater heat prevailing over the lesser and drying up the resulting fusion from which the blisters were said to arise, and withering and contracting the beginning. And the extinguishings of each thing are from these.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:9">
+<p>Why is it that from woods fire arises even if fire does not leap out, but from stones it arises less when fire leaps out? But this is not true, for from [stones] it arises more and faster. Nevertheless, that cause is to be assumed, that wood immediately has related things within it that are combustible; and even if it does not have such things, it is burned faster because of weakness; but the stone does not have this, being dry. Therefore, to that which leaps out, they bring something already ignited.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:9">
+<p>But fire-sticks are ignited better in northern than in southern woods, because being drier they are heated faster and by less friction. For this reason it does not happen from any random woods but from certain specified ones; for there must be a certain proportion. As for the best, some say the hearth-board is from cedar, and others from that which is called athragene, and the drill from laurel; for the thing doing and the thing suffering are not made from the same, but immediately from different natures. Those from rhamnos are also good, and more so for the hearth-board; for it is necessary for it to be dry and sapless and to have a certain hardness, so that the friction may be effective; and the drill is to be more passive, which is why laurel is best; for being passive it works with the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:10">
+<p>Since there is no heat without moisture or some effervescence, for this reason dust burns more than when water alone is poured upon it; for it is fuel for the remaining fire as if it were a torch; and neither that which is very old nor that which is smooth, but that which is recently burnt and granular. For in the former time has removed it through respiration, and the latter, being too finely particulate, has very little, and being small the fire is weak.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:10">
+<p>It seems that the matter concerning the Phoenician gypsum is also like this; for they say that when it has been burnt and extinguished it burns. For it makes no difference whether it has the heat innate or acquired from without. The burnt nitrum also appears to have such a power in the process of being dug; for when a little water is poured upon it, it heats and produces a sensation according to the touch. Always there must be a certain proportion in all such things in order to prevail.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:10">
+<p>For this reason also the wine that is poured upon the flame, as is the case for those making libations, flashes, and so does the sea when they extinguish it, and if the water is less; for being contracted and gathered it is stronger. In the burning pitch it is more so because the flame is more intense and greater, so that it even leaps out and burns down houses; for that which falls in, having been strengthened, is separated and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:11">
+<p>A sound is produced in things being burnt because the hot and the moist struggle, which happens during extinction; for a certain air is the thing making the sound upon evaporation both here and there. These things are also to be seen in lamps when the oil contains water; for the water extinguishes. And the leaves of the laurel and the myrtle and other such things leap because of density and because of having much moist; for much is evaporated and it does not pass through because of the density, which is why there is also the sound.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:11">
+<p>Likewise also the woods being burnt, some are ruptured and leap, while others produce a certain continuous sound. Some call this the laughing of Hephaestus and others the threatening; for always also here, when the moist is divided and carried away with violence in a mass, at times rupture and leaping occur, and at other times a continuous sound and flaming. This also the fire does in a certain way in a pit where there is air as if</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:12">
+<p>The smoke causes less distress when the same fire is present. Therefore also those besieged in caves by smoke, if they have fire, suffer nothing; for the fire extinguishes the heat in the smoke. Since it is the nature of the greater to wither the lesser, and when extinguished the smoke is also destroyed. Therefore also the sun, like the fire, helps toward not smoking. But that which is in a confined space and falling upon it, it burns out. Because of this also those near the fire are less disturbed; for it does this and carries it up and pushes it further away.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:12">
+<p>Because of the same thing also much fire is smokeless because it flames and is strengthened by there being much fire; for when that which is burnt is greater, that which is smoked is lesser, having been consumed or incense-burned. And upon dry woods placed densely, coals cast on from above make it more smokeless, because all the smoke is burned out, falling immediately into the fire and being locked in by the density.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:12">
+<p>But those woods are difficult to breathe that are green and those that are crooked and those that are ribbon-like, such as the date-palm; for it is necessary for them to be easy to kindle and easy to be divided by the flame. Therefore also those of the non-splittable woods which have been split are more easily burnt; for the bark prevents it. And if someone moves and rearranges things that are burning, they become more smoky, because it happens that some of the turned things are extinguished and others are not burnt when the fire just falls upon them, but instead all smoke; and some of those that are easy to burn, having been stripped of their bark, become much more combustible, such as the olive trees. Therefore also they say that one must not blow for a long time unless there is a multitude of woods. The acridity of the smoke is according to the moisture of the wood, therefore it is acrid from the fig-trees; for it is most fruity. But that of the reed and the pine is not biting because it is thick and oily, like the smoke of the fig-tree? not having anything rough and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1">
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:13">
+<p>That whereas from the light of the sun they ignite by reflection from smooth surfaces—they mix in the under-burning—but from the fire they do not ignite, the cause is both the fineness and that it becomes more continuous when reflected, while the other is unable because of the lack of similarity. So that that which, by the accumulation and the fineness, penetrates into the burning is able to burn, but that which has neither is unable. It ignites both from the polished stone and from copper and silver having been worked in a certain way, not, as Gorgias says and some others think, because the fire goes away through the pores.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:13">
+<p>Those who have been burned are warmed little by little, and those who are washed are poured over with lukewarm water first so that, as it penetrates, it may spread through. For that which is excessively hot abruptly closes the pores, and that which is surrounding and compressing creates a shudder, and it prevents [the heat] from exiting; so that the burning does not cease, but one part is scorched and the other is cooled, just as also in the case of things badly cooked; for here too the outside is burned while the inside remains raw, because the pores are thickened and do not allow passage. Therefore they seek both softness and a certain symmetry for cooking, and they say that to cook well is more laborious and more an art than to boil.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:13">
+<p>Now coals become black because the smoke is enclosed within them, which, being black by nature, dyes them. Therefore those that are prepared are blackest; for they burn in such a way that they are extinguished while smoldering and giving breath little by little; for if it be consumed by flame, it burns away and changes into ash. And the smoke is black because it is composed of moisture dissolved into spirit and earth, and the spirit being black; for the air is by nature black. Until therefore they have fire, they appear red; for through the black, the white appears to be crimson, just as the sun through smoke and mist; therefore also the coal of the flame is redder, for the smoke that is given off is thinner while the earthy quality still exists in the wood.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg0093.tlg005.kit-eng1:13">
+<p>Therefore this is also less transparent, since it is more smoky than the flame itself and than the red woods of the green ones. When they are extinguished by suffocation, with the smoke being enclosed and extinguished, they become black for the reason mentioned. The residues are most dispersed because the spirit of the fire is taken away; for fire is most spiritual. But concerning these things it has been spoken sufficiently up to now. More precisely again in other works we shall speak about them.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

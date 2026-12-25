@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistula (development)</title>
+<author>Niciae Epistula</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0046.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 786 source words in 3 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="786"/><measure type="passages" quantity="3"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/404/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0046.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0046.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 59b6dfcd8a2ccf45d092e858fd2a52c0e029847bbad82c2c5b3f7372e08de3e4, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 9a14d5bde6ce3049, chunks bbce98736d628608, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0046.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0046.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0046.tlg001.kit-eng1">
+<head>To the Athenians.</head>
+<p>As for the things previously done, O Athenians, you know them from other [many] letters, but now, having learned these things no less, it is time for you to deliberate on the situation in which we are. For after the Syracusans, against whom we were sent, had prevailed in the majority of the battles, and after we had built the walls in which we are now, Gylippus the Lacedaemonian arrived, having an army both from the Peloponnese and from the cities in Sicily. And in the first battle he is defeated by us, but in the following one, having been forced by many cavalry and javelin-throwers, we withdrew into the walls. Now therefore we, having ceased from the circumvallation because of the number of the opponents, remain quiet (for we would not be able to use the whole army without wasting a part of the hoplite force for the guard of the walls), while they have built a wall parallel to us, so that it is no longer possible to circumvallate them, unless someone, coming with a large army, should take this counter-wall. And it has happened that, while appearing to besiege us, they themselves are rather the ones suffering this, as far as the land is concerned; for we do not venture far into the territory because of the cavalry. Moreover, they have sent ambassadors to the Peloponnese for another army, and Gylippus goes to the cities in Sicily, both to persuade those that now remain quiet to join the war, and from those still to bring, if he is able, both a land army and naval equipment. For they intend, as I understand, to assay both our walls with the land force and by sea with ships. And it will not seem terrible to any of you that this is also by sea; for our naval force, which they also know, first flourished in the soundness of the ships and the safety of the crews; but now the ships are decayed, having already sailed for so long a time, and the crews are wasted. For it is not possible, having hauled up the ships, to let them dry because the opponents are great in number and those of the enemy are still more numerous, always providing the expectation that they will sail against us; and they are clearly inexperienced, and the attempts against them and the power to dry their own ships are greater; for they do not board others.</p>
+<p>For to us this was barely possible even from a great abundance of ships and not being compelled, as now, to guard them all; for if we remove anything, even for a short time from the guarding, we will not have the necessary things, which we are already bringing with difficulty from the city of those people. The crews, however, were ruined for this reason and are still now being ruined: of the sailors, some are being lost through skirmishing and capture and long exposure to water by the cavalry; and the servants, since we have come into opposing territories, desert, and the foreigners, those who came under compulsion depart immediately toward the cities, and those who were first enticed by a great wage and thinking they would make money rather than fight, since they see both the naval force and other things standing against the enemy contrary to expectation, some depart on a pretext of desertion, and some as each is able. For Sicily is large; and there are those who, trading themselves, having persuaded the trierarchs to take Hyccaric slaves on board in their place, have removed the precision of the naval force. I write to you knowing that the peak of a crew is short and few of the sailors both launch a ship and continue the rowing. Of all these things, the most perplexed was both that it is not possible for me to prevent these things from the general (for your natures are difficult to command) and that we do not know from where we shall replenish the ships, which for the enemy exists from many places, but it is necessary, having come with what we have, that the things existing and those being wasted should become so; for the cities that are now allies, Naxos and Catana, are weak. If however one more thing should be added for the enemy, so that the districts of Italy that feed us, seeing in what state we are and you not having come to our aid, should go over to those people, the [war] will have been decided for them with us being besieged and helpless. I would rather have sent other things to you concerning these, but certainly not more useful things, if it is necessary that you, knowing clearly the things here, should deliberate.</p>
+<p>And moreover, knowing your natures, since you wish to hear the most pleasant things, but later bring blame if anything not similar should come out to you from these matters, I considered it safer to declare the truth. And now, as regarding those things we came for first, neither the soldiers nor the commanders have become displeased with you, do not hold this opinion; but since all Sicily is being shaken and another army is expected from the Peloponnese, deliberate yourselves already whether, since the three here do not suffice even for those present, it is necessary either to send these back or to send another army not smaller, both land and naval, and not a small amount of money, and for me some successor, as I am unable to remain because of a kidney disease. I ask that you grant me your understanding; for whenever I was strong, I did many things well for you in the commands. And what you intend, do immediately with the spring and not with delays, as the things of the enemy, those in Sicily are being provided for with difficulty, and those from the Peloponnese are more leisurely, yet, if you do not attend to the plan, they will either deceive you as they did before, or they will be destroyed.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

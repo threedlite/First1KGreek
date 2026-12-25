@@ -1,0 +1,1107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Phalaridis Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0053.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 18,941 source words in 161 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="18941"/><measure type="passages" quantity="161"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Epistolographi Graeci</title>
+                        <editor>Rudolf Hercher</editor>
+                        <imprint>
+                            <pubPlace>Paris</pubPlace>
+                            <publisher>A. F. Didot</publisher>
+                            <date>1873</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/408/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0053.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0053.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4b576b9fafb2aad4b89da820e8be34a1f74352e540f0e9b01ac9a1350a3edb41, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units ac88369f019c94bc, chunks 7d46c06ed927cbc0, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0053.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:1">
+<head>α′. To Lycinus.</head>
+<p>Polyclitus the Messenian, of whom you accuse treason before the citizens, cured an incurable disease of mine; and I am not unaware that in bringing this news to you I bring grief and tears, for not even Asclepius himself, the pious leader of the art, with all the gods, would have been able to cure you. For while the art treats the illness of the body, the disease of the soul is cured by the physician death; which, as the most deserved penalty instead of the many and great injustices—not involuntary ones, as you attribute to me, but voluntary ones, which you yourself have committed—receive it.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:2">
+<head>β′. To the Megarians.</head>
+<p>I do not blame the ingratitude of those whom I have often benefited, because you have borne false witness against me while I was judging concerning the boundaries toward the neighbors; but I accuse myself of insensitivity, because, being repeatedly insulted by the same people, I do not exercise self-control. For you never remember my kindness, whereas I show kindness as if to those who have never forgotten.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:3">
+<head>γ′. To Tyrsenos.</head>
+<p>If those who have done things not according to the law out of necessity must have difficult expectations concerning their future life, as you suggested to the Aigestai, attributing the things concerning me to the providence of the divine, what hopes was it necessary for you to have concerning yourself, you who have not transgressed the law in anything out of necessity, but have acted impiously in all things with deliberation?</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:4">
+<head>δ′. To Lykinos.</head>
+<p>You did not ask correctly among the Deontinoi, as if I were present and able to answer you, who I am and of whom and from where. For just as I know myself to be Phalaris son of Leodamas, of the lineage of Astypalaea, deprived of my fatherland, tyrant of the Akragantines, experienced in wars, unfallen until the present, so also I know Lykinos to be a prostitute among boys, a seducer among youths, an adulterer among women, intemperate in laws, licentious in pleasures, idle in peace, and deserting his rank in war, who will give to me both the public speeches and these things for which I convict you as a penalty, if not sooner, but at least when the Leontinoi deliver you as an exile, wishing to be rid of the war against us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:5">
+<head>ε′. To the Leontinoi.</head>
+<p>If you should terminate the war which you are directing toward us, hand over Lykinos to me without any shame, so that having directed all my anger toward this man I may cease from my wrath toward the city. And I shall use him for nothing more severe than what all of you wish.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:6">
+<head>ϛ′. To Zeuxippos.</head>
+<p>To your son I grant forgiveness because of his youth, and to you because of your old age, although they have done things that are unforgivable. However, if you do not cease from your audacity, neither will youth exempt him nor will old age exempt you, and because of these very things you will be punished all the more, for which things you now are worthy of forgiveness.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:7">
+<head>ζ′. To Euenos.</head>
+<p>Having first formed the opinion to kill your son as a captive who had been seized on account of the things by which he had wronged my admirals, I later changed my mind and have saved him. For I prefer rather to grieve you through the life of that man than through the death of the deceased through his removal.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:8">
+<head>η′. To Sameas.</head>
+<p>Knowing the kindness of your manner and your superlative philanthropy toward all, and that you consider the good fortunes of those near you as your own pains and misfortunes openly and sympathetically, I have written to you briefly that we have won both the lawsuit and the naval battle and the deployment and finally the equestrian contest, so that having heard, as is fitting for a man of beauty and goodness, you may groan without ceasing, taking from your own nature the pains worthy of and appropriate to such great misfortune.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:9">
+<head>θ′. To Cleostratus.</head>
+<p>It seems very much to me to be worthy of wonder, accompanied by laughter, that some are being made prudent by you; for he who applies himself to reprimanding others must himself have been freed from every wickedness. But you, being subject to the vices of those who are admonished by you and to all others, as if ungraspable in wickedness, thus you admonish.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:10">
+<head>ι′. To Lacritus.</head>
+<p>All sympathy is heavily burdensome to you on account of the death of the child, and I, sympathizing intensely, considering it as if it had happened to my own kin, am more burdened, although I employ a firmer nature toward such things because I see no profit even for those who are excessively grieved. But let there be great consolation for you regarding the misfortune that befell him, first, that he died with distinction in war while struggling on behalf of his fatherland; second, that he was deemed worthy by fate to have attained the most beautiful end while conquering; and lastly, that having committed no error, he has sealed his own virtue with death beside his life. For he who is good in living is not evident unless he turns toward the worse; for the fortunes of men, for the most part, prevail, not their judgments; but he who has died unaccused is established in the most beautiful form of glory. Since he has not failed to receive worthy favors of birth and upbringing, and has become beautiful and good until the end, give this as the reward back to him: to bear the grief over him gently and moderately.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:11">
+<head>11. To Megacles.</head>
+<p>And I have sent to you the horses adorned for the contest, and I have commanded that the money be given to Teucer. And if you have need of anything else, do not hesitate to write; for there will be nothing so great among the requests that we shall not grant it in any event to the one who asks.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:12">
+<head>12. To Aglaos.</head>
+<p>We have stored away as a reserve the amount of wealth which God provided for the changes of fortune, not in the folds of the earth, as you suggest, but for those of our friends who wished to receive gifts. You, however, did not make yourself ready for us even for this: that we, according to what is customary among you friends, should have hope even if we are deprived of the leadership. Nevertheless, if not previously, now at least, having received it as a deposit to be guarded for me, do some deed of a friend; for having passed by, we shall consider nothing more trustworthy than a portion of land than the most excellent among you companions, who are no more untrustworthy than dust. While they prosper, even if I myself am entangled with another demon, having been silenced, I shall seem to prosper no less.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="13" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:13">
+<head>13. To Herodicus.</head>
+<p>For another who had fared badly, it was indeed the case to admit nothing to the one who had seen him concerning a defense, so that he might catch the suspect as quickly as possible; but I consider it the work of an ignoble man to entrap the one who is ignorant. Having been forewarned by you, I strongly advise you to guard against the coming defense from us, so that before suffering, expectation may chastise you, and after expectation, the suffering itself.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="14" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:14">
+<head>14. To Eumelus.</head>
+<p>Whether the one who began to neglect the defense appears unjust or is unjust, expect that since the first has happened, the second shall be with us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="15" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:15">
+<head>15. To Teukros.</head>
+<p>Return the ransoms of the captives which you received from the Tauromenians, not doing this favor for me but for Stesichorus. For that man, having requested this from me, lives for the benefit of those who will receive them; however, the gratitude concerning these things given to him has died into forgetful men.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="16" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:16">
+<head>6. To Aristophon.</head>
+<p>Your affairs are worthy of these things which we have sent and of still more and greater goods, but you may not wish to learn mine; for we have nothing better than silence concerning them.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="17" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:17">
+<head>17. To Amphinomus.</head>
+<p>I think that one does not bestow favors when sending gifts to good men, but rather much more receives from them. Therefore, I request that you write not as to one who has bestowed a favor upon you, but as to one who is indebted to you because you wished to receive the things we sent.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="18" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:18">
+<head>18. To Erytheia.</head>
+<p>And I know that I owe you the greatest gratitude, even concerning the common child whom I left with you, Erytheia; concerning myself, because while I was fleeing you remained rather in widowhood than that you should marry someone, although many were wishing to lead you away; and concerning the child, because you became both father and mother to him, having preferred neither another man instead of Phalaris, nor a son instead of Paurolas, but instead of a second husband choosing the solitude regarding the first, and instead of another child saving the one sown by the first. Complete therefore for the husband and the son the gratitude given by yourself to him, until, having attained the things fitting for the times, he may no longer stand in need of either father or mother. I entreat you anxiously after such a request, not as one distrusting a mother concerning a child and these things in such a manner, but as a father fearing on behalf of an only son. You would be able, from the things you yourself have suffered and having recalled the need of fathers concerning children, to grant forgiveness to me sending thus.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="19" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:19">
+<head>19. To Paurolas.</head>
+<p>Above all, O child, it is fitting for you to love both parents and to consider them as of the highest importance; for this is both noble and in another way pious for a son, to remember the gratitude toward those who have begotten him and have benefited him so much. Since you should neglect your father rather than your mother; for the things just toward the growth of children would not be from equals and likes, whether from the father or the mother, but for she, along with having conceived and given birth and nursed, undertook ten thousand other labors, while he, after the child has been nourished by the one who gave birth and has been completed, is entitled to share in the enjoyment, having been tried by no difficult thing.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:19">
+<p>Especially, however, your mother, because of my flights, has labored for your completion more than others, having endured the cares for both alone, so that you also should render the thanks toward both parents to the one mother who has labored in everything. For the things just toward the father will be fulfilled for you through the philanthropic things toward the mother; for I shall demand nothing more for myself, if you show piety toward her; rather, I shall admit that I have received a great portion of benefit from you. It would be fitting for you, rendering thanks to your mother for many things, to make the beginning of a great benefit toward your father.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="20" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:20">
+<head>κ′. To the same person.</head>
+<p>The things from a father to a son you have received justly, Paurola, but in the things from you to your father, being able yet not providing in return, you err; for I hear that you do not attend to your education, which I have often blamed. And I do not seek to receive any other favor from you, having fallen short in this one. But know that if you should wish to bestow the thing beneficial concerning education, it is not the one receiving the favor, but rather the one giving it who will possess it more.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="21" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:21">
+<head>21. To the Messenians.</head>
+<p>Polycleitus, as I understand, the physician, you blame him as having become a traitor to the Akragantines, because, having received me while I was ill, being able to kill, he rescued me from a most difficult disease; and you make the praise of his justice an accusation of injustice, and admitting this you are not ashamed. I, however, marvel more at the manner of his art, because, having been trusted with me dying, he did not seize me as a tyrant, but having shown goodwill to me as a sick man, he saved me. And through your blame he has suffered nothing evil, but through my gratitude he has become wealthy like the first Siceliots. I know, therefore, that through the giving of the tokens of gratitude you all pray rather to be heard as traitors to the Akragantines than as tyrannicides of Phalaris.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="22" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:22">
+<head>22. To Androkles.</head>
+<p>And I have sent with haste to Stesichorus that he be distressed by nothing concerning the slander which those around Euboulus have made against him toward me, and you give me this favor, having become a guarantor for him concerning the fact that I have believed nothing evil against him. For I would rather be persuaded that, by Zeus, I was not even plotted against in the beginning by them, which they have confessed, than that they had plotted because of his poems, but not because of their own wicked deeds.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="23" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:23">
+<head>23. To Pythagoras.</head>
+<p>The tyranny of Phalaris seems to be separated by the greatest extent from the philosophy of Pythagoras, yet it nevertheless prevents nothing, and with these things being so, our becoming kindred, we may take the unstable experience of one another; for it would be possible even to bring together those standing far apart into the same conversation. I, therefore, having learned by hearing the things concerning you, have been persuaded that you are the best man, but you do not judge concerning me; for a false opinion of me grieves me. However, for me it is not safe to arrive to you because of which I am accused of tyranny; for coming without arms and attendants I shall be an easy target, and with arms and a guard I shall be suspected, whereas for you there is all safety, having been freed from danger, both to come to me and to live with me in tranquility.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:23">
+<p>Taking my experience, if indeed you examine me as a tyrant, you will find me more a private citizen than a tyrant; but if as a private citizen, having something because of necessity and of a tyrant. For it is not possible to rule such an office without using cruelty, nor is there in tyranny a kindness that is without danger. Therefore, both for the other things and for this reason I desire to become kindred to you; for I shall be persuaded by you to follow the more civilized path, if the truth shall confirm to the one who will be persuaded the reliable thing toward salvation along with the discourses of Pythagoras.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="24" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:24">
+<head>64. To Thorax.</head>
+<p>Whether I should blame myself for writing indistinctly or accuse you as one not wishing to learn willingly, I do not know; for two myriads of calculations remain to you. But if you seek to be taught more clearly, receive from us quickly those who will teach you in a different way than you would have wished to learn.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="25" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:25">
+<head>65. To Leontius.</head>
+<p>Not now, but already many times I have written to you, to give us no other thanks concerning the woman, whether you think that we have fared well on our part because of the marriage, or that she loves, because of whom you think it necessary for us to bestow favors, from whom the connection of the kinship toward us seems to you to have taken its beginning.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="26" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:26">
+<head>65. To Aristophon.</head>
+<p>Presumption and the lack of resolve of youth have destroyed many men, both of these passions your son has been using. And being wronged by him, I have promised a defense for great reasons which I have mentioned before, wishing rather to show favor to you and not to him; for it is witnessed by many that you possess the highest forbearance toward yourself, which is why I did not think it right to grieve the old age of a father who has done nothing wrong because of the wickedness of a son. For having only this one child, even if he is entirely worthless, you love him because of the absence of another successor; for the goodwill of a father overcomes the vice of a son. If however he does not cease from exceeding limits, and is disobedient both to your commands and to my words, do not be unaware that I shall receive from him the appropriate judgments both concerning myself and concerning you. And so that when the evil has happened to him, he may not pretend to have been unaware of the things written by me to you, I have sent that same thing to him also concerning the same matters.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="27" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:27">
+<head>27. To Antimachus.</head>
+<p>If indeed having you do not repay the loan, you are willingly wicked; but if not having, you commit an injustice, yet that which is involuntary is worthy of forgiveness according to those who reason humanly. And know that forgiveness is a prospect of recovery, not a total remission of property.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="28" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:28">
+<head>81. To Aristomenes.</head>
+<p>Do not assemble for me concerning the wounds with which I was wounded during the war; for indeed I welcome your goodwill and sympathy, but I am so far removed from bearing such things heavily, that even if I came near to dying from them for a short time, since death is unavoidable for all human beings, I would have wished even for fate to be swifter, if indeed it allows me to live for a longer time, to perish in war. For what greater good is there for a brave man than, while striving for virtue and victory, to have exhausted his life?</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="29" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:29">
+<head>108. Xenopeithes.</head>
+<p>I am not distressed by the slanders nor by the opinions which those who do not justly accuse hold against us, and I have suffered this for no other reason than because of knowing that while for others it happened to be so by nature being evil, for me it happened because of a necessity stronger even than the gods. It differs, however, in that whereas I, being a tyrant and having power because of the office, admit it, you, having become private citizens, deny that you ought to admit it to the extent that you have violated the laws.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="30" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:30">
+<head>λ′. To the Catnaians.</head>
+<p>Having found some of your citizens as captives brought to me, who had not one hope among ten thousand of being saved because you were not greatly distressed by their being taken away, I have saved them, not having forgotten the enmity toward you; for I would be the most forgetful of all if I should despise receiving from you a penalty smaller than that of my anger. But when you promise me that which is according to merit, then the magnitude of the misfortune of the evils you have done will remind you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="31" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:31">
+<head>111. To the daughters of Stesichorus.</head>
+<p>Tauromenides, concerning which you write to me, saying that they have an order from their father, when you sought your lives, were not fortunate to encounter any leniency; for they have never been wronged by me, nor did they unjustly bear the war against me, either greater or lesser. Stesichorus is worthy not only to receive from me this favor which he asks through you, that the ransoms of the captives which I collected from them be returned, but even if something greater is possible. For even if he seems to some to have died, which no one thinking rightly would say, for me at least such a man has not died. For the hatred against the Tauromenidai would not be so great as that Stesichorus, having asked for something of those things over which Phalaris has authority, should not receive it. For indeed all men ought to be conquered by him, and more than all me, who among so many myriad men, whom I have tested, have not known a man of more conspicuous virtue. Therefore I have ordered both that the money be returned to them, and by the gods, that I have not given this favor to your father, but rather I consider that he himself has taken it from him.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="32" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:32">
+<head>32. To Critodemus.</head>
+<p>A good work of a friend both you and all those who testify to me more than is moderate concerning courage are doing, having been persuaded that Leontinus was defeated by my plans and actions. I, however, clearly know that the necessary defense was performed by me, and the most fortunate victory was accomplished by chance; for there is nothing, O dearest friend, among men either greater or lesser, which is not confirmed by the tossings of that.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="33" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:33">
+<head>33. To Ctesippus.</head>
+<p>Neither previously, when the Tauromenians unjustly initiated the war against me, did I show gratitude to them after ransoming the captives, nor did I oppose the common law of the Greeks; nor later, returning what I had then received, did I give it to them while benefiting those who were to receive it, which you reproached, but I gave it to them, and having been persuaded by Stesichorus acting as ambassador through the daughters concerning them, I was persuaded. Let the Tauromenians therefore know that they enjoyed what they did for the sake of Stesichorus, even though he is dead; Stesichorus in his own ways, and I, knowing the gratitudes of many and great things toward him, shall not be forgetful even concerning the embassy; for I know that through it, having asked something of me and having obtained it, he benefited the Tauromenians in terms of money, but he benefited me in terms of a demonstration of a kindness which I am distrusted by men to possess.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="34" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:34">
+<head>34. To Polydexus.</head>
+<p>You seem, through the letter, to marvel at the change of my life by far too much, because whereas at other times I was apparent more boldly or as a tyrant, now I am not seen even by those most necessary. I, however, flee all men more than is necessary; for I have found faith neither among some others nor among friends to be steadfast. Therefore, having experienced all things with much toil, I consider the uninhabited wilderness in Libya and the habitats of the Nomads, which are frequented by wild beasts, to be more preferable than life with men. For I would rather, having been driven together with lions, safely dwell and even sleep with all reptiles than with the men who exist now. So much have the many and varied and continuous fortunes handed over to us as experience [and wickedness].</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="35" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:35">
+<head>35. To Polygnotus.</head>
+<p>And I shall cease both from giving anything to you for the future and from writing, Polygnotus; and you also cease from the many praises on my behalf. For while accusing me regarding my deeds, because of which you accept nothing of the things sent by me, you flatter me with words, not even understanding this, that a word is deemed a shadow of a deed among those who are wiser.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="36" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:36">
+<head>36. To Cleomenides.</head>
+<p>Of the gifts, as many as have come to you for the gymnasiarchy, we have sent, two hundred measures of oil and four hundred medimnoi of wheat; and as for those things which are for youth, to your son, both the wine and the writing tablets and the poems of Stesichorus, unless some person should also suspect these gifts to have been sent by the Syracusans on behalf of the tyrant because of newer things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="37" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:37">
+<head>To Gorgias.</head>
+<p>As for the other things of your letter, I consider that they have all been written well, but the exhortation concerning those who are about to perish I now especially consider to be superfluous. For I neither flee the end nor the appearance of the end, considering myself to be prudent; for fate is not legislated by men. And in general, I consider him very simple who examines concerning the things that will be, whether they be good or bad, if he has been persuaded that he is able either to foreknow the future or to guard against it by foreknowing. Or if someone considers that to foreknow is possible, but to guard against it is impossible, for this reason having endeavored to know that which will happen, which will be the same whether one is ignorant or knowing?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:37">
+<p>No, but if someone should say that along with knowing, guarding against it is also not entirely impossible, will he be able both to arrange and to substitute another way, more equitable than that which was foreknown, by which he might be able to end? I do not think so; for such a thing is the work of God, not of man. Having recalled those said to be from Zeus, Aeacus and Minos and Rhadamanthys, and the other demigods, does it seem to you that you are level-headed, since they became neither immortal nor died in any other way than according to the fate of each, whether concerning their lot or concerning an irresistible death or fearing? Therefore, try at least you to have such a disposition in your own thoughts concerning the unseen things, that you should not worry about them at all, since you advised us as if we should not be anxious.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="38" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:38">
+<head>80. To Demoteles.</head>
+<p>I grant you forgiveness for your exhortations; for not having become a tyrant, you advise a tyrant to lay down the tyranny, giving me no guarantor of safety from among the gods, by whom I might perhaps have been persuaded, and considering yourself a trustworthy receiver for so great a matter, almost not knowing that to lay down such a rule is more perilous than to acquire it. For just as for a private citizen it is far more profitable not to tyrannize than to tyrannize, so for a tyrant it is more profitable not to lay down the rule of the tyranny than to lay it down. In general, concerning the tyranny one ought to think thus as concerning the birth and life of a human being: for neither would a human being, having heard before his own birth, if indeed it were possible, how many difficulties he is destined to encounter throughout life, ever have wished to be born, nor would a private citizen, having striven to tyrannize, having learned beforehand the misfortunes in tyranny, wish to live as a tyrant, but not as a private citizen.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:38">
+<p>Thus, Demoteles, I see it more fortunate for a human being not to be born than to be born, and to remain a private citizen until the end of life than to tyrannize. If indeed, before the tyranny, having related to me the evils concerning it, you had advised me against it, I would in any case have been persuaded not to tyrannize; but being a tyrant and having fallen into many things through the necessity of the rule, it would not be possible for me to be persuaded by some human being to lay down this power, nor even by the gods for one who rules. For I know that, having laid down the rule, one must turn his life in such a way toward those who were tyrannized over after having suffered many and terrible things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="39" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:39">
+<head>134. To Polystratus.</head>
+<p>And to all the other friends I have sent [instructions] to come quickly to Akragas, and I require you also to arrive before the Olympic Games. For I wish, having brought together a gathering of those most well-disposed, to give the appropriate care as I did in the past and now, and to obtain an opinion concerning matters that are precarious and great, without imparting [them] to anyone who is inappropriate or difficult (for I shall be sufficient for my own needs), but being persuaded by whatever you all might say, so that while the rule remains in those [places] where it is, I may receive you often; and if this should fall, should it seem so to the daemon, having had the final conversation, you may become mindful and pious of those things for which we were honored toward you. Come therefore without fail, having made use of the former readiness toward Phalaris, whom you above all know.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="40" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:40">
+<head>μ′. To Paurola.</head>
+<p>I received the wreath of six hundred gold [units] sent to me by you. Which, on account of the art and the ambition of the sender, I have accepted; and having crowned myself with it for one day, on which I was offering victory-sacrifices to the ancestral gods for the battle against the Leontines, I have sent the same as a gift to Erytheia your mother. For I found no one more worthy to be adorned with such luxury than a mother. And you would be more beautiful and a more fitting wreath for us, if you were found thinking in a manner worthy of the prayer of the parents.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="41" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:41">
+<head>To Hippolytion.</head>
+<p>I permit you to come to me, as you deserve, and I give you no oath that you shall meet with nothing evil, but trust. For if you distrust the promise of my words, now you wrong me with truths, not when you were accused; for knowing that I have never transgressed a trust in anything, as you have recognized, you resort to an oath. Yet what difference does it make to piety to confound an oath or trust? For the mind makes both secure.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="42" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:42">
+<head>42. To the same.</head>
+<p>If indeed, guessing from your own ways, you distrust me, you condemn my understanding, not wickedness; but if from mine, you have erred greatly by your ignorance of me. For I am so far from transgressing a trust that, from myself and toward others, as they have a piety more secure than trust, I have often been mistaken in attending to them beyond what is necessary. Therefore, having come to me trusting without guile and deceit, you will be persuaded of nothing improper, and you will testify to everyone that Phalaris does not lie regarding a trust.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="43" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:43">
+<head>123. To Teukros.</head>
+<p>The plot was delivered to your Aristomenes, and Hippolytion was released from the charges. As for you, let us expect you as you promise. For my part, I am strong, if this is to be called being strong: that having ventured upon many, and having been surpassed by the most of them because of the worse, I regret it and the better.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="44" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:44">
+<head>To Nikias.</head>
+<p>On the grounds for which you hate your son, because he does not imitate your ways, on these very things he is loved by all the others. Understand then, that all those who love him hate you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="45" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:45">
+<head>To Adeimantos.</head>
+<p>I hear that you are disputing with your brother, which of you is worse, you saying that he is, and he in turn that you are. I think, and moreover I am well convinced, that of all the others he is worse, but of you neither he nor any other of men is.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="46" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:46">
+<head>46. To the Egestaeans.</head>
+<p>Stop the fugitives for me who are receiving them; for no one has overcome Phalaris either well or badly. You would learn such a thing if you saw the things concerning the Melitaeans and the Leontines. For I became the cause of freedom for the former, and of slavery for the Leontines; for the former, because they sank my trireme, and for the Melitaeans, because they wished to save it while it was sinking.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="47" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:47">
+<head>56.</head>
+<p>Of the gifts sent by me, Antisthenes indeed received his portion, but Theotimus did not. Therefore, I know gratitude toward the former, and I do not blame the latter; for the one, having received it, diminished me in nothing, and the other harmed me in nothing.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="48" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:48">
+<head>To Menemachus.</head>
+<p>Do not repent having become virtuous, if you wish to be thought to have departed from the wickedness of your father, since you will also destroy the opinion toward the Camarineans from the former time; for you will seem to have become virtuous by a hypocrisy of timing and not by truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="49" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:49">
+<head>80. To Epistratus.</head>
+<p>As you seem to be writing to some fortunate man, I, however, will declare to you in brief, having collected the things I know concerning myself. If this is what it is to be fortunate—to have been tested by orphanhood upon being born, and as a youth to have fallen out of the fatherland according to circumstances, and to have lost the most of one's property, and to have been ruined in barbarian nations, and to flee from every land being wronged, and to be plotted against not only by enemies, but also by those being benefited, and to avoid both a tyrant and a life in tyranny—then we are fortunate.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="50" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:50">
+<head>ν. To Onētor.</head>
+<p>Both you and all the friends would be doing me a favor, if you neither investigated anything concerning me nor were meddlesome, unless I should wish something; for such are the circumstances of fortune concerning us, that it is better to be silenced having heard the enemies than to be grieved by the friends not listening together.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="51" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:51">
+<head>14. To Eteonikos.</head>
+<p>As for the hatred of the others, as many as have seen me do some evil, as you urge, I might even forget it; for being mortal, to have immortal anger, as they say, is by no means fitting; but the hostility of Pytho toward me, not only while living, but not even having died, which happens to all who have perished, would I forget. For he, having done the greatest of evils to me, is this man who, after my flight, [took] Erytheia the woman, who was wishing to pursue me, but was deterred from this by marrying him through a potion of corruption.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="52" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:52">
+<head>122. To the Megarians.</head>
+<p>Not hoping to receive gratitude from you, I have clearly perceived your triremes, having plundered, sailing against me. For if you remember gratitude, you would not have forgotten that previously I saved you three times while you were dying in a famine.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="53" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:53">
+<head>23. To the Leontines.</head>
+<p>Leonidas, whom you sent out as a spy of my affairs, having captured him and being able to kill him, I have saved, not doing a favor for you, but so that I may not seek who will clearly report to you the preparation of the war against you. For he also revealed to me very faithfully without torture the things concerning you, that you are deficient in all things except famine and fear; and of these, he says, you are also very well supplied.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="54" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:54">
+<head>54. To the Himeraeans.</head>
+<p>I am ready to do all things for Stesichorus, and even if it were necessary for me, having taken up arms against Fate herself, to contend concerning death, I would not have hesitated, on the condition of saving for you and for other men a divine man praised for the beauty of his singing, whom from among all the purest goddesses the Muses preferred as a singer of hymns, through whom they brought songs and choruses to men. But consider how, wherever Stesichorus may be buried, he is a Himeraean, and although he will be called a citizen of every fatherland because of his virtue, he remains yours. At the same time, do not think that Stesichorus is one of the dead, but rather that he is in the poems which he has made common to all men.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:54">
+<p>But accept, O Himeraeans, that the hero was born and nourished among you and lived having been educated, growing old in hymns and songs, but that he came to an end among the Catanaeans, these having wished it, as something of his nature changed. And let there stand in Himera a temple, an immortal monument of the virtue of Stesichorus, and in Catana the tomb which is esteemed by them. Concerning this, therefore, act as you think will be better for yourselves, not believing that I am deficient in money nor in arms nor in men, but consider one thing, that it is neither fitting for Siceliots to capture your city in Sicily, nor safe if they do not capture it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:54">
+<p>Do not grieve or wail for the man, attempting to move something of the fortune upon him; for indeed the body of Stesichorus has died, but the timeless eternity, having received the name, will set it up as illustrious in life and blessed in memories. As for the songs and epics and various other poems, I advise that they be inscribed publicly in all the shrines and privately each in his own house; for then Stesichorus would vanish, whenever any of these things is not preserved. Send them carefully to other men, knowing that the city which nourished such a man will be more wondered at by all than the man who wrote.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="55" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:55">
+<head>Timosthenes.</head>
+<p>The fortress, which you left behind after storming it, was taken by a sudden attack by those around Teucron; and concerning the letter, be more brief in your haste, the place having been seized.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="56" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:56">
+<head>56. To Abaris.</head>
+<p>I hear that you have arrived in the places near us for the sake of the companionship of distinguished men from the Hyperboreans. Since you have associated with Pythagoras the philosopher and Stesichorus the poet and certain other illustrious Greeks and have learned many things from them, and seek to encounter for the sake of history even more of those whom you do not know: if indeed you have previously grasped my slanders and have been persuaded that I am such as those who slander introduce, it is not easy to persuade otherwise; but if the truth is examined justly by all men, and most especially by wise men, come to me to become an acquaintance, as many others worthy of discourse have done. For you will know from experience all other things from me to be more beautiful and more dignified, and if it must be said without hesitating, and more philanthropic than what has been shaped according to the prevailing reputation, and Phalaris, who manages and adorns these things, second to none of those who are greatly admired in these matters.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="57" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:57">
+<head>57. Abaris to Phalaris the tyrant.</head>
+<p>You have shown your own nature of insolence and cruelty, and you were born not of a woman and a man, but of a lioness and a wild boar; for you do all things by force and with added evil reputation and savagery. Do not you call Abaris, a pious man, to the city of Akragas; for murder and harshness and evil ignorance are foreign to me. But if you wish eagerly that I come to the house, using Greek laws invite me to fellowship, purifying hands and soul toward every citizen of yours and stranger; but if not, Abaris says farewell to you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="58" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:58">
+<head>To Polystratus and Daiskos.</head>
+<p>You attempt and do not intend to war against me quickly; for concerning such achievements as you state while delivering speeches, slandering me to the Leontines, we neither envy you nor plot against you in your seeking of honor.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="59" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:59">
+<head>110. To Nausicles.</head>
+<p>As for me, since I happen to have already reminded you many times, even if Hermocrates or any other person should take the gifts from me having married the daughter of Philodemos, which things I send and have given, and I possess a reputation equal, rather more illustrious, than that which the tyrant has through kinship with such people, and I do not examine anything that is not fitting. And toward those who reproach us, saying that we persuade by flattering, I have this defense: that those who are being benefited are unable to use force instead of courtesy.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="60" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:60">
+<head>60. To Aristolochus.</head>
+<p>Having forgotten how you were denying wickedness and having become someone else toward us than who you are, you have presumed it difficult not only this—if, having fared well many times by me and according to each individual accusation, you do not reciprocate toward us in a manner similar to our own (for I will not allow kindness that seems to some to be a second cause for bringing wickedness against myself)—but also if you do not spare yourself while being willing to benefit me. Since we are thus situated, for the most part you would quickly appear more equitable.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="61" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:61">
+<head>145. To Epicharmus.</head>
+<p>Concerning the same things you and Demoteles were advising us, to depart from the tyranny; and these things you were advising not because you considered them difficult, but because you were ignorant through inexperience. For it is easy for one desiring it to begin a tyranny, but to stop it is no longer possible because of having done many things improperly, just as it is not possible for an archer having shot the arrow to recover that which has been cast. But if it is possible for you to remove the beginning of the tyranny, then certainly do so; but if this is impossible, know that your advice to me seems more impossible to be beneficial.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="62" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:62">
+<head>62. To Timosthenes.</head>
+<p>Of the soldiers, let one half, remaining at the fortress, cut through, and let the others dig ditches across the incursions of the sea, so that when the flood has subsided, the plain may become useful instead of idle. And let the gratitude concerning both of them be for those who have completed the work according to themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="63" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:63">
+<head>63. To Aristolochus.</head>
+<p>If the fact that Stesichorus was once judged by us worthy of pardon after having become a captive encourages you to write tragedies against me, as if I were openly presenting myself to all poets, you miss the truth by much. For I do not accept poets in common, but the good among the poets, nor those who have come into enmity with me, but the noble among the enemies. You, however, being both a bad poet and a worthless enemy, liken yourself to Stesichorus both in courage and in poetic power. And you shall know the division of the things said not long from now, not regarding that which you write to us (for I would be the most lifeless of all, even if I were to turn to your plays), but that, being such an enemy and poet, you consider yourself and Stesichorus equal.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="64" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:64">
+<head>64. To Amphidamas and Thrasybulus.</head>
+<p>You say that you have paid back the money which you borrowed to Teukros, but he says that he has not received it. By Hercules, I have no way either to distrust you or not to trust him; for he seeks a confirmation that you have made the repayment, while you say that you have trusted as a friend. For these reasons, not without hesitation, lest I seem to distrust your words, I have agreed to act as a mediator. It would be better, however, that the truth remain unknown forever or that one of you, whoever he may be, be found wicked. For I consider it better to suffer loss of much money than of friends. But it is necessary, once the truth is found, that those who wrong and lie should become enemies instead of friends.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="65" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:65">
+<head>65. To Pelopides.</head>
+<p>Neither would I write to Stesichorus concerning the things for which you are worthy, nor would he be willing to bring a poem to any of those who are no longer living, even if we were to write. However, it is necessary for me to have received thanks from him for the poem regarding the wife of Nicocleus. But if you wish to request anything from us, since the authority of whom brings my opinion not upon another's but upon my own, send a message.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="66" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:66">
+<head>66. To Teleclides.</head>
+<p>Using some private opinion, you have already spoken to many of my companions, perhaps attempting this—which indeed has happened—that reports should be brought to me that it was not necessary for me, after Perilaos the maker of the bull, to have dealt with others in the manner of the same punishment; for he is seeking his own praise. I, however, neither return praised concerning the punishment upon Perilaos (for I did not become a punisher for the sake of praise), nor am I grieved by being slandered concerning the punishment upon the others. For defense is separated from the opinion of being shameful or beautiful.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:66">
+<p>Know indeed also this, that I punished him for the sake of preventing others from being destroyed in the bull, since for the sake of the construction of the bronze he was not worthy of a gift. It is therefore just for that man to be subject to the charges concerning these things and for those who are forced to arrive at this by chance; but if they were even brought against us by those judging without discernment, we are not grieved, as long as we have those being released from punishment whom we can prove worthy. For having begun from the first one punished, whom I set on fire not so much for all men, but rather for the human nature itself, apply the same method of examination to all.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:66">
+<p>For if you praise the punishment upon Perilaos as just, and also that of those others whom I punished for the crimes of others, surely you would not rightly blame, nor those of the guests we have removed who had come to me, through whom they devised destructions. I would be very unwilling indeed, if, while punishing those plotting against myself, I should leave unpunished the evildoers on behalf of others, even if they treat me well, and by accepting the reputation for being terrible for those not fitting, I should hesitate on behalf of my own dangers. Cease therefore from providing matters both for yourself and for me.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="67" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:67">
+<p>66. To Paurola.</p>
+<p>Having arrived at Himera for the sake of necessary business, I heard the poems of the daughters of Stesichorus being sung on the lyre, some of which had been written by Stesichorus himself, and some of which were the daughters' own. Now those of Stesichorus were inferior to those of the daughters, and those of the others, if they were to be examined in any way by comparison, were by far better. So that I considered the teacher thrice-blessed, and thrice-blessed also the girls who had been driven to such a depth of education contrary to nature. Tell me then, Paurola (for I very strongly desire to learn because of these things), what opinion do you have, that you exercise the body with arms and hunting and other hardships, but leave the soul unexercised in discourse and Greek education, which it was necessary first to combine with such things and alone?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:67">
+<p>For the body is to be cared for for the sake of health, not strength, unless someone competes for the sake of the sacred games; but it is necessary for the one intending to live with the highest honor in a city governed democratically to provide for all ways of the soul, unless you, as some allege, have set out to desire and imitate life under tyranny as fitting for you according to laws, and for this reason have acquired bodily strength, thinking that strength is suitable for you for the acquisition of such a dominion. Whatever you may be thinking well, take an opinion from the one repenting concerning leadership, who does not voluntarily, but by necessity, resume this life. For he who has experienced both would rather wish to be tyrannized than to tyrannize.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:67">
+<p>For while the one who has been delivered from the other difficult things fears only one, the tyrant, the tyrant fears both those plotting from without and those through whom he is saved; for it is necessary for him, after many fears and anxieties, to be cautious of the guards. Therefore, it is more prudent, having received the goodwill of the advising father, to be equal in value to all, whereas the self-governing power [of the tyrant] is preceded by continuous fears and ceaseless dangers, and by enemies and the children of enemies. But if, through inexperience and youth, you think that life in tyranny has something pleasant and attractive, but not the highest misfortunes and calamities, you are in any case mistaken, and you suffer this through ignorance; and I pray that the god may never grant that you happen to have a tyrannical experience.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="68" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:68">
+<head>65. To the same person.</head>
+<p>I do not think that you ask for much money from me, by the gods, but I find myself more in need of serving a child with kindness. May you indeed spend as much as you said, and thus giving, you will be lacking for friends among those you will receive more quickly than by asking your father. For wherever the act of giving generously precedes, there follows the act of acquiring worthily with greatness of soul; and when once the readiness to act is present in someone, the fortunes provide the means to succeed. Do not, then, be ashamed to speak to me with such candid words as if I were giving too little to a son for whom I have arranged all things. For I am so far from blaming you for the extravagance toward your companions, that, being exceedingly pleased, I advise you worthily to consider such great philanthropy, so that you may not be great-souled only for the present, but while the same fortune remains with you, you may always guard this resolve. And so we give gladly, O noble Paurola, and we receive thanks from you, the manner of the expenditure being thus hopeful and good.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="69" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:69">
+<head>104. To Erytheia.</head>
+<p>If, fearing the life under tyranny, you do not dare to send Paurolas to Akragas, I hold it as excusable for you, both as a woman and as a mother frightened for a beloved child; but if, as if she had given birth to him alone and not with me, she alone has the right to possess him, you judge the matters concerning parents without fairness. For according to the most abrupt argument, a child would be more of a father than of a mother, but according to the more fair-minded argument, perhaps equally of both. And if you consider that to eventually share also with the one who gave birth to the son diminishes yourself, what do you think of the one who is not even worthy of a part? Making him more communal, send him to me, not arriving to you through a long route, but more quickly and with those whom the child of Phalaris and Erytheia requires, so that, if not with me, you may at least live with one another in abundance of wealth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:69">
+<p>For to whom would anyone wish to be more necessary, having not cared for wife and child? I, however, having cared for you, as is fitting for a husband and father, wish to deposit a not small portion of the money that is with me among you most beloved ones, and to do this with speed, and for other reasons, but not least because of advancing age and because of a severe illness that has recently happened to me. For it reminds me to consider the present day as the final appointed time for a man to live. And regarding the journey from Crete to Akragas and the departure from there again, the father's goodwill will provide more for his safety than the mother's fear.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="70" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:70">
+<head>To Polykleitos.</head>
+<p>I do not know what anyone would marvel at more in you, O Polykleitos, the power of the medical art or the trust in your character; for the power has overcome a tyrant-slaying affliction, and the character has won tyrant-slaying honors. Through both of these, your justice, running to rescue one being removed by double dangers, by the onset of an incurable disease and by the honors of enemies, saved him. For it was possible for you alone, had you killed me, to seem to have tyrant-slain without having acted anything against the art in return for the affliction, and not killing, all that was given would have perished readily as if upon my salvation. And there was also the appearance of perishing in order to obtain similar honors. But you did not wish to seize unjust gain instead of just glory; for perhaps the time delivering me to you did not have, because of the disease, a pious pattern of tyrant-slaying.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:70">
+<p>I, therefore, having become such as you wished me to be, not possessing the worthy thanks to render back such great virtue, knew this: that you were educated to think worthy of the art of the creating god; nevertheless, along with the praises of the medical art and of trust, I have sent to you thanksgivings of my own soul, four gold bowls, and two silver craters not of our art, and ten pairs of Therikleian cups, and twenty incorruptible boys, and five Attic myriads of silver. And I have written also to Teukros, who is in charge of the administration, to grant you a stipend, such as the navarchs and the captains and indeed also the bodyguards and guards receive, a small payment instead of a great benefit. Let it be attached to the least part of the thanksgiving that the one benefited does not have an equal payment to render back.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="71" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:71">
+<head>105. To the same person.</head>
+<p>I released Kallaischron, who had plotted against me so conspicuously, in such a way that he would not only confess the attack, but also denounce the co-conspirators, and add to the denunciation the place where and when and how they were intending to attempt it. But he was forgetful, as is truly the case of a man who does not grant a favor of salvation to the man who has granted this to him. At the same time I was considering that while it was for me to give such a favor to a physician who had saved me, it was far more fitting for you to receive it, as one presiding over the medical art and saving all those who have requested help. Let Kallaischron, however, know the absurdity, that having received the favor of life from you, he took away the life of another not justly. For he did not take it intending to do so, but in another way he was unlucky.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="72" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:72">
+<head>108. To Peristhenes.</head>
+<p>The wife of Euboulus and the wife of Aristophon, of those who plotted against me, Peristhenes, whom having captured you sent to me as captives to be destroyed, I have saved, having hastened very much to rescue them first. And in any case you marvel that I have refrained from anger; but if you were also to learn the reason, namely that through a proof surpassing in nobility, nothing has happened to them from me, you would wonder even more. For being asked by me about the plot whether they were aware of it with their husbands, they not only said they were aware, but also that they had joined in the attempt to kill the tyrant. And when I said "for what injustice," they answered "of none personal, but of the common one"; for it is a common injustice to enslave free cities. When I again asked "what then shall you suffer to pay me the penalty for the hatred according to its value?" they added "to die." To live, however, and not to die, having judged them as dying with such virtue and such a mindset, Peristhenes, I have rightly preserved; and you, everything that you took from these women when they were being brought here, having sent for their necessary belongings, return them, so that they may not complain of having been wronged in any respect.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="73" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:73">
+<head>To Euandros.</head>
+<p>And you and all the Himeraeans, and more so most of the Siceliots, I believe know this, that in the plot having been formed against me in Himera, I turned out to be more just than those who were attempting it. For surely Zeus did not become a trivial judge of those venturing within his precinct, so as to deliver as wrongdoers those having done a just thing in the sanctuary into the hands of one who would rightly perish by them. Therefore, no one would suppose these things otherwise, but upon hearing that Stesichorus is distressed, because those around Euboulus attributed the cause of the plot to his poems, I would not wish to be difficult to deal with as one persuaded of these things. For if they had attended to his poems, as they themselves say, they would have won a prize not of an unrecognized wickedness, but of surpassing goodness.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="74" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:74">
+<head>To Orsilochus.</head>
+<p>If the fact that Pythagoras the philosopher never wished to come to me, although being called many times by me, brought slander upon me, as you were saying while satirizing him for his fleeing from coexistence with me, the fact that he has arrived and is already completing a fifth month with pleasure is in any case a praise for me. For it is clear that he would not have remained even a short fraction of a day, if he had not found in his own ways something similar to me.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="75" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:75">
+<head>To Leontides.</head>
+<p>You have used immoderate words toward the Camarineans, inciting them to war against me. Be certain of this also from us, that you have not done well in persuading them, because we do not defend ourselves against you with impractical words, by which you seem to rule over us, but with deeds, which those who were tested did not plot again. Knowing this, the Camarineans do not wish to take a trial of Phalaris when he is angry; for when I was gracious toward them, I seemed more pleasant.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="76" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:76">
+<head>To Demaratus.</head>
+<p>Do not marvel at the death of Alkinos and Dorymenos as having been carried out with bitter and tyrannical cruelty; for it is far more marvelous that one who was granted pardon twice and thrice by a tyrant should then be punished.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="77" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:77">
+<head>To Hegesippos.</head>
+<p>You, perhaps, and other relatives, for whom the fleeing from Cleisthenes is most burdensome, have now known how he has been decided upon regarding these things, on account of which he has been deprived of his fatherland, since there is no other time for anyone than for repentance. I, however, when I was most vain in the delusions of participating in government, then pitied him the most and even sent messages concerning these things, testifying how he would perish. He, however, being impassioned and boasting under the pleasure of being honored, suspected our nonsense, writing that we were not experienced in a city governed by democracy, but rather were unwilling to know those who had done the best for the city because of the tyranny, until, having breathed more brilliantly or having succumbed to his own puffings, he was overturned and after great loss knew that it was not Phalaris who was ignorant of a city governed by laws because of the rule, but himself who was unknown to the people because of temporary prosperity.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:77">
+<p>For a crowd has brought him to misfortunes, possessing beginnings that disagree with the ends. I therefore, and everyone who is not insane, would rather wish to be hissed at by an unjudging multitude than to be honored; for its passion is extinguished more quickly than it is kindled and is not harmful even in those times when it peaks, but the appearance of goodwill brings exiles or deaths or ostracisms or nothing milder than these. By Zeus the greatest, Hegesippos, as we know, we would say thus to you: the people as a whole are disorderly, mindless, ineffective, most ready to be shifted by whatever happens, faithless, unstable, sharp, treacherous, deceived, useless in voice alone, and easy both for praise and for anger. This is what it is to be destroyed after an illustrious rashness, to seek to please while governing with the people. Yet some remain in this through a foolish and uncontrollable impulse, or rather using a madness.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:77">
+<p>And many, being lovers of boys, did not have such great longings for children, and rejoicing in marriages they did not see wives so pleasantly, and having been born lovers of wealth they did not love money in a similar way, and lovers of sailing and combatants and lovers of horses for the sake of victory in the games at Olympia did not rejoice in these things each to such an extent, as those who, hunting for a wretched reputation and honor, a foolish and noisy fame at the expense of their own loss. And toward the lovers of such things, the kinsmen would be gathered as if it were the greatest misfortune, while the enemies would be most glad of all. You, however, being relatives, are comforting Cleisthenes, if indeed he is distressed, as having suffered something human, but you discourage him from seeking honor in the same things as one who has erred intolerably.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="78" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:78">
+<head>78. To Stesichorus.</head>
+<p>Nicocles the Syracusan (you perhaps do not ignore whom I mean, for because of a domestic prominence he is not among those who can be ignored by Stesichorus), a woman having died for him, has recently and excessively set upon himself great mourning. It is reasonable; for he happened to have this same woman as both sister and wife. This Nicocles (for he knew, as it seems, to what extent we have used longings toward one another), having sent to me Cleonicon his brother, deemed it fitting that I should desire your praise in composing a poem concerning the woman. For indeed, as I learn from the Syracusans, since they testify to all her other virtue and also to the highest temperance, she is not unworthy to be hymnized by your mouth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:78">
+<p>You have indeed guarded against writing for the people under you, lest it seem that you are one who sells poetry; but there is Cleariste, friendship, nor is she herself, according to us, released from what is necessary. May you not, putting forward your customary opinion, turn away from my request; for it is not likely for Phalaris, having asked from Stesichorus, to be unsuccessful, not because you owe favors for other things, but because we deem the trusted reputation worthy to be confirmed by you. Give me then obviously a favor out of your nature abundantly, as one asking what you will give for myself, but as one receiving for a friend.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:78">
+<p>Therefore, if you have consented to the favor, write of Cleariste, of Syracusan race, daughter of Echecratides, sister of him whom we have written of and wife, having been wedded for eleven years, and having lived thirty, mother of two children, having died from decay. These are the main headings of the premises; and if you should be inspired toward the detailed parts of the writing by those gods who hold you, the kinship of the Muses may adorn your sacred and hymn-singing head with other hymnodic poems and with that which is now sent by us for Cleariste.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="79" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:79">
+<head>To the same person.</head>
+<p>Regarding the songs for Klearistes, a great and abundant gratitude will remain for you. For you have given yourself to the things I urged, and you have been exceedingly consistent in the detailed arrangements, and the form of the writing has been wonderfully approved, not by me alone (for I am equally fond of all the Stesichoreans) but also by the many Akragantines who have heard them. And those who have heard the present work will not be the only ones, nor only as many as are now here, but as many as life will bring with you. The gratitude for this poetry of yours, as I said, ought to be by me, but through my request it has gratified both the men who are now and those who are to be, and this melody. As for me and my own (for you indicated something of this sort through the letter), toward a companion of Zeus and a common hearth, may you not remember one single thing in poetry, neither that I became bad nor that I became good; for my name is insignificant because of fortunes. Let Phalaris be written within the Stesichorean, whether he is better than the opinion prevailing among men, or whether the opposite has been left behind.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="80" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:80">
+<head>To Kleainetes and Theano.</head>
+<p>I accept your kindness with gratitude, since you wish with such eagerness to name Phalaris; but fortunes refuse, even if we should agree. For you will find a name born to him from his lineage that is ungraspable and beyond reproach. I, however, have recognized for myself many and great necessities, done willingly through bitter fate, and for no other reason is my own name insignificant than that I do not obey laws, while I am law to the subjects. The return for the favor which you offer me by naming Phalaris, perform this benefit: do not assign this name.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="81" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:81">
+<head>81. To the Ennaians.</head>
+<p>Not regretting the loss of the money, O men of Ennai, I have sent this letter to you, but so that you may hold the favor secure having appealed to the law against Periander; for it will be a proof for me to call you liars regarding this theft, if he truly possesses the city, but deprives those who have lent money by using a false pretext. For it does not have a healthy reason, to ask for the remission of money at one time as being poor, and at another time, as being rich, to let many of the public things go to those who seize them; but you ought to be rich either toward the lenders or toward the thieves who are poor.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:81">
+<p>But if you grant the things of the city to those who embezzle as possessing wealth, and deprive the things of those who have lent money through the demagogues as being in want, first, which is also the greater thing, you will wrong someone who allows no one to wrong you, and second, it is much more just that the one who has lent money should recover what he provides, since you are unable to have it because of those who take it away, than for Periander, having been relieved of debt by a gift in the name of Phalaris, to have shamelessly mixed the things of the one who was defrauded. Thus it is possible for you either, along with saving your own things, to have as mistress both the favor from me, or to have the remaining things dealt with after the loss of your own money.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="82" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:82">
+<head>To Timandros.</head>
+<p>Concerning the government in Camarina against me, since the Camarinans have not been persuaded to provoke a great war over a small cause, now perhaps you have the illusion of gathering an army against me; but when the lightness of the established hope deserts you, then according to merit, not for the things you have done but for the things you have suffered, you will be distressed. However, what benefit is there for you in an illusion? For if we had intended to frighten as you have attempted to alarm, you would quickly have some reason for fear because of me; now, however, as for other things, not even as much as you have grieved us, but as for you, by not even adapting yourself to the torture to be suffered among us. For you need no end at all when being punished by such misfortunes, but rather of the life according to nature, if it is possible, a longer life.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="83" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:83">
+<head>133. To the Melitaians.</head>
+<p>I have been persuaded by those who acted as ambassadors for you to lend money, although at present I do not possess it abundantly because I have continuously spent it on wars. But they say that there is no need for a pretext toward friends. And may you suffer nothing similar to the many, who, while borrowing, make use of the most well-reputed names, but when being asked for repayment, act as the most difficult, doing a deed neither just nor grateful. For it is necessary for the one receiving to remember those who have given and to consider the lenders similar until the repayment, and whether he be good, to dissolve the debt as with a good man, or even if he be base, as with a base man. For it is equitable and not just for one who is not such to repay what has been entrusted.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:83">
+<p>I, therefore, O Melitaians, both when I lend and when I demand repayment, am one and similar to myself; but those who borrow change their manner according to the times, as they say the chameleons change their colors according to the places, and while receiving they praise as a benefactor and a god, but when being asked for repayment they call him a tyrant and not pure. And I know also this, that it is much better for one who has lent to be cheated by a private person than by a city; for one being deprived by a private person acquires one enemy, and this one weak; but by a city he is harmed no less, yet he has many enemies and not one. I would not indeed suspect such a thing of you, but I give the money without suspicion; for I know you to be mindful in other things and most just regarding the contracts, and not ignoring this even toward others, that it is more of an accusation to wrong one person by many than to be wronged by many as one. For it is not likely that one should despise many, but that many should despise one is more reasonable.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="84" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:84">
+<head>84. To the Messenians.</head>
+<p>I was not unaware that, after I had sent to the gods with you offerings, both Delphic tripods and golden crowns and many other and costly thank-offerings for salvation, you would do one of two things: either, being pious toward the gods, you would dedicate them, or, depriving them of these, you yourselves would distribute them, which is indeed what you have done. For, pretending that I should be reviled, as if the offerings were not pure because of the one who acquired them, you have committed sacrilege against the gods. For what difference is there between snatching away and carrying off those things which have been purified or those which have been named for the gods? For both were of those, and not of those who had sent them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:84">
+<p>The gratitude on my part toward the gods is therefore one thing and the total impiety on your part is another; for they equate me, the one who gave, with you who have plundered. It is sufficient for me to see you, who have taken the things of the gods, having become subject to the anger of those who have been despoiled; for together with the other reasons, through which you considered these things a gain, you have agreed that nothing of the things sent was loathsome unless the same heirlooms happened to have a double nature: that if you yourselves should distribute them, they would be the better ones, but if they should be delivered to the gods, they would be the worse ones.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:84">
+<p>In addition to these things, you convict yourselves openly of having been impious; for the magistrates, regarding the decree that the moneys are enemy property, refer the cause to the people, but you, the people, refer it to the magistrates; and the most terrible thing of all is that you say that the gods would become traitors like bad men if they were to receive gifts from a tyrant, but you do not punish those who live as citizens among you, who would have made Messina subject to my hand as Akragas not once but thrice, if I had preferred to ask moneys of them. The cause of this is that you share the same disposition and are unable to proceed freely against the culprits; for you will all be found guilty of bribery. At any rate, I, so that I do not seem to speak concerning the dedications neither as having remained with me nor as having been dedicated to the gods, shall take no concern, but those who have been plundered will follow you worthily of the things that have been dared, both concerning me and concerning those toward whom you have been impious. Farewell; and do not be ignorant that the "farewell," having a double meaning, of good and of evil, has been written toward the worse.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="85" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:85">
+<head>To Timonaktos.</head>
+<p>I have conquered in the war against Leontinus. But so that you may continue in grief and not endure having heard of all things suddenly, I did not write to you concerning the whole, namely that I have conquered both the Tauromenitai and the Zagklai having allied with them and they themselves to the end, nor that having received one hundred talents for the release of those captured I ransomed the prisoners. For I did not wish that because of the excessive announcement of things fortunate for me, you, being a man who is not rightly existing and being destroyed, should seem to have been removed.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="86" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:86">
+<head>86. To Hieron.</head>
+<p>Having much to say both against you and concerning that which you have babbled against me among the Leontines, I shall say nothing further except that an Indian elephant does not feel a gnat.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="87" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:87">
+<head>87. To Aristainetos.</head>
+<p>Old age does not grieve me; for it is not the power of the tyranny that has grown old, but Phalaris; you, however, grieve me very much by being excessively afraid for me. For that which is fated will come, even if Aristainetos should rather be afraid. And it is much better to suffer the coming terrible thing not having been afraid than having been afraid, so that I write to you also with poetic examples.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="88" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:88">
+<head>88. To the Himeraeans.</head>
+<p>As for us, O Himeraeans, you have made your opinion very clear, that it makes no difference to you whether Phalaris is an enemy or a friend. The divine has acted well, and I am persuaded that I possess a strong sign from it that also other things will turn out according to my wish. I, however, as I also sent to you previously, ordered Konon to be slaughtered immediately, knowing him to be wicked and that there were neither parents nor kinsmen of his in the city. Dropydas I sent back to you, having honored him as he was; for he is neither wicked toward you, nor has he wronged us in anything. Concerning Stesichorus we shall deliberate.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="89" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:89">
+<head>89. To Neolaida.</head>
+<p>I do not wish you to suffer anything without grace from me; for I find the good things done by you to be greater than the worse things. Therefore let this also be one of your better things, that you do not compel me to use against you the more difficult suffering of the soul.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="90" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:90">
+<head>Ϟ′. To Mnesikleis.</head>
+<p>We were most gladly informed of your good fortune, even if a daughter was born to you when you very strongly wished to have a son. And we believe that she has become all the more desirable to you by as much as she has come instead of a son; for a daughter is by nature more likely than male children to be held in the highest esteem by parents. As for the gifts from us, you will seem to receive them appropriately only when you not only welcome eagerly those things which we send, but also write to us who are ignorant of those things which you need. And you now stand in need of more and more costly things on account of the daughter.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="91" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:91">
+<head>91. To Alkandros.</head>
+<p>Neither you nor any other of men let him think that he will defeat me with words, even if I say nothing, but let him not hope for it by deeds either; for being experienced in wars and being bold neither in unjust things nor beyond my power, and knowing the opportunities to be having sudden turns and divergent directions, and furthermore being by nature more capable of saying than of hearing that fortunes are uncertain, I indeed trust in myself as much as no one of those existing, but I believe that in the sight of the daemon I shall be inferior to none of those who have wronged me. For I have from him a strong faith that those plotting against us shall do all things upon us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="92" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:92">
+<head>122. To Stesichorus.</head>
+<p>I hear that you have traveled both to Alountion and to Alaisa, and that you are gathering money and receiving soldiers by sending [messengers] to the cities, and that you are arranging these things against us. Will you not, therefore, O Stesichorus, cease from the intemperance of playing the politician, being of such a sort? Do you not feel shame toward the goddesses, of whom you adorn yourself as a devotee, but you defile them in the places where you play the politician toward men who are better? Nor do you pity the children who are already not far from being men, but you are rash in your prime, intending to bring against them an enemy so heavy, who will crush them like pine needles? And I hear that you are composing the returns of the Achaeans and sufficiently censuring the lack of resolve of some of those heroes; but how you yourself shall depart unscathed from Alaisa to Imera, you do not care at all. But know well that the Cafirides rocks and the Plagtai and Charybdis [and the small fleet] await you, and you would not escape my hands at all, nor even if some of the gods should set you as a poet among your own.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="93" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:93">
+<p>93. To the Imerians.</p>
+<p>We have released Stesichorus, O Imerians, having presented to him the charges of those who have brought suits against us, not considering you worthy, as for your sake alone he might have been destroyed many times and not once, but we have left him to the goddesses, to whom he is subject, and to those gods and heroes who possess the land of Imera; for I have nothing to charge those against, even if I have very much against you. And you yourselves know what evils he attempted to do. But I was ashamed to arrange a man who is sacred and renowned according to wisdom and truly entrusted to the Muses, together with the prostituted and abominable Konon, and to force him to die, as if indeed he possessed the fate of such people. And I exhort you earnestly, as far as possible, O Imerians, not to drag him down into the negligent ends of his political conduct.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:93">
+<p>For he himself does not surrender himself willingly, as I learn from those arriving at Alaisa, but being overcome by your lack of mercy and violence. Cease therefore from forcing him and use those who are more suitable, and let Stesichorus be free and devote his leisure to his own lyre, and do not prepare for him enemies similar to me, who will perhaps not be similarly cautious toward him. But if you fear in any way those who bring suits against us, provide such others from among you, whom I, having taken them, as it may be pleasing to me and gratifying to my soul, shall use without any superstition.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="94" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:94">
+<head>94. To Stesichorus.</head>
+<p>We are ruled by tyrants, O Stesichorus, and not by Himeraeans, but by Akragantines, so that you should know much gratitude, because in removing us you gave a greater rule instead of a lesser one. Be well aware, however, that we shall be able to defend against the enemies in Himera those who are in Akragas.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="95" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:95">
+<head>95. Autonoē.</head>
+<p>I have sent you the silver, and not as much as, having reconsidered after receiving the letters, I believe the time to be not only for gratitude, but also for haste. Three talents, therefore, as is fitting, we have given, so that, having deposited the indemnity on behalf of the child, you may resolve his flights, and he may not continue in this state any longer; for we know by experience how bad the misfortune of fleeing is. And three from our own resources we have sent, so that you may recover the public assets of the estate. I advise, however, that for the future he should keep away from political affairs with Cleisthenes and not choose such undertakings, from which the benefits become those of the whole city, but the harms are private to those who have stood at the head.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:95">
+<p>And if he is not able to manage his own affairs prudently, let him use my examples as a guide while being away from his mother, for I too, having fallen out of my fatherland through ignorance of political affairs and not even being a tyrant, have managed to return. I consider nothing of rule so pleasant as the fleeing from the fatherland is wretched. These things I write to you, not by the gods upon whom I swear while grieving, but upon those whom you have suffered while being distressed, nor so that I may ever swear again, but so that you may not be deemed to receive any evil, and I, being requested for good fortune by my closest kin, may bestow favors more readily and more lavishly.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="96" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:96">
+<head>56. To Nicophimus.</head>
+<p>Those whom you report in Leontinoi to have perished piteously, having been mocked while speaking as orators, we destroyed by plotting. And you do not even perceive this: that by bringing forward those punished by me, not only do you yourself plot against me possessing such examples, but also, by forcing the Leontinoi to make war, you make them more hesitant, because they will begin a war wrongdoing against such an enemy; for it is impossible for the same man to be hated for severity and despised for softness, if the opinion has shifted. For in such achievements we neither envy you nor discourage you from seeking honor.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="97" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:97">
+<head>57. To Lysinus.</head>
+<p>You do not cease from your lack of resolve, most ignorant Lysinus, nor do you spare yourself having become thirty years old, nor will you be able to bear heavier enemies than those you are making yourself bear along with many others of this sort, but instead you write even tragedies against me as if you were lamenting? As for the results, take care that they do not happen to you more terrible than any tragedy.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="98" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:98">
+<head>57. To Epicharmus.</head>
+<p>You are sufficient alone in considering us just, even if no one else believes you when you say so; for to me, one such man is the measure of all Sicily, and we have taken the unexamined multitude of the wilderness as a complement, under which perhaps it is not disadvantageous both to be unknown and not to seem more virtuous than we are. You, however, have many similar to yourself (for we look to the virtue of men, not the number) with whom you have known us to be fair and good; but if you were alone, we would abound in witnesses of men and would not lack for more praises.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="99" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:99">
+<head>99. To Kebron.</head>
+<p>Why then, wondering at me because I use such fierce methods against those among you who attempt things against me, are you not terrified by this, but rather you lament the misfortunes of those who have been punished, and do not act as counselors to them that they should not wrong Phalaris? It was indeed better for me also not to be placed in the necessity of such a defense, and it would have been more profitable for you not to use your precedence in everything; furthermore, since the method is favorable to me, what then would you have done, if I had not become such regarding the punishments, when, hoping for nothing to succeed, you compare yourselves to a moderate thing? It is therefore possible for you to stop me from cruelty, if you yourselves first stop from injustice.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="100" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:100">
+<head>ρ′. To Euktemon.</head>
+<p>You have not lied regarding the slanders against me; for I myself admit everything that you allege among the Syracusans. But if I had cared for the same method of punishing those who wrong me, and you for plotting thus rashly against both me and yourselves, no one would have accused me as acting like a spectacle, nor would anyone have pitied you as suffering the worst things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="101" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:101">
+<head>101. To Cleobulus.</head>
+<p>The Camarineans are not persuaded by you to bring about war against me, although you persuade them with very many things at every assembly; for they well know that war is accomplished by deeds, not by the words of orators. Therefore, if you wish to war against them, show the results consistent with the plan. However, if they do not obey in this way, changing, attempt the opposite, and perhaps by this method you would achieve those things which you have desired. For they consider one of the two in the present case, either the plan unfortunate or the counselor worthless. I, for my part, think otherwise. Know also this well, that we do not defend ourselves against you with inactive words, by which you seem to commit injustices against us, but by deeds, which those who were tested did not again plot. Knowing these things, the Camarineans do not wish to take a test of Phalaris when he is angry; for while being gracious toward them, I seemed more pleasant.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="102" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:102">
+<head>102. To Cleodicus.</head>
+<p>You have plotted many and terrible things against me, Cleodicus, beyond your existing power. For from where for you the hope of doing evil to Phalaris, while he is favored by the stepdaughter of the Thracian tanner, and the wife of Autandrus, the man who killed his own master, from whom it happened that he became so wealthy, despite having acted violently toward the laws of nature? I shall certainly not be led so far in my anger as to examine the things you have done by means of words. For if we consider you worthy of a defense, we shall not wish to do so in words alone, but we shall be able to do so in deeds, which you sought to commit erroneously against us, to turn back upon your own head and upon your kin.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="103" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:103">
+<head>103. To the children of Stesichorus.</head>
+<p>What other consolation for grief could anyone bring to you, O children, than the virtue of the parent, for whom you are bearing this grief? For it is not fitting for the children of Stesichorus to weep, but to sing praises. And in general, I would not wish for you to employ either funeral laments or the mutilation of bodies, not because these things are not common sufferings and are forced upon all, but because such things are appropriate for men of wretched lot, whose life, rather than their end, deserves wailing; not for Stesichorus, who lived so many years with the most holy goddesses [in choruses and songs of the Muses,] and who will be named among honors and crowns.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:103">
+<p>For it is admitted that neither with us nor with other men is there anything greater · for this, which reaches toward the whole, seems to me to be the immortal portion of the god and not some other. Therefore, O children of a great and superlative father, take care that you are worthy of him who begot you; (for it is no small contest for you not to be much inferior to him), and in no way grieve for the fortunate lot of a hero who will be blessed not for one time, but for every age, nor from the honors, of which the Imerians vote as if for a god, do you deprive yourselves of the most brilliant thing, the glory. For that man, whom we know, was not dragged to death being swept away by a predetermined limit, nor did the noblest of heroes, since they were dying for glory, having praised them in the most beautiful poems, which are to you worth more than all possessions and are the most prudent examples of life, he himself, when his lot reached its end, die with hesitation.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:103">
+<p>For you know well, O children, that he did not show himself to be an enemy while being among us, nor did he lament as one about to fall into some terrible thing. Indeed, he was much more noble to us as a captive than as an opponent. Thus, the bitter things of tyranny were defeated by wisdom, and I had no means of doing anything terrible against him; for whatever he did, I was grateful. And I, having been eager to capture him with ten thousand pains, from the time that I came to be around him, I had nothing else but to prefer to know gratitude from this man, even if he should wish to receive benefits from us. On account of which I do not think that he ought to be grateful to me, having kept him for twelve years especially (for these are the years that he has lived), but that I ought to be grateful, since he also extended other things to us and alone of men persuaded us to despise death.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="104" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:104">
+<head>104. To the Catnaians.</head>
+<p>You perhaps think that you have imposed penalties upon me that are excessive for those things which you committed unlawfully against me and my people, having destroyed five hundred hoplites instead of thirty men whom you impiously burned, and having been deprived of the greatest revenues instead of seven talents which you plundered; but I announce to you the things that have now happened as a prelude to those things which you are about to suffer by me, so that you may be ashamed to admit what you have suffered through me having allied yourselves with your enemies. I will certainly not lift up my hostility toward you, until the governing providence preserves the same harmony of the cosmos. And I shall make equal the war against you not so much on my own behalf as on behalf of the gods who are able both to save and to destroy all things, if indeed the fire according to Etna has been allotted a divine soul, as do the remaining elements of nature, into which, having thrown the suppliants impiously, you acquired not Phalaris as an enemy, but the sun who is the overseer of all.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="105" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:105">
+<head>105. To Nicainetus.</head>
+<p>That we have perhaps many times urged your father to restrain you from folly has sufficed, as we would not be commanded to deter you if we had not feared the enmity. As for this, that it is not so, I do not even consider it worthy to write; but hearing that the old man is equitable and that no other children have come to him, pitying him, and sparing you who are overbold for your age, I have endured it until the present time. You, however, neither pity an elderly father risking himself for one child, nor do you care for yourself, but you persist in your rashness, first perhaps because you have suffered nothing at all by us, or thinking that it is within your power to stop whenever you wish. This did not happen even to those far more powerful than you. Until therefore it is present for you to choose the more advantageous of the two, do not imitate Timandrus, but rather use a counselor who is more useful to the enemy than very detrimental.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="106" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:106">
+<head>186. Polydeukes.</head>
+<p>I am wronged more strongly in every respect than I am avenged. Polydeukes, it is not as I was said to both suffer terrible things and do them. For I indeed twice and thrice requested pardons from the same men who plotted against me, but of those who wrong others, there is no one who, having been caught in the first evil deeds, was ashamed afterwards to appear wicked a second time.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="107" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:107">
+<head>137. To the Guarantors.</head>
+<p>I seem to lack both a pretext by which I might justly defend myself against you, and the power to attack those who wish to do so. I shall, however, request, unless now at least having been ashamed you release the men whom you hold in the prison already this third month for no just reason, but because it seemed [right] due to Pasion, who is perishing badly and is rubbing against us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="108" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:108">
+<head>180. To the Himeraeans.</head>
+<p>Know that Stesichorus and Konon and Dropidas, having crossed from Pachynus to the Peloponnese instead of the Corinthians, to whom they had been sent by you, have been brought to me. And Dropidas perhaps we shall return to you, but Konon we have immediately executed; Stesichorus however is alive, until we calculate the manner in which he ought to die having been punished.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="109" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:109">
+<head>181. To Stesichorus.</head>
+<p>I hear that you are very fearful, considering our power and being simultaneously aware of those who have settled with me from among your own people. And I marvel at you, if you have now begun to be fearful, but not then immediately, when you were settling with me, desiring to conspire with the Himeraeans [as you yourself previously said] as a leader of lawbreakers, and were deliberating whether the things you say to the Himeraeans might perhaps happen. If indeed you despise death, as you said being wise, why now, O vain man, do you tremble, when it is possible to bravely endure these things as they approach, since you were no less bold then regarding the things you expected? If however, as you are evident, you are strangely disposed toward the judgment that will be from us, why, O most arrogant one, did you shout then and prepare for yourself so great an enemy, calling me devoid of mercy and arrogant and bringing the speeches from your poems into the assemblies? And why, being a musician and a composer of melodies, do you place yourself in a contrary form and choice of life to those pursuits, when it is possible to lead a life of leisure, sitting and not touching matters more heated than is fitting for poets? Since instead of a poet you aspired to become a demagogue, it remains for you to suffer such things as I say, not as poets or musicians, but as demagogues who have been overconfident beyond their power against ruling enemies.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="110" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:110">
+<head>ρι′. To Cleisthenes.</head>
+<p>Not that which is customary for the many, when having been maligned in speech they are well-approved in the results of their works, thinking that if I wished to act I ought to have written to you, so that in that which you erred contrary to judgment, not having been persuaded by me who spoke the best things, having become a part of misfortune, you might be reprimanded (for those choosing these things seem to me to do nothing other than, while arranging great praise of their own prudence, accuse those who have stumbled, that they neither foresaw what was advantageous nor were persuaded by those who spoke beforehand), but rather, as sensing the things that were going to happen concerning you, so that you might not suffer, I became most intimate, and I think that I myself, not having suffered those things which you would have done better not to, should both err with you and suffer with you.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:110">
+<p>For I spoke beforehand, so that it might not happen; but since they have happened through chance, I happen to be together with you through chance, and I do not reproach you by chance, but so that you may not remain in such things, as is possible, I have become fond of you. These things, therefore, coming from your own mother, you would have learned better; but you are wretched, who, not even having fallen out of your fatherland, did not wish among us to bring your flights to rest as with the most well-disposed. And if you desired this for the sake of something else, you would not be just toward us; but if you were ashamed, as one who would be reproached, of those who spoke beforehand and did not persuade, I must say in a small way that I also rejoice that you are not so prudent, for being ashamed of the things spoken beforehand, you would not have struggled again in the same things while erring.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="111" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:111">
+<head>111. To Nikippos.</head>
+<p>As for having received the gifts from me, it is the greatest favor to you; I, however, regarding what you were saying, that you fear the Syracusans, lest you suffer something difficult from them having received the money from us after a denunciation has been made to them, was intending to do this: if you do not receive it, to accuse you as having received it, so that it may be the same for you whether you have received it or not, or rather, the one less so, and the other worse for all. For if you do not receive it and I accuse you of having given it, you would in any case have a charge for having received it; but having received it, with me saying the truth that I have not given it, you have escaped the charge not perhaps but truly.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="112" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:112">
+<head>112. To Hieronymus.</head>
+<p>You are hearing from whom I have requested the ability to surround the territory, which being mine they are cutting off, while Leontinians are attacking me. Now, that I am more just and am not initiating war but defending myself, I would not send [word]; for of these things there is no need for mention with you. But that which, even if you do not pretend to, you must know, this I would say: that with many arms and powerful men and money and ships and horses, all of which they themselves are lacking, they fight against an enemy who has become wealthy regarding these things and regarding his fortunes.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="113" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:113">
+<head>113. To Lamachus.</head>
+<p>These thirty-seven, when you take the multitude of the Camarinaians, you show yourself to be forged according to a nature devoid of humanity. I wish indeed to remain in this number and by Zeus the greatest I pray, but I do not see this being permitted by some to be limited to these. You yourself therefore are forcing thirty-nine to become, urging yourself and the senseless Epithersen. And it is not the same thing whether I am being slandered by you who are perishing or whether you, being most wicked, perish while I am defending myself.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="114" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:114">
+<head>114. To Nicarchus.</head>
+<p>You do not compel the Camarinaians to war against me, but rather to be warred against by me; and those, acting as prudent men and knowing this clearly and observing the deeds before the words and the results even more quickly than the deeds, have for a long time already been sending away your demagogies, yet you are not ashamed, being more burdensome than those from the rostrum [and the words] or than I, according to the way in which you conduct yourself as a citizen.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="115" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:115">
+<head>115. To Nicaios.</head>
+<p>The bull does not seem a bitter instrument of torture to you, nor does any of the machines among us, since you would not have previously exhausted the pity for those who are about to fight against us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="116" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:116">
+<head>115. To Cleomedon.</head>
+<p>You, as I hear, while accusing me, are attempting to lament the pitiful fortunes concerning Cleombrotus; I, however, [am attempting] to make you, Cleomedon, who dares much more wickedly than that man and is in every way weaker, subservient to me.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="117" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:117">
+<head>117. To the Melitaians.</head>
+<p>Not disparaging, O Melitaians, your honors, I sent the ambassador carrying them, having marked them out, but you do not allow me to be praised for the things done. You, therefore, perhaps, as you wish to seem to be yourselves, think that you are held in such esteem also by others; I, however, know that while being held as bad by all others, even if I am considered good by you, I am unable to extend the reputation from here to the others, and much more, having harmed you in the false opinions of men, because you would not praise the worst man unless you yourselves were such. From these things, therefore, while you might be unjustly wicked, I did not consider myself any more equitable [than myself], nor did I think it necessary that I should be honored.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="118" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:118">
+<head>118. To the Camarinans.</head>
+<p>And I sent to Gela and to the Leontines, and it was thought necessary to send to you also, so that you might assist me in the present matters, not being in need of arms nor horses nor men, of which you say the city is empty, but of silver. And the Leontines sent us five talents immediately, and the Geloans promise to give ten. I assume that you will be neither slower than the Leontines nor more small-minded than the Geloans.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="119" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:119">
+<p>119. To the Astypalaeans.</p>
+<p>Neither have I, by god, men and citizens, known myself to be more wretched in my living, although having used many and paradoxical changes, nor have I been more happy; for I became deprived even of pleasant things. I was indeed wretched on that day on which I fell out of the fatherland unjustly, which is most painful even to those who suffer this justly; but I was made happy because, having remembered me publicly, you wrote to me concerning the things about which the time urged you. For as you requested from one of those who are most well-disposed and most zealous concerning you, it was not so much, as it seems, to receive something of the things voted, as to testify for me publicly that I was not justly driven out, and to denounce those who did this. For neither would anyone who asks favors from one who does not love expect to ask, nor to receive from one who does not love.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:119">
+<p>Now however the time has allowed me to send to you as those who asked nothing in the first times, but to give thanks for the present, when you ask those things which you, having received them, will give to the truths (for I have accepted the request for your sake), and I, the one giving after such pleasure, shall rather receive than give. For what is more beautiful and more magnificent to a man loving his fatherland than to seem to be doing well by his own citizens? Which has been fulfilled for me through your letter. Therefore, that the gifts arrived more slowly than the time you wished, blame neither me nor your ambassadors, but the winter and the season of the current year. For as for eagerness on our part, nothing was lacking; but to sail because of the excess of the winter was not possible even with the latest ventures.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:119">
+<p>However, that the things sent have been saved, although having been exposed to the danger of the sea, you would not be mistaken in attributing this to chance. But indeed, regarding those things being transported, the ambassadors will report to you openly, and each thing will be declared by the man sent with them who is also carrying the letter, Euboulos, from whom, having received both the kinds and the number, we shall distribute the other things according to whatever manner you may prefer, and as for the money, if you use it for the repair and adornment of the city, you would be well-thought-of, not through my advice, but through your own prudence; for no one is born good by another's choice but by his own. If, however, which is not even worthy to be said of you, you should misuse those things not necessary, having been given them for one kind, for something else, know well that you would rather be blamed for not having attended properly to the things given than the giver would be blessed for having given.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:119">
+<p>For just as it is absurd for one who has fallen away from his fatherland to seek to recover nothing of the things cast down from it, so it is for those dwelling within to overlook the falling parts and not even to take pride in those from which another gives. If indeed you justify that the gifts were sent not to you alone, but also to those with you and with them for the city and the gods, then you would be wondered at more for prudence than the giver for having given something of his own. For who would be ignorant that to bestow is a praise of the care of the giver, but to use the things given as is fitting is of the prudence of the receiver? I would wish you to be testified of regarding virtue rather than regarding the abundance of wealth for me; for the one will seem a commendation of a good soul, the other of a fortunate possession.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="120" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:120">
+<head>ρκ′. To Axiochus.</head>
+<p>It is fitting to be honored for nobility, as also for some other of the beautiful things; but I know one nobility, which is virtue, and all the other things are chance. And it could happen that the one from base people is good and more noble than all kings, and the one from good people is base, both himself and more ignoble than the lowest. So let him boast to the Syracusans of a praise of the soul, not of a nobility of ancestors having died into more dishonorable successors.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="121" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:121">
+<head>205. To the Himeraeans.</head>
+<p>I ordered you to send to me Stesichorus and Konon and Hermokrates with speed, but you instead of Hermokrates and Konon and Stesichorus sent Sameas and Nikarchos. Now if I were such as you have presumed me to be, I would not have been ignorant that through those men it was necessary for me to return to you some of the things not sent back, and both Stesichorus and Konon and Hermokrates would have come to me immediately. For Konon is a man who has a certain consideration for you because he has been your pimp, but Sameas and Nikarchos, most distinguished men and those who have lived most beautifully of all of you, do not. However, neither did I wish to wrong men who are equitable and have wronged me in nothing nor to wrong their own fatherland, nor to break a common law of the Greeks. Yet you indeed have broken many common laws of the Greeks, not once but many times, among which is the way you conduct yourselves toward me; and I have no need to speak by words, knowing myself and writing to those who know.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:121">
+<p>But I have not imitated you nor will I imitate you, I who am a murderer and an outlaw to so many herds, but I sent ambassadors to you, that one of two things might be held without fail, either to compel you to send those men instead of these, or to let go the anger toward those who are in hand. And indeed toward this already the affairs have brought us and the necessities of not living justly, so that we would be thought neither worse for killing your ambassadors than this, nor better for saving them. For my things have already been carried away and have been forgotten, and I know that there is still a small inclination for us toward the goodwill and hatred of men to do something just or not just. And toward this not least of all you, O Himeraeans, have established the situation, and those men of yours.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:121">
+<p>And regarding the others, as many evils as I suffered through them, it is possible both to forgive those responsible and to pour oblivion over the things that happened; but if there is no longer any just thing to do, what sufficient revenge could anyone collect from those responsible? For who were more just to enjoy our injustice than those through whom it is necessary for us to act unjustly? But nevertheless, O Himeraeans, observing all these things and being angry and being a tyrant and possessing power, even if I did not at all wish them, but since having removed them we were about to annoy you no less, I took hold of them and sent them away after they had eaten. If therefore you yourselves will wish to do the just things in your turn, having considered that not all anger * *, if you turn all the terrors hanging over the city toward two or three men; but if Konon, the current one, who is staying overnight in the body of each of you, is saved, remain at those bases until the whole city becomes unstable. For I shall try to appear to you no less lenient than you think.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="122" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<head>ρκβ′. To the Athenians.</head>
+<p>Perilaos your sculptor arrived to us, O Athenians, bringing works whose construction was entirely mismatched, on account of which we received him with due respect and rewarded him with gifts worthy both of the art and not least because of the fatherland. And within not much time, having cast in bronze a bull larger in size than is natural, he brought it to Akragas. We were therefore delighted, having welcomed a working animal as a companion to man, and the sight appeared to us very tyrannical; for that which had been brought forth in it had not yet been shown. But when, having opened the side, he laid bare both a slaughter overflowing with cruelty and a fate more wretched than death, then indeed, having praised him for the art, we punished him for his ways, and we deemed it fitting to give him, before others, the proof of his own ingenuity, since we found no one more evil than the one who had created it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<p>We therefore cast him in and we touched the fire as he himself had proposed; and, boasting of the skill, he gave proofs that were true. For we neither saw who was being punished, nor did we hear wailing or lamentations; for the lamentations screaming from within were emitted by the bronze to the listening punishers. And you, O Athenians, upon hearing that we were grieved about the destruction of the creator and that you held us in anger, I wondered and still do not believe. For if, because we did not avenge him with a more difficult destruction, you complain, I apologize to you for not having devised a more wretched fate; but if because he was punished in whatever way, you who excel in kindness risk collectively suffering the most bitter cruelty. For it is necessary that it be either the work of one man or of your entire city; and this is discerned solely by your disposition toward me.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<p>For if a man perished justly, and his ways and nature were fitting for no Athenian, would you blame us for this reason? But if unjustly, you yourselves hereby admit that you are in no way inferior to Perilaus, while I do not yet grant that the punishment has been unjust, until it seems to me to have been performed contrary to justice. Indeed, not one person seeks justice from a tyrant, for this seems to be the thing that saves him; but I would be considered to have avoided the most secure and the most fortified part of the rule, if I seem not to have punished according to the straight path. And I trust that neither you nor the other Greeks will find the bronze vessel unjust, which someone had constructed for others, but that the one who devised it should wear it himself, inferring this from all the rest, and certainly not least because of myself, since it seemed that I most deservedly should be punished by it. Yet, on my behalf, he found the most wretched destruction against those plotting; but the most secure thing, in which I was shown to be a judge just by nature, I let pass, and I calculated justice for him simply upon himself.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<p>And indeed, let them agree with me that I knew that many more bitter things were possible, and that appearing more naive than the reputation would make me more likely to be plotted against, and that I would stop any person eager against me because of this punishment, and that it would perhaps be better to use force because of the necessity of those attempting. But nevertheless, knowing all these things and lacking nothing of later praise, I considered a man who began such a misfortune for men to be unpunished to be terrible. For this reason, since he had wronged no others, he was restrained from being consumed by arts; by these he was justly guarded by us who were worthy of such grace. Perhaps some of you, O Athenians, hearing the irrational thing—how, if it were necessary for the discoverer to fall by those very destructions which he devised against others, I owe many Eumenides indeed—thinks rather that it will not suffice with his one soul alone to sign the misfortunes against himself.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<p>But if you will be willing to consider without hostility, you would find that neither we who act do so willingly, nor if we suffer, do we enjoy a reputation for being just in the eyes of the divine. For although we have the power to act with cruelty because of the tyranny, we nevertheless know it to be out of place, and since we are unable to take back anything of the things done to ourselves, we admit at least that these things are terrible. If only we had not been forced by bitter necessity even to do them, and no one else would have been praised as virtuous while we were present. For who among you, O Athenians, or among other men, has not considered him a fool who yields the enemy who plotted against him without all possible defense? Finding Perilaos to be such a man, I punished him. And while I am conscious to myself of doing a spectacle, I have the consolation that it was not with a voluntary intention, which is not the case for those punished by me.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:122">
+<p>I therefore, O wisest of mortal Athenians, in this also imitated your customs, but he pursued those things which we tyrants ought to have. And justly, not as we were by nature, but as he himself was shaping us, we became against him. Know well even now that neither I, being a private citizen, would have been Perilaos, nor he, ruling alone, Phalaris. For you, it is not a disgrace if you are distressed about the punishment of this man, but rather if you do not punish such people. For he wronged all men in common, insofar as he devised such pieces of mischief, and he slandered you specifically toward cruelty and was ravaging the innate character of the city. I believe therefore that everyone will praise the manner of the punishment, for such citizens are worthy of it; but if there is anyone to whom the piece of mischief did not please, let him know that we did not act in a way pleasing to Perilaos either.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="123" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:123">
+<head>233. To Lysikles.</head>
+<p>I do not marvel at the cause why you have nothing beneficial either for your father or for your child, O Lysikles; for you are neither the son of Lysikrates nor the father of Neoptolemos. They say that your mother and your wife confirm these things to many Siceliots and because of this they happen to obtain great praises. For one thing and this also is among the things that are marveled at, to speak without lying to all, and most especially to those who know.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="124" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:124">
+<head>204. To Polydeukes.</head>
+<p>Having heard those who are preparing to war against me concerning the things being removed according to law, Polydeukes, and knowing clearly concerning what they will do this, that it is necessary to admit that I am a punisher, you indeed, accusing me among the Syracusans, say that as a punisher I am formidable, but the causes, which most of all were necessary, on which they suffered these things as unbearable, you never deemed it fitting to add. For it was necessary, O demagogue Polydeukes, to speak indeed the death, but to demonstrate the pretext, so that you might rather raise the sufferings against those among whom you live than the cause. But if you are ashamed to strip the causes on which you accuse, I do not know by what just means you will war upon them, by the gods.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="125" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:125">
+<head>125. To Lakritos.</head>
+<p>As indeed it was not necessary for those who had not so greatly feared to place themselves in dangers for the sake of such a hope, nor would I have wished to take a trial upon you for more fervent results. But since your strength has overcome our fear, you have used a good omen of this kind, that also other things will happen to you according to your wish; and we have not only become more confident of your release, but we have also been cast upon hopes, and until you reach us safe, we hang upon the inquiries from you. Therefore, those things which, while sending you, we exhorted, these we would request having returned, to seek for us to acquire Lakritos before the place, whom instead of many places and cities and tyrannies and even, by the gods, the soul itself we have deemed to be for ourselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="126" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:126">
+<head>ρκϛ′. To the same.</head>
+<p>And remember your promises, Lakritos, and take care of the loneliness of Phalaris; for you are not ignorant of the extent of the distress in which I am left without friends. But I write with such apprehension, neither having feared the strength of the enemies (for they are much more terrified of us) nor the weakness of the allies (for in every respect they are stronger than the opponents), but rather your eagerness concerning the battles, lest you should change it for haste to appear good to the enemies, being burdened if you do not attend to all the works being done at one time. And remember that we gave yourself to you as a deposit upon your departure, which you promised to return to us safe. And now we beseech this, not so that you may think of something unworthy of your own nature (for this is impossible), but so that in many other contests you may have the opportunity to demonstrate yourself a diligent fighter. But now, even if you yourself become softer toward yourself, you will return yourself to us having fulfilled yourself in other things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="127" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:127">
+<head>ρκζ′. To Epistratus.</head>
+<p>Do not compel me to obtain judgments from you, having already missed them three times, nor instill in your own soul that the mercy of Phalaris is not foreign, since, having entirely declined to respect this man, we shall make use of the anger of the tyrant.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="128" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:128">
+<head>ρκη′. To Aristophontus.</head>
+<p>Do not calculate the number of those who were consumed in the bull; for they are more, if you examine their deeds, than the names. But nevertheless, even being such, they occurred under us. You, however, being younger, we do not deem worthy to be reclaiming older anxieties; for we prove those who acted against us to be wretched. Since you desire to see a change of life, I advise you still to stop, by the gods, not as fearing to suffer some evil from you (for Phalaris will not be tyrannicides by a woman's hand), but lest you also become among the number of those thrown into the bull and a part of an unjust slander, having been punished by me for cruelty. But if you are not persuaded, perhaps you will very readily welcome our initiating lawsuits concerning this advice of ours.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="129" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:129">
+<head>ρκθ′. To Timolaus.</head>
+<p>That one should not err in anything is perhaps and justly thought to be of a god, but that one who has erred should be made prudent by this very thing for the future is of a human; however, I do not know of anyone who, having neither stumbled nor been unfortunate, could be perceived as being guarded against anything other than evil. It is therefore shameful (for we shall arrive soon) that, having become an example of lack of resolve to others, he should not have become useful to himself even from his own misfortune.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="130" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:130">
+<head>131. To Phaedimus.</head>
+<p>We have been persuaded already for the third time that we are being wronged in nothing by you, although you were surrounded by more difficult charges in each accusation, but we have come to think that you have become such as we wished you to be and as it was just regarding us to be. As for the arguments of those who accuse, we considered them false, to the extent that we have endeavored to refute them and establish the truth concerning you. Know indeed that those who are anxious about these matters have thought that even the fact of not being wronged, when often involved in a cause, is a sign of the safety of the daemon itself. Take care therefore, lest you provide against us either your manner, which is your own enemy, or chance. Let it seem difficult to you not only this, if having suffered well many times by me and in each of the three wrongs, you do not compensate us in like manner, as is just (for I will not allow goodness to bring about wickedness in a second instance), but if even you, wishing to be beneficial toward me, do not appear more equitable to yourself.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="131" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:131">
+<head>134. To Philodemos.</head>
+<p>You seem to me to be standing in great uprightness, Philodemos, if you think that so many prayers and libations have been made for us on your behalf, so that you may return home, concerning the five talents, so that these might be saved for us, which we gave as a favor together with the expectation of nothing from you, but rather from your partnership; but by the gods, this is not worthy of any multitude. If however you wish in any way to seem to have provided the dowry from yourself, it is no less the case that these also are from your own; if however you do not seem so, having added to those five talents so much from yourself, record the dowry as ten talents, so that if you wish, some part of the dowry may be the favor of Phalaris, and some the property of Philodemos. And Theano, testifying many and great joys for us toward you, fills us up; for those things which she suffered while still a child, she testifies now having become a mother.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="132" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:132">
+<head>132. To Agesilaos.</head>
+<p>Telesippe seems to find it difficult to bear her dwelling in Syracuse; and while providing so much of the work of a woman who is friendly and prudent, she testified to us that, having the rule over her as something bitter, she says she cannot endure your absence any longer, but having called upon her own father—as you perhaps know—what he wishes to do. But know well that he will do it; for it is not a thing for any woman to behold her husband having been misappropriated. And she deemed me capable of bringing you back by compelling you, and I her; for I do not think you respect Phalaris as much as Telesippe. She has therefore come; so give yourself back to those who long for you, whether you shame us more, or her, who, by the gods, is worthy of being loved more.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="133" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:133">
+<head>133. Polymnestorus.</head>
+<p>Lakritos testified many and great things to us concerning you, and about all other matters, but most especially concerning the alliance of the peltasts. For he reveals that by your diligence and that of the men who strove the position is being captured, and that his own praises, as it seems, are yielding to be attributed to you. As for me, if indeed you were accepting all the gifts from me, I would have feared, by the gods, even thus, lest I be inferior in courtesy to that which is from you; now however, I admit that the tyrant is being overcome by a private person in that you do not accept your favors according to the manner in which they are sent. If indeed you do not accept at present that I distribute the third part of the smooth grain to the soldiers, which I was not able to receive immediately even when Lakritos was giving it, know well that you will not be doing well by making us more sluggish (for this was not our way toward you) but rather you will be forced to fare ill from you regarding what is to come.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="134" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:134">
+<head>134. To Polymnestor.</head>
+<p>You have ensured that we shall not again be in need of our threats. For this reason you also distributed the grain, as we requested, giving the rewards to those who labored in the dangers; and rightly so. For you have both cheered and encouraged us to not hesitate to ask for anything from you, and you have made the men more eager whenever it is necessary to struggle. For who would choose a shelter without the pains? No one who would endure the fatigues. Therefore, while you delivered these things to others, you are nevertheless likely to continue receiving them, if we should be in need in the future, in order to prepare the soldiers to be useful for us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="135" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:135">
+<head>135. To Teukros.</head>
+<p>We have heard that the marriages of Philodemos' daughter happened to be earlier than you sent word to us. For rumor arrives, and a divine messenger brings the news of what is happening quickly, even if what has been done is conveyed through a long distance, especially for those who have used very great haste regarding the messages. And we might rightly have suspected her to have been handed over in such a manner, and that we are being unjustly slandered with such cruelty for other things, and least of all having been condemned because of this. For misfortune carries us, surrounding us everywhere to those who hear, and because of this, some of those now existing, having neither seen me nor tried me, have been cast to destruction as if it had happened among men.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:135">
+<p>These, therefore, are my misfortunes and no one else's. As for the house, in which the first meetings of Leontios and Theano were completed, allow them to hold it, as they do, and do not remove Hymenaios from the hearth where he was established. We have decreed that the gift is worthy of acceptance by those who are celebrating. For the places are most dear to those who are led as brides, where they first cast off the bonds of virginity. And let Philodemos be judged more worthy of the envy of the Syracusans than of pity, and let no one be considered so fortunate in his lot of happiness as he in his misfortune of luck is to those who envy. And let everyone hate Phalaris (for I do not avoid a hatred that costs nothing), and let them wish well against themselves, even if they do not pretend, to receive friends of such a kind themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="136" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:136">
+<head>136. To Timandros.</head>
+<p>Your political activities in Kamarina, Timandros, and the great pity for those being destroyed by us, have by Zeus gone beyond the point where we would be willing to drive those around Kleombrotos into the bull. For I was fearing, having granted them permission, that you might rise up against me in the city; for thus I offer myself as a political asset to the people, until the Kamarinaians are not ashamed of enduring your words, the political activities of which you would not have placed not only upon Phalaris, but not even upon a servant of Phalaris. And it is indeed difficult, even if it were entirely advantageous for them to war against the Akragantines, having been persuaded to touch the works; now however the war for them all is heavier than the counselor, and rather the orator is not a small help in the misfortune of the latter.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:136">
+<p>It is indeed a matter of rousing the crowds, saying that the causes were fitting, so that the city, having been persuaded by you to go to war, of a very warlike man, may be registered as a punisher rising up on behalf of those who have done such things. But you are not willing; for as each one of you names many causes, you show them having been rejected outside. But indeed if someone, leaving those at the end because you do not seem pious, were to consider you, he would think it worthy that you should meet a destruction more difficult than all others, you who, having given away your house and your fields and whatever ancestral slave you had, lead a mercenary army against me and compel the Kamarinaians to think in newer ways. Doing these things, you have done nothing other than that you yourself have known you are perhaps not worthy (for many and terrible things have been done by you), and you force the city to enjoy your folly, not praising it.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="137" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:137">
+<p>137. To the Ennaians.</p>
+<p>Having persuaded me to accept only eight talents as repayment from the many and very large sums which you borrowed from me, and having been assisted in these matters at the times when I most needed money, you have not even arranged these things well, but you have barely paid four, while complaining and groaning. And you retain four as a remainder. And by the gods, I am not so distressed about these things as I am about the gratitude toward those who remit debts; for your debt-evasion, if we permit even this, has the loss of only four talents, but ingratitude has a loss exceeding ten talents. For you promise to pay back these things likewise, and you admit that you know the gratitudes concerning those things. Consequently, there is no good hope concerning the ingratitude existing in you, if you were not able to pay the transport existing upon you.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:137">
+<p>However, if indeed you are of this opinion, I, having learned from the ambassadors that you are in want and bring from your own houses, remit these things to the city; rather, if you wish to receive those things which have been remitted, I am ready to send them back, if you intend to benefit and not those who steal the things of the people, from which you all commonly suffer, shall possess these also. As for the restorations of the statues, as a return for which benefits you promise while acting as ambassadors to me, do not be ambitious. For I am grateful for my own expenditure and for the expenditure toward these things for you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="138" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:138">
+<head>135. To Lysander.</head>
+<p>We have received the alliance sent by you; for before the soldiers under Eucleides arrived, we saw the enemies, so that we were not disadvantaged in the battle by the mercenaries in any way, but were most successful in glory and praises. For the victory does not rest upon all of us who fought, but upon a few of us; and having shared in greater dangers, we happened upon more brilliant prizes.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="139" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:139">
+<head>139. To Arimachus.</head>
+<p>We are not distressed by the slander nor by the opinion which the present men have of me. For having seen that to do wrong is equal, and moreover that the wrong is already far more just than the established just, I am so far removed from hiding myself as to speak openly before them, that while others are such by nature, it has happened for me to become such by necessity. For I say that for us the unlawful things have been added as passions, and for all others the same is innate. But it differs in this one thing, that we, having been thought tyrants and possessing power, confess, whereas those, being private citizens, deny as much as they fear to pay the penalty.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="140" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:140">
+<head>140. To Polystratus.</head>
+<p>I would say nothing concerning those who have fared well by me, neither to you nor to any other of men; for surely, so that you might receive the gifts from us, which you see being sent, it is fitting that many others also be shown to have received them. Furthermore, we reproach those who receive even unsuspectingly; for we do not think that we have been freed from reproach, nor would any one of us recount his own benefit, nor would he be willing to hear others saying so. As for those who, contrary to our opinion, destroyed many of my things by force and injustice, it is possible for you to calculate. Yet you would find very many who were extremely eager to withhold the dues, then having paid them not willingly, but by necessity and fear of war and arms.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:140">
+<p>And some withheld most piously, but also most devoutly of all, as far as they were adapting their strength; for surely they would not have endured to withhold money that was exposed and illicit after such dangers, which they ought to have pushed away even when being compelled to receive them. What then were you, pretending to be a devotee of Zeus, unwilling to receive the gift, since even the excuses, which you said had been put forward while pretending, are resolved in this way and in ten thousand others? For it is witnessed by the enemies themselves that the money is clean, unless it differs in this, that those were forcing themselves to have it by the unjust name of plunder, adding this to being impious, whereas you shall receive it with the utmost justice, from a faithful friend giving willingly.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="141" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:141">
+<head>141. To Agemortes.</head>
+<p>I wondered once, O Agemortes, how I had deliberated concerning my own affairs. For this conspicuous monarchy has driven us to many other things, regarding which I, though unwilling, willingly underwent the greatest pains and dangers, and in it I was tried by this greatest evil: that unless some equitable man among us wishes to fare well, all is necessity, so that if he should wish to bestow a favor upon one of those in need, he bestows favors upon the most remote. For you who are without judgment do not know how you have turned away; for what else have you done than given that you might fare well under me? Since for what reason, so many of us having become fellow-students and fellow-ephebes and friends, not one of you has arrived until now, nor has anyone promised to arrive to me except Callisthenes? And, for I know well, not even he will arrive.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:141">
+<p>And to the others perhaps there are some excuses for not appearing to openly loathe my gifts, those who were at least intending to come at the beginning, while diseases prevent some, and fathers others, and political affairs prevent many; but you, I knowing well, I have not yet attempted to call, fearing that I might not happen to be, nor would I call now most of all, hearing of your illness and of the children, who, after our sailing away from home, I learned from Prauxilas were born to you. And by Zeus, I perceived that you would be reclining for the longest time because of care and the multitude of children. What excuse then remains for you not to fear appearing as one who, O gods, when a messenger of mine was sent to you, by Zeus, not a lavish load, such as the whole city was expecting to see being sent with flutes and paeans, but a small amount of gold, and this entirely unseen by night, as if having seen some pollution or stain and being repelled, turned away from it there? But it is likely; for it was the gift of a bad man and one steeped in the murder of men.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:141">
+<p>Yes, you are greatly wretched and ignorant in manner, O Agemortes, and indeed toward us and pitiless, who do not pity me being unfortunate and suffering thus, as I now suffer, miserably; who, for the sake of which I desired most of all monarchy, so that I might be splendid toward my friends, since I attained this most quickly according to prayer from the gods, I have no one toward whom I may be more splendid with favors, but only that which was for me a fable among all the evils, and this also you friends have deprived me of, permitting me to do good to none of you from those things remaining, but we have been brought to necessity, O gods, the gifts not being allowed to be given to those to whom I wish to give, but to some of the flatterers and the altar-polluters of the tyranny to give, to whom I do not wish.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="142" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:142">
+<head>ρμβ′. To Teukros.</head>
+<p>Wishing to see the marriage of Kleainēte, the wife of Philodemos (you know surely whom I mean, O Teukros), on behalf of the daughter, I was hindered from those in Pos; for which reasons I also urged you to come, if you had not known that you were leaving behind in Syracuse such guardianship. From this you would have perceived even more that we do not write to you about them without reason. Go to this woman yourself and receive five talents of the dowry from the guardian of the married child, not so much as being given as a gift but as a debt owed by me being settled. If however he asks whence we have so much money from Philodemos, do not say that you know, but refer the knowledge to me who received it and to Philodemos who gave it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:142">
+<p>And with diligence try to make Leon the guardian; for he arrived as having met us regarding the marriage, and I, promising everything for speed, sent him away as I did you. But if the mother of the child finds some other better bridegroom, receive the dowry from him and no longer be overly ambitious. For we did not agree to remember Philodemos concerning one guardian, nor do we grace the marriage by giving money, but toward the gods we ought not to use a guarantee so carelessly as if giving something, but as receiving five talents, if it is permitted to yoke her to some man. For it is shameful to fail while giving where it is expected to seem not to give the favor of paying back willingly the money which we had acquired.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:142">
+<p>Indeed, you would not think such a thing of me, as I, by the Sun, would seem to have let the money remain as a loss with me and to have received a great profit for the marriage of the child; for you would not be able to think similarly, knowing nothing about me. If only Phalaris had not been slandering the character everywhere in a more terrible manner. But send for the marriages to the child four daughters of the same age and female weaving-shuttles, which you have having been sent by us, and sixty gold pieces, and advise that the marriages be brought about quickly as they will now be brought about slowly, but send the gifts eagerly as if reaping private favors from Phalaris. And let these things be thus, Teukros, but regarding the other things, as the child is in need of a father and the woman is widowed for a husband, become a treasurer, and having stood over their needs with the private property, celebrate the marriages as most luxuriously, lest any of the Syracusans fitting for the child on the most beautiful day say Philodemos is wretched instead of happy, but rather let us overcome his fortune.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="143" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:143">
+<head>213. To Kleainete.</head>
+<p>The voyage of Philodemos to the foreign land, of your husband and our blameless friend, seems to you to be arriving gloriously, but for your daughter, who is already in her twentieth year of remaining at home, not fortunately. For she, by taking on times as a widow for a husband, acquires more virtue; but she whose maidenhood has been prolonged beyond the proper time for a child acquires disgrace. For it has been given to all humans, and by Zeus it is so, that remaining at home as a daughter beyond the times of nature is most shameful. Long ago it was necessary for her life, just as yours, to be praised in relation to a husband.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:143">
+<p>Perhaps therefore you consider it a consolation instead of Philodemos to have a child, whom he and you begot, but it is wretched to deprive a daughter of marriages because of a longing for a husband; and the taking away of a husband who will arrive shortly is not similar to that of one of whom no one has yet had experience and habit, while being compelled by the laws of nature. And when this occurs neither from exhausted parents nor through lack of money, as is now the case, this is a sign of great misfortune. Do not in any way imagine this, Kleainete; for Philodemos, sailing away from us, left her a dowry of five talents, and not these things alone; for he has in common the money of Phalaris. So I do not know, Kleainete, what you are waiting for; for I do not think it necessary for the daughter of Philodemos, lacking nothing for the marriage, to await his arrival.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:143">
+<p>For those things which it is likely to postpone until his presence, let us not reach; but those things which nature urges for her, while we are reluctant, let us not wait for, if possible, since the age of the child does not accept our times. Perhaps Philodemos is delayed by as many things as a father is likely to be delayed while a daughter is available for marriage, but for you there is no excuse to keep the child at home against the law; for she does not need a father for the present so much as a husband. And you think it necessary for the mother, being present, to benefit the father across many necessities and the greatest distance of fortune. No, if you are persuaded by me and deliberate fortunately concerning a husband and properly concerning a daughter.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:143">
+<p>For while doing many other things well without Philodemos, by doing this one thing instead of all others you will accomplish a common good and an ornament for a prudent woman, having married the child according to the laws. As for the money, Teukros will count it out for you whenever you wish; and if you have need of another thing for the marriage, he will assist. You only command whatever you wish. And while you may pray for Philodemos to come to the marriage, in no way let you exceed the times of the child for him who is coming; and let the fact that he is safe and will be present, and other things, be testimonies to you, and nothing less than the affection toward him.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="144" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:144">
+<head>ρμδ′. Nikokles.</head>
+<p>We have sent to Stesichorus, as he is worthy, concerning the elegiac poem, and we have set down the manner in which it should be written; and he, promising that he would give to us from his own nature, promised that his wisdom would perhaps be a consolation to you for your grief. The misfortune, however, is beyond consolation and heavier than to be relieved by words, since, having been attached to two names at one time, he is distressed concerning each of them. For he has been deprived both of a sister of the same mother and of a good wife, foremost in beauty, and in temperance not leaving a place for any second woman beside herself. As you are stunned and everywhere have lost yourself, and not changing your lamentations, you pretend to be saved. But it is necessary not to bear the fortune more heavily; for this is not worthy of virtue, if, toward the grief, you should divert yourself and use an unrestrained misfortune.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:144">
+<p>But come, O Nikokles, having turned away a little from the distress, consider the wretched life of men, in what order it is suspended. Each of us is born upon ten thousand evils, and when he rises from these, he has not ceased from the visitation of being wretched. And we consider life pleasant, such as it is, because we have hoped that nothing worse than death would befall us; and pitying the one who first departs, having died, we have not followed him from afar, but have cast our tears upon ourselves. This is the law of men, Nikokles, and upon such an end we are all brought up; nor is it known which other thing among those that have come to be will be a more tyrannical possession; this is the lot of every man, being enchanted by nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:144">
+<p>Do you see me, the sole ruler, whom all men describe as most violent? From this, even if those now existing should proclaim me more terrible, I would not become so; for nothing of the difficult things with us will prevail, but we shall depart when it is necessary to end. If only we had happened upon a sole rule upon such a basis, not so that we might push away our fates from ourselves (for perhaps some one might say that we are worthy to be destroyed even before our lot, and we ourselves do not oppose this worthiness), but so that we might hold the ends for those who are most equitable and worthy to live for the longest time.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:144">
+<p>Since she proved to be the ruler over us and we not over her, it is necessary to bear it patiently, not only because lamentations lead to nothing, but because the spirit of her, if it perceived you thus grieving, would likely be distressed; and she herself, having most greatly gladdened the man, having been accustomed to those things which he rejoiced in, would grieve even in death, by god, not only that you have been separated from such a woman, but that she also was deprived of such a man. Since therefore neither the first nor the only one has experienced such a misfortune, consider it right to bear human affairs calmly, even if not because of me being ready for death while under various misfortunes, but because of the equality of nature, since this is common to all, even if some possess it with great fear, and it has most often happened to those not greatly burdened to enjoy life.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="145" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:145">
+<head>To Stesichorus.</head>
+<p>We have sent the oil, if we are mindful; no, by Zeus, not to you for the present, but to your daughter; for the portion itself seems worthy of our discussion, and the gymnasiarchy is in no way less than that of Agesilaus. I would wish to complete the part on our behalf. As for the silver from us, which you did not wish to carry away then while being present, if you do not take it now at least, know well that, as a betrayal, I shall slander you to the people of Himera, even if she still stands by. I think this is more difficult for you than that which I chose to send ahead. Therefore, wait, Stesichorus, and among those who fell and because of which things you are more respected and more admired than many, love and honor these misfortunes, expecting the other things, in which if ever you should be most highly approved, you shall be like the most wicked.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="146" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:146">
+<head>355. To Stesichorus.</head>
+<p>You, O Stesichorus, say nothing concerning us, neither in songs nor anywhere else; for I desire nothing more than that our affairs be kept silent. As for others, there is no envy, for whomever you yourself may wish against yourself and lead the divine spirit toward. But flee political life above all things while seeing me, I who, when I seemed to all to be blessed, recognized in myself above all that I was miserable because of these things. If, however, I seem to you to be suffering what is fitting for myself having willingly desired monarchy, and you think that nothing difficult will happen to you while being a citizen for the sake of your fatherland and for democracy, leave the matter concerning us now, and look intently at yourself, O Stesichorus, and understand; for no one having trodden a better or a purer path than yours has grasped political power. But nevertheless calculate within yourself what things you suffered before these things, and what things you were about to suffer, if I had not been such an enemy.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:146">
+<p>Yet it is indeed fine, even if one should be carried by chance as if by a breeze or by the wind, not to do everything by chance. For you now yourself are neither a tyrant over the Himeraeans nor an enemy to all, as we are, but among citizens and friends, as you yourself believed, because of whom you have us as enemies; and I would not be tyrannizing, being present for me now among them because of you and considering you, but nevertheless calculate having understood how many troubles you have suffered by them. If however you wish, you may examine and learn, regarding the one who has suffered the most goods from the citizens and nothing evil, nor indeed has been unthanked, as you, how that man is, who having left the common things has stood foremost among his own and who thinks he does nothing else for himself but to watch how he shall be most highly honored.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="147" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:147">
+<head>357. To the same man.</head>
+<p>Do not worry, O Stesichorus, about the accusation of Euboulus and Aristophon against me, nor be distressed if he should attribute the cause of the plot against us to you and deem your finest words worthy of it. For you know to what extent we came into danger in Himera, and since nothing of us who suffered was irremediable, it is more fitting for you, at least because of the fault of those men, to rejoice because of the strength of the poems which the goddesses breathe into you, and because we remain, if indeed we are of any concern to you. For you have examined that the songs have more power than the lyre, and Phalaris more than the tyrannicides. We, having risked ourselves further, at last rushed against the tyrant and remained in the company, and we do not blame ourselves for having been about to be destroyed, but rather for having been destroyed; for Stesichorus would not have praised us for suffering these things, even if the unjust design had been completed.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:147">
+<p>You perhaps praise the killing of a tyrant in a most godlike world (and we do not discourage anyone who may marvel at the statement), but not Phalaris; for such a thing is to murder men, but not to kill a tyrant. For you do not know; I begin having learned by experience. Neither Dropidas nor any other equitable man, not even one, nor even the savior among us Zeus, remained strong in the temple. Against two unjust men, Euboulus and Aristophon, one became just, who saved me the tyrant; and Konon who was corrupted by prostitution, and Theagoras who devised the destructions for us, and Antimedes and Pericles and whoever else were similar to these, were destroyed by me by the most just law of defense, whom, if I had not possessed so much authority, I would have chosen to die having punished them in return.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:147">
+<p>Let them call me a murderer, an atheist, a lawless man, a tyrant, one inflamed by many and irremediable pollutions; and if they have something more terrible to say against us, let them not spare. For the most wicked seem to praise me for slandering the good men, of whom some were burned by us as guards of the bull, some were impaled, where they were destined to be examples to the rest so that they might devise nothing evil against us, others had their eyes taken away, some had their extremities cut off and were bent on wheels, and others had their heads shorn, while those who happened to have initiated injustice brought upon themselves a bitter destruction according to justice. Because of these we admit that we rose to be tyrants, and we shall not deny that we desired monarchies against wicked men, nor shall we ever cease from cruelty and inhumanity; but toward the good we are similar as rulers, such as we were before we began to rule.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:147">
+<p>May you not think, O Stesichorus, that any of the poems, when you write against a ruler, will blow against me; rather, pray to the goddesses that nothing which is contrary to reason be sent back through us, for know that no one shall kill Phalaris as a tyrant outside of his own lot, which we have against ourselves from youth, even if the songs of the hymn-singers should fall silent; from where they heard it necessarily, when he wishes, we shall likewise receive it as owed to ourselves. To those who were tyrant-killers around Euboulus, since they attempted it against this, we gave rewards, not those which according to laws would be fitting for men hunting empty glory in the overthrow of a monarch, but those which according to a tyrant are more powerful than laws. For having fallen into the man-eating pit of the Himeraeans up to their chests, together with many others, they spent the night in the pit by malicious means. You, however, may you be fortunate to the utmost. Farewell. And that you should suffer nothing of this sort we would not wish for you, for you would say that you have this because of your own justice, but that you should never do anything similar to Phalaris may it be a necessity. May the illustrious labors of the Muses be yours, and send also to us those of your poems which will bring back the present anxieties.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="148" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0053.tlg001.kit-eng1:148">
+<head>185. To the Ennaians.</head>
+<p>I indeed think that I have become the cause of your liberty for you. But concerning the liberty I do not blame you for being ungrateful; however, the silver which you borrowed, pay it back. For I myself am in need, not a moderate one, and I send money throughout all Sicily by borrowing. And some have granted it to us as favors, such as the Leontines and Geloans, and others promise to lend it, such as the Hyblaeans and Phintians. What then, by Zeus, may you yourselves think about yourselves, not paying back such things as you have borrowed, when others grant their own things as favors, having suffered nothing good from us? And if those who have promised to grant favors should find out that instead of collecting the debts owed to us we are burdens to those to whom we owe nothing, do you think they will still give? For I think that they will not even lend, those who have promised to lend, but will reflect that this man, who does not recover his own from those who owe him, will not be willing to pay those to whom he has borrowed. Having reflected upon these things then, if you do not pay back, be ashamed; but if these things should not avail, know well that very quickly we shall find something better than words, which will compel you, if it is possible for you, being compelled, to do the just things.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

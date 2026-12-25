@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Hephaestion</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1402.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,946 source words in 44 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9946"/><measure type="passages" quantity="44"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+					<monogr>
+						<author>Hephaestion</author>
+						<title xml:lang="lat">Hephaestionis Enchiridion cum commentariis veteribus</title>
+						<editor>Maximilian Consbruch</editor>
+						<imprint>
+							<pubPlace>Leipzig</pubPlace>
+							<publisher>Teubner</publisher>
+							<date>1906</date>
+						</imprint>
+					</monogr>
+					<ref target="https://archive.org/details/hephaestionisenc00heph/page/n93/mode/2up">The
+						Internet Archive</ref>
+				</biblStruct>
+			
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1402.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1402.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 829e14eee1d4911fb323338afb8c82d4f80ea4db44af5fac8f77d8ad9d7efaaf, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts sections.</p>
+				</cRefPattern>
+			</refsDecl>
+		
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 30aff0f8508ea378, chunks 3a9005fd5f042280, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg1402.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<head>Concerning the poem.</head>
+<p>Of poems, some are by line, some are systematic, some are mixed, and some are common.</p>
+<p>By line are those things which are measured by the same meter, such as the epics of Homer and the epic poets; and by extension even by colon or comma, such as this little poem of Callimachus "the girl who is locked up, whom they say having been begotten". For it is measured by an antispastic comma, called Pherecratean.</p>
+<p>Systematic are those things which are measured or completed by more than one meter having been taken into one body.</p>
+<p>Mixed are those things which have one part being measured by line and another part being systematic.</p>
+<p>Common are those things which are measured by a system, but the system itself is filled, such as those in the second and third of Sappho; in which it is measured by a distich, and the distich itself is similar.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>And some are by relation, some are loosened, some are from like elements, some are metrically irregular, some are mixed, and some are common.</p>
+<p>And by relation are those things which are measured by a system, and it is called thus because the systems in the poem are measured according to a relation of some to others.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>From like elements are those things which are from the same foot or the same couplet or the same original period, being measured neither by line nor by system.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Metrically irregular are those things which consist of agreed meters, but have neither order nor recurrence, neither by line nor systematically; such is the Margites attributed to Homer, in which iambics are scattered among the words, and these not by an equal system. Such also is the Simonidean epigram "twice at Isthmia, twice at Nemea, I was crowned at Olympia, not winning by breadth of body, but by skill, Aristodamus the bold of Elis in wrestling".</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Mixed are those things which have one part by relation and another part loosened or from like elements.</p>
+<p>Common are those things which have been written according to one form of the system, but seem as if they could also have been written according to another; for example, let us say, being from like elements, they seem to have been written by relation.</p>
+<p>These things are thus this much.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Again, each of the aforementioned must be subdivided. For those according to relation are some monostrophic, some epodic, some according to section unequal-parted, some antithetical, some mixed according to relation, and some common according to relation.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>The monostrophic, then, are those which are measured by one strophe.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>And those […] are called epodic; if in the first, proodic, and if in the middle, mesodic. These, then, are also seen in triads; but if one extends beyond the triad, two other forms also come into being. For they are either periodic, when those on either side are unlike one another, and those in the middle are like one another but unlike those surrounding them; or palinodic, when those on either side are like one another, but unlike those in the middle, and those in the middle are unlike those surrounding them but like one another.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>And those according to section that are unequal-parted have the sections like one another, but the periods within the sections unlike; and they are called dyadic, those which have two periods within the section, and triadic, those which have three, and tetradic, those which have four; and for those of six according to the same reasoning.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Antithetical are those which have been written according to relation, yet the counter-turning parts are not juxtaposed to one another according to the same order, [namely] the first being juxtaposed to the first [...], and the second from the end to the second from the beginning; and the third from the end to the third; and for the remaining ones thus. Of this form is the "Song of the Monkey" and other play-pieces.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Mixed according to relation are those which are composed of parts, all indeed according to relation, but unlike one another according to the form, such as from both epodic and monostrophic, or according to section.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1402.tlg002.kit-eng1">
+<p>Common according to relation are those which have been written according to one form of those according to relation, but seem as if they could also have been written according to another; for example, if having been written monostrophically, this could also seem to have been written epodically.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

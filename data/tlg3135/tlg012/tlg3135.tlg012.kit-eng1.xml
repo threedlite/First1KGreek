@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Joannes Zonaras</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg3135.tlg012.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 373,184 source words in 1,555 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="373184"/><measure type="passages" quantity="1555"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+<title xml:lang="lat">Ioannis Zonarae Epitome Historiarum</title>
+ <editor>
+	<persName>
+	 <name>Ludwig Dindorf</name>
+	</persName>
+ </editor>
+ <author ref="urn:cts:greekLit:tlg3135" xml:lang="lat">Joannes Zonaras</author>
+ <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1871</date>
+ </imprint>
+ <biblScope unit="volume">4</biblScope>
+</monogr>
+   <ref target="https://archive.org/details/ioannoutouzonara04zonauoft/page/382/mode/2up">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg3135.tlg012.1st1K-grc1.xml, edition urn:cts:greekLit:tlg3135.tlg012.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 044213cf94c860cef1c357beba58c1a3afeeed65fe26aca9c061886074cf4a1f, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units b1abb593a6ea4c24, chunks 98f57e8e20314f7d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg3135.tlg012.kit-eng1">
+<div n="urn:cts:greekLit:tlg3135.tlg012.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg3135.tlg012.kit-eng1">
+<p>These things are recorded by the Caesarion Eusebius, the son of Pamphilus, in the work which was called Basilicus. Beginning of the world.</p>
+<p>Epitome of times from Adam until the 5480th year, up to the beginning of the reign of the lord Alexios Komnenos.</p>
+<p>Adam begat Seth</p>
+<p>Seth begat Enos</p>
+<p>Enos begat Cainan</p>
+<p>Cainan begat Mahalaleel</p>
+<p>Mahalaleel begat Jared</p>
+<p>Jared begat Enoch</p>
+<p>Enoch begat Methuselah</p>
+<p>Methuselah begat Lamech</p>
+<p>Lamech begat Noah</p>
+<p>Noah begat Shem</p>
+<p>Shem begat Arphaxad</p>
+<p>Arphaxad begat Cainan</p>
+<p>Cainan begat Salah</p>
+<p>Salah begat Eber</p>
+<p>Eber begat Peleg</p>
+<p>Peleg begat Reu</p>
+<p>Reu begat Serug</p>
+<p>Serug begat Nahor, 130 years, 2363</p>
+<p>Nahor begat Terah, 89 years, 2452</p>
+<p>Terah begat Abraham, 70 years, 2522</p>
+<p>Abraham begat Isaac, 100 years, 2622</p>
+<p>Isaac begat Jacob, 60 years, 2682</p>
+<p>Jacob begat Levi, 82 years, 2764</p>
+<p>Levi begat Kohath, 45 years, 2809</p>
+<p>Kohath begat Amram, 60 years, 2869</p>
+<p>Amram begat Moses, 135 years, 3004</p>
+<p>Moses lived 120 years, 3124</p>
+<p>Joshua led Israel 44 years, 3168</p>
+<p>Phinehas officiated as priest of Israel 44 years, 3212</p>
+<p>Joshua reigned over Israel 50 years, 3262</p>
+<p>Gothoniell judged Israel 40 years, 3302</p>
+<p>Ehud reigned over Israel 15 years, 3317</p>
+<p>Aoth and Zephora judged Israel 80 years, 3397</p>
+<p>Jabim reigned over Israel 20 years, 3417</p>
+<p>Deborah judged Israel 40 years, 3457</p>
+<p>Oreb judged Israel 7 years, 3464</p>
+<p>Gideon judged Israel 40 years, 3504</p>
+<p>Abimelech judged Israel 3 years, 3507</p>
+<p>Tholas judged Israel 3 years, 3510</p>
+<p>Jaar judged Israel 22 years, 3532</p>
+<p>Aman reigned over Israel 15 years, 3547</p>
+<p>Jephthah judged Israel 6 years, 3553</p>
+<p>Esbal judged Israel 7 years, 3560</p>
+<p>Elom judged Israel 10 years, 3570</p>
+<p>Abdom judged Israel 8 years, 3578</p>
+<p>The Philistines reigned over Israel 30 years, 3440</p>
+<p>Samson judged Israel 20 years, 3460</p>
+<p>Anarchy and peace of Israel 32 years, 3492</p>
+<p>Eli the priest judged Israel 20 years, 3512</p>
+<p>And during the times of Eli the priest, the war against the Trojans arose for the Greeks; during which time also Homer flourished. Samuel judged Israel 20 years, 3532. Saul reigned over Israel 20 years, 3552. David reigned over Israel 40 years, 3592. From the kingdom of David until the kingdom of the Romans, there were 1400 years, and from the creation of the world there were 5000 years. Gaius Julius reigned 400 years. Augustus reigned 45 years, 465.</p>
+<p>In the 42nd year of the kingdom of the latter, our Lord Jesus Christ is born according to the flesh in Bethlehem of Judea from the ever-virgin Mary, and he undergoes the voluntary passion in the 15th year of the kingdom of Tiberius Caesar; for in the 15th year of the said Tiberius he was baptized. Tiberius reigned 22 years. Another Gaius reigned 5 years. Claudius reigned 13 years. Nero his son reigned 13 years. Galba [reigned] 7 months. Otho [reigned] 3 months. Vitellius [reigned] 8 months. Vespasian reigned 10 years. Titus reigned 2 years.</p>
+<p>During the time of the latter also, the capture of Jerusalem occurred and the complete desolation of the Jews. And from such a capture until the kingdom of Constantine the Great, that is, the kingdom of the Christians, there were 317 years; and from the creation of the world there were 5400 years, and from the ascension of Christ until the capture of Jerusalem there were 60 years.</p>
+<p>Constantine the Great 33 years, 5400</p>
+<p>Constantius his son 24 years, 5424</p>
+<p>Julian the transgressor 2 years, 5426</p>
+<p>Jovian 1 year, 5428</p>
+<p>Valentinian 12 years, 5430</p>
+<p>Valens his brother 3 years, 5433</p>
+<p>Gratian 3 years, 5435</p>
+<p>Theodosius the Great 17 years, 5438</p>
+<p>Arcadius his son 13 years, 5451</p>
+<p>Theodosius the Small 42 years, 5464</p>
+<p>Marcian 6 years, 5470</p>
+<p>Leo the Great 17 years, 5476</p>
+<p>Leo the Small 1 year, 5493</p>
+<p>Zeno reigned 15 years, 5445</p>
+<p>Anastasius reigned 27 years, 5472</p>
+<p>Justin the Elder 9 years, 5481</p>
+<p>Justinian the Great 39 years, 5520</p>
+<p>Justin the Younger 13 years, 5533</p>
+<p>Tiberius 4 years, 5537</p>
+<p>Maurice 20 years, 5557</p>
+<p>Phocas the tyrant 8 years, 5565</p>
+<p>Heraclius 51 years, 5616</p>
+<p>Constantine his son 1 year, 5617</p>
+<p>Heraclius his son 6 months</p>
+<p>Constantine his son 27 years, 5644</p>
+<p>Constantine the father of Justinian 17 years, 5661</p>
+<p>Justinian the First 10 years, 5671</p>
+<p>Leontius 3 years, 5674</p>
+<p>Tiberius Apsimar 31 years, 5705</p>
+<p>Justinian the Second and Tiberius his son 6 years, 5711</p>
+<p>Philip the Bardanes 2 years 7 months, 5713</p>
+<p>Anastasius the Artemios 2 years, 5715</p>
+<p>Theodosius the Atramytine 1 year, 5716</p>
+<p>Leo the Isaurian 24 years, 5740</p>
+<p>Constantine his son the Copronymous 24 years, 5764</p>
+<p>Leo his son 5 years, 5769</p>
+<p>Constantine his son with the mother 10 years, 5779</p>
+<p>Constantine alone his son 7 years, 5786</p>
+<p>Irene alone his mother 5 years, 5791</p>
+<p>Nicephorus from the general revenues 7 years 9 months, 5798</p>
+<p>Staurakios his son 3 months</p>
+<p>Michael the Ragabe 1 year 9 months, 5800</p>
+<p>Leo the Armenian 6 years 5 months, 5806</p>
+<p>Michael the Stutterer 7 years 9 months, 5813</p>
+<p>Theophilus his son 12 years 3 months, 5825</p>
+<p>Michael his son 25 years, 5850</p>
+<p>Basil the Macedonian 19 years, 5869</p>
+<p>Leo his son 24 years 7 months, 5893</p>
+<p>Alexander his brother 1 year, 5894</p>
+<p>Constantine the son of Leo 40 years, 5934</p>
+<p>Romanus his son 3 years, 5937</p>
+<p>Nicephorus Phocas 6 years, 5943</p>
+<p>John Tzimiskes 6 years, 5949</p>
+<p>Basil the Bulgar-Slayer 25 years with the brother Constantine, 5974</p>
+<p>During which emperors Sergius the patriarch removed the pope of Rome from the diptychs.</p>
+<p>Romanus the Argyropoulos 5 years 6 months, 5979</p>
+<p>Michael the Paphlagonian 20 years, 5989</p>
+<p>Constantine the Monomachus 13 years, 6002</p>
+<p>Theodora the Porphyrogenita 1 year, 6003</p>
+<p>Michael from the Military 1 year, 6004</p>
+<p>Isaac the Komnenos 2 years, 6005</p>
+<p>Constantine the Doukas 6 years, 6011</p>
+<p>Romanus the Diogenes 3 years, 6014</p>
+<p>Michael the son of the Doukas 6 years, 6020</p>
+<p>Nicephorus the Bataniates 3 years, 6023</p>
+<p>Alexios the Komnenos 37 years, 6060</p>
+<p>This one began the empire from the year 6024, the fourth indiction, and the first day of the month of April, on the great fifth, when also the seizure happened. From the lord Alexios the king until now are 125 years, the year 6149.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

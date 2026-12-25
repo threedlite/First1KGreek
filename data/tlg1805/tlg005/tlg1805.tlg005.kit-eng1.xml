@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>8 works (development)</title>
+<author>Vitae Homeri</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1805.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,082 source words in 39 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9082"/><measure type="passages" quantity="39"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Homeri Opera</title>
+            <editor>Thomas W. Allen</editor>
+            <imprint>
+              <pubPlace>Oxford</pubPlace>
+              <publisher>Clarendon Press</publisher>
+              <date>1912</date>
+            </imprint>
+            <biblScope unit="volume">5</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/homeriopera05home/page/246/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1805.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1805.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 681005bdc069b322aeb0eaba303af73e80f808e78f40f265482cefe0fb048693, fetched 2026-11-11; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts sections.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cce8ed691408d4c3, chunks 02c5b82a90348396, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1805.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg1805.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg005.kit-eng1">
+<p>Homer the poet was the son of Meletus as his father, and of Critheis as his mother; and as for his lineage, according to Pindar he was a Smyrnaean, according to Simonides a Chian, according to Antimachus and Nicander a Colophonian, according to Bacchylides and Aristotle the philosopher an Ietan, according to Ephorus and the historians a Cymaean, and according to Aristarchus and Dionysius the Thracian an Athenian. Some say that he was a Salaminian, others an Argive, others an Egyptian from Thebes. As for the times, according to some he existed before the descent of the Heraclidae, so that because of this those who campaigned against Ilium are known by him; for from the Trojan events to the descent of the Heraclidae are eighty years. This is improbable; for Homer himself proves himself to be lagging behind by many years, saying "we hear such fame but we know nothing." Some say that he left the Ionian colony in the year 150. Nothing should be attributed to him outside of the Iliad and the Odyssey, but also the hymns and the remaining poems attributed to him are to be considered as others' both because of nature and because of power. Some say that the two writings brought forth are also his, both the Batrachomyomachia and the Margites. But his true poems, previously sung sporadically, were arranged by Peisistratus the Athenian, as is made clear by the brought-forth epigram written in Athens on the image of this Peisistratus. It is thus: "having three times been tyrannized, the people of Erechtheus drove him out so many times and three times brought him back, Peisistratus the great in councils, who collected Homer, which previously was sung sporadically. That golden one was also our fellow-citizen, if we Athenians decorated Smyrna." And they say that Homer, having wandered, spent much time in Ithaca and, having changed many lands, ended his life on the island of Ios for such a cause. For once, while Homer was sitting on the shore, being blind, he perceived fishermen passing by. To whom he said "do we have any fishermen men from Arcadia?"</p>
+<p>those having answered said "as many as we catch we shall leave, and as many as we do not catch we shall carry." But the thing being said is such. For since they were having nothing then from fishing, they were destroying them, and those whom they caught from the destroyings they killed and did not keep, and those whom they did not catch they carried around in the garment. And not having understood the thing being said, from grief he ended his life on Ios the island. They buried him magnificently, the people of Ios, having carved upon the tomb this epigram written for him while he was still living: "here the earth covers the sacred head of divine Homer, the ornament of heroic men."</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

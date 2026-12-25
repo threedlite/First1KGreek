@@ -1,0 +1,1088 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg027.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 322,702 source words in 1,360 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="322702"/><measure type="passages" quantity="1360"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Aristotelis Opera</title>
+                        <author>Aristotle</author>
+                        <editor>Immanuel Bekker</editor>
+                        <imprint>
+                            <publisher>Oxford University Press</publisher>
+                            <pubPlace>Oxford</pubPlace>
+                            <biblScope unit="volume">6</biblScope>
+                            <date>1837</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/100/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg027.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg027.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 a11f81826502a623487869a24ad4add82f4826222acd2ccc1d107a050ba89e20, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p></cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"> 
+            <p>This pointer pattern extracts chapter.</p></cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units db53c5c9e263b3d0, chunks 267182a15797203e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg027.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:1">
+<p>In Paionia they say that on the mountain called Esaion, which marks the boundary between Paionia and Maedica, there is a certain beast called a bolinthos, and by the Paionians a monaipon.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:1">
+<p>They say that this animal is in its whole nature similar to an ox, but differs in size and strength, and furthermore in the mane; for it has, from the neck, as a horse does, a very deep extending mane, and from the crown down to the eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:1">
+<p>The horns are not as those of oxen, but are twisted, and the sharp part is downward near the ears. Each of them extends more than a half-cubit, and they are very black, glistening as if they were polished. When the skin is flayed, it occupies the space of an octocline. Whenever it is wounded, it flees, and even when exhausted it remains.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:1">
+<p>It is sweet-horned. It defends itself by kicking and by spraying excrement up to four cubits; it uses this easily and often in this manner, and it burns so that the hairs of dogs are singed.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:1">
+<p>When agitated, therefore, they say that it does this spraying, but when not agitated it does not burn. When they give birth, having become more numerous and having been gathered together, all the largest ones give birth and spray excrement in a circle; for the beast lets out a great deal of this waste.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:2">
+<p>They say that the camels in Arabia do not mount their mothers, and even if someone forces them, they are unwilling. For it is said that once, since there was no vehicle, the colt kicked the caretaker who was covering it. When he mounted it as if for riding, then, as it seems, it completed the act, and a short time later, biting the camel-driver, it killed him.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:3">
+<p>They say that the cuckoos in Helike, when they are about to give birth, do not make a nest, but lay their eggs in those of the phattas or the turtledoves, and neither brood them nor hatch them nor feed them; but when the young one is born and has been nourished, whoever it may be with, it drives these out of the nest. It becomes, as it seems, large and beautiful, so that it easily overcomes the others. They say that the phattas rejoice in this, so much so that they themselves drive their own young out for that one.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:4">
+<p>The goats in Crete, when they are shot with arrows, seek, as it seems, the diktamon that grows there. For when they eat it, they immediately expel the arrow-shots.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:5">
+<p>They say that certain deer in Achaia, when they cast off their antlers, go to such places that they are not easily found. They do this because they lack that with which they defend themselves, and because they suffer from the places where they cast off the antlers. And many ivy plants are seen to have grown over in the place of the antlers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:6">
+<p>In Armenia, they say a certain drug grows which is called leopardine. Therefore, when a leopard is seen, having smeared the sacred precinct with this, they leave it. And she, when she touches it, seeks, as it seems, the dung of the human being. For this reason also the hunters, having put her into a vessel, hang it from some tree, so that by leaping at it and becoming over-extended, she may be paralyzed by it and become submissive.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:7">
+<p>In Egypt, they say that the hummingbirds, flying into the mouths of the crocodiles, clean their teeth, pulling out the fleshy parts adhering to the snouts; and that they enjoy this and do not harm them at all.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:8">
+<p>They say that the hedgehogs in Byzantium perceive when north and south winds blow, and immediately change their burrows, and when they are south, they make their burrows from the ground, and when they are north, from the walls.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:9">
+<p>The goats in Cephallenia do not drink, as it seems, as other quadrupeds do, but every day, having turned their faces toward the sea, they gape, receiving the winds.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:10">
+<p>They say that in Syria one of the wild asses leads the herd, and when someone younger than the stallions mounts a female, the leader becomes angry, and pursues this one until he catches the stallion, and bending down upon the hind legs, with his mouth he tears away the genitals.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:11">
+<p>They say that tortoises, when they eat lettuce, crave oregano, and if they do not find it quickly, they die. Many of those who hunt, testing whether this is true, when they see it doing this, pluck out the oregano; and when they do this, after a short time it is seen dying.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:12">
+<p>The genital organ of the weasel is said to be not like by nature those of the remaining animals, but throughout solid like a bone, so that it might never happen to be bent. And they say that it is a remedy for strangury among the best, and that it is given dried.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:13">
+<p>Concerning the woodpecker, they say that the bird walks upon the trees like the nuthatches, both on its back and upon its belly. And it is said to feed also upon the worms from the trees, and in this way to dig the trees very deeply seeking the worms so as even to knock them down.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:14">
+<p>They say that the pelicans, digging up the shells that occur in the rivers, swallow them, then when they have gorged themselves with a multitude of them, they vomit them up, and thus they eat the flesh of the shells, but do not touch the shells themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:15">
+<p>In Cyllene of Arcadia, they say that the blackbirds become white, and nowhere else at all, and produce varied sounds, and venture forth, and emerge toward the moon. If anyone should attempt to catch them during the day, they are very difficult to capture.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:16">
+<p>It is said by some that the honey called flower-honey occurs around Melos and Knidos, being fragrant in smell, but short-lived, and in this it also becomes like a cake.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:17">
+<p>Around Cappadocia in certain places, they say that the honey is produced without wax, and the thickness becomes like oil.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:18">
+<p>In Trapezus in the Pontus, the honey from the box-tree is produced with a heavy scent; and they say that this makes those who are healthy vomit, and completely cures those who are epileptics.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:19">
+<p>They say also that in Lydia much honey is collected from the trees, and those inhabiting there make from it small cakes without wax, and use them by cutting them off for a stronger rubbing. It occurs indeed also in Thrace, but not so solid, but as if sandy. All honey that thickens is said to have the same volume, not like water and other liquids.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:20">
+<p>The Chalcidice grass and the almonds are most useful for making honey; for they say that the greatest offspring is produced from them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:21">
+<p>They say that bees are repelled by perfume and do not tolerate the smell; and some say that they strike especially those who have been perfumed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:22">
+<p>In Illyria, they say that those called the Taulantians make wine from honey. When they have pressed the wax, pouring in water, they boil it in a cauldron until half of it has evaporated, then, having poured it into pottery vessels and made them half-full, they place them on boards; on these, they say, it remains for a long time, and becomes like wine and otherwise sweet and potent. They say that this has already happened to some among those in Greece, so that it does not differ at all from old wine; and those seeking the mixture later are unable to find it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:23">
+<p>Around Thessaly, they remember that snakes are born in such numbers that, if they were not removed by the storks, they would overflow the region. Therefore indeed they honor the storks, and it is not law to kill them; and if anyone kills one, he becomes liable to the same penalties as a murderer of a man.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:24">
+<p>Likewise, in Lacedaemon, it is remembered that at certain times there was such a multitude of snakes that, because of famine and for food, the Laconians used them; whence they say the Pythia addresses them as snake-eaters.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:25">
+<p>In the island of Cyprus, it is said that the mice eat iron.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:26">
+<p>They say also that among the Chalybes, on a certain small island lying above them, gold is carried in by many. Therefore indeed they split open those in the mines, as it seems.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:27">
+<p>It is said that from Susa toward Media, at the second station, there is an uncountable number of scorpions. Therefore, the king of the Persians, when he was traveling, remained for three days, ordering all his attendants to hunt them; and he gave a prize to the one who had hunted the most.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:28">
+<p>In Cyrene, they say there is not one kind of mouse, but more and different both in forms and in colors; for some are broad-faced, like the dormice, and some are bristly, whom they call hedgehogs.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:29">
+<p>Around Cilicia, they say there is a small whirlpool of water, into which the drowned of the birds and of the other animals, when they have drifted in, come back to life.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:30">
+<p>In Scythia, among those called the Gelonians, they say there is a certain beast, exceedingly rare, which is named the tarandos; it is said that this changes the colors of its hair according to whatever place it may be in.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:30">
+<p>And because of this it is difficult to hunt [and because of the change]; for it becomes such in color according to the trees and the places, and generally in whatever place it may be. Most marvelous is that it changes the hair; for the others change the skin, such as the chameleon and the octopus. Its size is like an ox, and the form of its face it has similar to a deer.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:31">
+<p>It is said that a certain man in Abydos, having suffered a lapse of mind and coming to the theater for many days to observe, as if some people were acting, and to make signs; and when he recovered from the lapse, he said that during that time he had lived most pleasantly.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:32">
+<p>And in Tarentum they say there was a certain wine-seller who would rave by night, and sell wine by day; for he kept the key of the house by his belt, and although many attempted to sneak in and take it, he never lost it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:33">
+<p>On the island of Tenos they say there is a vial containing a mixture, from which they kindle fire very easily. And in Bithynia of Thrace in the mines there occurs that which is called spinos, from which they say fire is kindled.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:34">
+<p>In Lipara they say there is a certain inhalation, into which if they hide a pot, having put in whatever they wish, they will boil it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:35">
+<p>There are also in Media and in Psittacene of Persia fires burning, that in Media a little, and that in Psittacene much and pure in the flame; therefore the king of the Persians constructed kitchens beside it. Both are in level places and not in high places; these are visible both by night and by day, but those around Pamphylia by night only.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:36">
+<p>They say also that around Atitania, near the borders of Apolloniatis, there is a certain rock from which the rising fire is not visible, but when oil is poured upon it, it bursts into flame.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:37">
+<p>It is also said that the pillars of Heracles on the outside are burning, some continuously, and some by night only, as Annonus relates in his periplus. And that which is in Lipara is visible and flaming, not however by day, but by night only. In Pithekoussai, they say, there is also something that is fiery and hot out of place, though not burning.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:38">
+<p>Xenophanes says that that which is in Lipara once failed for eleven years, and returned in the seventh. The stream in Etna, they say, is neither flaming nor continuous, but occurs over many years.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:39">
+<p>It is also said that in Lydia a vast fire rose up, and burned for seven days.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:40">
+<p>That which happens in Sicily around the stream is marvelous; for the width of the rising of the fire is forty stadia, and the height through which it is carried is three.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:41">
+<p>They say that the stone in Thrace called spinos, when cut, burns, and when joined to itself, just as flint, so also that one, having been placed against itself and being sprinkled with water, burns. The mariea does the same thing.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:42">
+<p>Around Philippi of Macedonia, they say there are minerals, from which they say the ejected tailings increase and grow gold, and that this is evident.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:43">
+<p>They say also that in Cyprus around that which is called Tyrria similar copper comes to be. For having cut it, as it seems, into small pieces they sow it; then, waters having come upon it, it increases and expands and is thus gathered together.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:44">
+<p>They say also that in the island of Melos, in the places where the earth is dug out, refillings occur again.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:45">
+<p>Concerning Paionia they say that when continuous rains have occurred, gold called "unfired" is found where the earth has been washed away. They say that in Paionia the earth is so golden that many have found a quantity exceeding one mina of gold. They say that some man who found some brought to the king two nuggets, one weighing three minae and the other five; which they say lie beside him on the table, and upon those he first places whatever he eats.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:46">
+<p>They say also that in Bactra the river Oxus carries down many nuggets of gold in great quantity, and that in Iberia the river called Theodorus throws out much gold about its banks, and likewise carries it down.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:47">
+<p>They say also that in Pieria of Macedonia there is some gold buried by the ancient kings; and while there are four chasms, from one of them gold of the size of a span has grown up.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:48">
+<p>It is said that the origin of Chalybian and Amisene iron is most peculiar. For it grows together, as they say, from the sand carried down from the rivers. Some say that those who wash this sand smelt it, and others that they fuse together the substance resulting from the washing after it has been washed many times, inserting the stone called pyrimachos; and that there is much of it in the region. This iron becomes much finer than others. But if it were not smelted in a single furnace, it would, as it seems, not differ at all from silver. They say only that it is unalloyed, but that not much of it is produced.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:49">
+<p>They say also that among the Indians copper is so bright and pure and unalloyed that it is not distinguished by color from gold, but that among the cups of Darius there are some and even many deep ones, which, if not by smell, could in no other way be distinguished whether they are of copper or of gold.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:50">
+<p>They say that Celtic tin melts much more quickly than lead. A sign of this malleability is that it seems to melt even in water; for it rusts, as it seems, quickly. It also melts in the frosts, when it becomes ice, being enclosed within, as they say, and the heat existing in it being pushed out because of its weakness.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:51">
+<p>In the Panthion there is an olive tree, and it is called Kallistephanos. All the leaves of this one are formed opposite to those of other olive trees; for it has the green parts on the outside but not on the inside. And it puts forth its shoots symmetrically for crowns, as the myrtle does. Having taken a cutting from this one, Heracles planted it at Olympia, from which the crowns are given to the athletes. And this one is by the river Lisson, being sixty stadia distant from the river. Moreover, it has been enclosed by a wall, and there is a great penalty for anyone who touches it. And having taken a cutting from this one, the Eleans planted it at Olympia, and they gave the crowns from it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:52">
+<p>In the mines around Lydia near Pergamum, which Croesus indeed worked, when a certain war occurred, those working upon them fled, and since the mouth had been built up, they were suffocated; and later, after a long time, when the mines were cleared out, it was found that the vessels they used for handy needs had become stone, such as amphorae and things of that sort. These indeed, having been filled with whatever liquid they happened upon, had become stone, and also the bones of the humans.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:53">
+<p>In the Ascania lake the water is so nitrous that the garments of no one are bound by any other fastening; and if anyone should wash in the water for a longer time, they are permeated.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:54">
+<p>Around the Ascania lake there is a village called Pythopolis distant from Cius about one hundred and twenty stadia, in which in winter all the wells dry up so that it is not expected that one might dip the vessel, but in summer they are filled up to the mouth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:55">
+<p>The crossing between Sicily and Italy increases and decreases together with the lunar cycle.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:56">
+<p>And because on the road to Syracuse there is a spring in a meadow neither large nor having much water; but when a great crowd met at that place, it provided abundant water.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:57">
+<p>And there is also a certain spring in Palici of Sicily, as ten-pronged; this throws up water to a height of six cubits, so that it is thought by those who see it that the plain will be flooded; and again it settles back into the same. And there is also an oath, which seems to be sacred there; for whatever anyone swears, having written it on a small tablet, he throws it into the water.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:57">
+<p>If indeed he swears well, the tablet floats; but if he does not swear well, they say that the tablet, having become heavy, disappears, and the man perishes. Therefore the priest takes sureties from him on account of the purifying of the sanctuary.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="58" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:58">
+<p>The island of the Carthaginians, Demonesos, has taken its name from Demonesos, the first to work it; and the place has the mineral of cyanite and gold-glue. Of this, the best finds value for gold; for it is also a remedy for the eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:58">
+<p>There is also there diving copper at two cubits of the sea; from where the statues in the ancient temple of Apollo in Sicyon and those called orichalcum in Phenoe are. It is inscribed on them " “Heracles of Amphitryon, having captured Aegina, dedicated this.”</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:58">
+<p>He takes Aegina following an oracle of a woman, whom he killed, the father of whom was Augeas. And those digging the copper become most sharp-sighted, and those not having eyelashes grow them; because of which also the physicians use the flower of the copper and Phrygian ash for the eyes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="59" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:59">
+<p>There is also there a cave which is called polished; and in this columns have been arranged from certain drippings. This is evident in the gathering toward the ground; for it is very narrow in this.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="60" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:60">
+<p>Of the pair of eagles, one of the grandchildren becomes a sea-eagle as a variation, until he becomes a mate. From sea-eagles the phaine is produced, and from these the perknos and the vulture; these no longer distinguish regarding the vultures, but produce the large vultures; these are barren. The sign of this is that no one has seen the fledgling of a large vulture.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="61" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:61">
+<p>They say that something marvelous happens among the Indians regarding the lead there; for when it, having been melted, is poured into cold water, it leaps out of the water.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="62" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:62">
+<p>They say the Mossynoikian copper to be most brilliant and whitest, not with tin mixed in it, but with a certain earth of it being and having been fused with it. And they say that the one finding the mixture teaches no one; therefore the things that happened previously in the places are various copper-works, but those happening later are no longer so.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="63" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:63">
+<p>In the Pontus they say that in winter a certain kind of bird is found nesting, neither defecating, nor when they pluck its feathers does it feel, nor when it is hoisted upon the spit, but when it is burnt through by the fire. Many also of the fish they say to be not feeling when cut and sliced, but when they are heated through by the fire.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="64" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:64">
+<p>The bee seems to indicate the changes of season by walking upon the works, which is a sign that beekeepers use; for their calmness occurs. And it seems that cicadas also sing after changes of season.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="65" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:65">
+<p>And they say that the hedgehog remains without food for up to a year.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="66" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:66">
+<p>And that the dogfish, when it casts off its skin, just as snakes do, swallows it back once it has been turned; for it is preserved by physicians because of being useful for those with epilepsy.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="67" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:67">
+<p>And they say also that the fat of the bear, when it has been solidified through the winter, for whatever time that animal dens, increases and overflows the vessels in which it may be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="68" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:68">
+<p>In Cyrene they say that the frogs that are there are voiceless the day before tomorrow. And in Macedonia in the region of the Himationians that the pigs are single-tusked.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="69" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:69">
+<p>In Cappadocia they say that mules are fertile and in Crete that goats are fruit-bearing.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="70" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:70">
+<p>And they say also that in Serifos the frogs do not sing; but if they are moved to another place, they sing.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="71" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:71">
+<p>In India in the place called Kerati they say that there are fish that wander in the dry and again run back into the river.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="72" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:72">
+<p>And they say also that around Babylon certain fish remain in the caves that have moisture when the river is drying up; these, coming out upon the threshing floors, feed, and walk upon their fins, and move their tail; and when they are pursued, they flee and, having entered, stand facing the opposite way; for often some approach them and provoke them. They have the head similar to a sea-frog, but the rest of the body like a goby, and gills just as other fish do.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="73" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:73">
+<p>In Heracleia in the Pontus and in Rhegium they say that burrowing fish occur, these especially along the rivers and the watery places. It happens sometimes that when the places are drying up during certain times they contract within the earth, then, as it dries further, seeking the moisture they pass into the forest, then, as it dries, they remain in the loam, just as those that endure in their dens. When they are dug up before the waters return, then they move.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="74" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:74">
+<p>And they say that around Paphlagonia there are burrowing fish in the depths, and these to be good in their quality, occurring neither near visible waters nor where rivers flow, but from the life-giving earth itself.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="75" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:75">
+<p>They say that in Epirus the deer bury the right horn when they cast it off, and that it is useful for many things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="76" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:76">
+<p>And they say that the lynx covers its urine because it is useful for other things and for seals.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="77" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:77">
+<p>And they say also that the seal vomits the pythian substance when it swims; and that it is medicinal and useful for those with epilepsy.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="78" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:78">
+<p>It is said that around Italy on Mount Circeo there grows a certain deadly medicine, which has such power that, if it be sprinkled on someone, it makes them fall immediately, and the hairs on the body to fall out, and the whole of the body's limbs to dissolve, so that the appearance of the body of those who perish is piteous. They say that Aulon the Peukestian and Gaius were caught while intending to give this to Cleonymus the Spartan, and having been examined by the Tarentines, they were put to death.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="79" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:79">
+<p>On the island of Diomedea, which lies in the Adriatic, they say there is a certain sanctuary of Diomedes both marvelous and holy, and around the sanctuary there sit in a circle birds large in size, and having large and hard beaks.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:79">
+<p>They say of these that, if Greeks land in the place, they keep silence, but if some of the barbarians among the neighbors do so, they fly up and, hovering, they disturb them upon their heads, and by striking with their beaks they kill them.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:79">
+<p>It is told that these came from the companions of Diomedes, some of them having been shipwrecked around the island, and Diomedes having been murdered by Aeneas, who was then the king of those places.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="80" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:80">
+<p>Among the Umbrians they say that the livestock give birth three times a year, and that the earth yields them fruits many times greater than those sown; and that the women are also prolific and rarely give birth to one, but most often to two and three.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="81" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:81">
+<p>In the Electris islands, which lie in the innermost part of the Hadrian sea, they say there are two reclining statues, one of tin and the other of bronze, fashioned in the ancient manner. And it is said that these are works of Daedalus, a reminder of former times, when fleeing from Minos from Sicily and Crete he arrived at these places,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:81">
+<p>These islands, they say, project beyond the river Hebridus. And there is also a lake, as it seems, near the river, having warm water; and a heavy and harsh smell breathes out from it, and neither any animal drinks from it nor any bird flies over it, but falls and dies. It has a circumference of two hundred stadia, and a width of about ten.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:81">
+<p>The locals tell stories that Phaethon, having been struck by lightning, fell into this lake. And there are in it many reefs, from which the thing called electrum falls out. This, they say, is similar to resin, and hardens as if into stone, and being collected by the locals is carried to the Greeks.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:81">
+<p>To these islands, therefore, they say Daedalus came, and having taken possession of them he set up his own image in one of them, and that of his son Icarus in the other. Later, after the Pelasgians who had fallen away from Argos sailed upon them, Daedalus fled, and arrived at the island of Icarus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="82" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:82">
+<p>In Sicily, around the place called Enna, a certain cave is said to be, around which they say there is a circle of a multitude of other flowers at every season, and especially a certain boundless area filled with violets, which fills the surrounding country with fragrance, so that the hunters, the dogs being mastered by the scent, are unable to track the hares.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:82">
+<p>Through this chasm there is an invisible underground passage, along which they say Pluto carried out the abduction of Kore. They say further that in this place there are found wheats neither like those used by the locals nor like other imported ones, but having a certain great peculiarity. And by this they signal that the grain-fruit first appeared among them. From this also they attribute the credit to Demeter, saying that the goddess had been among them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="83" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:83">
+<p>In Crete you have wolves and bears, but they say that animals similar to these do not occur there because Zeus was born in it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="84" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:84">
+<p>In the sea outside the Heraclean pillars, they say an uninhabited island was found by Carthaginians, having diverse forests and navigable rivers, and being wonderful in its other fruits, and distant by a voyage of many days; in which, because the Carthaginians were often prospering from the mixing of its resources, and indeed some were dwelling there, the leaders of the Carthaginians were said to punish with death those sailing to it, and to destroy all the inhabitants, so that they might not report it, nor should a multitude gathered against them obtain mastery of the island and take away the prosperity of the Carthaginians.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="85" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:85">
+<p>From Italy, they say, as far as Celtic territory and the Celto-Ligurians and Iberians, there is a certain road called the Heraclean, through which whether a Greek or any local person travels, he is guarded by those living nearby, so that nothing unjust may be done to him; for the penalty is paid by whomever the injustice happens to occur.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="86" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:86">
+<p>They say further that among the Celts there is a drug which is called by them "toxic"; which they say makes the destruction so rapid that the Celts who hunt, whenever they shoot a deer or some other animal with an arrow, run in haste to cut away the wounded part of the flesh before the drug spreads, both for the sake of the offering and so that the animal does not rot.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:86">
+<p>They say that an antidote to this is found in the bark of the oak; and others [say] that there is a certain leaf, which they call "crow-leaf" because it was perceived by them to be like a crow, and that one having tasted the drug and being in a bad state, upon rushing to this leaf and drinking it down, ceases from the pain.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="87" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:87">
+<p>In Iberia they say that when the forests were set on fire by certain shepherds, and the earth was heated by the fuel, silver flowed openly through the country, and after some time, earthquakes having occurred and the places having been rent, a great quantity of silver was gathered together, which indeed provided the Massaliotes with a profit that was not accidental.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="88" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:88">
+<p>In the Gymnesian islands situated near Iberia, which they say are more than the so-called seven greatest, they say that oil is not produced from olive trees, but from the terebinth in great quantity and suitable for all purposes. And they say that the Iberians inhabiting them are so deficient in women that instead of one female body they give four or five male bodies to the merchants.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:88">
+<p>When serving as mercenaries for the Carthaginians, when they receive their wages, they buy nothing else, as it seems, except women. For it is not permitted for any of them to possess gold or silver. It is said that such a thing is because of the prohibition of bringing money in, since Heracles conducted the expedition to Iberia because of the wealth of those dwelling there.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="89" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:89">
+<p>In the territory of the Massaliotes near Liguria they say there is a certain lake, and that this boils and overflows, and throws out such a multitude of fish that one would not believe it. When the annual winds blow, the ground is heaped up over it, and such a dust-cloud arises there, and its appearance is obscured as if it were ground. For those passing through, the locals allow them to take out from it as many fish as they wish.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="90" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:90">
+<p>It is said that certain Ligurians use the sling so well that, when they see many birds, they provoke one another as to how each prepares himself to strike, so that all of them are hit.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="91" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:91">
+<p>And they say that this also is peculiar to them: the women give birth while they are working, and having washed the child with water, they immediately dig and delve and manage those other household affairs which were to be done by them even when not giving birth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="92" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:92">
+<p>And this is also a marvel among the Ligurians: for they say that there is among them a river whose current is raised up in the air and flows, so that those on the other side are not seen.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="93" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:93">
+<p>In Tyrrhenia it is said that there is a certain island called Aithaleia, in which from the same mine copper was formerly dug, from which they say all things among them are made of copper, then it was no longer found, and after much time has passed, iron appeared from the same mine, which the Tyrrhenians dwelling in the place called Poplonion still use now.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="94" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:94">
+<p>There is also in Tyrrhenia a city called Oinareia, which they say is exceedingly strong; for in the midst of it is a high hill, rising thirty stadia upward, and below it are all kinds of forest and waters. Fearing, therefore, that some man might become a tyrant, those who dwell there say that they are led by those who have been freed from the servants; and these rule them, and every year they appoint others of such a kind in their place.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="95" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:95">
+<p>In Cyme, which is around Italy, there is shown, as it seems, an underground chamber of the Sibyl the prophetess, whom they say remained a virgin having become very old, being Erythraean, while some say she dwelt in Italy, calling her Cymaean, and others call her Melagcraira. This place is said to be possessed by Leucanians.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:95">
+<p>They say that there is in those places around Cyme a certain river called Ceto, into which they say that whatever is first thrown in grows for a longer time and finally turns to stone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="96" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:96">
+<p>They say that Alkimene the Sybarite fashioned a garment of such luxury that it was displayed at Lacinium at the festival of Hera, to which all Italians travel together, and of all those displayed that one was most wondered at; they say that Dionysius the elder, having possessed it, gave it to the Carthaginians for one hundred and twenty talents.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:96">
+<p>It was indeed shimmering, and in size fifteen cubits, and on either side it was spanned by woven figures, above with Susians, and below with Persians; and in the middle were Zeus, Hera, Themis, Athena, Apollo, Aphrodite. Beside each end was Alkimene, and on either side Sybaris.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="97" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:97">
+<p>Around the furthest part of Iapygia they say that from a certain place, where it happened, as they tell myths, that a battle occurred between Heracles and giants, much ichor flows, and such that because of the weight of the smell the sea around that place is foul. They say that in many places of Italy there are many memorials of Heracles along the roads which he traveled. Around Pandosia of Iapygia the footprints of the god are shown, upon which no one is to step.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="98" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:98">
+<p>There is also around furthest Iapygia a wagon-stone, which they say was moved having been lifted by that man, and it happened to be moved by a single finger.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="99" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:99">
+<p>In the city of the Orchomenians which is in Boeotia, they say that a fox appeared, which, while being pursued by a dog, was seen to enter into a certain underground passage, and the dog to enter in with it, and they were heard to make a great noise of barking as if some wide space were available to it; and the hunters, having had a divine suspicion, having broken open the entrance, entered in themselves; and having seen the light entering inside through certain openings, they were able to observe the rest clearly, and they went to report this to the rulers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="100" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:100">
+<p>On the island of Sardis, they say there are structures remaining in the ancient Greek manner, both many and beautiful, and domes constructed with excessive rhythms; these, they say, were constructed by Iolaus the son of Iphicleus, when, having taken the sons of Thespius from Heracles, he sailed to those places to dwell there, as it was fitting for him according to his kinship to Heracles because of the whole of the west being subject to</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:100">
+<p>Heracles. This island, as it seems, was formerly called Ichnoussa because it is shaped in its perimeter most like a human footprint, and it is said to have been fortunate and very fruitful previously; for they mythologize that Aristaeus, whom they say was the most agricultural among the ancients, began to rule them, while being previously held by great birds and many.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:100">
+<p>Now indeed it no longer bears anything of this sort because, having come under the rule of the Chalcedonians, all the fruits useful for produce were cut down, and death was appointed as the penalty for the locals if anyone should replant any such things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="101" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:101">
+<p>On one of the seven islands called those of Aeolus, which is called Lipara, they mythologize that there is a tomb, about which they say many other and monstrous things, but they agree on this: that it is not safe to approach that place by night; for one hears the sound of drums and cymbals, and laughter together with noise and rattles, vividly.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:101">
+<p>They say that something even more monstrous happened concerning the cave; for before daybreak a certain man, being intoxicated, slept in it, and this man, being sought by his servants, remained so for three days, and on the fourth, having been found as a dead man, he was carried away by his kinsmen to his own tomb, and when all those who believed him to be dead had suddenly risen, he recounted the things that had happened to himself.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:101">
+<p>This, therefore, seems to us more like a myth; nevertheless, it was necessary not to leave it unmentioned, while making the record concerning that place.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="102" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:102">
+<p>Concerning Cyme in Italy, there is a lake called Aornos, which itself, as it seems, does not possess anything marvelous; for they say that hills surround it in a circle, of a height not less than three stadia, and that it itself is circular in shape, having an insurmountable depth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:102">
+<p>That, however, seems marvelous: for although dense trees overhang it, and some are leaning over it, there is nothing to be seen of a leaf standing upon the water, but the water is so very clear that those who behold it marvel.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:102">
+<p>Concerning the mainland not far from it, warm water falls out in many places, and the whole place is called Pyriphlegethon. That nothing winged crosses it is a falsehood; for those who have come there say that a certain number of swans occur in it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="103" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:103">
+<p>They say that the Siren islands lie in Italy around the crossing upon the coast itself, which lies before the place that has fallen away and connects the gulf surrounding Cyme and the one having cut through Poseidonia as it is called; in which also their temple is established, and they are honored excessively by the neighboring inhabitants with careful sacrifices; those whose names, remembering them, they call the one Parthenope, the other Leukosia, and the third Ligia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="104" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:104">
+<p>It is said that between Mentorike and Istriane there is a certain mountain called Delphion, having a high hill. Upon this hill, whenever the Mentores who dwell upon the Adriatic ascend, they behold, as it seems, the ships sailing into the Pontus.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:104">
+<p>And there is also said to be a certain place in the middle intervals, where, a common market taking place, the Lesbian and Chian and Thasian goods are sold by the merchants ascending from the Pontus, and the Corcyraean amphorae by those from the Adriatic.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="105" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:105">
+<p>They say also that the Ister flowing from the forests called the Hercynian is split, and one part flows into the Pontus,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:105">
+<p>and the other pours forth into the Adriatic. A sign of this we have seen not only in present times, but even more among the ancients, such as the things there being accessible by ship; for they say that Jason made his entrance via Cyanean, and his exit from the Pontus via the Ister; and they bring other not a few proofs, and they point out altars left by Jason throughout the country, and on one of the islands in the Adriatic a sanctuary of Artemis established by Medea.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:105">
+<p>Furthermore they say that he would not have sailed past the places called the Plagktas if he had not sailed away from there. And on the island of Aithaleia, which lies in the Tyrrhenian sea, they point out other monuments of the Argonauts and that which is said concerning the pebbles; for they say that there are variegated pebbles along the shore, and the Greeks inhabiting the island say that these took their color from the scrapings which they made while being anointed; for they relate that from those times neither were such pebbles seen previously nor did they come to be afterwards.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:105">
+<p>Moreover they say that more evident signs of these things are that the exit did not happen through the Symplegades, using the poet himself as a witness in those places. For, making manifest the difficulty of the danger, he says that it is not possible to sail past the place, "but rather the waves of the sea carry together both planks of ships and bodies of men and the destructive fire of storms."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:105">
+<p>Concerning the Cyanaean rocks, it is not said that they send back fire; but concerning the crossing that traverses Sicily, there lie on either side the vents of the fire, and the island is continuously burning, and the stream around Etna has often run across the country.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="106" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:106">
+<p>In Tarentum, they say that at certain times the Atreidai, and the Tydeidai, and the Aiacidai, and the Laertiadai are venerated, and that the Agamemnonidai perform a rite without sacrifice on another special day, on which it is lawful for the women not to taste of those things sacrificed to them. There is also a temple of Achilles among them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:106">
+<p>It is said that after the Tarentines received Heraclea, the place they now inhabit is called so, whereas in earlier times when the Ionians held it, it was Pleion; and still before those, when the Trojans held it, it was called Sigeum.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="107" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:107">
+<p>Among the Sybarites, Philoctetes is said to be honored. For they say that he, having been brought back from Troy, dwelt in the so-called Mycalla of Crotonia, which they say is a distance of one hundred and twenty stadia, and they relate that he dedicated the Heraclean bows in the temple of Apollo of the Sun.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:107">
+<p>From there, they say that the Crotoniates, according to the prevailing power, dedicated them in the Apollonian temple among themselves. It is also said that he lies there having ended his life by the river Sybaris, having assisted the Rhodians who had been brought to those places with Telepolimus and fought a battle against the barbarians inhabiting that country.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="108" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:108">
+<p>Concerning the Italy called Gargaria, near Metapontum, they say there is a sanctuary of Hellenian Athena, where they say the instruments of Epeius lie, which he made for the wooden horse, with the name of that man having been given to it. For Athena appeared to him in sleep requiring him to dedicate the instruments, and because of this, finding the return journey to be slower, he was detained in the place, not being able to sail away; whence the sanctuary is called of Hellenian Athena.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="109" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:109">
+<p>It is said that regarding the place called Daunia there is a sanctuary of Achaean Athena, in which indeed bronze axes and arms of the companions of Diomedes and of himself are said to lie. In this place, they say, there are dogs who do not wrong the Greeks arriving, but wag their tails as if toward those most familiar. All the Daunians and the neighbors blacken their ears, both men and women, because of this, as it seems, reason.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:109">
+<p>For the Trojan women who were taken captive and arrived at those places, fearing lest they should experience bitter slavery under the women pre-existing in the homelands for the Achaeans, it is said that they burned their ships, so that they might both escape the expected slavery, and both so that, having been forced to remain with those men, by becoming harmonized they might hold them. And very well has the poet described them; for sail-dragging and deep-hulled ships, as it seems, are also to be seen there.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="110" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:110">
+<p>In the Peucetians, they say, there is a sanctuary of Artemis, in which they say there lies a bronze spiral named thus in those places, having an inscription "Diomedes [dedicated this] to Arte-mid." It is told as a myth that he wrapped that around the neck of a deer, and that it wrapped around it, and they say that this thing, having been found later by Agathocles the king of the Sicelians, was dedicated in the sanctuary of Zeus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="111" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:111">
+<p>At the cape of Sicily called Peloria, so much saffron grows that some of those dwelling in those places among the Greeks do not know what kind of flower it is, and at Peloria those wishing to do so transport large quantities by wagon, and in the spring season they construct beds and tents from saffron.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="112" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:112">
+<p>Polycritus, who has written about Sicilian things, says that in some place of the interior there is a small lake having a perimeter as much as a shield, and this has water clear in one part but slightly more turbid in another. If therefore anyone enters this to bathe, needing to do so, he increases in width; and if he does so a second time, he is rather broadened; and the limit, having become larger for the reception of up to fifty men, is widened.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:112">
+<p>Once however it has reached this number, from the depth it again ejects the floating bodies of those bathing outward onto the ground; and whenever this happens, it is restored again to the original form of the perimeter. This happens not only with respect to humans, but also if any four-footed animal enters, it suffers the same.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="113" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:113">
+<p>In the dominion of the Carthaginians, they say there is a mountain which is called Ouranian, full of every kind of wood and variegated with many flowers, so that those in the adjacent places, benefiting greatly from its fragrance, provide the most pleasant respiration for those traveling. Near this place, they say there is a spring of oil, and it has a smell similar to the exudations of the cedar. They say further that the person approaching it must be pure, and when this occurs, it gushes forth more oil, so that it may be drawn safely.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="114" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:114">
+<p>They say also that near this spring there is a certain naturally occurring rock, great in size. This, they say, whenever it is summer, sends up a flame of fire, and when winter has come, from the same place it pours down a stream of water so cold that, when compared to snow, it differs in nothing. And they say that this does not appear hidden nor for a short time, but the fire ascends all the summer, and the water all the winter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="115" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:115">
+<p>It is said also concerning the region of the Sindians and Maedians called Thrace that there is a certain river named Pontos, in which some stones are carried down which burn and suffer the opposite to those from charcoal of woods; for being sprinkled they are extinguished quickly, but being splashed with water they flare up and ignite better. They are similar to asphalt when they burn, and they have such a foul and pungent smell that none of the creeping things endure in the place of their burning.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="116" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:116">
+<p>And they say that there is also a certain place among them not very small, but as if some twenty stadia, which bears barley which men use, but horses and oxen are unwilling to eat them, nor anything else. But neither of the donkeys nor of the dogs does any one dare to taste the dung of those men who, having eaten porridge or bread from these barleys, excrete, for fear of dying.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="117" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:117">
+<p>In Scotousai of Thessaly they say there to be a certain small spring, from which flows such water as makes ulcers and bruises quickly healthy, both of men and of pack animals; and if someone, not crushing the wood entirely but splitting it, throws it in, it grows together and returns again to the same state.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="118" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:118">
+<p>But in Thrace, above Amphipolis, they say there to be something monstrous and unbelievable to those who have not seen it. For the boys, going out from the villages and the nearby hamlets for the hunting of small birds, take hawks to hunt with them, and they do this in such a way.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:118">
+<p>Once they have come to a suitable place, they call the hawks by name having cried out; these, whenever they hear the voice of the boys, coming over, frighten the birds; and those having been frightened flee from them into the bushes, where the boys, striking them with sticks, take them. And if anyone should wonder most of all at anything, it is this: for the hawks, whenever they themselves take one of the birds, throw it down to the hunters, and the boys, having given a part of all the catches to the hawks, depart.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="119" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:119">
+<p>They say that something wonderful also happens among the Veneti. For into their land there are often brought countless myriads of field mice which consume their grain in a whirlwind; wherefore the Veneti, before they are about to be attacked, place gifts upon the borders of the land, casting down seeds of all kinds of fruits, which if the field mice taste, they do not cross over into their land, but the Veneti know that they will be in peace; but if they do not taste them, they expect an attack upon themselves as if from enemies.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="120" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:120">
+<p>In Chalcidice, in Thrace near Olythus, they say there to be a place called Kantharolethron, slightly larger in size than a threshing floor, into which whenever any of the other animals has reached, it goes away again, but of the beetles that have come, none does, but circling the place, they perish from hunger.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="121" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:121">
+<p>And to the Thracian Cyclops there is a spring having water which to the sight is clear and transparent and like to others, but whenever any animal drinks from it, it is immediately destroyed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="122" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:122">
+<p>They say also that in Krastonia, near the land of the Bisaalts, the hares that are caught have two livers, and there to be a certain place as large as a plethron, into which whatever animal enters dies.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:122">
+<p>And there is also another sanctuary of Dionysus there, large and beautiful, in which it is said that when the festival and the sacrifice are occurring, whenever the god intends to make a fruitful year, a great blaze of fire appears, and all those spending time around the precinct see this; but whenever he intends barrenness, this light does not appear, but darkness holds the place as on other nights.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="123" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:123">
+<p>In Heldi they say there to be a certain building distant most of eight stadia from the city, into which during the Dionysia they place three empty bronze cauldrons. Having done this, they invite any of the Greeks visiting who wishes to examine the vessels and to have the doors of the house sealed.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:123">
+<p>And when they are about to open them, having shown the seals to the citizens and the strangers, they open them thus. Those entering find the cauldrons full of wine, and the floor and the walls clean, so that there is no possibility of suspecting that they prepare it by some art. They say also that there are among them weasels, which snatch the meat from those carrying it through the marketplace, but do not touch that of the sacrificial victims.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="124" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:124">
+<p>In Coronia of Boeotia it is said that the aspalaques animals are unable to live nor to burrow into the earth, while the rest of Boeotia has a great multitude of them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="125" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:125">
+<p>In Lousoi of Arcadia they say there to be a certain spring, in which land-mice occur and swim, making their dwelling in it. It is said that this very thing is also in Lamia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="126" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:126">
+<p>In Krannon of Thessaly they say there to be two ravens alone in the city. These, whenever they breed, as it seems, displace themselves, and leave behind others of the same number born from them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="127" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:127">
+<p>In Apollonia, which lies near the land of the Atlantians, they say that mined asphalt and pitch occur, in the same way having leaped up from the earth by the waters, not differing from that of Macedonia, but having been natured blacker and thicker than that. Not far from this place there is a fire burning all the time, as those inhabiting around that land say.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:127">
+<p>The burning place is not large, as it seems, but at most of the size of a pentachlinos. It smells of sulfur and astringency, and there has grown around it deep grass, which anyone would wonder at most, and large trees, not distant from the fire by four cubits. It burns continuously also around Lycia and the Great city in the Peloponnese.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="128" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:128">
+<p>It is said also that among the Illyrians the livestock give birth twice a year, and most of them give birth to twins, and many give birth to three or four piglets, and some even five and more, and furthermore they yield milk easily by three hemichoa. They say also that the hens do not give birth once as is the case with others, but twice or thrice a day.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="129" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:129">
+<p>It is said also that in Paionia the wild oxen become much larger than all those in the other nations, and their horns gap four choes, and for some even more.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="130" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:130">
+<p>Concerning the strait of Sicily, while others have written more, this man says it happens monstrously. For the surge, being carried with a great rushing from the Tyrrhenian sea, strikes against both headlands, that of Sicily and that of Italy, the one called Rhegium, and being carried from a great sea it is enclosed into a narrow space; this happening, it raises a suspended wave with much noise over a very large area of the upper course, so that to those standing far off the suspension is visible, not appearing like a rising of the sea, but white and frothy, similar to the surges that occur in unsurpassed winters.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:130">
+<p>And sometimes the surges collide with one another at both headlands, and make a clashing unbelievable to relate and unbearable for the sight to behold; and sometimes, having departed from the collision with one another, they make an appearance so deep and terrifying to those forced to look, that many do not master themselves, but fall swooning from fear.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:130">
+<p>When however the wave, having struck against either of the places and having been raised up to the summits, is carried down again into the flowing-under sea, then indeed again with much roaring and with large and swift whirlpools the sea is seen to rise and be raised up, being swirled from the depths, and to change in every sort of color; for sometimes it appears dark, sometimes blue, and often purplish.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:130">
+<p>The course and the length of it, and furthermore besides these things the crashing, neither any creeping thing can endure to hear nor to see, but all flee toward the underlying shores. When the surge ceases, the raised whirlpools are carried along making such varied revolutions that their movements seem to be similar to the coils of eels or of some other large serpents.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="131" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:131">
+<p>They say that Athenians building the sanctuary of Demeter, the column enclosed in Eleusis was found to be of bronze, on which was inscribed "This is the tomb of Deiopis," whom some say was a woman of Musaeus, and some say to be the mother of Triptolemus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="132" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:132">
+<p>On one of the islands called those of Aeolus, they say a number of phoenix-palms came to be, whence it is also called Phoenix-like. Therefore the thing said by Callisthenes would not be true, that the plant received its name from the Phoenicians of Syria who inhabit the coast.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:132">
+<p>But also the Phoenicians themselves, some say, were called [phoenikes] by the Greeks because they were the first, sailing the sea wherever they might disembark, to kill and murder everyone. And according to the language of the Perraibians, to stain with blood is *phoinixai*.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="133" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:133">
+<p>In the region called Aenian, around the place named Hypate, it is said that a certain ancient column was found, which the Aenians, wishing to know whose it was, having it with an inscription in ancient letters, sent some to Athens carrying it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:133">
+<p>While they were traveling through Boeotia, and some of the strangers were being reported because of their journey, it is said that they were led into the place called Ismenion in Thebes; for from there most likely the inscription of the letters would be found, saying that there were certain ancient dedications having similar rhythms of letters. Wherefore they say that those who had made the discovery from those who recognized them wrote these lines.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:133">
+<p>“Heracles demarcated Kythera for Persephaessa, driving the herds of Geryon and leading those of Erytheia. Those he subdued by the longing of the goddess Pasiphaessa. To me this child and to the man of Erythos the nymph-born Erythe; indeed I gave this land as a memorial of friendship, under a shady hedge.”</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:133">
+<p>This epigram was supported both by that place being called Erythos, and by the fact that from there he led the cows and not from Erytheia; for they say that in the places according to Libya and Iberia nowhere is the name of Erytheia said to be spoken.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="134" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:134">
+<p>In Libya, in the place called Ityke, which lies, as they say, in the gulf between the capes of Hermaia and Hippou, and beyond Carthage by about two hundred stadia (or it is said to have been founded earlier than Carthage itself by Phoenicians by eighty-seven years, as it is written in the Phoenician histories), they say that there are mined salts, to a depth of three cubits, white to the sight and not solid but similar to the slipperiest slime; and when they are brought into the sun, they become solid and become similar to Parian stone. They say that figurines and other vessels are carved from them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="135" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:135">
+<p>The first of the Phoenicians who sailed to Tartessos are said to have loaded back so much silver, having brought in oil and other nautical equipment, that they were no longer able to receive the silver, but were compelled, sailing away from those places, to equip themselves with all other things in silver which they used, and indeed even all the anchors.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="136" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:136">
+<p>They say that the Phoenicians who inhabit the place called Gadir, sailing outward from the Pillars of Heracles with a westerly wind for four days, arrive at certain deserted places, full of sea-weed and algae, which when there is an ebb tide are not submerged, but when there is a flood tide, are inundated, where there is found an excessive multitude of tuna, and of unbelievable size and thickness, when they spawn; which, having salted them and placed them into vessels, they transport to Carthage. The Carthaginians do not make the export of these alone, but because of the excellence they possess regarding the food, they consume them themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="137" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:137">
+<p>In Pedasia of Caria a sacrifice is performed to Zeus, in which they send a certain goat, about which they say something marvelous happens. For walking from Pedasa seventy stadia through a great crowd of those watching, it is neither disturbed in its progress nor deviates from the road, and having been tied with a rope, it precedes the one who holds the priesthood. It is also marvelous that there are two ravens around the sanctuary of Zeus, and no other bird approaches the place, and one of them has the front of the neck white.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="138" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:138">
+<p>Among the Illyrians called the Ardiaei, near the borders of the Autariatae and those others, they say there is a great mountain, and near this a hollow, from which water leaps up, not at all hours but in the springtime, in great quantity, which, taking, they preserve during the days in the dry, and during the nights they place it in the open air. And having done this for five or six days, the water thickens, and becomes the finest salt, which they preserve primarily for the sake of the livestock; for salts are not imported to them because they inhabit far from the sea and are unmixed. Therefore, for the livestock they have the greatest need of it; for they salt them twice a year. If however they do not do this, it happens that most of the livestock perish.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="139" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:139">
+<p>In Argos, they say there is a kind of grasshopper which is called scorpion-fighter. For when it sees a scorpion, it resists it most quickly; and likewise the scorpion does to it. And circling around, it rubs against it; while the other, raising its sting, turns around in the same place, then raises the sting little by little, and finally extends it fully, while the grasshopper runs in a circle. Having approached at the last, the grasshopper eats it. They say also that it is good to eat it for the wounds of the scorpion.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="140" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:140">
+<p>They say that the wasps in Naxos, when they have eaten of the weasel (for the flesh is, as it seems, pleasing to them), once they have stung someone, make them so swollen that the wound appears more difficult than those of the weasels.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="141" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:141">
+<p>They say that the Scythian remedy, by which the arrows are blunted, is composed from a viper. The Scythians, as it seems, keep those that have already given birth, and having taken them, they melt them for some days. When it seems to them that all has been sufficiently decayed, pouring the blood of a human into a small pot, they bury it in the dung, having sealed it. When this also has decayed, they mix the substance forming on top of the blood, which is watery, with the ichor of the viper, and thus they make it deadly.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="142" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:142">
+<p>In Kourion of Cyprus, they say there to be a kind of snake which has a power similar to that of the asp in Egypt, except that if it bites in winter, it effects nothing, whether because of some other cause, or because the animal becomes sluggish under the cold, being frozen and completely powerless, unless it is warmed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="143" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:143">
+<p>In Keos, they say there to be a kind of acherdus, by which if anyone is wounded by the thorn, he dies.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="144" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:144">
+<p>In Mysia, they say there to be a kind of bear that is white, which when they are hunted, emit such a breath that the flesh of the dogs rots, and likewise that of the other beasts, making them putrid. If anyone should force himself and approach, they emit from the body a very great amount of phlegm, as it seems, which clings to the faces of the dogs, and likewise those of humans, so as to both suffocate and blind.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="145" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:145">
+<p>In Arabia, they say there to be a kind of hyena, which whenever it sees some beast or human, it steps upon the shadow, and effects voicelessness and such a freezing that it is not possible to move the body. It does this also to dogs.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="146" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:146">
+<p>In Syria, they say there to be a certain animal called the lion-slayer; for the lion, as it seems, dies when it eats it. Now it does not do this [on its own], but the animal flees; but when the hunters have caught it and roasted it, and wrap it around another animal like white farina, they say that upon tasting it, it perishes immediately. This animal also harms and attacks the lion.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="147" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:147">
+<p>It is said also that vultures die from the smell of perfumes, if someone anoints them or gives them something perfumed to eat. Likewise also the beetles from the smell of roses.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="148" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:148">
+<p>And in Sicily and in Italy they say also that the bite of sharks is deadly, and not as those among us which is weak and soft. They say there to be also a kind of mouse that leaps, which whenever it bites, causes death.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="149" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:149">
+<p>In the Mesopotamia of Syria and in Istruntia they say there to be a certain snake, which does not bite the natives, but harms the foreigners greatly.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="150" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:150">
+<p>Around the Euphrates they say this happens completely. For many are said to appear around the banks of the river and crossing over to either side, so that those seen there in the evening appear during the day on the other side, and they do not bite the Syrians who are resting, but do not abstain from the Greeks.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="151" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:151">
+<p>In Thessaly they say the snake called the sacred one destroys everyone, not only if it bites, but also if it touches. Therefore, whenever it appears and they hear its voice (and it appears rarely), the snakes and the vipers and all other beasts flee. In size it is not large but moderate. In Tenos they say it was once killed in the city according to Thessalian custom by a woman, and the death happened in this way.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:151">
+<p>A woman having drawn a circle and having placed drugs, entered into the circle, herself and her son, then imitated the voice of the beast; and it answered and approached. Seeing the woman falling asleep, and approaching much closer, so as not to be able to resist sleep.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:151">
+<p>She woke the son sitting beside her by striking him, as she commanded, and said that if he should fall asleep, both she and he would be destroyed, but if he forced himself and brought the beast forward, they would be saved. And as the snake entered into the circle, it immediately happened that it was killed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="152" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:152">
+<p>It is said that near Tiana there is water of Sworn Zeus (and they call it Asbamion), the spring of which is provided very cold. It bubbles like cauldrons. To those who keep their oaths this is sweet and propitious, but for those who break their oaths justice is at their feet. For it splashes both into the eyes and into the hands and into the feet, and they are smeared with water and filth; and it is not possible to depart beforehand, but they are caught there and wail by the water, confessing what they have sworn falsely.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="153" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:153">
+<p>They say that at Athens the sacred olive tree sprouts in one day and becomes larger, and then quickly contracts again.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="154" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:154">
+<p>When the craters in Etna burst and are carried across the land here and there like a torrent, the divine power honored the pious race. For having been surrounded by the current because they were carrying parents upon their shoulders and saving them, the current of fire having become near to them was split, and it diverted the flame here and there, and preserved the young men unharmed together with the parents.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="155" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:155">
+<p>It is said that the sculptor Phidias, while constructing the Athena in the acropolis, imprinted his own face in the center of this shield, and bound it to the statue by some invisible craftsmanship, so that by necessity, if anyone should wish to cut it away, he would have to loosen and dismantle the entire statue.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="156" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:156">
+<p>They say that the statue of Bitys in Argos killed [the one responsible] for the death of Bitys, falling upon him while he was observing. If, therefore, such things do not happen by chance,</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="157" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:157">
+<p>They say that dogs pursue beasts only toward the peaks of the mountains called Melanones, but turn back when they pursue as far as these.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="158" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:158">
+<p>In the Phasid river there is produced a rod called white-leaved, which those who are jealous of men, having plucked it, throw around the bridal chamber, and preserve the marriage unadulterated.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="159" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:159">
+<p>And in the Tigris, they say, there is produced a stone called modon in the barbarian tongue, very white in color, which if anyone possesses, he is not harmed by beasts.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="160" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:160">
+<p>In the Scamander, they say, there grows a plant called sistron, similar to the chickpea, and it has shaking seeds, from which it took its name; those who possess this are to fear neither a demon nor any phantom.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="161" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:161">
+<p>Around Libya there is a vine which some call maddened, which ripens some of its fruits, while others it keeps unripe, and others flowering, and for a short time.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="162" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:162">
+<p>Around the mountain Sipylus, they say, there is produced a stone similar to a cylinder, which pious sons, whenever they find it, place in the sanctuary of the mother of the gods, and they never err because of impiety, but are always devoted to their parents.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="163" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:163">
+<p>On Mount Taygetus there grows a plant called charisian, which women, at the beginning of spring, tie around their necks, and they are loved more sympathetically by men.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="164" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:164">
+<p>Othrys is a mountain of Thessaly, which bears snakes called sepas, which do not have one color, but always resemble the place in which they dwell. Some of them have a color similar to the snails of the earth. In others, the scale is greenish. Those of them who spend their time in sands resemble these according to color. When biting, they cause thirst. The mark of them is rough and fiery, but malignant.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="165" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:165">
+<p>Of the perknos, being a relative of the echidna, the echidna in the act of intercourse cuts off the head. For this reason also the offspring, as if following the death of the father, burst open the belly of the mother.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="166" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:166">
+<p>In the river Nile, they say, there is produced a stone similar to a bean, which if dogs see, they do not bark. It is also effective for those who have become possessed by demons; for as soon as it is added to the nostrils, the demon departs.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="167" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:167">
+<p>In the river Maeander of Asia, they say there is a stone called sophron by irony; which if anyone throws into the lap of someone, he becomes mad and kills one of his relatives.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="168" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:168">
+<p>The rivers Rhenus and Ister flow toward the north, the one passing by the Germans and the other by the Paeonians; and in summer the current is navigable for ships, but in winter, having frozen because of the cold, they are ridden over in the form of a plain.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="169" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:169">
+<p>Around the city of Thourios, they say there are two rivers, Sybaris and Crathis. Now Sybaris makes those who drink from it prone to sneezing, and Crathis makes the men who wash in it fair-haired.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="170" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:170">
+<p>In Euboea, there are two rivers, from one of which the sheep that drink become white, which is called Kerbes; and Neleus, which makes them black.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="171" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:171">
+<p>Beside the river Lycormas, there is produced a plant similar to a spear, which is most effective for causing dim-sightedness.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="172" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:172">
+<p>They say that the spring of Arethusa in Syracuse of Sicily moves every five years.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="173" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:173">
+<p>In Mount Berecynthus, there is produced a stone called "sword," which if anyone finds, he becomes mad during the performance of the mysteries of Hecate, as Eudoxus says.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="174" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:174">
+<p>In Mount Tmolus, there is produced a stone similar to a kissirei, which changes its color four times a day; and it is to be looked upon by virgins who do not participate in the time of maturity.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="175" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:175">
+<p>On the altar of Artemis Orthosia, there is placed a golden bull, which emits a sound when hunters enter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="176" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:176">
+<p>Among the Aetolians, they say that the aspalakes are seen indistinctly, and that they do not feed on grain but on locusts.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="177" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:177">
+<p>They say that elephants are pregnant for two years, or eighteen months; and in the delivery they suffer difficult labor.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="178" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg027.kit-eng1:178">
+<p>They say that Demaraton, son of Timaeus the Locrian, having fallen ill, became voiceless for ten days; and on the eleventh day, having recovered slowly from the affliction, he said that he had lived most pleasantly during that time.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg007.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Euclidis Opera Omnia</title>
+  <editor>
+	<persName>
+	 <name>Johan Ludvig Heiberg</name>
+	</persName>
+  </editor>
+	   <editor>
+	<persName>
+	 <name>Heinrich Menge</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1896</date>
+  </imprint>
+  <biblScope unit="volume">6</biblScope>
+ </monogr>
+  <ref target="https://archive.org/stream/euclidisoperaomn06eucluoft#page/n67/mode/2up">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg007.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1799.tlg007.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 57cb1e3ef91adebb5ecb4eb002a707b2e7b8dfb168a2a52c59ce7c2c678edc72, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg007.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="toc" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>Definitions.</head>
+<p>1. Areas and lines and angles are said to be given in magnitude, which we are able to procure equal.</p>
+<p>2. A ratio is said to be given, which we are able to procure the same.</p>
+<p>3. Rectilinear figures are said to be given in form, of which both the angles are given according to one and the ratios of the sides to one another are given.</p>
+<p>4. Points and lines and angles are said to be given in position, which always hold the same place. 5. A circle is said to be given in magnitude, of which that from the center is given in magnitude.</p>
+<p>6. A circle is said to be given in position and in magnitude, of which the center is given in position, and that from the center in magnitude.</p>
+<p>7. Sectors of circles are said to be given in magnitude, in which the angles are given and the bases of the sectors in magnitude.</p>
+<p>8. Sectors are said to be given in position and in magnitude, in which both the angles are given in magnitude and the bases of the sectors in position and in magnitude.</p>
+<p>9. A magnitude is greater than a magnitude given, when, the given having been subtracted, the remainder is equal to the same.</p>
+<p>10. A magnitude is less than a magnitude given, when, the given having been added, the whole is equal to the same.</p>
+<p>11. A magnitude is greater than a magnitude given or in ratio, when, the given having been subtracted, the remainder has the given ratio to the same.</p>
+<p>12. A magnitude is less than a magnitude given or in ratio, when, the given having been added, the whole has the given ratio to the same.</p>
+<p>[13. A line led from a given point onto a position is constructed in a given angle.</p>
+<p>14. A line led from a given point toward a position is constructed in a given angle.</p>
+<p>15. A line led through a given point parallel to a position is according to position.]</p>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>1.</head>
+<p>Of the magnitudes given, the ratio toward one another is given.</p>
+<p>let magnitudes A, B be given; I say that of A toward B a ratio is given.</p>
+<p>for since A is given, it is possible to procure an equal to it. let it be procured and let it be C. again, since B is given, it is possible to procure an equal to it. let it be procured and let it be D. since therefore A is equal to C, and B to D, it is then as A is toward C, so B is toward D; alternately as A is toward B, so C is toward D. Therefore of A toward B a ratio is given; for the same ratio of C toward D has been procured for it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>2.</head>
+<p>If a given magnitude has a given ratio toward some other magnitude, that other magnitude is given. For let a given magnitude A have a given ratio toward some other magnitude B; I say that B is also given as a magnitude.</p>
+<p>For since A is given, it is possible to procure an equal to it. Let it be procured and let it be C. And since the ratio of A toward B is given—for so it is supposed—it is possible to procure the same ratio. Let it be procured and let it be the ratio of C toward D. And since as A is toward B, so C is toward D, then alternately as A is toward C, so B is toward D. But A is equal to C; therefore B is also equal to D; therefore the magnitude B is given, for D has been procured equal to it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>3.</head>
+<p>If any given magnitudes be added together, then that which is composed from them will be given.</p>
+<p>For let any given magnitudes AB, BC be composed; I say that that which is composed from AB, BC, namely AG, is also given.</p>
+<p>For since AB is given, it is possible to procure an equal to it. Let it be procured and let it be DE. Again, since BC is given, it is possible to procure an equal to it. Let it be procured and let it be EZ. Since therefore AB is equal to DE, and BC to EZ, the whole AG is therefore equal to the whole DZ; therefore AG is given, for DZ has been procured equal to it.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>4.</head>
+<p>If from a given magnitude a given magnitude be subtracted, the remainder will be given.</p>
+<p>For let a given magnitude AG be subtracted from a given magnitude AB; I say that the remainder GB is given.</p>
+<p>For since AB is given, it is possible to procure an equal to it. Let it be procured and let it be DZ. Again, since AG is given, it is possible to procure an equal to it. Let it be procured and let it be DE. Since therefore AB is equal to DZ, and AG to DE, the remainder BG is therefore equal to the remainder EZ; therefore BG is given, for EZ has been procured equal to it.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>5.</head>
+<p>If a magnitude has a given ratio to some part of itself, it will also have a given ratio to the remainder.</p>
+<p>For let a magnitude AB have a given ratio to some part of itself, A; I say that it also has a given ratio to the remainder BC.</p>
+<p>For let a magnitude DZ be given. And since the ratio of BA to AG is given, let the ratio of ZD to DE be provided equal to it. Therefore the ratio of ZD to DE is given. And since ZD is given, DE is therefore also given; and therefore the remainder EZ is given. And since DZ is also given, the ratio of DZ to ZE is given. And since as DZ is to DE, so also is AB to AG, then by inversion as DZ is to ZE, so is AB to BC. And the ratio of DZ to ZE is given, as has been demonstrated; therefore the ratio of AB to BC is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>6.</head>
+<p>If two magnitudes having a given ratio to one another are added together, then the whole will have a given ratio to each of them.</p>
+<p>For let two magnitudes AG, GB be composed, having a given ratio to one another; I say that the whole AB also has a given ratio to each of AG, GB.</p>
+<p>For let a magnitude DE be given. And since the ratio of AG to GB is given, let that of DE to EZ be made the same as it. The ratio therefore of DE to EZ is given; and since DE is given, EZ is therefore also given; and therefore the whole DZ is given. And since each of DE, EZ is given, the ratio of DZ to each of DE, EZ is given. And since as AG is to GB, so is DE to EZ, then by composing, as AB is to BG, so is DZ to ZE; and by inverting, as AE is to AG, so is DZ to DE. And since as DZ is to each of DE, EZ, so is AB to each of AG, GB, the ratio therefore of AB to each of AG, GB is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>7.</head>
+<p>If a given magnitude be divided into a given ratio, each of the segments is given.</p>
+<p>For let a given magnitude AB be divided into a given ratio, that of AG to GB; I say that each of AG, GB is given.</p>
+<p>For since a ratio of AG to GB is given, a ratio also of AB to each of AG, GB is given. And since AB is given, each of AG, GB is therefore also given.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>8.</head>
+<p>Those having ratio to the same, given, will also have ratio to one another, given.</p>
+<p>For let each of A, C have a given ratio to B; I say that A to C will also have a given ratio.</p>
+<p>For let a magnitude D be given. And since a ratio of A to B is given, let that of D to E be made the same as it. And since D is given, E is therefore also given. Again, since a ratio of B to C is given, let that of E to Z be made the same as it. And since E is given, Z is therefore also given. And D is also given; therefore a ratio of D to Z is given. And since it is as A is to B, so D is to E, and as B is to C, so E is to Z, it is therefore as A is to C, so D is to Z. And a ratio of D to Z is given; therefore a ratio of A to C is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>9.</head>
+<p>If two or more magnitudes have a given ratio to one another, and the same magnitudes have given ratios to some other magnitudes, even if not the same, those magnitudes will also have given ratios to one another. For let two or more magnitudes A, B, C have a given ratio to one another, and let the same magnitudes A, B, C have given ratios to some other magnitudes D, E, F, but not the same; I say that D, E, F, magnitudes, will also have a given ratio to one another.</p>
+<p>For since a ratio of A to B is given, and a ratio of A to D is given, then a ratio of D to B is also given. But a ratio of B to E is given; therefore a ratio of D to E is also given. Again, since a ratio of B to C is given, and a ratio of B to E is given, then a ratio of E to C is also given. And a ratio of C to F is given; therefore a ratio of E to F is also given; D, E, F therefore have a given ratio to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>10.</head>
+<p>If a magnitude be greater than or in ratio to a given magnitude, then the sum of both will also be greater than or in ratio to the same given magnitude; and if the sum of both be greater than or in ratio to the same given magnitude, then either the remainder of it is greater than or in ratio to the given magnitude, or the remainder together with that which has a given ratio to the other is given.</p>
+<p>For let magnitude AB be greater than or in ratio to the given magnitude BC; I say that the sum AG is also greater than or in ratio to the same GB.</p>
+<p>For since AB is greater than or in ratio to the given BC, let the given magnitude AD be subtracted; then the remainder DB is in a given ratio to BC; and when added, DG is in a given ratio to BC. And AD is given; therefore GA is greater than or in ratio to the given GB.</p>
+<p>Again, let AG be greater than or in ratio to the given GB; I say that the remainder AB will either be greater than or in ratio to the same BG, or AB together with that which has a given ratio to the given BG is given.</p>
+<p>For since AG is greater than or in ratio to the given GB, let the given magnitude be subtracted. Now the given is either less than or greater than AB. Let it first be less, and let it be AD; then the remainder DG is in a given ratio to GB; therefore by subtracting, DB is in a given ratio to BG. And AD is given; therefore AB is greater than or in ratio to the given BG.</p>
+<p>But now let the given be greater than AB, and let AE be equal to it; therefore the ratio of the remainder EG to GB is given; so that also conversely the ratio of BG to EG is given; and by inverting, the ratio of BG to BE is given. And EB together with BA is given; for the whole AE is given; therefore BA together with that which has a given ratio to BG is given.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>11.</head>
+<p>If a magnitude be greater than or in ratio to a given magnitude, the same will also be greater than or in ratio to a given sum of both; and if the same be greater than or in ratio to a given sum of both, the same will also be greater than or in ratio to a given remainder.</p>
+<p>For let magnitude AB be greater than or in ratio to BC given; I say that it is also greater than or in ratio to AC given.</p>
+<p>For since AB is greater than or in ratio to BC given, let the given magnitude AD be subtracted; therefore of the remainder DB to BC a ratio is given. Conversely and by adding, a ratio is given of CD to DB; let that of AD to DE be made the same as this; therefore a ratio of AD to DE is also given; and since AD is given, DE is also given; so that the remaining EA is also given. And there is also a ratio given of the whole AC to the whole EB; so that a ratio is also given of EB to AC. And AE is given; therefore BA is greater than or in ratio to AC given.</p>
+<p>But now let BA be greater than or in ratio to the sum of both AC given; I say that the same AB will be greater than or in ratio to the remainder BC given.</p>
+<p>For since AB is greater than or in ratio to AG given, let the given magnitude AE be subtracted; therefore of the remainder EB to AG a ratio is given; so that of AG to EB a ratio is also given; let that of AD to ED be made the same as this; and therefore of DA to ED a ratio is given; and by inverting, a ratio of DA to AE is given; and conversely a ratio of EA to AD is given. And AE having been given; the whole AD is therefore also given. And since of the whole AG to the whole EB a ratio is given, of which a ratio of AD to DE is given, there will also be a ratio given of the remainder GD to the remainder DB; and by dividing, a ratio of GB to DB is given; so that a ratio of DB to BG is also given. And DA is given; therefore AB is greater than or in ratio to BG given.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>12.</head>
+<p>If there be three magnitudes, and the first together with the second be given, and also the second together with the third be given, the first is either equal to the third, or one is greater than the other being given.</p>
+<p>let there be three magnitudes AB, BC, CD, and let AB together with BC be given as AC, and BC together with CD be given as BD; I say that AB is either equal to CD, or one is greater than the other being given.</p>
+<p>for since each of AC, BD is given, the things given are either equal or unequal.</p>
+<p>let them be first equal; therefore AC is equal to BD. let the common BC be subtracted; therefore the remainder AB is equal to the remainder CD.</p>
+<p>let them not be equal, but let AC be greater than BD, and let CE be equal to BD; and since BD is given, then CE is also given; and the whole AC is also given; and the remainder AE is given. and since EG is equal to BD, let the common BC be subtracted; therefore the remainder BE is equal to the remainder CD. and AE is given; therefore AB is greater than CD being given.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>13.</head>
+<p>If there be three magnitudes, and the first have a given ratio to the second, and the second be greater than the third by a given amount or in ratio, then the first will also be greater than the third by a given amount or in ratio.</p>
+<p>let there be three magnitudes AB, GD, E, and let AB have a given ratio to GD, and let GD be greater than E by a given amount or in ratio; I say that AB is also greater than E by a given amount or in ratio.</p>
+<p>for since GD is greater than E by a given amount or in ratio, let the given magnitude GZ be subtracted; therefore the ratio of DZ to E is given. and since the ratio of AB to GD is given, let that of AB to GZ be made the same as it. therefore the ratio of AH to GZ is also given. and since GZ is given, then AH is also given; and the ratio of the remainder HB to the remainder DZ is given. and the ratio of DZ to E is given; therefore the ratio of HB to E is given. and AH is given; therefore AB is greater than E by a given amount or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>14.</head>
+<p>If two magnitudes have a given ratio to one another, and a given magnitude is added to each of them, the wholes will have either a given ratio to one another, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For let two magnitudes AB, GD have a given ratio to one another, and let a given magnitude be added to each of them, both AE and GZ; I say that the wholes EB, ZD have either a given ratio to one another, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For since each of EA, ZG has been given, a ratio of EA to ZG is therefore given. And if it is the same as that of AB to GD, there will also be a given ratio of the whole EB to the whole ZD.</p>
+<p>Let it not be the same, and let it be made so that as AB is to GD, so HA is to GZ; a ratio of HA to ZG is therefore also given. And since ZG is given, HA is therefore also given. And EA is also given; and the remainder EH is therefore given. And since as AB is to GD, so HA is to ZG, a ratio of HB to ZD is therefore also given. And EH is given; EB is therefore greater than ZD given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>15.</head>
+<p>If two magnitudes have a given ratio to one another and a given magnitude is subtracted from each of them, the remainders will have either a given ratio to one another, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For let two magnitudes AB, GD have a given ratio to one another, and let a given magnitude be subtracted from each of them, from AB the EA, and from GD the GZ; I say that the remainders EB, ZD will have either a given ratio to one another, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For since each of AE, GZ has been given, a ratio of AE to GZ is therefore given. And if it is the same as that of AB to GD, there will also be a given ratio of the remainder EB to the remainder ZD.</p>
+<p>Let it not be the same, and let it be made so that as AB is to GD, so AH is to GZ. A ratio of AB to GD having been given, a ratio of AH to GZ is therefore also given; and since GZ is given, AH is therefore also given. And AE is also given; and the remainder EH is therefore given. And since as AB is to GD, so AH is to GZ, a ratio of the remainder HB to the remainder ZD is therefore given. And EH is given; EB is therefore greater than ZD given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>20.</head>
+<p>If two magnitudes have a given ratio to one another, and from one of them a given magnitude is subtracted, and to the other of them a given magnitude is added, the whole of the remainder being given, it will be greater than in ratio.</p>
+<p>For let two magnitudes AB, GD have a given ratio, and from GD let a given magnitude GE be subtracted, and to AB let a given magnitude ZA be added. I say that the whole ZB is greater than the remainder ED being given than in ratio.</p>
+<p>For since a ratio of AB to GD has been given, let the same be produced by AH to GE; therefore a ratio of AH to GE has also been given; and since GE is given, AH is therefore also given. And AZ is also given; therefore the whole ZH is given. And since as AB is to GD, so AH is to GE, a ratio is given of the remainder HB to the remainder ED. And HZ is given; therefore ZB is greater than ED being given than in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>17.</head>
+<p>If there be three magnitudes, and the first given be greater than the second either in magnitude or in ratio, and the third also given be greater than the same either in magnitude or in ratio, the first to the third will have either a ratio given, or the one given will be greater than the other either in magnitude or in ratio.</p>
+<p>Let there be three magnitudes AB, G, DE, and each of AB, DE given be greater than G either in magnitude or in ratio; I say that AB, DE have either a ratio to one another given, or the one given is greater than the other either in magnitude or in ratio.</p>
+<p>For since DE given is greater than G either in magnitude or in ratio, let the given magnitude DH be subtracted; therefore of the remainder HE to G a ratio is given. For the same reasons indeed of ZB to G a ratio is given; and therefore of ZB to HE a ratio is given. And there are added to them given magnitudes AZ, DH; therefore the wholes AB, DE to one another have either a ratio given, or the one given is greater than the other either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>18.</head>
+<p>If there be three magnitudes, and one of them is greater than either of the remaining ones given either in magnitude or in ratio, the remaining two to one another will have either a ratio given, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>let there be three magnitudes AB, GD, EZ, and one of them, GD, let it be greater than either of the remaining ones, AB, EZ, given either in magnitude or in ratio. I say that AB to EZ has either a ratio given, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For since GD is greater than AB given either in magnitude or in ratio, let the given magnitude GH be subtracted. Of the remainder therefore HD to AB a ratio is given. Let that of GH to AH be made the same as this. Therefore a ratio of GH to AH is also given. And GH is given. Therefore AH is also given. And of the whole GD to the whole HB a ratio is given. Again, since GD is greater than EZ given either in magnitude or in ratio, let the given magnitude GK be subtracted. Of the remainder KD to EZ a ratio is given. Let that of GK to LE be made the same as this. Therefore a ratio of GK to LE is also given. And GK is given. Therefore LE is also given. And of the whole GD to the whole LZ a ratio is given. And of GD to HB a ratio is given. Therefore of HB to LZ a ratio is given. And there are subtracted from them given magnitudes HA, LE. Therefore AB, EZ will have either a ratio to one another given, or the one is greater than the other given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>19.</head>
+<p>If there be three magnitudes, and the first be greater than the second given either in magnitude or in ratio, and the second be greater than the third given either in magnitude or in ratio, then the first will be greater than the third given either in magnitude or in ratio.</p>
+<p>Let there be three magnitudes AB, GD, E, and let AB be greater than GD given either in magnitude or in ratio, and let GD be greater than E given either in magnitude or in ratio. I say that AB is also greater than E given either in magnitude or in ratio.</p>
+<p>For since GD is greater than E given either in magnitude or in ratio, let the given magnitude GZ be subtracted; therefore of the remainder ZD to E a ratio is given. Again, since AB is greater than GD given either in magnitude or in ratio, let the given magnitude AH be subtracted; therefore of the remainder HB to GD a ratio is given. Let that of HTheta to GZ be made the same as this; therefore a ratio of HTheta to GZ is also given. And GZ is given; therefore HTheta is also given. And HA is also given; therefore the whole ThetaA is given. And since as HB is to GD, so HTheta is to GZ, and therefore of the remainder ThetaB to the remainder ZD a ratio is given. And of ZD to E a ratio is given; therefore of ThetaB to E a ratio is given. And ThetaA is given; therefore BA is greater than E given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>20.</head>
+<p>If two magnitudes be given, and magnitudes having a given ratio to one another be subtracted from them, the remainders will either have a given ratio to one another, or one of them will be greater than the other given either in magnitude or in ratio.</p>
+<p>Let two magnitudes AB, GD be given, and let magnitudes AE, GZ having a given ratio to one another be subtracted from AB, GD; I say that EB, ZD either have a given ratio to one another, or one of them is greater than the other given either in magnitude or in ratio.</p>
+<p>For since each of AB, GD has been given, a ratio of AB to GD is therefore given.</p>
+<p>And if it is the same as that of AE to GZ, then also of the remainder EB to the remainder ZD a ratio will be given.</p>
+<p>Let it not be the same, and let it be made so that as EA is to GZ, so AH is to GD. And a ratio of AE to GZ is given; therefore a ratio of AH to GD is also given. And GD having been given, AH is therefore also given. And AB is also given; therefore the remainder HB is also given. And since it is as AE is to GZ, so AH is to GD, then of the remainder HE to the remainder ZD a ratio is given; and HB having been given, EB is therefore greater than ZD given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>41.</head>
+<p>If two magnitudes are given, and magnitudes having a given ratio to one another are added to them, the wholes to one another will either have a given ratio or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>Let two magnitudes AB, GD be given, and let magnitudes AE, GZ having a given ratio to one another be added to them; I say that the wholes EB, ZD to one another will either have a given ratio, or the one is greater than the other given either in magnitude or in ratio.</p>
+<p>For since each of AB, GD has been given, a ratio of AB to GD is therefore given.</p>
+<p>And if it is the same as that of EA to GZ, then also of the whole EB to the whole ZD a ratio will be given.</p>
+<p>But if not, let it be made so that as AE is to GZ, so HA is to GD; therefore a ratio of HA to GD is given. And GD having been given, HA is therefore also given. And AB is also given; therefore the remainder HB is also given. And since it is as EA is to ZG, so AH is to GD, then of the whole EH to the whole ZD a ratio is given. And HB having been given, EB is therefore greater than ZD given either in magnitude or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>22.</head>
+<p>If two magnitudes have a given ratio to some magnitude, and the sum of both has a given ratio to the same,</p>
+<p>for let two magnitudes AB, BC have a given ratio to some magnitude D; I say that also the sum of both AG has a given ratio to the same D.</p>
+<p>for since each of AB, BC has a given ratio to D, a ratio of AB to BC is therefore also given; and having added them, a ratio of AG to BC is given. And a ratio of BC to D is given; and therefore a ratio of AG to D is given.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>23.</head>
+<p>If a whole has a given ratio to a whole, and also the parts have given ratios to the parts, but not the same, then all will have given ratios to all.</p>
+<p>For let the whole AB have a given ratio to the whole GD, and let also the AE, EB parts have given ratios to the GZ, ZD parts, but not the same; I say that all will also have given ratios to all.</p>
+<p>For since a ratio of AE to GZ is given, let that of AB to GH be the same as it; therefore a ratio of AB to GH is also given. And there will also be a ratio of the remainder EB to the remainder ZH given. And a ratio of EB to ZD is given; therefore a ratio of ZD to ZH is given; and by reversing it, a ratio of ZD to DH is given. And since a ratio of AB is given to each of DG, GH, therefore a ratio of DG to GH is also given; by reversing it, a ratio of GD to DH is also given. But a ratio of HD to DZ is given; therefore a ratio of GD to DZ is given; so that also a ratio of GZ to ZD is given. But a ratio of GZ to AE is given, and a ratio of ZD to BE is given; so that a ratio of all to all is given.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>24.</head>
+<p>If three straight lines be proportional, and the first have a given ratio to the third, it will also have a given ratio to the second.</p>
+<p>let three straight lines A, B, C be proportional, as A is to B, so B is to C, and let A have a given ratio to C; I say that it will also have a given ratio to B.</p>
+<p>For let D be given. And since there is a given ratio of A to C, let that of D to Z be the same as this; therefore the ratio of D to Z is also given; and since D is given, Z is also given. Let E be taken as the mean proportional of D and Z; therefore the rectangle contained by D and Z is equal to the square on E. And since the rectangle contained by D and Z is given, for each of them is given, the square on E is also given; therefore E is given. And D is also given; therefore there is a given ratio of D to E. And since as A is to C, so D is to Z, but while as A is to C, so the square on A is to the rectangle contained by A and C, as D is to Z, so the square on D is to the rectangle contained by D and Z, therefore as the square on A is to the rectangle contained by A and C, so the square on D is to the rectangle contained by D and Z. But the rectangle contained by A and C is equal to the square on B, for A, B, C are proportional; and the rectangle contained by D and Z is equal to the square on E; therefore as the square on A is to the square on B, so the square on D is to the square on E; and therefore as A is to B, so D is to E. And since the ratio of D to E is given, the ratio of A to B is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>25.</head>
+<p>If two lines given in position cut one another, the point according to which they cut one another is given in position.</p>
+<p>For let two lines given in position, AB and CD, cut one another according to the point E. I say that the point E is given.</p>
+<p>For if not, the point E will be displaced. Therefore also the position of one of AB, CD will be displaced. But it is not displaced. Therefore the point E is given.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>26.</head>
+<p>If the endpoints of a straight line be given in position, the straight line is given in position and in magnitude.</p>
+<p>For let the endpoints A, B of a straight line be given in position. I say that AB is given in position and in magnitude.</p>
+<p>For if, while A remains, either the position or the magnitude of the straight line AB be displaced, the point B will also be displaced. But it is not displaced. Therefore the straight line AB is given in position and in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>27.</head>
+<p>If, of a straight line, the position and the magnitude being given, one endpoint be given, then also the other will be given.</p>
+<p>For let a straight line AB be given in position and in magnitude, and let one endpoint A be given. I say that B is also given.</p>
+<p>For if, while the point A remains, the point B be displaced, then either the position or the magnitude of the straight line AB will also be displaced. But it is not displaced. Therefore the point B is given.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>28.</head>
+<p>If, through a given point, a straight line be drawn parallel to a given straight line, the line drawn is given in position.</p>
+<p>For let a straight line DE A be drawn through a given point A parallel to a given straight line BC. I say that DE A is given in position.</p>
+<p>For if not, while the point A remains, the position of DE A will be displaced. While BC remains parallel, let it be displaced and let it be ZH A. Then CB is parallel to ZH A. But BC is parallel to DE A. And DE A therefore is parallel to HA Z. But it also coincides; which is absurd. Therefore the position of DE A will not be displaced. Therefore DE A is in position.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>104.</head>
+<p>If, toward a straight line given in position and toward a point given on it, a straight line be drawn making a given angle, the line drawn is in position.</p>
+<p>For let a straight line GD be drawn toward a straight line AB given in position and toward a point G given on it, making the angle under BGD given. I say that GD is in position.</p>
+<p>For if not, while the point G remains, the position of GD will be displaced, preserving the magnitude of the angle under BGD. Let it be displaced and let it be GE. Then the angle under DGB is equal to the angle under EGB, the greater to the lesser; which is absurd. Therefore the position of DG will not be displaced. Therefore GD is in position.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>20.</head>
+<p>If, from a given point toward a straight line given in position, a straight line be drawn making a given angle, the line drawn is given in position.</p>
+<p>For let a straight line AD be drawn from a given point A toward a straight line BG given in position, making the angle under ADG given. I say that AD is in position.</p>
+<p>For if not, while the point A remains, the position of AD will be displaced, preserving the magnitude of the angle under ADG. Let it be displaced and let it be AZ. Then the angle under ADG is equal to the angle under AZG, the greater to the lesser; which is impossible. Therefore the position of AD will not be displaced. Therefore AD is in position.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>la'.</head>
+<p>If from a given point toward a straight line given in position a straight line be drawn given in magnitude, it is also given in position.</p>
+<p>For let a straight line be drawn from a given point A toward the straight line BC given in position, given in magnitude. I say that it is also given in position.</p>
+<p>For let a circle EDZ be described with center A and distance AD. Therefore the circle EDZ is in position; for its center A is given in position and the AD from the center is given in magnitude. And the straight line BC is also in position. Now if two lines given in position cut one another, the point at which they cut one another is given; therefore D is given. And A is also given. Therefore AD is in position.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>32.</head>
+<p>If a straight line be drawn onto straight lines given in position and parallel, making angles given, the line drawn is given in magnitude.</p>
+<p>For let a straight line EZ be drawn onto straight lines AB, GD given in position and parallel, making the angles under BEZ, EZD given. I say that EZ is given in magnitude.</p>
+<p>For let a point H be taken given on GD, and through H let HT be drawn parallel to EZ. Since HT is parallel to EZ and the straight line GD falls upon them, the angle under EZD is therefore equal to the angle under THD. And since the angle under EZD is given, the angle under THD is also given. Since therefore, with respect to the straight line GD given in position and the point H given on it, a straight line HT has been drawn making the angle under THZ given, HT is therefore in position. And AB is also in position. Therefore the point T is given. And the point H is also given. Therefore HT is given in magnitude; and it is equal to EZ. Therefore EZ is also given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>13.</head>
+<p>If a straight line given in magnitude be drawn across straight lines given in position and parallel, it will make given angles.</p>
+<p>For let the straight lines AB, GD be parallel and given in position, and let a straight line EZ be drawn across them, given in magnitude. I say that it will make the angles under BEZ, EZD given.</p>
+<p>For let a point H be taken given on AB, and through H let HT be drawn parallel to EZ. Therefore ZE is equal to HT. And since EZ is given, HT is also given. And H is given. Therefore a circle being described with center H and distance HT will be in position. Let it be described and let it be KTL. Therefore KTL is in position. And GD is also in position. Therefore the point T is given. And H is also given; therefore HT is in position. And GD is also in position. Therefore the angle under HTD is given. And it is equal to the angle under EZD. Therefore the angle under EZD is also given. And the remaining angle under ZEB is therefore given.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>34.</head>
+<p>If a straight line be drawn from a given point to parallel straight lines given in position, it will be cut in a given ratio.</p>
+<p>For let the AB, GD be parallel straight lines given in position, and let a straight line EZH be drawn from a given point E. I say that the ratio of EZ to ZH is given.</p>
+<p>For let EKTh be drawn from the point E perpendicular to GD. Since from the given point E a straight line ETh has been drawn to the straight line GD given in position, making the angle under EThH given, ETh is therefore in position; and each of AB, GD is also in position; therefore each of K, Th is given. And E is also given; therefore each of EK, KTh is given. Therefore the ratio of EK to KTh is given. And as EK is to KTh, so EZ is to ZH. Therefore the ratio of EZ to ZH is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>34.</head>
+<p>If from a given point a straight line be drawn to a given straight line in position and be cut in a given ratio, and through the cut a straight line be drawn parallel to the given straight line in position, the line drawn is in position.</p>
+<p>For let a straight line AD be drawn from a given point A to a given straight line Gamma Beta in position, and let it be cut in a given ratio, that of Delta Epsilon to Epsilon A, and let a straight line Zeta Epsilon Eta be drawn through Epsilon parallel to Beta Gamma. I say that Zeta Epsilon Eta is in position.</p>
+<p>For let a perpendicular A Theta be drawn from A to Beta Gamma. Since from a given point A a straight line A Theta has been drawn to the straight line Beta Gamma given in position, making the angle under A Theta Delta given, A Theta is therefore in position. And Beta Gamma is also in position; therefore the point Theta is given. And A is also given. Therefore A Theta is given. And since the ratio of Delta Epsilon to Epsilon A is given, and as Delta Epsilon is to Epsilon A, so Theta Kappa is to Kappa A, the ratio of Theta Kappa to Kappa A is therefore also given. By combining them, therefore, the ratio of Theta A to A Kappa is given. And since Theta A is given, A Kappa is therefore also given. But also in position. And A is given; therefore Kappa is also given. Since therefore through the given point Kappa a straight line Zeta Eta has been drawn parallel to the straight line Beta Gamma given in position, Zeta Eta is therefore in position.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>156.</head>
+<p>If from a given point a straight line be drawn to a straight line given in position, and there be added to it a straight line having a given ratio to it, and through the extremity of the added line a straight line be drawn parallel to the straight line given in position, the line so drawn is given in position.</p>
+<p>For let a straight line AD be drawn from a given point A to a straight line BC given in position, and let AE be placed on AD having a given ratio to AD, and let ZK be drawn through E parallel to BC. I say that ZK is in position.</p>
+<p>For let a perpendicular ATH be drawn from A to BC and let it be extended to H. Since from the given point A a straight line ATH has been drawn to the straight line BC given in position, making the angle under ATHC given, ATH is therefore in position. And BC is also in position; therefore the point T is given. And A is also given; therefore AT is given. And since a ratio of DA to AE is given, and as DA is to AE, so TA is to AH, a ratio of TA to AH is therefore also given. And since TA is given, AH is therefore also given. But also in position. And A is given; therefore H is also given. Since therefore through the given point H a straight line ZHK has been drawn parallel to the straight line BC given in position, ZHK is therefore in position.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>67.</head>
+<p>If a straight line be drawn to parallel straight lines given in position and be cut in a given ratio, and through the cut a straight line be drawn parallel to the straight lines given in position, the line drawn is given in position.</p>
+<p>For let a straight line EZ be drawn to parallel straight lines AB, GD given in position, and let it be cut in a given ratio, that of ZH to HE, and let TK be drawn through H parallel to either of AB, GD. I say that TK is in position.</p>
+<p>For let a given point L be taken on AB, and let a perpendicular LN be drawn from L to GD. Since from the given point L a straight line LN has been drawn to the straight line GD given in position, making the angle under LND given, LN is therefore in position. And GD is also in position; therefore the point N is given. And L is also given; therefore LN is given. And since the ratio of ZH to HE is given, and as ZH is to HE, so NM is to ML, the ratio of NM to ML is therefore also given; so that the ratio of NL to ML is also given. And since NL is given, LM is therefore also given. But also in position. And L is given; therefore M is also given. Since therefore through the given point M a straight line TK has been drawn parallel to the straight line GD given in position, TK is therefore in position.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>37.</head>
+<p>If a straight line be drawn to straight lines given in position as parallels and there be added to it a straight line having a given ratio to it, and through the end of the latter a straight line be drawn parallel to the straight lines given in position, the line drawn is given in position.</p>
+<p>For let a straight line EZ be drawn to straight lines AB, GD given in position as parallels, and let there be placed on it a straight line EH having a given ratio to EZ, and through H let a straight line TK be drawn parallel to either of the straight lines AB, GD. I say that TK is in position.</p>
+<p>For let a given point N be taken on AB, and let a perpendicular straight line NM be drawn from N to GD and let it be extended to L. Since from a given point N a straight line NM has been drawn to the straight line GD given in position, making the angle under NMD given, LNM is therefore in position. And GD is also in position. Therefore the point N is given. And N is also given. Therefore NM is given. And since the ratio of ZE to EH is given, and as ZE is to HE, so NM is to NL, the ratio of ML to NL is therefore also given. And since NM is given, NL is therefore also given. But also in position. And L is given; therefore L is also given. Since therefore through the given point L a straight line TK has been drawn parallel to the straight line AB given in position, TK is therefore in position.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>21.</head>
+<p>If each of the sides of a triangle be given in magnitude, the triangle is given in form.</p>
+<p>For let each of the sides of the triangle ABC be given in magnitude; I say that the triangle ABC is given in form.</p>
+<p>For let a straight line DM be given in position, bounded as to D but infinite as to the remainder, and let DE be equal to AB; since AB is given, then DE is also given; but also in position; and since D is given, then E is also given; and let EZ be equal to BC; since BC is given, then EZ is also given; but also in position; and since E is given, then Z is also given; and let ZH be equal to AC; since AC is given, then ZH is also given; but also in position; and since Z is given, then H is also given. And with center E and distance ED let a circle DKT be described; therefore the circle DKT is in position. Again, with center Z and distance ZH let a circle HKL be described; therefore the circle HKL is in position; and the circle DTK is also in position; therefore the point K is also given. And since each of E, Z is also given, then each of KE, EZ, ZK is given in position and in magnitude; therefore the triangle KEZ is given in form. And it is both equal and similar to ABC; therefore the triangle ABC is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>40.</head>
+<p>If each of the angles of a triangle be given in magnitude, the triangle is given in form.</p>
+<p>For let each of the angles of the triangle ABC be given in magnitude; I say that the triangle ABC is given in form.</p>
+<p>For let a straight line DE be given in position and in magnitude, and let there be constructed with the DE and the points D, E on it an angle EDZ equal to the angle CBA, and the angle DEZ equal to the angle AGB; then the remaining angle DZE is equal to the remaining angle BAG. And since each of those at A, B, C is given, then each of those at D, E, Z is also given. Since therefore, with the straight line DE given in position and the point D on it given, a straight line DZ has been drawn making the angle at D given, the DZ is in position. For the same reasons also the EZ is in position; therefore the point Z is given. And since each of D, E is also given, then each of DZ, DE, EZ is given in position and in magnitude; therefore the triangle DZE is given in form. And it is similar to the triangle ABC; therefore the triangle ABC is also given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>101.</head>
+<p>If a triangle has one angle given, and the sides about the given angle have a given ratio to one another, the triangle is given in form.</p>
+<p>For let triangle ABC have one angle given, the one under BAG, and let the sides AB, AC about the one under BAG have a given ratio to one another; I say that triangle ABC is given in form.</p>
+<p>For let straight line DZ be given in position and in magnitude, and let there be constructed with the straight line DZ and the point Z on it an angle under DZE equal to the one under BAG. And since the one under BAG is given, then the one under DZE is also given. Since therefore, with the straight line DZ given in position and the point Z on it given, a straight line ZE has been drawn making the angle under DZE given, the ZE is in position. And since a ratio of AB to AC is given, let the ratio of DZ to ZE be made the same as that one, and let DE be joined; then the ratio of DZ to ZE is also given; and since DZ is given, then ZE is also given. But also in position. And Z is given; therefore E is also given. And each of D, Z is also given; therefore each of DZ, ZE, DE is given in position and in magnitude; therefore DZE is given in form. And since the two triangles ABC, DEZ have one angle equal to one angle, the one under BAG to the one under DZE, and the sides about the angles under BAG, DZE are proportional, triangle ABC is therefore similar to triangle DEZ. And since DZE is given in form, triangle ABC is also given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>12.</head>
+<p>If the sides of a triangle have a given ratio to one another, the triangle is given in form.</p>
+<p>For let the sides of triangle ABC have a given ratio to one another; I say that triangle ABC is given in form.</p>
+<p>For let a straight line D be given in magnitude. And since a ratio of AB to BC is given, let the ratio of D to E be the same as that. And since D is given, then E is also given. Again, since a ratio of BC to AC is given, let the ratio of E to Z be the same as that. And since E is given, then Z is also given. And from three straight lines, which are equal to the three given lines D, E, Z, any two of which taken together are in every way greater than the remaining one, let triangle HTK be constructed; so that D is equal to HT, and E to TK, and Z to HK. And since each of D, E, Z is given, then each of HT, TK, KH is also given in magnitude; therefore triangle HTK is given in form. And since as AB is to BC, so D is to E, and D is equal to HT and E to TK, it is therefore as AB is to BC, so HT is to TK. Again, since as BC is to CA, so E is to Z, and E is equal to TK and Z to HK, it is therefore as BC is to CA, so TK is to KH. And it was shown also that as AB is to BC, so TH is to TK; therefore by an equal, as AB is to AC, so TH is to HK. Therefore triangle ABC is similar to triangle HTK. And triangle HTK is given in form; therefore triangle ABC is also given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>13.</head>
+<p>If in a right-angled triangle the sides about one of the acute angles have a given ratio to one another, the triangle is given in form.</p>
+<p>For let triangle ABC be a right-angled triangle having the angle under BAG right, and let the sides GB, BA about one of its acute angles, the angle under ABC, have a given ratio to one another; I say that triangle ABC is given in form.</p>
+<p>For let line DE be given in position and magnitude, and let the semicircle DHE be drawn on DE; therefore the semicircle DHE is in position. And since a ratio of GB to BA is given, let the ratio of DE to Z be the same as that; therefore the ratio of DE to Z is also given. And since DE is given, Z is also given. And since GB is greater than BA, ED is also greater than Z. Let DH be made equal to Z, and let HE be joined, and with center D and distance DH let circle THK be drawn; therefore circle THK is in position, for its center is given in position and the distance from the center in magnitude. And the semicircle DHE is also in position. Therefore point H is given. And since each of D, E is also given, each of HD, DE, EH is given in position and magnitude; therefore triangle HDE is given in form. Since then there are two triangles ABC, DEH having one angle equal to one angle, the angle under BAG to the angle under DHE, and about other angles, the angles under GBA, EDH, the sides proportional, and of the remaining, the angles under BGA, DEH, each together less than a right angle, therefore triangle ABC is similar to triangle DEH. And triangle DEH is given in form; therefore triangle ABC is also given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>44.</head>
+<p>If a triangle has one angle given, and about another angle the sides have a given ratio to one another, the triangle is given in form.</p>
+<p>let triangle ABC be having one angle given, the one under BAG, and about another angle, the one under ABC, let the sides AB, BC have a given ratio to one another; I say that triangle ABC is given in form.</p>
+<p>let not indeed the angle under BAG be right, but let it be first acute, and let the perpendicular BD be drawn from point B onto AC. Since the angle under BDA is given, and also the one under BAD is given, then the remaining one under ABD is also given; therefore triangle BAD is given in form; therefore the ratio of BA to BD is given. But the ratio of AB to BC is given; therefore the ratio of BD to BC is also given. And the one under BDC is right; therefore triangle BDC is given in form; therefore the angle under BCD is given. And also the one under BAG is given; therefore the remaining one under ABC is given; therefore triangle ABC is given in form.</p>
+<p>but let indeed the angle under BAG be obtuse, and let GA be produced to E, and let the perpendicular BE be drawn from point B onto AE. Since the angle under BAG is given, the adjacent one under BAE is therefore given. And the one under BEA is also given; therefore the remaining one under EBA is given; therefore triangle EBA is given in form; therefore the ratio of EB to BA is given. But the ratio of AB to BG is given; therefore the ratio of EB to BG is also given. And the angle under BEG is right; therefore triangle EBG is given in form; therefore the angle under BGE is given. And also the angle under BAG is given; therefore the remaining angle under ABG is given; therefore triangle ABG is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>35.</head>
+<p>If a triangle has one angle given, and the sides about the given angle both together have a given ratio to the remaining side, the triangle is given in form.</p>
+<p>let triangle ABC have one angle given, the one under BAG, and let the sides about the angle under BAG, that is, both together BAG, have a given ratio to BC; I say that triangle ABC is given in form.</p>
+<p>for let the angle under BAG be bisected by the straight line AD; therefore the angle under BAD is given. And since as BA is to AG, so BD is to DG, alternately as AB is to BD, so AG is to GD; and therefore as both together BAG is to BG, so AB is to BD. And the ratio of both together BAG to BG having been given; therefore the ratio of BA to BD is also given. And the angle under BAD is given; therefore triangle ABD is given in form; therefore the angle under ABD is given. And the angle under BAG is also given; and therefore the remaining one under AGE is given; therefore triangle ABC is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>185.</head>
+<p>If a triangle has one angle given, and about another angle the sides both together have a given ratio to the remaining one, the triangle is given in form.</p>
+<p>let ABC be a triangle having one angle given, the one under ABC, and about another angle, the one under BAG, let the sides, that is to say, both together BAG to BC, have a given ratio; I say that triangle ABC is given in form.</p>
+<p>for let the angle under BAG be bisected by the straight line AD; therefore as both together BAG is to GB, so AB is to BD. And the ratio of both together BAG to GB having been given; therefore the ratio of AB to BD is also given. And the angle under ABD is given; therefore triangle ABD is given in form; therefore the angle under BAD is given. And the one under BAG is double this; therefore the one under BAG is also given. And the one under ABC is also given; and therefore the remaining one under AGB is given; therefore triangle ABC is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>56.</head>
+<p>A given rectilinear figure is divided in form into given triangles.</p>
+<p>let the rectilinear figure ABGDE be given in form; I say that the ABGDE rectilinear is divided in form into given triangles.</p>
+<p>for let BE, EG be joined. since the ABGDE rectilinear is given in form, therefore the angle under BAE is given. and there is a ratio of BA to EA given. since therefore the angle under BAE is given and there is a ratio of BA to EA given, therefore the triangle BAE is given in form; therefore the angle under ABE is given. And the whole angle under ABG is also given; and therefore the remaining angle under EBG is given. and there is a ratio of AB to BE given, and of AB to BG there is a ratio given; and therefore of EB to BG there is a ratio given. and the angle under GBE is given; therefore the triangle BGE is given in form. For the same reasons indeed the triangle GDE is also given in form; therefore the given rectilinear figure is divided in form into given triangles.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>60.</head>
+<p>If two triangles given in form are constructed from the same straight line, they will have a ratio to one another that is given.</p>
+<p>For let two triangles given in form, ABG and ADB, be constructed from the same straight line AB; I say that the ratio of AGB to ADB is given.</p>
+<p>Let AE and HB be drawn from the points A, B on the straight line AB at right angles, and let them be extended to Z, Theta. And through the points G, Delta, let EGH and ZDeltaTheta be drawn parallel to the straight line AB. Since the triangle ABG is given in form, the ratio of GA to BA is given. Since therefore the angle under GAB is given, and the angle under EAB is also given, the remaining angle under EAG is therefore given. And the angle under AEG is also given; therefore the remaining angle under EGA is given; therefore the triangle AEG is given in form; therefore the ratio of EA to AG is given. And the ratio of GA to AB is given; therefore the ratio of EA to AB is given. For the same reasons indeed the ratio of ZA to AB is also given; so that the ratio of EA to AZ is also given. And as AE is to AZ, so AH is to ThetaA; so that the ratio of AH to ATheta is also given. And AH is half of AGB, and ATheta is half of ADB; therefore the ratio of AGB to ADB is given.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>80.</head>
+<p>If from the same straight line two straight-lined figures, whatever they may be, are inscribed given in form, they will have a ratio to one another given.</p>
+<p>For from the same straight line AB, let two straight-lined figures, whatever they may be, given in form, be inscribed, the AEGZB and ADB; I say, that the ratio of AEGZB to ADB is given.</p>
+<p>For let AZ, ZE be joined; therefore each of the EGZ, EZA, ZAB triangles is given in form. And since from the same straight line EZ two triangles given in form have been inscribed, the EZG and EZA, therefore the ratio of GEZ to ZEA is given; and by adding, therefore the ratio of GEAZ to ZEA is given. And of ZEA to ZAB the ratio is given, since from the same straight line AZ they have been inscribed; and therefore of GEAZ to ZAB the ratio is given; and by adding, of GEBZA to ZBA the ratio is given. And of ZAB to ADB the ratio is given; and therefore of GEABZ to ADB the ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>15.</head>
+<p>If two straight lines have a ratio given to one another, and the rectilinear figures similar and similarly described from them have a ratio given to one another.</p>
+<p>For let two straight lines AB, GD have a ratio given to one another, and let there be described from the AB, GD rectilinear figures E, Z similar and lying similarly; I say, that also the ratio of them to one another shall be given.</p>
+<p>For let H be taken as a third proportional to the AB, GD; it is therefore as the AB is to the GD, so the GD is to the H; and since the ratio of the AB to GD is given, the ratio of the GD to the H is also given; so that also the ratio of the AB to the H is given. And as the AB is to the H, so the E is to the Z; therefore the ratio of the E to the Z is given.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>50.</head>
+<p>If two straight lines have a ratio given to one another and from them rectilinear figures, whatever they may be, are inscribed given in form, they shall have a ratio given to one another.</p>
+<p>For let two straight lines AB, GD have a ratio given to one another, and let there be inscribed from the AB, GD rectilinear figures, whatever they may be, given in form, the E, Z; I say, that the ratio of the E to the Z is given.</p>
+<p>For let the AHB be inscribed from the AB similar to the Z and lying similarly. But the Z is given in form; therefore the AHB is also given in form. But indeed the E is also given in form and has been inscribed from the same straight line AB; therefore the ratio of the E to the AHB is given. And since the ratio of the AB to the GD is given, and there have been inscribed from the AB, GD rectilinear figures the AHB, Z similar and lying similarly, therefore the ratio of the AHB to the Z is given; and of the AHB to the E the ratio is given; therefore of the E to the Z the ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>122.</head>
+<p>If from a straight line given in magnitude a figure given in form is inscribed, the thing inscribed is given in magnitude.</p>
+<p>For let a figure given in form, the AGDEB, be inscribed from the AB, a straight line given in magnitude; I say, that the AGDEB is given in magnitude.</p>
+<p>For let the AZ, a square, be inscribed from the AB; therefore the AZ is given in form and in magnitude. And since from the same straight line AB two rectilinear figures given in form, the AGDEB, AZ, have been inscribed, therefore the ratio of the AGDEB to the AZ is given; and the AZ is given in magnitude; therefore the AGDEB also is given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>23.</head>
+<p>If two figures be given in form and one side of the one has a ratio given to one side of the other, then the remaining sides have a ratio given to the remaining sides.</p>
+<p>Let two figures given in form be AD, ETH, and a ratio of BD to ZT be given; I say, that also of the remaining sides to the remaining sides a ratio is given.</p>
+<p>For since a ratio of DB to ZT is given, and of DB to BA a ratio is given, therefore of AB to ZT a ratio is given. And of ZT to EZ a ratio is given; therefore of AB to EZ a ratio is given. For the same reasons then also of the remaining sides to the remaining sides a ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>54.</head>
+<p>If two figures are given, and they have a ratio given to one another in form, then their sides also have a ratio given to one another.</p>
+<p>For let two figures given in form, A and B, have a ratio given to one another; I say that also their sides will have a ratio given to one another.</p>
+<p>For A is either similar to B or it is not. Let it be first similar, and let H be taken as the third proportional to GD and EZ. Therefore, as GD is to H, so A is to B. And a ratio of A to B is given; therefore a ratio of GD to the given is also given. And GD, EZ, H are proportional; therefore a ratio of GD to EZ is given. And A is similar to B; therefore the remaining sides have a ratio given to the remaining sides.</p>
+<p>Let A not be similar to B, and let ETH be described from EZ similar to A and lying in the same manner; therefore ETH is also given in form; and B is also given; therefore a ratio of B to ETH is given; and a ratio of B to A is given; therefore a ratio of A to ETH is given. And A is similar to ETH; therefore a ratio of GD to EZ is given. For the same reasons then a ratio is also given of the remaining sides to the remaining sides.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>145.</head>
+<p>If a figure be given in form and in magnitude, then its sides will also be given in magnitude.</p>
+<p>Let the figure A be given in form and in magnitude; I say that its sides are also given in magnitude.</p>
+<p>For let a straight line BC be given in position and in magnitude, and let D be described from BC similar to A and lying in the same manner. D is indeed given in form. And since from the given straight line BC a form given in magnitude has been described, namely D, then D is also given in magnitude; and A is also given; therefore a ratio of A to D is given. And A is similar to D; therefore a ratio of EZ to BC is given. Since BC is given, EZ is also given. And a ratio of ZE to EH is given; therefore EH is also given. For the same reasons then each of the remaining sides is given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>55.</head>
+<p>If two equiangular parallelograms have a given ratio to one another, it will be as the side of the first is to the side of the second, so the remaining side of the second is to that to which the other side of the first has a given ratio, which the parallelogram has to the parallelogram.</p>
+<p>For let two equiangular parallelograms A, B have a given ratio to one another; I say that it is as Gamma Delta is to Epsilon Zeta, so Epsilon Eta is to that to which Gamma Theta has a given ratio, which the parallelogram A is to the parallelogram B.</p>
+<p>For let the straight line Gamma Kappa be extended in a straight line from Gamma Theta, and let it be made as Gamma Delta is to Epsilon Zeta, so Epsilon Eta is to Gamma Kappa, and let the parallelogram Gamma Lambda be completed. Since then it is as Gamma Delta is to Epsilon Zeta, so Epsilon Eta is to Gamma Kappa, and Gamma Delta is equal to Kappa Lambda, it is therefore as Kappa Lambda is to Epsilon Zeta, so Epsilon Eta is to Gamma Kappa. And about equal angles those under Gamma Kappa Lambda, Eta Epsilon Zeta the sides are opposite; therefore Kappa Delta is equal to Eta Zeta. And since a ratio of A to B is given, and B is equal to Gamma Lambda, a ratio of Theta Delta to Gamma Lambda is therefore given. And as Theta Delta is to Gamma Lambda, so Theta Gamma is to Gamma Kappa; and of Theta Gamma to Gamma Kappa a ratio is therefore given. And since it is as Gamma Delta is to Epsilon Zeta, so Epsilon Eta is to Gamma Kappa, and Gamma Theta to Gamma Kappa has a given ratio, which the area A is to B, it is therefore as Gamma Delta is to Epsilon Zeta, so Epsilon Eta is to that to which Theta Gamma has a ratio, which the area A is to the area B.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>57.</head>
+<p>If a given [segment] be applied to a given [segment] in a given angle, the width of the application is given.</p>
+<p>For let AH, being given, be applied to BA, being given, in a given angle under GAB; I say, that GA is given.</p>
+<p>For let the square EB be described on AB; therefore EB is given. And let EA, ZB, GH be produced to D, Th. And since each of EB, AH is given, a ratio of EB to AH is therefore given. And HA is equal to AT; therefore a ratio of EB to AT is also given; so that a ratio of EA to AD is also given. And EA is equal to AB; therefore a ratio of BA to AD is also given. And since the angle under GAB is given, of which the angle under DAB is given, the remaining angle under GAD is therefore given. And the angle under GDA is also given, for it is right; therefore the remaining angle under AGD is given; therefore the triangle AGD is given in form; therefore a ratio of GA to AD is given. Of DA to AB a ratio is given; and therefore of GA to AB a ratio is given. And BA is given; therefore AG is also given. And this is the width of the application.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>135.</head>
+<p>If a given [line] be applied to a given [line] leaving a remainder, the form of the remainder being given, the widths of the application are given.</p>
+<p>For let AG, being given, be applied to AD, being given, leaving a remainder with the form of GD being given; I say, that each of BG and BD is given.</p>
+<p>For let AD be cut in two according to the point E; therefore ED is given. And let a straight line EZ be drawn up from ED similar to and lying similarly to GD, and let the figure be completed; therefore EZ is also given in form. And since from the given straight line ED a form given in form has been drawn up as EZ, therefore EZ is given in magnitude. And it is equal to AG, KT; therefore AG, KT are also given in magnitude. And AG is given in magnitude; for it is underlying; therefore the remainder KT is given in magnitude. And it is also given in form; for TK is similar to GD; therefore the sides are given; therefore KG is given and it is equal to EB; therefore EB is also given. And ED is also given; and therefore the remaining BD is given. And a ratio of BD to BG having been given; therefore BG is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>110.</head>
+<p>If a given [line] be applied to a given [line] exceeding by a form given, the widths of the excess are given.</p>
+<p>For let AB being given be applied to AG being given exceeding by a form given GB; I say, that each of TG, GE is given.</p>
+<p>For let DE be cut in two at the point Z, and let ZH be drawn up from EZ similar to and lying similarly to GB. Therefore ZH is about the same diameter as GB. Let their diameter be TEM, and let the figure be completed. And since GB is similar to ZH, and GB is given in form, therefore ZH is also given in form; and it has been drawn up from a given straight line ZE; therefore ZH is given in magnitude. And AB is also given; therefore AB, ZH are given. And they are equal to KL; therefore KL is given in magnitude. And it is also given in form; for it is similar to GB; therefore the sides of KL are given; therefore KT is given, of which KG is given; for it is equal to EZ; therefore the remainder GT is given; and it has a ratio to TB having been given; therefore TB is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>60.</head>
+<p>If a parallelogram given in form and in magnitude be increased or decreased by a given gnomon, the widths of the gnomon are given.</p>
+<p>For let the parallelogram AB given in form and in magnitude be increased first by a given gnomon EGBDZH; I say, that each of GE, DZ is given.</p>
+<p>For since AB has been given, and also the EBDHZ gnomon has been given, then the whole AH has therefore been given; and also in form; for it is similar to AB; therefore the sides of AH are given; therefore each of AE, AZ is given. And also each of GA, AD is given; therefore the remainder each of EG, DZ is given.</p>
+<p>Again let the parallelogram AH given in form and in magnitude be decreased by a given gnomon EGBDZH; I say, that each of GE, DZ is given.</p>
+<p>For since AH has been given, of which the EGBDZH gnomon has been given, then the remainder AB has therefore been given; and also in form; therefore the sides of AB are given; therefore each of GA, AD is given. And also each of EA, AZ is given; and therefore the remainder each of EG, DZ is given.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>120.</head>
+<p>If, given a figure, a parallelogram area is applied along one of the sides in a given angle, and if the figure has a given ratio to the parallelogram, the parallelogram is given in relation to the figure.</p>
+<p>For let the figure AZGB be given, and let a parallelogram area GD be applied along one of the sides, namely GB, in the given angle under LGB; and let the ratio of the figure AG to the parallelogram GD be given; I say, that GD is given in relation to the figure.</p>
+<p>For let BH be drawn through B parallel to ZG. And let ZH be drawn through Z parallel to GB, and let the lines ZG, HB be extended to the points T, K.</p>
+<p>since the angle under the ZGB has been given and a ratio of the ZG to the GB is given, then the ZB parallelogram is given in form. And the AZB form has been given in form. And it is inscribed from the same straight line GB; therefore a ratio of the AB form to the ZB parallelogram is given. And a ratio of the ZB to the GD is given, since also that of the AB to the GD is assumed; and the GD is equal to the KB; therefore a ratio of the KB to the GH is also given; so that also a ratio of the ZG to the GK is given. And a ratio of the ZG to the GB is given; therefore a ratio of the BG to the GK is given. And since the angle under the ZGB has been given, then the adjacent angle under the BGK is also given. And also the angle under the BGL is given; therefore the remaining angle under the LGK is given. And also the angle under LKG is given; for it is equal to that under KGB; therefore the remaining angle under GLK is given; therefore the LGK triangle is given in form; therefore a ratio of the LG to the GK is given. And a ratio of the KG to the BG is given; therefore a ratio of the LG to the GB is given. And the angle under the DGB is given; therefore the GD parallelogram is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>62.</head>
+<p>If two straight lines have a ratio given to one another and there is inscribed from one of them a figure given in form, and from the other a parallelogram area in a given angle, and the figure has a ratio given to the parallelogram, then the parallelogram is given in form.</p>
+<p>For let two straight lines AB, GD have a ratio given to one another, and let there be inscribed from AB a figure AEB given in form, and from GD a parallelogram DZ in a given angle under ZGD, and let a ratio of the EB figure to the ZD parallelogram be given; I say that the DZ parallelogram is given in form.</p>
+<p>For let there be inscribed from AB a parallelogram AH similar to and lying in the same way as DZ. Since a ratio of AB to GD is given, and there are inscribed from AB, GD similar and similarly lying straight lines AH, ZD, then a ratio of AH to ZD is given. And of ZD to EB a ratio is given. Therefore of EB to AH a ratio is given. And the angle under BATH is given; for it is equal to that under ZGD. Since therefore, given a figure EB in form, there has been cast beside one of the sides AB the AH in a given angle under THAB and a ratio of the EB figure to the AH parallelogram is given, then AH is given in form. And it is similar to ZD; therefore ZD is also given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>63.</head>
+<p>If a triangle be given in form, there will be a given ratio of each of its sides to the triangle.</p>
+<p>let the triangle ABG be given in form, and let quadrilaterals EB, GD, GZ be inscribed from each of its sides; I say that each of EB, GD, GZ will have a given ratio to the ABG triangle.</p>
+<p>for since from the same straight line BG there have been inscribed straight-lined figures given in form, whatever they happened to be, the ABG and GD, a ratio of the ABG to the GD is therefore given. For the same reason indeed also of each of the EB, ZG to the ABG triangle a ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>lxiv.</head>
+<p>If a triangle has an obtuse angle given, by which the side subtending the obtuse angle is able to be greater than the sides containing the obtuse angle, that area will have a given ratio to the triangle.</p>
+<p>let the triangle ABG be obtuse-angled having the angle under ABG given as obtuse, and let the straight line BD be drawn on the straight line BG, and let the perpendicular AD be drawn from A onto GD; I say that, by which the [area] from AG is greater than those from AB, BG, that is to say the double under DB, BG, that area will have a given ratio to the ABG triangle.</p>
+<p>for since the [area] under ABG is given, and the [area] under ABD is given; and also the [area] under ADB is given; then the remaining [area] under DAB is given. Therefore the DAB triangle is given in form; therefore a ratio of AD to DB is given. And as AD is to DB, so the [area] under AD, BG is to the [area] under DB, BG; so that also of the [area] under DA, BG to the [area] under DB, BG a ratio is given; and therefore of the double under DB, BG to the [area] under AD, BG a ratio is given. But of the [area] under DA, BG to the ABG triangle a ratio is given; and therefore of the double under DBG to the ABG triangle a ratio is given. And the double under DB, BG is that by which the [area] from AG is greater than those from AB, BG; therefore that area has a given ratio to the ABG triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>30.</head>
+<p>If a triangle has an acute angle given, the area by which the side subtending the acute angle is less than the sides containing the acute angle will have a given ratio to the triangle.</p>
+<p>let the triangle ABG be acute-angled, having a given acute angle under ABG, and let the perpendicular AD be drawn from A onto BG; I say that the area by which that from AG is less than those from AB, BG—that is, the double under GB, BD—has a given ratio to the ABG triangle.</p>
+<p>for since the angle under ABD is given, and the angle under ADB is also given, then the remaining angle under EAD is also given; therefore the ABD triangle is given in form; therefore a ratio of BD to DA is given; so that also of the area under GBD to the area under GB, AD a ratio is given; and therefore of the double under GB, BD. But of the area under BG, AD to the ABG triangle a ratio is given; and therefore of the double under GB, BD to the ABG triangle a ratio is given. And the double under GB, BD is that by which the area from AG is less than those from AB, BG; therefore that area by which the area from AG is less than those from AB, BG has a given ratio to the ABG triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>66.</head>
+<p>If a triangle has a given angle, the rectangle under the lines containing the given angle has a given ratio to the triangle.</p>
+<p>let the triangle ABC have a given angle at A; I say that the rectangle under the BAG has a given ratio to the triangle ABC.</p>
+<p>for let the BD be a perpendicular from B onto the AC. Since therefore the angle under the BAG is given, and the angle under the ADB is also given, then the remaining angle under the ABD is also given; therefore the ABD triangle is given in form. Therefore a ratio of the AB to the BD is given. And as the AB is to the BD, so the rectangle under the BAG is to the rectangle under the BD, AC; so that also of the rectangle under the BAG to the rectangle under the BD, AC a ratio is given. But of the rectangle under the AC, BD to the triangle ABC a ratio is given; and therefore of the rectangle under the BAG to the triangle ABC a ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>67.</head>
+<p>If a triangle has a given angle, and the sides containing the given angle are able to be greater than one of the remaining [sides], that area will have a given ratio to the triangle.</p>
+<p>let the triangle ABC be one having a given angle under the BAG; I say that, by which the rectangle under both the BAG is greater than the rectangle under the BC, that area has a given ratio to the ABC triangle.</p>
+<p>for let the straight line AD be drawn on the straight line AB, and let the AD be equal to the AG, and let the joined DG be drawn onto the E, and let the BE parallel to the AG be drawn through the B. And since the AD is equal to the AG, then the DB is also equal to the BE. And someone has drawn the BC; therefore the rectangle under the DGE together with the rectangle under the BC is equal to the rectangle under the BD. But the DA is equal to the AG; therefore the rectangle under both the BAG is equal to the rectangle under the DGE together with the rectangle under the BC; so that the rectangle under both the BAG is greater than the rectangle under the BC by the rectangle under the DGE.</p>
+<p>I say indeed that of the rectangle under the DGE to the ABC triangle a ratio is given.</p>
+<p>For since the angle under the BAG has been given, then the adjacent angle under the DAG is also given. And each of those under the ADG, DGA is also given; for they are halves of that under the BAG; [for that under BAG has been given]; therefore the DAG triangle is given in form; therefore a ratio of the DA to the DG has been given; so that also a ratio of that from the AD to that from the DG has been given. And since as the BA is to the AD, so the EG is to the GD, but as the BA is to AD, so the rectangle under BA, AD is to that from AD, and as the EG is to GD, so the rectangle under the EG, GD is to that from GD, and therefore as the rectangle under the BA, AD is to that from the DA, so the rectangle under the EGD is to that from the GD; and alternately, as the rectangle under the BAD is to the rectangle under the EGD, so that from the AD is to that from the DG. And a ratio of that from the AD to that from the DG has been given; therefore a ratio of the rectangle under the BAD to the rectangle under the EGD has also been given. But the DA is equal to the AG; therefore a ratio of the rectangle under the BAG to the rectangle under the EGD has been given. And of the rectangle under the BAG to the ABC triangle a ratio has been given, because the angle under the BAG has been given; and therefore of the rectangle under the DGE to the ABC a ratio has been given. And the rectangle under DGE is that which is less than the rectangle under the BAG by the rectangle under the BG; therefore that area which is less than the rectangle under the BAG by the rectangle under the BG will have a given ratio to the triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>68.</head>
+<p>If two equiangular parallelograms have a given ratio to one another, and one side has a given ratio to one side, then the remaining side will have a given ratio to the remaining side.</p>
+<p>For let two equiangular parallelograms AB, GD have a given ratio to one another, and let also one side have a given ratio to one side, and let a ratio of BE to ZD be given; I say that also a ratio of AE to ZG is given.</p>
+<p>For let a parallelogram EH equal to GD be placed beside EB, and let it lie so that AE is in a straight line with ET; therefore KB is also in a straight line with BH.</p>
+<p>Since then a ratio of AB to GD is given and GD is equal to EH, a ratio of AB to EB is given; so that also a ratio of AE to ET is given. And since EH is equal to GD, and is also equiangular, the sides about the equal angles of EH and GD have fallen opposite one another; therefore as BE is to ZD, so GZ is to ET. But a ratio of BE to ZD is given; therefore a ratio of GZ to ET is given. And a ratio of ET to AE is given; therefore a ratio of AE to GZ is given.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>69.</head>
+<p>If two parallelograms have given angles and have a given ratio to one another, and one side has a given ratio to one side, then the remaining side will have a given ratio to the remaining side.</p>
+<p>For let two parallelograms AB, HE, having given angles, have a given ratio to one another, and let a ratio of DB to ZH be given; I say that also a ratio of AD to EZ is given.</p>
+<p>If indeed the AB parallelogram is equiangular to the EH parallelogram, it is evident.</p>
+<p>But if not, let an angle equal to the angle under EZH be constructed at the point D on DB and the line with it, under BDK, and let the DL parallelogram be completed. Since each of those under DAG, AKD is given, then the remaining one under ADK is therefore given; therefore the ADK triangle is given in form; therefore a ratio of AD to DK is given. And since a ratio of DG to ZTheta is given—for it is assumed—and DG is equal to DL, therefore a ratio of DL to ZTheta is also given. And DL is equiangular to ZTheta, and a ratio of DL to EH is given, and that of DB to ZH—for it is assumed—therefore a ratio of DK to EZ is also given. And a ratio of DK to DA is given; therefore a ratio of AD to EZ is given.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>70.</head>
+<p>If two parallelograms have their sides in a given ratio to one another, whether about equal angles or about unequal but given angles, then the parallelograms themselves will also have a given ratio to one another.</p>
+<p>For let two parallelograms AB and EH have their sides in a given ratio to one another, whether about equal angles at C and Z or about unequal but given angles; that is, let a ratio of AC to EZ be given, and of BC to ZH; I say that a ratio of CD to ZTheta is also given.</p>
+<p>For let CD be equiangular to ZTheta, and let a parallelogram GM equal to the parallelogram ZTheta be laid along the straight line CB, and let it lie such that AC is on a straight line with GN; and DB is therefore on a straight line with BM. And BN is equal to ZTheta; and it is also equiangular; therefore the sides about the equal angles have fallen opposite one another in BN and ThetaZ; therefore as BC is to ZH, so is ZE to GN. And a ratio of BC to ZH is given; therefore a ratio of EZ to GN is also given. And a ratio of EZ to AC is given; therefore a ratio of AC to GN is also given; so that a ratio of CD to GM is also given. And GM is equal to ZTheta; therefore a ratio of CD to EH is also given.</p>
+<p>let AB be equiangular to ZTheta, and let there be placed against the straight line BG, and at the point G on it, an angle equal to the angle under EZH, namely the angle under BGK, and let the parallelogram GL be completed. And since the angle under AGB is given, and the angle under KGB is also given, then the remaining angle under AGK is given. And the angle under GAK is also given; therefore the remaining angle under AKG is given; therefore the triangle AGK is given in form; therefore a ratio of AG to GK is given; and a ratio of AG to EZ is given; therefore a ratio of GK to EZ is also given. And a ratio of GB to ZH is also given, and the angle under KGB is equal to the angle under EZH; therefore a ratio of GL to ZTheta is given. And GL is equal to GD; therefore a ratio of GD to ZTheta is given.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>104.</head>
+<p>If in two triangles, whether about equal angles or about unequal but given angles, the sides have a given ratio to one another, then the triangles themselves also have a given ratio to one another.</p>
+<p>For let the sides of two triangles, ABC and DEF, about equal angles at A and D, or about unequal but given angles, have a given ratio to one another; and let a ratio of BA to ED be given, and of AC to DT; I say that a ratio of triangle ABC is also given to triangle DEF.</p>
+<p>Let the parallelograms AH and DZ be completed.</p>
+<p>Since therefore in two parallelograms, AH and DZ, about equal angles or about unequal but given angles at A and D, the sides have a given ratio to one another, the parallelograms will have a given ratio to one another; therefore a ratio of AH to DZ is given. And the triangle ABC is half of AH, and the triangle DET is half of DZ; therefore a ratio of triangle ABC to triangle DEF is given.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>120.</head>
+<p>If in two triangles the bases are in a given ratio and the lines drawn to them from the angles make either equal angles or unequal but given angles with the bases, then the triangles themselves will also have a given ratio to one another.</p>
+<p>Let there be two triangles, ABC and DEF, and let AH and DT be drawn making either equal angles with the ABC and DTZ [sic] or unequal but given angles; and let a ratio of BC to EF be given, and of AH to DT be given; I say that a ratio of triangle ABC to triangle DEF is also given.</p>
+<p>For let the parallelograms GK and LZ be completed.</p>
+<p>And since the angles under AHG and DTZ are either equal, or unequal but given, and the angle under AHG is equal to the one under KBG, and the one under DTZ to the one under LEZ, the angles at B and E are therefore either equal or unequal but given. And since a ratio of AH to DT is given, and AH is equal to KB, and DT is equal to LE, a ratio of KB to LE is therefore also given. Moreover, a ratio of BC to EF is given, and the angles at the points B and E are either equal, or unequal but given; therefore a ratio of parallelogram GK to parallelogram LZ is given; so that a ratio of triangle ABC to triangle DEF is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>83.</head>
+<p>If in two parallelograms, about equal angles or about unequal but given angles, the sides are such that as the side of the first is to the side of the second, so the remaining side of the second is to some other, and if the remaining side of the first has a given ratio to that same other, then the parallelograms themselves will also have a given ratio to one another.</p>
+<p>For let the sides of two parallelograms AB, EH, about equal angles or about unequal but given angles, those at G, Z, be such toward one another that as GB is to ZH, so EZ is to GK, and let a ratio of AG to GK be given; I say that a ratio of parallelogram GD to parallelogram EH is also given.</p>
+<p>For let AB first be isogonal to EH, and let a parallelogram GT, equal to parallelogram EH, be placed along the straight line BG, and let it lie such that AG is on a straight line with KG; then DB is also on a straight line with TB. And since GT is equal to EH, and is also isogonal, the sides about the equal angles of GT and EH have fallen opposite one another; therefore as GB is to ZH, so EZ is to GK; and as GB is to ZH, so EZ is also to that which AG has a given ratio; therefore a ratio of AG to GK is given; so that a ratio of AB to GT, that is, to EH, is also given.</p>
+<p>Let it not be isogonal, and let there be constructed along the straight line GB, and at the point G on it, an angle under BGL equal to the angle under EZH, and let parallelogram GM be completed.</p>
+<p>since each of the angles under the AG B, LG B is given, then the remaining angle under the AG L is therefore given. And the angle under the GAL is also given; therefore the remaining angle under GL A is given; so that the triangle AGL is given in form; therefore a ratio of the AG to the GL is given. And since it is, as the GB is to the ZH, so the EZ is to that to which the AG has a given ratio, and a ratio of the AG to the GL is given, it is therefore as the GB is to the ZH, so the ZE is to the GL. And the angle under BGL is equal to the angle under the EZH; therefore a ratio of the GM parallelogram to the EH parallelogram is given. But the GM is equal to the GD; therefore a ratio of the GD to the EH is given.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>prop.</head>
+<p>If two parallelograms have a given ratio, whether in equal angles or in unequal but given angles, it will be as the side of the first is to the side of the second, so the other side of the second is to that to which the remaining side of the first has a given ratio.</p>
+<p>For let two parallelograms AB, EH have a given ratio to one another, whether in equal angles or in unequal but given angles, at G, Z; I mean, that it is as GB is to ZH, so EZ is to that to which AG has a given ratio.</p>
+<p>For AB is either isogonal to EH or not.</p>
+<p>Let it first be isogonal, and let a parallelogram GΘ equal to the parallelogram EH be placed alongside the straight line GB, and let it lie so that AG is in a straight line with GK; therefore DB is also in a straight line with BΘ. And since a ratio of AB to EH is given, and EH is equal to GΘ, a ratio of AB to GΘ is therefore given; so that also a ratio of AG to GK is given. And since GΘ is equal to EH, and it is also isogonal, the sides about the equal angles of GΘ, EH have therefore undergone the same thing; it is therefore as GB is to ZH, so EZ is to GK. And a ratio of GK to AG is given; it is therefore as GB is to ZH, so EZ is to that to which AG has a given ratio.</p>
+<p>Let it not be isogonal, and let the angle under LGB be equal to the angle under EZH at the point G on the straight line GB; and let the parallelogram GM be completed.</p>
+<p>Since therefore a ratio of GD to EH is given, and GD is equal to GM, a ratio of GM to EH is therefore given. And the angle under LGB is equal to the angle under EZH; it is therefore as GB is to ZH, so EZ is to that to which GL has a given ratio. And a ratio of GA to GL is given; it is therefore as GB is to ZH, so EZ is to that to which AG has a given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>75.</head>
+<p>If two triangles have a given ratio to one another, whether in equal angles or in angles that are unequal but given, it will be as the side of the first is to the side of the second, so the other side of the second is to that to which the remaining side of the first has a given ratio.</p>
+<p>let two triangles be ABC, DEF having a given ratio to one another, and let the angles at A, D be either equal or unequal but given; I say, that it is as AB is to DE, so DZ is to that to which AC has a given ratio.</p>
+<p>for let the parallelograms AH, DH be completed.</p>
+<p>And since a ratio of triangle ABC to triangle DEF is given, a ratio therefore also of parallelogram AH to parallelogram DH is given. Since therefore two parallelograms AH, DH have a given ratio to one another whether in equal angles or in unequal but given angles, it is therefore as AB is to DE, so DZ is to that to which AC has a given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>66.</head>
+<p>If in a triangle given in shape a perpendicular be drawn from the vertex to the base, the line drawn has a given ratio to the base.</p>
+<p>let triangle ABC be given in shape, and let the perpendicular AD be drawn from A to BC; I say, that the ratio of AD to BC is given.</p>
+<p>for since triangle ABC is given in shape, the angle under ABD is therefore also given. And the angle under BDA is also given; and the remaining angle under BAD is therefore given; therefore triangle ABD is given in shape; therefore the ratio of BA to AD is given. And of AB to BC the ratio is given; and of AD therefore to BC the ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>67.</head>
+<p>If two figures given in shape have a given ratio to one another, then any side of one of the figures will have a given ratio to any side of the other.</p>
+<p>For let two figures ABC, DEF be given in shape and let them have a given ratio to one another; I say, that any side of ABC has a given ratio to any side of DEF.</p>
+<p>For let squares BH, ET be described from BC, EF. Since from the same straight line BC two figures have been described, which happened to be the given-in-shape ABC, BH, the ratio of ABC to BH is therefore given. For the same reason again, the ratio of DEF to ET is given. Since then the ratio of ABC to DEF is given, but of ABC to BH the ratio is given, and of DEF to ET the ratio is given, the ratio of BH to ET is therefore given; so that also the ratio of BC to EF is given.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>78.</head>
+<p>If a given shape has a given ratio to some rectangle, and one side has a given ratio to one side, the rectangle is given to the shape.</p>
+<p>For let a given shape AZB have a given ratio to some rectangle GD, and let a ratio of ZB to ED be given; I say, that GD is given to the shape.</p>
+<p>For let a square ZH be described from ZB, and let a parallelogram EK equal to ZH be placed alongside ED, and let it lie so that GE is on a straight line with EH; therefore MD is also on a straight line with DK. And since from the same straight line ZB two rectilinear figures, which happened to be given to the shape, AZB and ZH, have been described, there is therefore a ratio of AZB to ZH given. And of AZB to GD a ratio is given; therefore of ZH to GD a ratio is given. But ZH is equal to EK; therefore of GD to EK a ratio is given; so that also of GE to EH a ratio is given. And since ZH is equal and equiangular to EK, [and it is also rectangular], their sides are opposite, and as ZB is to ED, so is EH to ZL. But a ratio of ZB to ED is given; therefore also a ratio of EH to ZL is given. And of EH to GE a ratio is given; therefore of GE to ZL a ratio is given. But LZ is equal to ZB [for it is a square; therefore of LZ to ED a ratio is given; for it is combined]; therefore of GE to ED a ratio is given. And the angle at E is right; therefore GD is given to the shape.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>79.</head>
+<p>If two triangles have one angle equal to one angle, and from the equal angles perpendicular straight lines are drawn to the bases, and if as the base of the first triangle is to the perpendicular, so the base of the other triangle is to the perpendicular, the triangles will be equiangular.</p>
+<p>let there be two triangles ABC, THZ having equal angles at Z, B, and let perpendiculars BD, ZK be drawn from Z, B; and let it be that as AC is to BD, so TH is to KZ; I say that the triangle ABC is equiangular to the triangle THZ.</p>
+<p>for let a circle be described about the triangle THZ, of which the THZ be a segment, and let there be constructed toward the straight line TH and the point T on it an angle under HTHL equal to the angle under BAG, and let ZL, LH be joined, and let LM be drawn perpendicular.</p>
+<p>since the angle under the BAD is equal to the angle under the LTH, and the angle under the THL is also equal to the angle under the ABG, then the remaining angle under the BGA is equal to the remaining angle under the THE; therefore the triangle BAG is similar to the triangle THE. And the perpendiculars BD, LM have been drawn; therefore as the AG is to the BD, so the TH is to the LM; but it was given that as the AG is to the BD, so the TH is to the ZK; for this is assumed; and therefore as the TH is to the LM, so the TH is to the ZK; therefore the ZK is equal to the LM; and it is also parallel; and the ZL is therefore parallel to the TH; therefore the angle under the ZLT is equal to the angle under the LTH. But the angle under the LTH is equal to the angle under the BAG; and the angle under the ZLT is equal to the angle under the ZTH; and therefore the angle under the BAG is equal to the angle under the ZTH. And the angle under the ABG is also equal to the angle under the TZH; therefore the remaining angle under the BGA is equal to the remaining angle under the ZTH; the triangle ABG is therefore equiangular to the triangle ZTH.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>80.</head>
+<p>If a triangle has one angle given, and the square on the lines containing the given angle has a given ratio to the square on the remaining side, the triangle is given in species.</p>
+<p>Let the triangle ABG have the angle at A given, and let the square on the BAG have a given ratio to the square on the BG; I say that the triangle ABG is given in species.</p>
+<p>For let the perpendiculars BD, AE be drawn from A, B onto BG, GA. Since therefore the angle under BAD is given, and also the square on the ADB is given, the triangle AD is therefore given in species; therefore a ratio of the AB to the ED is given; so that also a ratio of the square on the BAG to the square on the AG BD is given. And the square on the AG, BD is equal to the square on the BAG AE; for each of them is double the triangle ABG; therefore also a ratio of the square on the BAG to the square on the BG, AE is given; and a ratio of the square on the BAG to the square on the BG is given; therefore a ratio of the square on the BG, AE to the square on the BG is given, and a ratio of the BG to AE is given.</p>
+<p>let a straight line ZH be given in position and magnitude, and let a segment ZTH be marked on the ZH receiving an angle equal to that under the BAG; and since the angle under the BAG is given, then also the angle in the ZTH segment is given; therefore the ZTB segment is in position. Let HK be drawn from H perpendicular to the ZH; therefore the HK is in position. And let it be made such that as the BG is to the AE, so the ZH is to the HK. Since a ratio of the BG to the AE is given, then also a ratio of the ZH to the HK is given; and since the ZH is given, then also the HK is given. But also in position; and the H is given; therefore also the K is given. Let KT be drawn through K parallel to the ZH; therefore the TK is in position; and since the ZTH segment is in position, then the point T is given. Let the ZT, TH be joined, and let the TL be drawn perpendicular; therefore the TL is given. And since the point T is given, and each of the Z, H; then each of the TZ, ZH, TH is given in position and magnitude; therefore the ZTH triangle is given in species. And since it is such that as the BG is to the AE, so the ZH is to the HK, and the HK is equal to the TL, then it is such that as the BG is to the AE, so the ZH is to the TL. And since the angle under the BAG is equal to that under the ZTH, the ABG triangle is therefore equiangular to the TZH triangle. And since the TZH triangle is given in species, then also the ABG triangle is given in species.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>80.</head>
+<p>If three lines being proportional to three lines being proportional have the extremes in a given ratio, they will have the means in a given ratio; and if the extreme to the extreme has a given ratio, then the mean to the mean and the remaining extreme to the remaining extreme will have a given ratio.</p>
+<p>For let three lines being proportional, the A, B, G, have the extremes in a given ratio to three lines being proportional, the D, E, Z, and let the ratio of the A to the D be given, and the ratio of the G to the Z be given; I say that also the ratio of the B to the E is given.</p>
+<p>For since the ratio of the A to the D is given, and the ratio of the G to the Z is given, then the ratio of that under the A, G to that under the D, Z is given. But to that under the A, G equal is that from the B, and to that under the D, Z equal is that from the E. Therefore the ratio of that from the B to that from the E is given; so that also the ratio of the B to the E is given.</p>
+<p>Let now again the ratio of the A to the D be given, and the ratio of the B to the E be given; I say that also the ratio of the G to the Z is given.</p>
+<p>since the ratio of the A to the Δ is given, and the ratio of the B to the Ε is given, the ratio of that from the B to that from the Ε is also given. But to that from the B equal is that under the A, Γ, and to that from the Ε equal is that under the Δ, Ζ; therefore the ratio of that under the A, Γ to that under the Δ, Ζ is given. And of one side of the A to one side of the Δ the ratio is given; therefore of the remaining Γ to the remaining Ζ the ratio is given.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>82.</head>
+<p>If four straight lines are proportional, it will be, as the first is to that to which the second has a given ratio, so the third is to that to which the fourth has a given ratio.</p>
+<p>Let four straight lines A, B, G, D be proportional, as A is to B, so G is to D; I mean, that it is, as A is to that to which B has a given ratio, so G is to that to which D has a given ratio.</p>
+<p>For let E be that to which B has a given ratio, and let it be made, as B is to E, so D is to Z. And the ratio of B to E having been given; the ratio of D to Z is therefore also given. And since it is, as A is to B, so G is to D, and it is also, as B is to E, so D is to Z, it is therefore by an equal, as A is to E, so G is to Z. And E is that to which B has a given ratio, and Z is that to which D [has a given ratio]; it is therefore as A is to that to which B has a given ratio, so G is to that to which D has a given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>83.</head>
+<p>If four straight lines be such that, if any three of them be taken and a fourth be taken with them proportional, to which the remaining of the original four straight lines has a given ratio, the four straight lines become proportional, then as the fourth is to the third, so is the second to that to which the first has a given ratio.</p>
+<p>Let four straight lines A, B, G, D be such that, if any three of them, namely A, B, G, be taken and a fourth, E, be taken with them, to which D has a given ratio, the straight lines A, B, G, E are proportional; I mean, that it is, as D is to G, so B is to that to which A has a given ratio.</p>
+<p>For since it is, as A is to B, so G is to E, the rectangle contained by A and E is therefore equal to the rectangle contained by B and G. And since the ratio of E to D is given, the ratio of the rectangle contained by A and D to that contained by A and E is therefore also given; and since the rectangle contained by A and E is equal to the rectangle contained by B and G, the ratio of the rectangle contained by D and A to that contained by B and G is therefore also given. It is therefore as D is to G, so B is to that to which A has a given ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>84.</head>
+<p>If two straight lines, having been given, contain an area within a given angle, and the one is given as greater than the other, then each of them will be given.</p>
+<p>For let two straight lines AB, BC, having been given, contain the area AG within a given angle under ABG, and let CB be given as greater than BA; I mean, that each of BA, BC is given.</p>
+<p>For since CB is given as greater than BA, let the given amount be DG; then the remaining DB is equal to BA. And let AD be completed. And since AB is equal to DB, there is therefore a given ratio of AB to BD; and the angle under ABD is also given; therefore AD is given in form. Since then AG, having been given, is placed alongside the given DG exceeding by a given form AD, the breadth of the excess is therefore given; therefore BD is given. And also DG; and therefore the whole BC is given. And AB is also given; therefore each of AB, BC is given.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>84.</head>
+<p>If two straight lines, having been given, contain an area within a given angle, and the sum of both is given, then each of them will be given.</p>
+<p>For let two straight lines AB, BC, having been given, contain the area AG within a given angle under ABG, and let the sum ABG be given; I mean, that each of AB, BC is also given.</p>
+<p>For let GB be extended to D, and let BD be equal to AB, and let DE be drawn through D parallel to BA, and let AD be completed. And since DB is equal to BA, and the angle under ABD is given, since the one adjacent to it is also given, therefore EB is given in form. And since the sum ABG is given, and AB is equal to BD, therefore DG is given. Since then the given AG has been placed alongside the given DG exceeding by a given form EB, the breadths of the excess are given; therefore AB, BD are given. But also the sum ABG is given; and therefore the remaining BC is given; therefore each of AB, BC is given.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>85.</head>
+<p>If two straight lines, having been given, enclose a space in a given angle, and the one of them is given to be greater than the other or in ratio, then each of them will be given. For let two straight lines AB, BC, having been given, enclose a space AG in a given angle under ABG, and let that from CB be given to be greater than that from BA or in ratio; I say, that each of AB, BC is also given.</p>
+<p>For since that from GB is given to be greater than that from BA or in ratio, let the given be subtracted, namely that under GBD; then of the remainder under DGB to that from AB a ratio is given. And since that under ABG is given, and also that under GB, BD is given, then of that under AB, BG to that under GBD a ratio is given. As that under ABG is to that under GB, BD, so is AB to BD; so that also of AB to BD a ratio is given; so that also of that from AB to that from BD a ratio is given. Of that from AB to that under BGD a ratio is given; and therefore of that under BGD to that from DB a ratio is given; so that also of four times that under BGD to that from BD a ratio is given; therefore of four times that under BGD together with that from BD to that from BD a ratio is given. But four times that under BGD together with that from BD is that from the sum of both BG, GD. Therefore a ratio is also given of that from the sum of both BG, GD to that from BD; so that also of the sum of both BGD to BD a ratio is given; and therefore when two of GB are put together to BD a ratio is given; so that also of one GB to BD a ratio is given. As GB is to BD, so is that under GBD to that from BD; and therefore of that under GBD to that from BD a ratio is given. And since that under GB, BD is given, then also that from BD is given; therefore BD is given; so that also BG is given; for of GB to BD a ratio is given, and BD is given; and AG is given, and the angle B is given; therefore AB is also given; therefore each of AB, BG is given.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>87.</head>
+<p>If a straight line is brought into a given circle in magnitude taking off a segment receiving a given angle, the line brought in is given in magnitude.</p>
+<p>For let the AG be brought across the circle ABG given in magnitude taking off the segment AEG receiving a given angle; I say that the AG is given in magnitude.</p>
+<p>For let the center of the circle be the D, and let the AD being joined be brought across to the E, and let the GE be joined; therefore the [angle] under the AGE is given; for it is right; and also the [angle] under AEG is given; and therefore the remaining [angle] under the GAE is given; therefore the triangle AGE is given in form; therefore a ratio of the AE to the AG is given. And the EA is given in magnitude, since also the circle is given in magnitude; therefore the AG is given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>88.</head>
+<p>If a straight line given in magnitude is brought into a circle given in magnitude, a segment receiving a given angle will be taken off.</p>
+<p>For let a straight line AG given in magnitude be brought into the circle ABC given in magnitude; I say that a segment receiving a given angle will be taken off.</p>
+<p>For let the center of the circle be D, and let AD being joined be extended to E, and let GE be joined. Since each of EA, AG is given, therefore a ratio of EA to AG is given. And the angle under AGE is right; therefore the triangle AGE is given in form; therefore the angle under AEG is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>89.</head>
+<p>If, given a circle in position, a point given on the circumference be taken, and from this a straight line be drawn toward the circumference of the circle making a given angle, the other end of the line drawn is given.</p>
+<p>For let the circle ABG be given in position, and let a point B given be taken on the circumference, and let a straight line BAG be drawn from B making a given angle the one under the BAG; I say that the point G is given.</p>
+<p>For let the center be D, and let BD, DG be joined. Since each of B, D is given, therefore BD is in position. And since the angle under the BAG is given, therefore the angle under the BDG is given. Since therefore toward a straight line in position and toward the point D on it a straight line DG has been drawn making a given angle the one under the BDG, therefore DG is given in position; and the circle ABG is also given in position; therefore the point G is given.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>9.</head>
+<p>If from a given point a straight line be drawn touching a circle given in position, the line drawn is given in position and in magnitude.</p>
+<p>For let a straight line Gamma Alpha be drawn touching a circle Alpha Beta given in position from a given point Gamma; I say that the straight line Gamma Alpha is given in position and in magnitude.</p>
+<p>For let the center of the circle be Delta, and let Delta Alpha, Delta Gamma be joined. Since each of Delta, Gamma has been given, therefore Delta Gamma is given. And the angle under Delta Alpha Gamma is right; therefore the semicircle described on Delta Gamma will go through Alpha. Let it go and let there be Delta Alpha Gamma; therefore Delta Alpha Gamma is in position; and the circle Alpha Beta is also in position; therefore Alpha is given. But Gamma is also given; therefore Alpha Gamma is given in position and in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>91.</head>
+<p>If, given a circle in position, some point be taken given outside, and from the point some straight line be drawn to the circle, the rectangle contained by the line drawn and the distance between the point and the convex circumference is given.</p>
+<p>For let some point D be taken outside a circle ABC given in position, and let some straight line DB be drawn from the point D cutting the circle; I say that the rectangle contained by BD, DG is given.</p>
+<p>Let a tangent straight line AD be drawn from the point D to the circle ABC; therefore AD is given in position and in magnitude. Since then AD is given, therefore the [rectangle] from AD is also given. And it is equal to the [rectangle] contained by BDG; therefore the [rectangle] contained by BDG is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>92.</head>
+<p>If, given a circle in position, some point be taken inside given, and if some straight line be drawn through the point to the circle, the rectangle contained by the segments of the line drawn is given.</p>
+<p>For let a circle BC be given in position, and let some point A be taken inside given, and let some straight line GB be drawn through A; I say that the [rectangle] contained by GAB is given.</p>
+<p>For let the center of the circle be D, and let AD, being joined, be drawn through to Z, E. Since then each of D, A is given, therefore DA is in position. And the circle GBZ is also in position; therefore each of Z, E is given. And A is also given; therefore each of ZA, AE is given; therefore the [rectangle] contained by ZA, AE is given. And it is equal to the [rectangle] contained by BAG; therefore the [rectangle] contained by GAB is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>93.</head>
+<p>If a straight line is brought into a circle given in size taking off a segment receiving an angle having been given, and the angle in the segment is cut in two, then both those containing the given angle toward the one cutting the angle in two have a given ratio, and that under both of the straight lines containing the given angle and that taken off below from the one cutting the angle in two toward the circumference will have been given.</p>
+<p>For let a straight line BG be brought into a circle ABG given in size, taking off a segment receiving the angle under BAG having been given, and let the angle under BAG be cut in two by the straight line AD; I say that there is a given ratio of both of the BAG toward the AD, and that that under both of the BAG and the ED has been given.</p>
+<p>Let BD be joined. And since a straight line BG has been drawn through a circle given in size, taking off a segment receiving the angle under the BAΓ having been given, then BG is given in size. For the same reasons, therefore, BD is also given in size; therefore there is a given ratio of BG toward BD. And since the angle under the BAΓ has been cut in two by the straight line AD, it is therefore as BA is toward AG, so BE is toward EG; therefore alternately as AB is toward BE, so AG is toward GE; and therefore as the sum of both BAΓ is toward BG, so AG is toward GE. And since the angle under the BAE is equal to the angle under the EAG, and also the angle under the AGE is equal to the angle under the BDE, the remaining angle under the AEG is therefore equal to the remaining angle under the ABD. Therefore the triangle AEG is equiangular to the triangle ABD; therefore as AG is toward GE, so AD is toward BD. But as AG is toward GE, so the sum of both BA, AG is toward BG; therefore as the sum of both BA, AG is toward BG, so AD is toward DB; therefore alternately as the sum of both BAΓ is toward AD, so BG is toward BD; and since the ratio of BG toward BD is given, the ratio of the sum of both BAΓ toward AD is also given.</p>
+<p>I say that also that under the sum of both BAΓ and ED has been given.</p>
+<p>For since the triangle AEG is equiangular to the triangle DEB, it is therefore as BD is toward DE, so AG is toward GE. And as AG is toward GE, so the sum of both BAG is toward BG; and therefore as the sum of both EAG is toward GB, so BD is toward DE; therefore that under the sum of both BAG and ED is equal to that under GB, BD. And since that under GB, BD has been given, then also that under the sum of both BAG and ED has been given.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg1799.tlg007.kit-eng1">
+<head>94.</head>
+<p>If a circle be given in position and a point be taken given on the diameter, and from the point a straight line be drawn to the circle and from the intersection a line be drawn perpendicular to the drawn line, and through the point, according to which the perpendicular to the circumference falls, a parallel be drawn to the drawn line, the point is given according to which the parallel falls upon the diameter, and the rectangle contained by the parallels will be given.</p>
+<p>For let the circle ABC be given in position, and let a point D be taken given on the diameter BC, and let a random line DA be drawn from D to the circle, and let a straight line AE be drawn from A perpendicular to DA, and let EZ be drawn through E parallel to AD; I say that Z is given, and that the area contained by AD, EZ is given.</p>
+<p>Let EZ be extended to Theta, and let ATheta be joined.</p>
+<p>Since the angle under ThetaEA is right, ThetaA is a diameter of the circle ABC; and BC is also a diameter; therefore H is the center of the circle ABC; therefore H is given. And since D is also given, DH is therefore given in magnitude. And since AD is parallel to ETheta, and ThetaH is equal to HA, then DH is equal to HZ, and AD is equal to ZTheta; and since DH is given, ZH is also given; moreover in position; therefore each of HZ, HD is given. And since H is given, Z is also given. And since the circle ABC has been given in position and the point Z has been taken as given, and EZTheta has been drawn, then the area under EZTheta is given; and since ThetaZ is equal to DA, the area under AD, EZ is given; which was to be shown.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

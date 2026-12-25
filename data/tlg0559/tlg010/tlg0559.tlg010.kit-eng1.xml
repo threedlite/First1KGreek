@@ -1,0 +1,1236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>10 works (development)</title>
+<author>Hero of Alexandria</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0559.tlg010.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 102,577 source words in 424 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="102577"/><measure type="passages" quantity="424"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Heronis quae feruntur sterometrica et de mensuris</title>
+  <editor>
+   <persName>
+	 <name>Johan Ludvig Heiberg</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0559">Hero of Alexandria</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1914</date>
+  </imprint>
+ </monogr>
+  <series>  
+   <title xml:lang="lat">Heronis Alexandrini opera quae supersunt omnia</title>
+   <biblScope unit="volume">5</biblScope> 
+  </series>
+  <ref target="https://hdl.handle.net/2027/mdp.39015017390389?urlappend=%3Bseq=13">Hathi Trust</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0559.tlg010.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0559.tlg010.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 de4ba3541c33b15370b11b4a6416ca69bc7fd4c41cc87bff5bcc558db9d466d6, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+).(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])" />
+  <cRefPattern matchPattern="(.+).(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+  <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8473bb7197f28745, chunks e17fadbcbe73eb35, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1">
+<div n="urn:cts:greekLit:tlg0559.tlg010.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.1">
+<head>I. INTRODUCTIONS TO THE SOLID-MEASURED OF HERO.</head>
+<p>Given a sphere the diameter of which is 15 feet, to find the solid. Archimedes in the On Sphere and Cylinder shows that the cylinder having as base that which is equal to the greatest of the circles in the sphere, and height equal to the diameter of the sphere, is one and a half times the sphere; so according to this ratio it is necessary to take the 15 upon themselves, and of the resulting [to take] the 11 and 1, and these having been multiplied by the height of the cylinder, that is, by the 15, and of the resulting to take the 1/2 6 and to subtract it from the solid of the sphere; and there are 489 and 17 twentieths feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.1">
+<p>according to the same ratio it is shown how 11 cubes from the diameter of the sphere become equal to 6 spheres; so it will be necessary to cube the 15; it is 3375; of these to take the eleven-fold 37125; and such is the solid of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.2">
+<p>A sphere, of which the perimeter is 22 feet; to find its solid. Do thus: take from the perimeter the diameter from the underlying table of circles and the diameter will be 7 feet. These upon themselves; they become 49. These again upon the 7; they become 343; and these ten times and once; they become 3430. Resolve these by the 16; they become 214.375. Of such feet shall be the solid of the sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.2">
+<p>the surface we shall find thus: square the diameter; they become 49. These ten times and once; they become 539. Of such feet shall be the surface of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.3">
+<p>Otherwise. A sphere, of which the diameter, that is, the axis, is 7 feet; to find its solid. Do thus: cube the 7 of the diameter, that is, them upon themselves; they become 49; and these again seven times; they become 343. These always ten times and once; they become 3430; of which the 16th part; they become 214.375. Of such feet shall be the solid of the sphere.</p>
+<p>We shall measure a sphere, of which the diameter is 7 feet, and the circumference is 22 feet; to find its solid. I do thus: the diameter upon itself; they become 49. I do these again upon the diameter of the 7; they become 343 feet; these I multiply eleven times; they become 3773 feet; these I divide by the 17.5; they become 215.6. Such is the solid of the sphere.</p>
+<p>And the surface of the same sphere we shall find thus: always the diameter of the 7 upon the circumference of the 22; they become 154 feet. Such shall be the surface of the sphere, 154 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.4">
+<p>Of a sphere the diameter is 10 feet; to find its surface. I do thus: the diameter upon itself; they become 100. Do these generally eleven times; they become 1100. Of these take the 1/10; they become 110. Do these generally four times; they become 440. Such becomes the surface of the sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.4">
+<p>But I did the resulting things four times for this reason: for Archimedes shows that the surface of the sphere is four times one greatest circle.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.5">
+<p>To measure the surface otherwise. Do thus: the diameter upon itself; they become 100. Do these upon the 44; they become 4400. Of these take the 1/10; they become 440. Of such feet is the surface of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.6">
+<p>Otherwise. Do the diameter twice; they become 20. These upon themselves; they become 400. These eleven times; they become 4400. Of these the 1/10; they become 440. Such becomes the surface of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.7">
+<p>Again the solid of a sphere we shall find thus: the diameter is 10 feet. Cube the 10: upon themselves they become 100; these again upon 10; they become 1000. Do these eleven times and of these take the 17.5; and the solid becomes 525 and 17.5. But we did the resulting things eleven times and we took the 17.5 for this reason: Archimedes shows that 11 cubes become equal to 17.5 spheres.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.8">
+<p>Otherwise. The diameter of a sphere is 4 feet. Do thus: measure a circle; the area from the diameter therefore becomes 12 ½ ⅟₄ feet. And the base of the cylinder containing the sphere becomes the same. I multiply therefore the 12 ½ ⅟₄ by the height of the cylinder containing the sphere, that is, by the 4, they become 50; the cylinder itself becomes of this amount. And we took 2 parts of the 50; and the solid of the sphere becomes of this amount; it is 33 ½ ⅟₂.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.9">
+<p>What is an axis of a sphere? A straight line led through the center and terminated on both sides by the sphere, immovable, about which the sphere moves and rotates.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.10">
+<p>If a sphere is cut, the section becomes a circle. Of the circles in the sphere, some cut the sphere through the middle, and some do not. Those therefore cutting through the middle are called greatest and all are equal to one another, but those not through the middle are not all equal to all, but some to some. And further, of the circles in the sphere, those which are perpendicular to the axis, these are parallel to themselves; and parallel are those having always the same distance between themselves and neither greater nor lesser.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.11">
+<p>A horizon is a circle, which also itself cuts the sphere through the middle into the invisible and the visible, from which it was called a horizon. But the differences of horizons are more; for one is through the poles of the sphere, and another is perpendicular to the axis; and as many as there are differences of horizons, so many different positions of the sphere happen to be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.12">
+<p>An acute cone, of which the diameter of the base is 7 feet, and the perpendicular from the vertex is 12 feet; to find its volume. Do thus: as with circles, from the 7 of the diameter the area will be 38 ½ feet; and take from the 12 of the height, that is, of the perpendicular, the third; it becomes 4. These upon the 38 ½; it becomes 127. Of so many feet shall be the volume of the cone.</p>
+<p>We shall measure a cone, of which the diameter of the base is 7 feet, and the perpendicular from the vertex is 12 feet; to find its area. I do thus: as also with circles, let the area from the 7 feet of the diameter be 38 ½ feet; and I take from the 12 feet of the height or of the perpendicular the third; it becomes 4. These I do upon the 38 ½; it becomes 127 feet. Of so many feet shall be the volume of the cone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.13">
+<p>Otherwise the same cone is acute-angled. Let us measure thus: let the diameter of the circle around the base be 6 feet, and the axis 12 feet, which is height or length; to find the volume. I do thus: I took the diameter of the circle. Having made the area: the 6 upon themselves and the resulting eleven times and the 14th, and it becomes 114 27/59; these I multiplied by the 12; it becomes 1374 6/59. So much becomes the volume of the cylinder.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.13">
+<p>Since therefore it is not submitted to me to find a measurement of a cylinder upon the matter at hand, but of a cone, I took the third of the 1374 6/59; it becomes 458 2/59. So much becomes the volume of the cone; for it has been demonstrated in the Elements of Euclid, that every cone is a third part of a cylinder having the same base and equal height.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.14">
+<p>It is possible to measure a cone from both the slopes and the diameter about the circle thus: the slopes are 20 feet, and the diameter of the base is 24 feet; to find the height and the volume. I do thus: I took 1/2 of the diameter; it becomes 12. These upon themselves; it becomes 144. And those from the slope 20 upon themselves; it becomes 400. From these take away the 144; the remainder is 256. Of these take the square side; it becomes 16; so much becomes the height.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.14">
+<p>In order that I might also find the volume, I measured the circle from the 24; the area becomes 452 1/2 14/59. Of these take the 3rd; the volume of the cone becomes after the multiplication of the height.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.15">
+<p>A truncated cone, also called incomplete, of which the greater diameter is 15 feet, and the lesser is 4 feet, and the length is 12 feet. To find its volume. Do thus: add the two diameters, the 15 and 4; it becomes 19; of which the 1/2; it becomes 9 1/2, which is the diameter, so that the area is according to the previously written circles 74 1/2 feet. These upon the 12 of the length; it becomes 894. So many feet shall be the volume of the cone.</p>
+<p>Let there be a truncated cone, of which the greater diameter is 15 feet, and the lesser is 4 feet, and the length is 12 feet; to find its volume. Do thus: add the 2 diameters, the 15 and the 4; it becomes 19; of which 1/2 becomes 9 1/2, which is diameter. So much the area becomes, 74 1/2 feet. These I do upon the 12 of the length; it becomes 894 feet. So many feet is the volume of the cone, 894 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.16">
+<p>In another way. To measure a truncated cone and to find the volume from both the diameters and the height. Let the diameter of the greater circle be 6 feet, and that of the lesser 2 feet, and the height 4 feet. I do thus: the 6 upon themselves; they become 36; and the 2 upon themselves; they become 4; together 40. And the 6 having multiplied them by the 2; they become 12; and these I added to the 40; they become 52. These four times, that is, by the height; they become 208. Do it eleven times; they become 2288. Of these the 1/12; they become 190 and 8 2/3, that is 190 2/3. So much then is the volume.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.17">
+<p>Let us further measure a truncated cone from both the diameter and from the slopes, of which the diameter of the peak is 4 feet, and the slopes are 15 each, and the diameter of the base is 25 feet; to find the volume. I do thus: I subtracted the peak from the base; 21 remain. Of these the 1/2; they become 10 1/2. These upon themselves; they become 110 1/4. And those from the slope upon themselves; they become 225. From these subtract the 110 1/4; 114 3/4 remain, of which the square side becomes 10 3/4. So much becomes the height.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.17">
+<p>The volume we shall find thus: I added the peak and the base; they become 29. Of these the 1/2; they become 14 1/2. I measure now a circle, of which the diameter is 14 1/2 feet; I do the diameter upon itself and the things resulting eleven times; of which the 1/14; and after having taken the area I again subtracted the peak from the base; 21 remain. Of these the 1/2; they become 10 1/2. From these again I measured the smallest circle, and when I find the area, of the things resulting I take the 1/3; these having added them to the area of the greater circle, the things resulting I multiplied by the height; and so much becomes the volume of the cone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.18">
+<p>A spike having for the base a circle, of which the diameter is 25 feet, and its sides being inclined are 35 feet; to find its height. Do thus: take the half of the base; they become 12 1/2. These upon themselves; they become 156 1/4. And one side of the cone having become upon itself; they become 1225. From which you ought to subtract the 1000 with the 156 1/4; there remain 1068 3/4. Of which the square root, which you subtract always as a side of a square; they become 32. So many feet shall be the height.</p>
+</div>
+<div type="textpart" subtype="section" n="2a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.18">
+<p>If however you wish to find the volume of the same spike, do thus: take the area of the base according to the preceding example of the circles and multiply the things resulting by the 1/3 of the height. So many cubic feet shall be the volume of the spike.</p>
+</div>
+<div type="textpart" subtype="section" n="1b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.18">
+<p>Let there be a cone called a spike and let it have for the base a circle, of which the diameter is 25 feet. And let the inclined sides of the cone be 35 feet; the height of this we shall find thus: I take the 35 feet of the side upon themselves; they become 1225 and the 1/2 of the base; they become 12 1/2. Do these upon themselves; they become 156 1/4, which you subtract from the 1225; there remains 1068 3/4. Of which the square side becomes 32 feet. So much shall be the height of the cone, 32 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.18">
+<p>To find also the area of 493 1/2 feet. These upon the 1/3 of the height, upon the 32; they become 5274 2/3 feet. So many cubic feet shall be the volume of the cone.</p>
+</div>
+<div type="textpart" subtype="section" n="3b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.18">
+<p>To find also its surface. The 1/2 of the base; they become 12 1/2. These upon the height, upon the 32 they become 400. These upon the 22; they become 8800. Of these the 7/10; they become 6160. So much is the surface of the cone.</p>
+<p>We shall measure a cylinder, of which the length is 5 feet, and the diameter is 6 feet, and the circumference is 22 feet. Let us find from the circumference as also upon the circles, and let the area be 35 1/2 feet. I do these upon the length of the 5; they become 177 1/2 feet. Of so many feet shall be the volume of the cylinder.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.19">
+<p>A cylinder, of which the length is 5 feet, and the circumference is 22 feet; to find its volume. Do it thus: take from the circumference as also upon the circles the area; it becomes 35 1/2. These upon the 5; they become 177 1/2. Of so many feet shall be the volume of the cylinder.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.20">
+<p>Measure a cylinder thus, of which the diameter of the circle is 6 feet, and the axis, that is the length, is 12 feet; to find the volume. I do it thus: I measured a circle, of which the diameter is 6 feet, as is set forth; its area becomes 28 1/4 2/7 feet. These I multiplied upon the axis; they become 339 1/7 1/7 feet. Of so many becomes the volume of the cylinder.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.20">
+<p>And you shall find its surface thus: make the diameter three and 1/7, since the perimeter is three times and one-seventh of the diameter, and add the result upon the axis, that is upon the 12 of the height; and such is the surface of the cylinder.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.21">
+<p>A column, of which the length is 100 feet; I take of this the 7 and the 8, since the base of the column according to diameter is 7 and the top is 8. Having mixed the two diameters, take the 1/2; they become 7 1/2 1/4 1/6. From these do the area of a circle; they become 43 7/8 (??) 3 feet. These upon the length; they become 437 1/2 feet. Of so many feet shall be the volume of the column.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.21">
+<p>But if you wish to measure the surface, take the circles of the base and the top and, having mixed them, take the 1/2; upon these the length; and such shall be the surface of the column.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.21">
+<p>The exposition of the column is a correction of the same Patricius; for the ancients did not mix the two diameters.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.22">
+<p>To measure a cube, that is, a solid figure contained by three dimensions, length, width, height consecutively or depth; and how? upon the figures height, and upon the excavations depth. Let there be therefore a cube of length 7 cubits, width 7 cubits and height 7 cubits; to find how much the solid in cubits the cube becomes. I do the 7 of the length upon the 8 of the width; they become 56; these upon the 7 of the height; they become 343. The cube shall be 343 cubits.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.23">
+<p>An equilateral square cube, of which the base is 60 feet, the length 60 feet, the height 60 feet; to find its solid. Do thus: the 60 of the base sixty times; they become 3600; and these upon the 60 of the length; they become 216,000; and these upon the 60 of the height; they become 12,960,000. Of so many feet shall be the solid of the cube.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.24">
+<p>A parallelogram cube, of which the parallel is 20 feet, and the connecting line 60 feet, and the height 30 feet; to find its solid. Do thus: the 20 of the parallel upon the 60; they become 1200, which is the area. These upon the 30 of the height; they become 36,000; such shall be the solid of the cube.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.25">
+<p>A small wedge, of which the length is 110 feet, and the width the greater 6 feet, and the lesser 5 feet, and the thickness the greater 6 feet, and the lesser 4 feet; to find its solid. Do thus: combine the two widths, that is, the 6 and the 5; they become 11; of which the 1/2; they become 5 1/2. Similarly also the two thicknesses, that is, the 6 and the 4; they become 10; of which also the 1/2; they become 5. These upon the 5 1/2; they become 27 1/2; and these again upon the 110; they become 3025. Of so many feet shall be the solid of the small wedge.</p>
+<p>To measure a wedge, of which the length is 25 feet, and the width the greater 6 feet, and the smaller 5 feet, and the thickness the greater 6 feet, and the lesser 4 feet, to find its area. Do thus: combine the two widths, that is, the 6 and the 5; they become 12; of which the 1/2; they become 6. Similarly also the two thicknesses, that is, the 6 and the 4; they become 11; of which the 1/2 they become 5. These upon the 6; they become 30 feet; and these upon the 25 of the length; they become 750 feet. Of so many feet shall be the solid of the wedge, 750 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.26">
+<p>Otherwise. Let there be a small wedge, which is called by some a nail, having the one from the head 6 fingers, and the other 11 fingers, and the thickness 7 fingers; to find its solid. Do thus: I combine the two widths; they become 17; upon the thickness; they become 119. Upon the length these of the 7; they become 833. Of these the 4th; they become 208 1/4; of so many cubic fingers. These I divide as the square.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.27">
+<p>Otherwise. Let there be a nail having the length 11 fingers, width 6 fingers, thickness 5 fingers; to find its solid. Do thus: I multiply the width and the thickness; they become 30. These upon the length; they become 330. Of these I take the 1/2; they become 165. These I divide as the square; they become solid fingers 12 1/4.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.28">
+<p>A smaller pre-cut piece, of which the length is 13 feet, and the width 6 feet, and the thickness 4 feet; to find its solid. Do thus: the 6 upon the 4; they become 24; of which the 1/2; they become 12. These upon the 13; they become 156. Of so many feet shall be the solid.</p>
+<p>We shall measure a smaller wedge, of which the length is 13 feet and the width 6 feet and the thickness 4 feet; to find its area. I do thus: the 6 upon the 4; they become 24 feet; of which the 1/2; they become 12. These upon the 13; they become 156 feet. Of so many feet shall be the solid of the wedge, 156.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.29">
+<p>The small brick consists of these numbers 6, 7, 9, 12; for the 7 toward 6 is in a sesquialter ratio, according to which is the harmony through four, and the 9 toward the 6 […] is in double, according to which is the harmony through all; […] let him examine these and all the proportions; for it is arithmetic in 6 and 9 and 12; for by how much the middle exceeds the first by three, it is exceeded by the last; but that of the four is geometric; for what ratio the 7 have toward the 6, this the 12 have toward the 9, and the ratio is sesquialter. Of harmonic proportion there is a double judgment, one, when, what ratio the last has toward the first, this the […] is exceeded by the last […].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.30">
+<p>A pyramid upon a square base, of which each of the sides is 24 feet, and the slope is 19 feet; to find its solid. Do thus: the 24 upon themselves; they become 576; of which the 1/2; they become 288. The 19 upon themselves; they become 361; from which the 288 were lacking; the remainder is 73; of which the side of a square becomes 8. Of so many feet shall be the perpendicular. Take then of the perpendicular the 1/3; they become 2. These upon the 576; they become 1152. Of so many feet shall be the solid of the pyramid.</p>
+<p>A pyramid placed upon a square we shall measure thus, of which each of the sides of the base is 24 feet and the slope of the pyramid is 19 feet; to find its perpendicular and the solid. I do thus: the 24 of the base upon themselves; they become 576 feet; of these the 1/2; they become 288 feet. And the 19 of the slope I do upon themselves; they become 361 feet. Now I subtract from these the 288; there remain 73 feet; of which the square side becomes 6 feet. Of so many feet shall be the perpendicular of the pyramid. Since therefore the perpendicular is 6 feet, let us find the solid. I do thus: the 1/3 of the perpendicular; they become 2 feet. These I do upon the 576; they become 1152 feet. Of so many feet is the solid of the pyramid, 1152 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.31">
+<p>Otherwise. Let there be a square pyramid, of which the slopes are 19 feet each, and the sides of the base are 16 feet each; and it is necessary to find the perpendicular and the solid of this one. I do thus: I multiply one side upon itself; they become 256 feet. These double; they become 512. Of these take the 1/4; they become 128. And multiply the slopes upon themselves; they become 361 feet. From these I subtracted the 128; the remainder is 233; of which the square side becomes 14.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.31">
+<p>Of so many feet becomes the perpendicular. The solid we shall find thus: I multiply again the 16 from the base upon themselves; they become 256 feet. Of these the 1/3; they become 85 1/3. These upon the perpendicular; they become 1194 2/3. Of so many feet shall be the solid of the same pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.32a">
+<p>A truncated square pyramid, of which the sides of the base are 15 feet each, the slopes are 9 feet each, and the sides of the top are 2 feet each. To find its solid. I do thus: I subtracted the 2 of the top from those of the base; the remainder is 7. These upon themselves; they become 49. Of these the 1/2; they become 24 1/2. And the 9 upon themselves; they become 81. From these I subtracted the 24 1/2; the remainder is 56 1/2; of which the square side becomes 7 1/2. Of so many feet shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.32a">
+<p>And add the 2 of the top and the 15 of the base; they become 17; of these the 1/2; they become 8 1/2. These upon themselves; they become 72 1/4. Then I subtracted the two of the top from the 15; the remainder is 13; of which the 1/2; they become 6 1/2. These upon themselves; they become 42 1/4; of which the 1/3 is 14 1/12. Add these to the 72 1/4; they become 86 1/3. These upon the 7 1/2 of the perpendicular; they become 647 1/2. Of so many feet shall be the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.32b">
+<p>A truncated square pyramid, of which the sides of the base are from 15 feet and the sides of the top are from 2 feet, and the slope is 9 feet; to find its perpendicular and the solid. I do thus: I subtracted 2 of the top from the 15 feet of the base; there remain 7 feet. These I make upon themselves 49 feet; of which 1/2 become 24 1/2 feet. And the 9 of the slope upon themselves; they become 81 feet. From these I subtracted the 24 1/2; there remain 56 1/2 feet; of which the square side becomes 7 1/2 feet. Of so much shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.32b">
+<p>Since therefore the perpendicular is 7 feet, let us find the solid thus: add the 2 feet of the top and the 15 feet of the base; together they become 17 feet; of which 1/2 become 8 1/2. Make these upon themselves; they become 72 1/4 feet. Again I subtracted the 2 feet from the 15 feet of the base; there remain 13 feet; of which 1/2 become 6 1/2. These upon themselves; they become 42 1/4 feet; of which 3 times become 126 3/4 feet. Add these to the 72 1/4; they become together 198 3/4 feet. I multiply these by the 7 feet of the perpendicular; they become 1388 1/4 feet. Of so many feet shall be the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.33">
+<p>Otherwise. Let a truncated pyramid, whether broken or truncated, be upon the top by 4 feet, and the slopes by 15 feet, and the sides of the base by 28 feet; to find its solid. I do thus: subtract the top from the base; there remain 24. The 1/2 of these; they become 12. These upon themselves; they become 144. And again multiply the from the slope upon themselves; they become 225. From these I subtract the 144; there remain 81. Of so much becomes the perpendicular of the square by power.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.33">
+<p>And again subtract the top from the base; there remain 24; of which the 1/2; they become 12. These upon themselves; they become 144. And subtract the 81 of the perpendicular of the square from the 144; there remain 63. Of these the square side becomes 7 5/6.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.33">
+<p>Of so many shall be the perpendicular. The solid we shall find thus: add the top and the base; they become 32; of which the 1/2; they become 16; upon themselves they become 256. Again I subtracted the top from the base; there remain 24; of which the 1/2; they become 12; upon themselves they become 144. The 3 times of these; they become 432. Add these to the 256; they become 688. These upon the perpendicular; they become 4813 1/3. Of so much becomes the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.34">
+<p>Let there be a pyramid of unequal length, similarly either truncated or incomplete, of which the two sides are 4 feet each, and the others are 10 feet each, and the slopes are 16 feet each, and the top is 4 feet in length and 2 feet in width; to find the solid. I do thus: subtract the top from the base parallel by parallel, the 2 from the 4; there remain 12, these upon themselves; they become 144; of which the 1/2 become 72. And similarly the 4 from the 10; there remain 6; upon themselves they become 225, of which the 1/2; they become 112.5. And the 72; they become 144. Of these subtract the 1/2; they become 72. Multiply the slopes upon themselves; they become 256, from which you subtracted the 72; there remain 184. Of these take the square side; it becomes 13.5. Of so much becomes the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.34">
+<p>Therefore add the parallel bases, the 4 and the 10; they become 14; of which the 1/2 become 7. Again add the 2 and the 4; they become 6; of which the 1/2; they become 3. These upon the 7; they become 21. Subtract now the top from the base, that is, the 4 from the 10; there remain 6; of which the 1/2; they become 3. Similarly also the 2 from the 4; there remain 2; of which the 1/2 become 1. These upon the 3; they become 3. Take the 3 times 3; they become 9. Add these to the 21; they become 30. These upon the perpendicular, that is, upon the 13.5; they become 405. Of so much becomes the solid of the unequal length pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.35">
+<p>A pyramid upon an equilateral base, of which each side of the base is 30 feet, and the slope is 20 feet; to find its solid. Do thus: the 30 upon themselves; they become 900; of which the 1/3 is 300. And the [slope] upon itself; it becomes 400; from which you subtracted the 300; there remain 100, of which the square side becomes 10. Of so many feet shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.35">
+<p>Do thus now: the 30 upon themselves; they become 900; of which the 3rd and the 10th; they become 300; of which the 3rd; they become 100. These upon the 15 of the perpendicular; they become 1500. Of so many feet shall be the solid of the triangular pyramid.</p>
+</div>
+<div type="textpart" subtype="section" n="1b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.35">
+<p>A pyramid upon an equilateral triangle we shall measure thus, of which each side of the base is 30 feet and the slope is 20 feet; to find its perpendicular. I do thus: the 30 upon themselves; they become 900 of which 3rd they become 300. And the 20 upon themselves; they become 400. From these I subtracted the 300; there remain 100 feet, of which the square side becomes 15 feet. Of so many feet is the perpendicular, 15 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.35">
+<p>Since therefore the perpendicular is 15 feet, we shall find the solid thus: take the area of the triangle of the base; the 30 upon themselves; they become 900; of which 3rd and 10th they become 300 feet. Of these the 3rd; they become 100. These upon the 15; they become 1500. Of so much shall be the solid of the pyramid, 1500 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.36">
+<p>Otherwise. Let there be a pyramid upon an equilateral triangle, of which the slopes are 13 feet each, and those of the base are 12 feet each; and it is necessary to find its perpendicular and the solid. I do thus: the 12 upon themselves; they become 144. Of these the 3rd; they become 48. The from the slope 13 upon itself 169. From these subtract the 48; there remain 121; of these the square side becomes 11. Of so much becomes the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.36">
+<p>And the solid we shall find thus: I measured from the 12 of the base the surface of the equilateral triangle; and the area is 62 3/4 feet. These upon the perpendicular; they become 685 1/4. Of these the 3rd; they become 228 1/2. Of so much becomes the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.37">
+<p>In another way. A pyramid having the base a right-angled triangle, of which the perpendicular is 6 feet, and the base is 7 feet, and the hypotenuse is 11 feet, and the sides of the pyramid are 13 feet each; to find its perpendicular. Do thus: first take the diameter of the circle circumscribing the triangle; it becomes 11. Of these the 1/2; they become 5.5. These upon themselves; they become 30.25. And the 13 upon themselves; they become 169. From these subtract the 30.25; there remain 138.75; of which the square side becomes 11.78. Of so many feet shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.37">
+<p>If however you wish to find the solid, do thus: first seek the area of the triangle; it becomes 21; and take of the perpendicular the 3rd; they become 3.92. Multiply these by the area, that is, by the 21; they become 82.32. Of so much shall be the solid of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.38">
+<p>Let there be a pyramid of an equilateral triangle truncated or frustum, of which the sides of the peak are 2 feet each, and the slopes are 13 feet each, and the sides of the base are 14 feet each; to find the solid. I do thus: subtract the peak from the base; there remain 12. These upon themselves; they become 144. Of these the 3rd; they become 48. And the 13 from the slope upon itself; it becomes 169. From these take away the 48; there remain 121; of which the square side becomes 11. Of so much becomes the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.38">
+<p>Let us measure the solid thus: I added the peak and the base; they become 16; of which the 1/2; they become 8. I measured from these an equilateral triangle; the area becomes 33 1/2 3/15 feet. These I set aside. And again subtract the peak from the base; there remain 12; of which the 1/2 become 6. I measured from these the smallest equilateral triangle, of which the area becomes 12 3/15. Of these the 3rd; they become 10 1/2 4/20. Add these to the previously set aside 33 1/2 3/15; they become 44 1/2 5/15 approximately. These upon the perpendicular; and of so much becomes the solid, namely, 488 1/2 5/15.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.39">
+<p>Again let there be a pyramid having a square base, of which each side is 15 feet, and the slopes are 13 1/2 feet; to find its perpendicular and the solid. Do it thus: take the side of the square multiplied by itself; they become 225; of which the 1/2; they become 112 1/2. And the 13 1/2 of the side by itself, I mean indeed of the slope; they become 182 1/4 from which the 112 1/2 were lacking; there remain 170 1/4; of which the square side becomes 11 1/2. Of so many feet shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.39">
+<p>If however you wish also to find its solid, take the area of the square; they become 225. These upon the 1/3 of the perpendicular, that is, upon the 3 1/2 1/3; they become 262 1/3. Of so many feet shall be the solid of the pyramid.</p>
+</div>
+<div type="textpart" subtype="section" n="1b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.39">
+<p>Let there be a pyramid having a square base, and let it have each side 15 feet, and let the pyramid have the sides sloping away by 13 1/2 feet; to find the perpendicular and the solid of the pyramid. I do it thus: I multiply the side of the square by itself; they become 225. Of these the 1/2; they become 112 1/2. And the 13 1/2 by themselves; they become 182 1/4 feet. I take away from these the 112 1/2; there remain 170 1/4 feet of which the square side becomes 11 1/2 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.39">
+<p>The solid is found thus: the area of the square becomes 225 feet. These I multiply by the 1/3 part of the perpendicular; they become 262 1/3 feet. Of so many feet is the solid of the pyramid, 262 1/3 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.40">
+<p>Various measurements of niches.</p>
+<p>A niche, of which the base is 7 feet, and the perpendicular is 4 feet, and the inner sloping side is 4 feet; to find its surface. Measure a circle, of which the diameter is 7 feet; to find its area. Do it thus: the 7 of the diameter by themselves become 49. These ten times and once; they become 549; of these the 14th part; they become 39. Of so many feet becomes the surface of the niche. A circle is measured, when the perpendicular and the inner sloping side are equal to one another, and the two make one diameter equal to themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.41">
+<p>Otherwise. A niche shall be measured in this manner: let the base of the niche be 12 feet, and the perpendicular 4 feet, and the inner sloping side 3 feet. Do it thus: take the 1/2 of the 12; they become 6. These by themselves; they become 36. And the 4 by themselves; they become 16. Add these to the 36; they become 52. And add to them their own 1/2; they become 78. And the 3 by themselves; they become 9. Add to the 78; they become 87. Make these upon the inner hypotenuse, that is, upon the 3; they become 261; of which the 1/2; they become 130 1/2. These eleven times; they become 1435 1/2; of which the 21st part; they become 68 1/3. Of so many feet becomes the solid</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.41">
+<p>together with the void. From which it is necessary to take away the void, having measured it similarly. For let the niche have the width of the base of the building 2 feet; then the base of the interior, or of the void, is 15 feet, and the perpendicular 3 feet, and the inner stretching side 2 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.41">
+<p>Thus, the void, being measured similarly according to the things previously said, from the 15 of the diameter the 1/2 becomes 7 1/2. These upon themselves; they become 56 1/4. And the 3 upon themselves; they become 9. Together they become 65 1/4; to these add their own half; they become 97 7/8. And the 2 upon themselves; they become 4. Add to the 97 7/8; they become 101 7/8. These eleven times; they become 1119 5/8; of which the 21st part; they become 53 3/10 and 17 21/100. So much is the solid of the void. Subtract these from the 68 1/3; there remain 14 27/100 7/100 21/100. So much of the solid of the building remains, of the niche obviously.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.41">
+<p>Of a segment of a sphere, that is, of an equal number, do all things by one another, and of the resulting total the 1/2 and the 11/12, since for every sphere the half and the 11/12 of the cubed diameter is equal to the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.42">
+<p>A theater, of which the greater circumference is 110 feet, and the lesser is 85 feet, and the steps are in number 60; to find how many men it holds. Do thus: add the greater and the lesser, that is, the 110 and the 85; they become 195; of which the 1/2; they become 97 1/2. Multiply these by the steps; they become 5850. So many men it holds; for each foot holds one man.</p>
+<p>To learn a theater, how many men it holds, thus: having been measured, the upper tier had 110 feet, and the lower had 85 feet; together they become 195 feet; of which the 1/2 become 97 1/2. But the tiers are in number 50. I multiply these by the 97 1/2; they become 4875 feet. So many men it will hold; for the place of each man is 1 foot of width.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.43">
+<p>Another theater, of which the steps are, if it happens, 65, and the first step below takes 1000 men, and the one above 160; to find how many men it holds. Do thus: add the number of the men of the lower step and of the upper; they become 1160; of which the 1/2; they become 580. These upon the 65 steps; they become 37700. So many men the theater holds.</p>
+</div>
+<div type="textpart" subtype="section" n="2a" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.43">
+<p>But if from the first step until the last it takes more men e, and you wish to know how many men the last step, that is the upper one, holds, the first step, that is the lower one, taking m men, the theater having sn steps, do thus: subtract from the sn of the steps 1; there remain smth. These upon the e; they become ,asme. And add the m of the first step; they become aspe. So many men the last step from above holds.</p>
+</div>
+<div type="textpart" subtype="section" n="2b" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.43">
+<p>But if someone should say that each step takes a greater number of men e than the other from the last step, and it has steps in number n, and the last step takes m; how many does the first step hold? do thus: I take from the n one unit 1; therefore there remain sme. Add to these the m of the last step; they become spe. So many men the 1st step will hold.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.44">
+<p>An amphitheater, of which the length is sm feet, and the width is x feet; to find its perimeter. do thus: the sm of the length upon itself; they become e ,zx; and the x of the width upon itself; they become ,gx; and the width upon the length; they become a ,dy. And add the three numbers; they become z ex. Of these always take the square side; they become soe. And these twice; they become fn. Such will be the perimeter.</p>
+<p>Let there be an amphitheater and let it have the length of sm feet, and the width x; to find its area. I do thus: I multiply the length by the width; they become alpha ,dy feet. These I always multiply by 14; they become 15 ,hy feet. From these I divide by 11; they become alpha ,atid delta' ke'. Of so many feet will be the area. And the perimeter we shall find thus: I multiply the length the sm twofold; they become yp feet. I add now the width the x feet and the sixth part of the width; they become i; together they become o feet. These I add to the yp amount of the double length; they become fn feet. Of so many feet is the perimeter of the amphitheater.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.45">
+<p>A triclinium, of which the width is kst 1/2 feet, and the length la feet, and the height lh feet, through a wall b d'. The in-wall upon the la; they become xth 1/2 d'. These upon the lh of the height; they become ,bxn 1/2. These four times, since there are four walls; they become a xb. Of so many feet will be the in-wall of the triclinium.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.46">
+<p>A triclinium or a storehouse, of which the length is k cubits, and the width ie cubits, and the height s cubits; to find how many modioi it holds. Do thus: the of the length upon the ie of the width; they become t; and these upon the s of the height; they become ao. These always multiply by ia kb'; they become modioi a thopa 1/2 d' kb' md'. So many modioi the triclinium takes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.47">
+<p>Of cisterns and wells and vaulted openings and walls and stone and clays and beams and whatever other shapes, if you learn the length and the width and the depth or the height, and you wish to know how many keramia it holds, or how many cubic feet they become, do thus: multiply the length by the width and the resulting upon the depth or the height; and so many keramia they will be or cubic feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.48">
+<p>A cistern, of which the length is 25 feet, and the width is 18 feet, and the height or the depth is 5 feet; to find how many keramia it holds, or how many cubic feet they become. Do thus: multiply the 18 by the 25; they become 450. These upon the 5 of the depth or the height; they become 2250. So many keramia the cistern holds.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.49">
+<p>A cistern, of which the length is 20 feet, and the height or the depth is 4 feet and the width is 5 feet; to find how many feet of marble it brings together. Do thus: add the 20 of the length and the 5 of the width; they become 25. These twice; they become 50. These upon the depth or rather the height; they become 200. So many feet of marble the cistern brings together.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.49">
+<p>If you wish also to find the floor of the cistern, do thus: multiply the width by the length; they become 100. So many feet of marble the floor brings together. Add these to the 200; they become together 300. So many feet of marble are of the cistern.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.50">
+<p>A well, of which the diameter is 5 feet and the surrounding structure of the walls having width of 2 feet, and its depth is 20 feet; to find how many feet the wall is. The width of the wall twice; they become 4. Add these to the 5 of the diameter; they become 9, so that the diameter of both the well and the walls together is 9 feet. These upon themselves; they become 81; from which subtract the diameter of the well having become upon itself; they become 25; the remainder is 56. These ten times and once; they become 560. Of these always the 14th part; they become 78.4. Multiply these by the 20 of the depth; they become 1568. So many feet shall be the wall of the whole well.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.51">
+<p>A cistern, of which the lower diameter is 5 feet, and the upper 3 feet, and its height is 7 feet; and it has wine, if it happens, 6 feet; to find how many keramia it contains. Do thus: subtract the 3 of the upper diameter from the 5 of the lower; the remainder is 2. These upon the 6; they become 12. Of these the 7th part; it becomes 1 ½. Subtract the 1 ½ from the 5; the remainder is 3 ½. So many feet shall be the width, up to where the wine happened to be.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.51">
+<p>Add therefore the 3 ½ and the 5; they become 8 ½; of which the ½; they become 4 ¼. These upon themselves; they become 18 ⅟₁₆. These ten times and once; they become 180 ½ ⅟₁₆. Of these the 14th part; they become 12 ⅗ ⅖ ⅟₂₀ ⅟₄₀. These upon the 6 of the height; they become 75 ⅖. So many keramia the cistern contains.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.52">
+<p>A bootes, of which the upper diameter is 6 feet, and the lower 7 feet, and the height 11 feet; to find how many keramia it contains. Do thus: add the upper diameter and the lower; they become 13; of which the ½; they become 6 ½. These upon themselves; they become 42 ¼. These ten times and once; they become 422 ½. Of these the 14th part; they become 30 ⅛. These upon the 11 of the height; they become 331 ⅛. So many keramia the bootes contains.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.53">
+<p>A ship, of which the length is 24 feet, and the upper base 6 cubits, and the lower base 4 cubits; to find how many keramia it contains. Do thus: the base upon the base; they become 24. These again upon the 24 of the length; they become 576. Of these always the 3rd part; they become 192. Add these with the 576; they become 768; which are keramia. And the keramion contains 11 modioi; they become 8448 modioi. So many modioi the ship contains.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.54">
+<p>If however you wish to measure the stereometry of a semicircular building, namely a vault, of which the diameter is 6 feet, and the perpendicular is 3 feet and the thickness of the wall is 1/2 foot, add to the 6 quantity of the diameter the 1/2 foot of one part of the thickness of the wall; they become 6 1/2 feet; of which the perimeter is another 1/2 4th part of them; they become 11 feet. These upon the height of the building.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.55">
+<p>If you wish to enclose the air of the sphere, measure according to the previously written method of the sphere without the thickness of the walls. For example, let the diameter of the interior of the sphere be 7 feet, and the thickness of the two walls be 2 feet. You multiply the 7 feet of the interior upon themselves; they become 49 feet. These again you multiply upon the same 7 feet of the diameter; they become 343 feet. These you multiply eleven times; they become 3773 feet. These divide by 41; they become 91 7/41 feet. Let this be the enclosure of the air of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.56">
+<p>We shall measure a hemisphere according to the method of the sphere, dividing the resulting sums by 42. For example, let the diameter be 7 feet, and the perimeter be 22 feet; to find the solid of this. I do thus: the 7 feet of the diameter upon themselves; they become 49. These again upon the same 7 of the diameter; they become 343; these I multiply by 11 and divide by 42; they become 89 1/2 3/42. Such will be the solid of the hemisphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.57">
+<p>To measure the enclosure of air of a hemisphere. Measure according to the previously written method of the measurement of the solid of the hemisphere without the thickness of the walls. For example, let the diameter of the interior of the hemisphere be 11 feet, and the thickness of the two walls be 4 feet. The 11 feet of the diameter of the interior and alone you multiply upon themselves; they become 121. The 121 upon the same 11; they become 1331. These you multiply eleven times; they become 14641. Of these the 42nd part; they become 348 1/2 3/42 14/42 feet. Let the enclosure of the air of the hemisphere be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="58" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.58">
+<p>The surface, that is, the area or capacity of the same hemisphere having a diameter of 15 feet, a perimeter of 47 1/7 22/49 feet, we shall always measure thus: the diameter of 15 upon the 47 1/7 22/49 of the perimeter; they become 705 1/7 22/49; the 1/2 of these; they become 352 1/2 4/7 15/49 feet. Such shall be the area of the hemisphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="59" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.59">
+<p>A dome, that is, a quarter-sphere, we shall measure according to the method of the hemisphere, dividing the resulting sums by 18. For example, let the diameter of the dome together with the 2 thicknesses of the walls be 14 feet. These upon themselves; they become 196. These again upon the 14 of the same diameter; they become 2744. These eleven times; they become 30184. The 18th part of these; they become 1676 2/3 feet. Let the solid of the dome in total be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="60" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.60">
+<p>To measure the enclosure of air of the same dome, that is, quarter-sphere, and to find the stereometry of the building. Measure according to the same method as the total of the dome without the thickness of the walls. For example, the 15 feet of the diameter of the interior upon themselves; they become 225. The 225 again upon the 15; they become 3375. The 3375 eleven times; they become 37125. The 18th part of these; they become 2062 1/2 3/18 12/18 22/18 feet. Let the air of the dome be of so many feet; which you subtract from the previously written 1676 2/3 feet of the total; and the remaining feet are 613 1/3 4/18 of the building.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="61" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.61">
+<p>To measure the capacity, that is, the area of the same dome. The 15 feet of the diameter upon themselves; they become 225. These eleven times; they become 2475. These by 14; they become 176 1/2 14/14 feet. Let the capacity, that is, the area of the dome, be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="62" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.62">
+<p>If you wish to find also by means of the perimeter the surface of the dome, you shall do thus: let the diameter be 7 feet, and the perimeter be 22 feet. The diameter of 7 upon the perimeter of 22; they become 154. The 1/2 of these; they become 77 1/2 feet. Let the surface of the dome be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="63" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.63">
+<p>We shall measure a pyramid, of which the length is 20 feet and the width is 20 feet and the height is 16 feet; to find its hypotenuse sides, each wall having a thickness of 2 feet. I do thus: since the side has 20 feet on the outside, and from the outer edge to the center, as I have mentioned, is the height of 16 feet, do thus: the 16 of the height upon themselves; they become 256; and the 10, that is the 1/2 of the side, upon themselves; they become 100; together they become 356 feet; of which the square side becomes 18 1/2 4/8 feet. Of so many feet shall be the hypotenuse side of one leg to the center.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.63">
+<p>If however you wish to find the solid of the walls, do thus: the hypotenuse upon the 10; they become 185 1/2 4 feet. The 1/2 of these; they become 92 4 8. These upon the thickness, upon the 2 feet; they become 185 1/2 4. Of so many feet shall be the solid of the wall of the one side. But since the pyramid has 4 sides, for the 4 sides they become 742 feet. Of so many feet shall be the solid of the walls of the pyramid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="64" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.64">
+<p>If however you wish to find the lead or the copper or the tile of the roof of the same pyramid, you do thus: the hypotenuse, that is the 18 1/2 4 8, upon the 10 feet; they become 185 1/2 4 feet. From these I subtract the 1/2; there remain 92 4 8 feet. Of so many feet is the surface of the roof of the one side. But since the pyramid has 4 sides, together for the 4 sides they become 370 1/2 feet. Of so many shall be the surface of the roof of the lead or the copper or the tile of the pyramid, 370 1/2 feet, since the pyramid is roofed from the 3.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="65" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.65">
+<p>The diameter of a sphere is 13 feet; to find its solid. I do thus: cube 13; they become 2,197. These eleven times; they become 24,167. The 1/20th of these; they become 1,208 1/2 1/20 1/10. Of so many feet is the solid. To find also its surface. Do thus: 13 upon itself; they become 169. These in total four times; they become 676. These eleven times; they become 7,436. The 1/10th of these; they become 743 7. Of so many feet shall be the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="66" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.66">
+<p>To measure a hemisphere, of which the diameter is 13 feet; to find its solid. Do thus: cube the 13; they become 2,197. These eleven times; they become 24,167. The 1/12th of the same they become 2,013 1/4 1/8. Of so many feet shall be the solid. To find also its surface. The 13 upon itself [...].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="67" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.67">
+<p>[...] 36. These three times; they become 108; and the height upon itself; they become 161. Put them together; they become 269. These upon the height, upon the 9; they become 2,421. These eleven times; they become 26,631. The 1/20th of these; they become 1,331.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.67">
+<p>Of so many shall be the solid. To find also its surface. The 1/2 of the base upon itself; they become 36; and the height upon itself; they become 161; together they become 197. These four times; they become 788. These eleven times; they become 8,668. The 1/10th of these; they become 866 1/2. Of so much is the surface of the larger part of the hemisphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="68" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.68">
+<p>The diameter of a sphere is 13 feet; to find its solid. Do thus: cube the diameter; they become 2,197. These eleven times 24,167. The 1/20th of these; they become 1,208 1/2 1/20. Of so many shall be the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="69" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.69">
+<p>The diameter of a hemisphere is 13 feet; to find its solid. I do thus: cube the diameter; they become 2,197. These eleven times; they become 24,167. The 1/12th of these; they become 2,013 1/4 1/10.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="70" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.70">
+<p>A larger segment of a hemisphere, of which the diameter is 18 feet and the height is 9 feet; to find the solid. I do thus: the 1/2 of the diameter; they become 9. These upon themselves; they become 81. These altogether times 3; they become 243; and the height upon itself; they become 81. Add them together; they become 324. These times the height; they become 2,916. These eleven times; they become 32,076. The 1/10th of these; they become 3,207.6. Of so many it shall be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="71" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.71">
+<p>A smaller segment of a hemisphere, of which the diameter is 18 feet and the height is 4 feet; to find the solid. I do thus: the 1/2 of the diameter; they become 9. These upon themselves; they become 81. These altogether times 3; they become 243; and the height upon itself; they become 16. Add them together; they become 259. These times the height, times 4; they become 4,144. These eleven times; they become 45,584. The 1/10th of these; they become 4,558.4.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="72" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.72">
+<p>Of a sphere the diameter is 13 feet; to find its surface. I do thus: the 13 upon themselves; they become 169. These times 4; they become 676. These eleven times; they become 7,436. The 1/14th of these; they become 531.14. Of so much it shall be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="73" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.73">
+<p>Of a hemisphere the diameter is 13 feet; to find the surface. I do thus: the 13 upon themselves; they become 169. These four times; they become 676. Make these eleven times; they become 7,436. The 1/7th of these; they become 1,062 1/2 1/14.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="74" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.74">
+<p>A larger segment of a hemisphere, of which the diameter is 18 feet and the height is 9 feet; to find the surface. I do thus: the 1/2 of the diameter upon itself; they become 81; and the height upon itself; they become 81. Add them; together 162. These times 4; they become 648. These eleven times; they become 7,128. The 1/14th of these; they become 509 1/2 7/14.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="75" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.75">
+<p>A smaller segment of a hemisphere, of which the diameter is 18 feet and the height is 4 feet; to find the surface. I do thus: the 1/2 of the diameter upon itself; they become 81; and the height upon itself; they become 16. Add them together; they become 97. These entirely times 4; they become 388 feet. These eleven times; they become 4,268 feet. The 1/14th of these; they become 304 11/14.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="76" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.76">
+<p>To measure an oven, of which the aperture is 15 feet and the thickness of the construction is 2 feet; to find its volume. Do thus: add the 2 thicknesses; […] they become 19. Cube these; they become 6,859. From these take the aperture having been cubed; they become 3,375; remaining 3,484. These eleven times; they become 38,324. The 1/14th of these; they become 2,737 1/2 7/14.</p>
+<p>Measurement of an oven. Let us measure an oven thus, of which the aperture is 15 modioi; these 15 shall be cubed; these eleven times; the 1/14th of these. And the thickness: add the diameter and the thicknesses; cube these.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="77" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.77">
+<p>To measure a single-arched vault, of which the aperture is 4 feet, the thickness per foot is 1, and the width is 3 feet; to find its volume. I do thus: add one foot on each side; together they become 6. These upon themselves; they become 36. Take the aperture upon itself; they become 16; remaining 20. And these times one, times the height; they become 20. These times the width, times the 3; they become 60. These eleven times; they become 660; of which the 1/14th they become 47 1/7.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="78" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.78">
+<p>But again in another way: add the aperture and one thickness; they become 5. These times 22; they become 110. These times the height, times the 1; they become 110; of which the 1/7th they become 15 1/2 5/14. These times the width, times the 3; they become 47 1/7.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="79" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.79">
+<p>To measure a double-curved asteriscon, of which the diameter is 1 foot and the width is 3 feet and the height is 2 feet; to find its volume. Do thus: the diameter times 2; they become 7. These upon themselves; they become 49. Take the aperture upon itself; they become 16; remaining they become 33. These times the width, times the 3; they become 99. These eleven times; they become 1089; of which the 1/14th they become 77 5/7.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="80" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.80">
+<p>Of a shell the diameter is 20 feet, and the center is 6 1/2 feet; to find from what circle the section is or from what diameter. Do always the 1/2 of the base upon itself; they become 100. These divide by the 6 1/2 of the center; they become 15 3/7. Now add also the center 6 1/2 feet; and it becomes 21 1/2 3/7 the diameter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="81" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.81">
+<p>Of a quarter-shell the diameter is 18 feet, and the center is 3 feet, and the perpendicular is 4 feet; to find the volume of the subtraction. Do thus: the 1/2 of the base upon itself; they become 81. But also the perpendicular upon itself; they become 16. Add these; they become 97. To these add the 1/2; they become 97 1/2. Still to these add the 3 of the center upon themselves; they become 9; together 106 1/2 feet. These always three times; they become 319 1/2; of which the 1/2 is 159 3/4. These eleven times; they become 1754 1/2; of which the 1/21st they become 83 5/21. Such is the volume of the subtraction.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="82" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.82">
+<p>Of a quarter-shell the diameter is 15 feet, center 7 feet, perpendicular 6 feet; to find the volume of the subtraction. I do the 1/2 of the diameter upon itself; they become 56 1/4; and the 6 of the perpendicular upon themselves; they become 36; together they become 92 1/4. To these add the 1/2. They become 92 3/4. And the 7 upon themselves; they become 49; together add; they become 141 3/4. These always times 3; they become 424 1/4; of which the 1/2; they become 212 1/8. These eleven times; they become 2332 11/8; of which the 1/21st; they become 111 1/4 5/84. Such is the volume.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="83" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.83">
+<p>Of a quarter-shell the diameter is 18 feet, the center 3 feet, the perpendicular 4 feet; to find the surface. Do thus: the 1/2 of the base upon itself; they become 81; and the 4 of the perpendicular upon themselves; they become 16; together 97; of which the 1/2; they become 48 1/2. And the 3 of the center upon themselves; they become 9. Add them together; they become 57 1/2. These times 3; they become 172 1/2. These eleven times; they become 1897 1/2; of which the 1/21st; they become 90 1/2. Such is the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="84" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.84">
+<p>Of a quarter-shell the diameter is 15 feet, center 7 feet, perpendicular 6 feet; to find the surface. Thus: of the 15 the 1/2; they become 7 1/2. These upon themselves; they become 56 1/4; and the 6 of the perpendicular upon themselves; they become 36. Add them together; they become 92 1/4; of which the 1/2; they become 46 1/8; and the 7 of the center upon themselves; they become 49. Add them together; they become 95 1/8; these always times 3; they become 285 3/8; these eleven times; they become 3138 1/2; of which the 1/21st; they become 149 1/2 3/42 1/84. Such is the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="85" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.85">
+<p>Of a quarter-shell to take the solid of the covering. Do thus: cube the diameter upon itself; these eleven times; of which the 1/21st they become feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.85">
+<p>If of a hemisphere, by the same method beside the 1/21st; they become feet. If of a sphere, of which the 1/21st they become feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="86" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.86">
+<p>If the semi-cylinder has diameter 15 feet, length 15 feet, perpendicular 5 feet, how much is the solid of the subtraction? I do thus: the length times the width; they become 225. These times the perpendicular; they become 1125. These nineteen times; they become 21375; of which the 1/21st they become feet 1017 14/21. Such shall be the solid of the subtraction.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.86">
+<p>And how much is the surface? Do thus: of the diameter the 15 upon themselves; they become 225. These eleven times; they become 2475; of which the 1/21st they become feet 117 18/21; these times the 15 of the length; they become feet 1763 1/2 4/21 8/42. Such shall be the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="87" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.87">
+<p>And if the same protruding-prism has diameter 30 feet, length 15, perpendicular 5 feet, do thus: the 30 times the 15; they become 450. These times the 5 of the perpendicular; they become 2250. These nineteen times; they become 42750; of which the 1/21st they become feet 2035 1/2 14/21. Such shall be the solid of the subtraction.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.87">
+<p>And how much is the surface? Thus: of the diameter the 20 upon themselves; they become 400. These eleven times; they become 4400; of which the 1/21st they become 209 11/21. These times the 15 of the length; they become feet 3135. Let the surface be of such feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="88" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.88">
+<p>And if the same protruding-prism has diameter 10 feet, length 15 feet, perpendicular 6 feet, how much is the solid? Seek, as it has been written, by the same method. And how much is the surface? Seek, as it has been written.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.88">
+<p>And if it has diameter 30 feet, length 15 feet, perpendicular 3 feet, how much is the solid of the subtraction? 4377 feet. Seek, as it has been written. And how much is the surface? Seek, as it has been written.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.88">
+<p>Similarly also the quarter-sphere is measured by the same method, both the solid and the void.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="89" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.89">
+<p>It is necessary to know that in the measurement of those hemispheres or protruding-prisms, that someone takes the length and the width of the figure and adds them and makes the 1/2, that is, 10 and 7; of which the 1/2; they become 8. And again taking the diagonal, that is, 13 feet, adding it with the 8; they become 21 feet; of which the 1/2; they become 10 1/2. Let the diameter be by common account 10 1/2 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="90" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.90">
+<p>To measure a four-cornered [vault]. do thus: let the length be 15 feet and the width 15 feet, and the height 5 feet. multiply the length by the width; they become 225 feet. these by the 5 of the height; they become 1125 feet; from which I subtract the inner air, length 7 feet, width 7 feet; they become 49 feet. these by the perpendicular, namely, by the 4 feet; they become 196 feet. these I multiply by the 19; they become 3724 feet. now I divide; of which the 1/100; they become 37.24 feet. take from the 1125 feet of the mass; the remainder becomes 1087.76 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="91" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.91">
+<p>We shall measure a four-curved [vault], of which the length is 6 feet and the width 6 feet and the perpendicular 3 feet; to find its solid. I do thus: the diameter by the length; they become 16; these eleven times; they become 176; of which 1/4 become 44. these by the 3 of the perpendicular; they become 132 1/2 1/4 and the 18 1/4; together they become 151 feet. Of so many feet is the solid of the void.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.91">
+<p>And how much is the surface of the same four-curved [vault]? I do thus: take the perimeter from the diameter; they become 19 1/4 feet. these I multiply by the perpendicular of the 3 feet; they become 57 1/2 1/4. Let the surface of the four-curved [vault] be of so many.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="92" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.92">
+<p>We shall measure an ellipse, of which the greater axis is 16 feet, and the smaller 12 feet. since therefore in the Cone-shaped [works] Archimedes demonstrates that the [area] under the axes is able to be the [area] from a circle diameter equal to the ellipse, do thus: multiply the 12 by the 16; they become 192 feet. these I multiply eleven times; they become 2112; of which 1/4 become 528 1/2 1/4 1/8 feet. and you will have it to be shown that the area of the ellipse is of so many.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="93" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.93">
+<p>Let us measure a parabola ABC, of which the base AC is 12 feet, and the axis BD is 5 feet. Let AB, BC be drawn; the area therefore of triangle ABC is 1/2 of that under AC, BD, that is, 30 feet. And Archimedes demonstrated in the Ephodic discourse, as has been mentioned before, that any segment contained by a straight line and a section of a right cone, that is, a parabola, is one-third of the triangle having its base and equal height, that is, of triangle ABC. And the area of triangle ABC is 30 feet; the area therefore of the segment contained by the parabola shall be 10 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="94" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.94">
+<p>We shall measure a nail-shape, of which the perpendicular is 6 feet and the base is 6 feet and the hollow is 11 feet; to find its area. I do thus, since it is not necessary for the hollow to be measured: the 6 upon itself; they become 36 feet. These always by the 3; they become 108 feet. Of these the 1/4; they become 27 1/2 feet. Let the area be 27 1/2 feet. Remaining, if it is solid, do these of the area upon the thickness; they become. But if you wish to find the hollow of the nail-shape, always add to the perpendicular its own 1/2 and the 1/4 together; they become 11 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="95" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.95">
+<p>We shall measure a double-nail-shape, of which the diameter is 14 feet and the perpendicular is 6 feet; to find its area. Do thus: the perpendicular upon the base, the 6 upon the 14; they become 84. These always by the 3; they become 252 feet. Of these the 1/4; they become 63 feet. So much is the area. But if it is solid, do the area upon thickness, and you will have the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="96" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.96">
+<p>We shall measure a tri-center, of which the base is 7 feet and the perpendicular is 9 feet, to find its area. Do thus: the 7 upon the 9; they become 63. Of these the 1/2 they become 31 1/2. Of these the 3rd; they become 12 feet. Add these; together they become 45 feet. So much is the area. But some have measured thus as a parabola.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="97" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:1.97">
+<p>But again we shall measure in another way, of which the base is 7 feet and the perpendicular is 9 feet, to find the area. Do thus: add base and perpendicular; together they become 17 feet. Of these the 1/2 they become 8 1/2 feet. These upon themselves, as upon circles; they become 72 1/4 feet. These eleven times; they become 794 1/2 1/4 feet. Now I divide; of these the 14th they become 56 1/2 1/4 1/14.</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="book" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<head>II.</head>
+<p>Measurement of a four-sided, that is, a four-arched vault upon a square base is thus:</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.1">
+<p>Let the side be 12 feet. These upon themselves; they become 144 feet. These twice; they become 288; of which the square side is 17 feet according to the approximation. Such is the diameter. These upon themselves; they become 288. These upon the perpendicular, upon the 1/2; they become 144. These eleven times; they become 1584; of which the 1/100 become 15.84.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.1">
+<p>Such is the subtraction. Still from the subtraction divide the 4 parts of the shells thus: the half of the sides is 6 feet; these upon themselves; they become 36; these always and forever upon the 3; they become 108 feet. And that from the perpendicular, that is from the 2 1/2; they become 6 1/4; add to the 108; they become 114 1/4 feet. These upon the perpendicular, upon the 2 1/2 feet; they become 285 1/2 1/8 feet; these eleven times; they become 3140 1/2 1/8 feet; of which the 1/100 become 31.40 1/2 1/8 feet. These twice; they become 62.81 1/4 feet. The remainder is 15.58 1/4.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.2">
+<p>I wish to place a square cube into a sphere; tell me, how much is each side of the cube. I do thus: if the diameter of the sphere is 19 feet, I do the 1/2 of the diameter; they become 9 1/2 feet. These upon themselves; they become 90 1/4 feet. These twice; they become 180 1/2 feet; of which the square side becomes 12 feet. Of such feet is each side of the cube, 12 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.2">
+<p>But to find the diagonal of the same cube, which is the diameter of the sphere. I do thus: the one side of the cube, which is 12 feet, make it upon itself; they become 144 feet. These twice; they become 288; of which the square side becomes 19 feet. Such is the diagonal of the cube, which is the diameter of the sphere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.3">
+<p>Of cisterns and wells and vats and columns and walls and stones and bricks and beams, if anyone should state the length and the width and the depth or the height of whatever shape, if anyone should ask how many ceramic units it contains, or how many cubic feet are made, we shall find it thus: I multiply the length by the width and the result by the depth or by the height; and there will be so many ceramic units or cubic feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.4">
+<p>For example, let there be a cistern and let it have the length of 25 feet, and the width of 12 feet, and the height [that is, the depth] of 5 feet; to find how many ceramic units it will contain, or how many cubic feet are made. Do thus: I multiply the length by the width, namely the 25 by the 12; they become 300. These by the depth, by the 5; they become 1500. So many ceramic units it will contain.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.5">
+<p>Let there be a cistern and let it have the length of 15 feet, and the width of 5 feet and the depth of 4 feet, and let it be marbled; I seek how many feet it brings together. Do thus: I add. The 15 and the 5; they become 20. These I make twice; they become 40. These by the depth, by the 4 feet; they become 160. The walls of the cistern will be 160.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.5">
+<p>Let it be now to find also the floor of the cistern. Do thus: I multiply the width by the length; they become 75 feet. These I add to the 160; they become 235. It will be 235 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.6">
+<p>Let there be a well and let it have a diameter of 5 feet, and let it be surrounded by a wall having a width of 2 feet, and the depth 20 feet; to find how many feet the wall becomes. Do thus: the width of the wall twice; they become 4. These I add to the diameter the 5; they become 9 feet; let the diameter of the wall and of the well be 9 feet. These upon themselves; they become 81. And I subtract from the 81 the diameter of the well the 5 upon itself; they become 25; the remainder is 56. These always eleven times; they become 616. Of these always the 14th part; they become 140. These I multiply by the depth; they become 2800. The wall will be 2800 cubic feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.7">
+<p>Let there be a jar and let it have the lower diameter of 5 feet, and the upper 3 feet, and the height 7 feet, and let it have the wine up to 6 feet; how many ceramic units then will it contain? I do thus: I subtract the 3 from the 5; the remainder is 2. These upon the 6; they become 12. Of these the 7th part; it becomes 1 1/2. And I subtract the 1 1/2 from the 5; the remainder is 3 1/2. The width, therefore, up to where the wine rose, will be 3 1/2 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.7">
+<p>and I make the 3 1/2 and the 5 together; they become 8 1/2 feet; of which the half becomes 4 1/4. And these upon themselves; they become 18 1/16 feet. These eleven times; they become 199 1/2 7/16. Of these I divide the 14th part; they become 14 7 28 124 360 feet. These I make upon the height, upon the 6. They become 85 60 124 feet. So many ceramic units it will contain, 85 7 124.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.8">
+<p>Let there be a kouppa and let it have the upper diameter of 6 feet and the lower diameter of 7 feet, and the height of 15 feet; to find how many ceramic units it will contain. I do thus: I add together the upper diameter and the lower; they become 13, of which the 1/2 become 6 1/2. These upon themselves; they become 42 1/4 feet. These eleven times; they become 464 1/2. Of these the 14th part; they become 33 1/2 feet. These I make upon the height, upon the 15 feet; they become 502 1/2. So many ceramic units it will contain, 502 1/2.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.9">
+<p>Let there be a bouttis and let it have the upper diameter of 6 feet, and the middle diameter of 7 feet, and the height of 15 feet; to find how many ceramic units it contains. I do thus: I add together the middle diameter and the upper; together they become 13 feet; of which 1/2 become 6 1/2 feet. These upon themselves; they become 42 1/4 feet. These eleven times; they become 464 1/2 feet. Now I divide; of which the 14th part become 33 1/2 feet. These I make upon the height, the 15 feet; they become 502 1/2. So many ceramic units the bouttis contains.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.10">
+<p>Let there be a column, whose length is 24 feet, the diameter at the root is 3 feet, and that at the neck is 2 1/2 4/60 8/3600. I do thus: add together the two diameters; they become 5 1/2 4/60, of which 1/2 become 2 1/2 4/60 8/3600. These upon themselves; they become 7 4/60 14/3600 feet. Do these eleven times; they become 1/2 4/60 32/3600 14/216000; of which the 14th part become 6 1/2 plus 16/3600. These upon the length; they become 155 1/2. It will be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.11">
+<p>But from the circumference: let there be a column, whose length is 24 feet, and the circumference is 9 4/60 8/3600 14/216000 25/1296000 32/7776000 14/46656000 155/279936000, and the smaller is 7 1/2 16/3600 feet. Add together the two circumferences; they become 18 16/60 32/3600 14/216000 54/1296000; of which 1/2 become 9 and 1/2 8/60 32/3600 14/216000 55/1296000 155/279936000. These upon themselves; they become 80 1/2. These seven times; they become 563 1/2 feet. Divide by 50; they become 6 4/60 8/3600 11/216000 50/1296000 180/7776000. These upon the length; they become 155 1/2.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.12">
+<p>A column, of which the length is 24 feet, the diameter at the base is 3 feet, and that at the top is 2 4/60 feet; to find the solid. Do thus: the diameter upon itself; they become 9. Upon the length; they become 216; of which 4 become 864; of which 1/2 become 432; together they become 75. Take from the 216 the 75; the remainder is 141.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.13">
+<p>A stone of length 7 feet, width 5 feet, thickness 4 feet. Do them one by another; they become 140. Of so many feet is the solid of the stone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.14">
+<p>A stone of length 6 4/60 feet, width 4 7/60 feet, thickness 2 3/60 feet. I do thus: the 6 4/60 into 4; they become 25; and the 4 7/60 into 7; they become 33; and the 2 3/60 into 3; they become 7; and the parts one by another; they become 575. Now I multiply the 25 upon the 33; they become 825; and upon the thickness, upon the 7; they become 5775; of which 575 become 10 1/60 24/3600.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.15">
+<p>A stone of length 7 7/60 feet, width 4 5/60 feet, thickness 2 9/60 feet. Do thus: the 7 7/60 into 7; they become 50; and the 4 5/60 into 5 they become 21; and the 2 9/60 into 9 they become 19; and the parts one by another; they become 945. Multiply now the 50 upon the 21; they become 1050; and upon the 19; they become 19950. Divide by the 945; they become 21 3/60. Of so many feet shall be the solid of the stone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.16">
+<p>A stone of length 5 7/60 feet, width 3 1/2 4/60 feet, thickness 2 16/60 feet. Do thus: the 5 7/60 into 7; they become 40; and the 3 1/2 4/60 into 4; they become 15; and the 2 16/60 into 16; they become 33; and the parts one by another; they become 1980. Now multiply the 40 upon the 15; they become 600; and upon the 33; they become 19800; of which 1980 become 10 1/2 7/3600.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.17">
+<p>Of a stone of different sizes, the length is 7 feet, the greater width is 3 feet, and the lesser width is 2 feet; make the greater thicknesses by one another; they become 9; and the 2 by one another; they become 4. Add them; they become 13; of which 1/2 become 6 1/2; and upon the length; they become 42. Of so much shall be the solid of the stone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.18">
+<p>Of a shield, length 7 1/2 4/60 feet, width 5 1/2 6/60 feet. Do thus: the 7 1/2 4/60 into 4; they become 30; and the 5 1/2 6/60 into 6; they become 34; and the parts by one another; they become 24. Now multiply the 30 upon the 34; they become 1020; of which 24 become 42 1/2 12/60. Of so many feet shall be the solid of the shield.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.19">
+<p>Of an acute triangular shield, length 7 3/60 feet, width 4 4/60 feet. Do thus: the 7 3/60 upon the 3; they become 21; and the 4 4/60 upon the 4; they become 17; of which 1/2 become 8 1/2; and the parts by one another; they become 12. Now multiply the 21 upon the 1/2; they become 178 1/2. Divide by the 12; they become 15 3/60 4/3600. Of so many feet shall it be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.20">
+<p>Let there be a square column, of which the sides about the base are from 4 feet, those about the top from 3 feet, length 30 feet; to find its solid. Do thus: the feet in the base by one another; they become 16; likewise also those in the top by one another; they become 9 […].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.21">
+<p>But to measure a cauldron, of which the lower diameter is 5 feet and the upper diameter is 3 feet; to find how many cyathi it will contain. Do thus: add the two diameters; together they become 8 feet; of which 1/2 become 4 feet. Cube these; they become 64 feet. These eleven times; they become 704 feet. Of these the 1/3; they become 234 1/2 7/60 14/3600 20/216000. It will contain so many cyathi.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.22">
+<p>We shall measure a pithos-like shape, of which the greater diameter is 4 feet and the smaller is 3 feet; to find how many amphorae it will contain. Do thus: add the two diameters; they become 7; of which 1/2 become 3 1/2. These by themselves; they become 12 1/4. These eleven times; they become 137 1/4 feet. Of these the 1/4; they become 34 1/2 3/60 7/3600 feet. It contains so many amphorae; and the amphora has Italian sextarii in number 45.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.23">
+<p>Of a spherical pithos the diameter toward the lip is 5 feet, and the depth is 7 feet; to find how many amphorae it contains. I do thus: 1/2 of the diameter; they become 2 1/2 feet. These I make thrice; they become 15 5/8 feet. To these I add the depth; together they become 22 5/8 feet. These by themselves; they become 503 13/32 feet. These eleven times; they become 5536 1/2 4/60 feet. Now I divide; of which 41 become 134 1/2 3/60 14/3600 feet. It will contain so many amphoriskoi, because the cubic foot contains 1 amphiriskos.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.24">
+<p>Of another pithos the lower diameter is 2 1/2 feet, and the upper is 3 feet, and the depth has 6 feet; to find how many amphorae it contains. I do thus: add the two diameters; they become 5 1/2 feet; of which 1/2 become 2 3/4. These by themselves; they become 7 1/2 15/32. These upon the depth, upon the 6 feet; they become 45 1/4 7/32. These eleven times; they become 497 1/2 7/32 feet. Now I divide; of which 14 become 35 1/2 7/60 112/3600 feet; it will contain so many amphoriskoi; and the amphiriskos has 1 cubic foot, and the cubic foot contains Italian sextarii in number 45; they become 3 modii, each modius from Italian sextarii in number 15.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.25">
+<p>Let there be a circular basin, of which the lower diameter is 5 feet, and the upper toward the rim is 10 feet, and the depth is 6 feet; to find its volume. I do thus: the 5 upon themselves; they become 25; and the 10 upon themselves; they become 100; together 125. And I do the 5 upon the 10; they become 50. I add these to the 125; together they become 175 feet. Of these I take the 3rd part; they become 58 1/3 feet. I do these upon the depth, upon the 6 feet; they become 350 feet. There will be 350 cubic feet, and it will contain 350 keramia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.26">
+<p>Let there be a cistern and let it have length of 25 feet, and width of 12 feet, and height of 5 feet; to find how many keramia it will contain, or how many cubic feet they become. Do thus: I multiply the 12 upon the 25; they become 300. These upon the depth, upon the 5; they become 1500. It will contain so many keramia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.27">
+<p>To find from a shadow the height of a large column or a tall tree from the 5th hour until the 7th hour, when it has a small shadow. I do thus: placing in the sun a rod equal to one cubit near the tree or column and see how great a shadow it makes, and suppose that it made a shadow of 6 feet; it is evident that the shadow has a double ratio to the rod.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.27">
+<p>Let us therefore measure the shadow of the column or tree, and suppose they were found to be 100 feet; I say that it has 100 feet. Just as upon the rod the shadow has a double ratio, so also upon the column or upon the tree by calculation, although they are found to be different. Just as here the rod has a certain ratio to the shadow from itself, so also the tree to the shadow from itself and the column.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.28">
+<p>If a psalis, which is inscribed in a square, we wish to measure it, let us do it thus: for let its length be 21 feet, and the width 12 feet, and the depth 5 feet; of the psalis the base is 4 feet, and that of the arch 16 feet, and the perpendicular 14 feet, and the depth 2 feet, and of the projected square the length is 5 feet, and the width per 4 feet, and the depth 3 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.28">
+<p>we shall measure thus: let us first measure the whole square by itself in this way: the 12 times the 21; they become 252. Multiply these by the depth.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.28">
+<p>by the 5; they become 1260. Let us again measure the psalis itself by itself; and let us measure it thus: add the perpendicular the 14 and still the base of the arch the 16 together; they become 30. One half of these is 15; multiply these by the perpendicular of the arch, by the 14; they become 210. These twice; they become 420. These we subtract from the whole square, from the 1260; the remainder is 840. Of so many feet shall be the remaining square without the arch.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.28">
+<p>let us measure the projected square on the outside, that is, the 4 times the 5; they become 20; multiply these again by the depth, by the 3; they become 60. These we shall add to the 840; they become 900; and of so many feet shall be the area of the figure together with the psalis.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.28">
+<p>But if it is greater than a semicircle, take the 1/7 part of the psalis, whatever the figure may be, and add it to the whole area; and of so many feet shall be the figure. But if it be less than a semicircle or if it be a semicircle, we shall measure in the same way; and if there be two projected squares, we shall measure likewise, as has been written.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.29">
+<p>Let there be a psalis, of which the base is 4 feet, and the height is 6 feet, and let the enclosed wedge have a depth of 2 feet, and a thickness of 1 ½; to find the perimeter and the volume. Add the 4 and the 6; they become 10. To these add the corresponding 10 in total; it becomes 20; together the perimeter becomes 22 feet. And I multiply the 2 by the 1 ½; they become 3. These by the 22; the volume becomes 66 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.30">
+<p>But if there is a larger arch, and there is in it another inscribed arch, and let those of the larger arch be the upper parts by 2 feet per foot, and the base 20 feet, and the height 10 feet, and of the smaller arch the base 16 feet, and the height 7 feet, we shall measure this thus: having added the base and the whole height of the larger arch, the 20 and the 10; they become 30; of these we shall take the ½; they become 15. Multiply these by the height, by the 10; they become 150. To these we shall always add the 1/11 part; they become 157 7/11. And again likewise of the smaller arch, having added the 16 and the 7; they become 23; of these likewise we shall take the ½; they become 11 ½. Multiply these by the height, by the 7; they become 80 ½. Of these we shall likewise take the 1/11 part; they become 7 1/2 4/11. We shall add these to the 80 ½; they become 87 1/2 4/11[...] and of so many feet shall be the cuttings of the larger arch. By the same method we shall measure also with other numbers;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.30">
+<p>but the surrounding masonry of the arch we shall measure thus: add the smaller circumference and the larger, the 10 and the 18; they become 28. Of these we shall take the ½; they become 14. Multiply these by the depth, by the 10 feet; they become 140. Multiply these by the 28; they become 3920. And of so many feet shall be the masonry of the arch, that is, the masonry surrounding the void together with that upon it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.31">
+<p>Let there be an arch, of which the diameter is 25 feet, and of the void the first wedges are from 2 feet, and the depth is 15 feet. Do thus: always add the first wedges; they become 4. To these add the diameter of the void, the 25; they become 29. These upon themselves; they become 841. These eleven times; they become 9251. Of these always take the 29th part; they become 320. Write these down. Then the diameter of the void upon itself, the 25; they become 625. These eleven times; they become 6875. Divide these by the 29; they become 237 4/29. Subtract these from the 320; the remainder is 83. Do these upon the depth, upon the 15; they become 1245 1/2 3/29.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.31">
+<p>Of so many feet shall be the arch. But if the same arch is measured from the circumference, I do thus: add the 25 and add the first wedge, that is, the thickness of the 2 feet; together they become 27. Multiply these by the 3 and 7; add these; they become 81 1/2 7/14; of which the 1/2 become 40 1/2 3/29. This is the mean of the two circumferences. I do these upon the wedge, upon the 2 feet of the thickness; they become 81 1/2 7/14 feet. I do these upon the depth, upon the 15 feet; they become 1245 1/2 3/29 feet. Of so many feet let the arch be.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.32">
+<p>How one must measure an irregular arch. Let there be an arch, of which the diameter is 15 feet, and the first wedges, which are the width of the slope of the arch, are from 2 feet on each side, the bases of the irregular ones are from a thickness of 3 feet, and the perpendicular from the summit to the center is of a thickness of 15 feet, and the depth of the arch is 12 feet. I do thus: the 15 feet of the void upon themselves; they become 225. I do these eleven times; they become 2475. Of these the 1/55; they become 45 4/11 5/55. Write these down. And add the base of the arch together with thicknesses, the 3 and the 2 and 12 and 3; together they become 20. Do these upon the 15; they become 300. Of these the 1/2; they become 150. From these take away the 45 4/11 5/55; the remainder becomes 104 7/11 6/55 feet. These upon the depth of the arch, upon the 12 feet; they become 1254 1/2 14/55. Of so many feet shall be the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.33">
+<p>But if the arch is of baked brick, and the other thicknesses are through rubble, and we wish to separate them, we do this thus: add the 15 feet of the void and the first wedges on each side by 2; together they become 19 feet. These upon themselves; they become 361. These eleven times; they become 3971; of which 1/55, since it is 1/2 circle, become 72 2/11 4/55. From these subtract the 45 4/11 5/55 of the void; the remainder becomes 27 1/2 7/11 14/55 feet. Do these upon the depth of the arch, upon the 12 feet; they become 326 1/2 14/55 feet. Of so many feet are the baked bricks. Subtract these from the whole solid of the 1254 1/2 14/55; the remainder becomes rubble 928 1/2 41/55 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.34">
+<p>How one must measure a dome in brick, of which the diameter of the void is 15 feet, the first wedges on each side are of 1 foot; to find the solid. Do it thus: add the 15 feet of the void and the 2 first wedges; they become 17 feet. These upon themselves; they become 289. And again upon the 17; they become 4913, and it became a cube; of which 1/2 become 2456 1/2, and again of which 1/11 become 223 1/2 5/11; together they become 2680 1/2 5/11 feet. Such shall be the sphere, as Apollonius in the 3rd of the Logistica.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.34">
+<p>Again the 15 feet of the void upon themselves; they become 225. These upon the 15; they become 3375 and 10 feet; of which 1/2 become 1687 1/2. And take of them the 13th of the 3385; they become 259 1/4 1/11; together adding; they become 1946 3/4 1/11 feet. These were to be subtracted from the 2680 1/2 5/11; the remainder is 733 1/2 14/11. Of these the 4th, since it is a dome, and it is the 4th of the sphere; they become 183 1/2 3 14/11.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.34">
+<p>Such is the solid of the dome. But if the measurement has been reckoned as solid, and you subtract the void of the dome for the baked brick, and the remainder shall be of the reckoned.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.35">
+<p>But if a dome is to be calculated, you shall measure thus: let the diameter be 15 feet. Since the dome is the 4th part of the sphere, and the surface of the sphere is four times that of the greatest of the circles in the sphere of the plane of 15 feet, these upon themselves; they become 225. These eleven times; they become 2475; of which the 14th become 176 3/4. Of so many feet shall be the calculation in it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.36">
+<p>But if you wish to find the surface of the whole sphere, quadruple the 176 3/4; they become 707 and 1 1/7. Such shall be the surface of the whole sphere.</p>
+<p>Archimedes says this in the work on sphericals.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.37">
+<p>To measure a vault smaller than a semicircle having a hollow, of which the base of the hollow is 4 feet, the first-wedges on each side are 2 feet, the perpendicular in the hollow is 6 feet, the length 15 feet. Do thus: add the 4 feet of the hollow and the 6 of the perpendicular; they become 10. The 1/2 of these; they become 5. These multiplied by the 6; they become 30. And add again the 4 feet of the hollow and the first-wedges on each side at 2 feet; together they become 18. To these add the 6 of the perpendicular of the hollow and the 2 feet; they become 26; the 1/2 of which become 13. These multiplied by those of the whole rise, by the 7; they become 91. From these subtract the 60 feet of the hollow; the remainder of the solid is 31 feet. Make these multiplied by the 15 of the length; they become 465 feet. Such is the vault.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.38">
+<p>To measure a niche, of which the base is 12 feet, the [dimension] toward the uprights 4 feet, and that under the swelling 3 feet; to find its solid. Do thus: the 1/2 of the 12; they become 6 [...] add; they become 52. Add to them the 1/2; they become 26; together they become 78. And the 3 upon themselves; they become 9; together with the 78 they become 87. These multiplied by the 3; they become 261. These eleven times; they become 2871. The 1/12 of these; they become 239 3/4; the solid.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.38">
+<p>To find the surface of the same niche. Do thus: the 1/2 of the 12; they become 6. These upon themselves; they become 36. And the 4 upon themselves; they become 16; together they become 52. The 1/2 of these; they become 26. And the 3 upon themselves; they become 9. Add these to the 26; together they become 35. These thrice; they become 105. These eleven times; they become 1155. The 1/15 of these; they become 77; the surface.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.39">
+<p>To measure a niche, of which the diameter is 10 feet and the height is 7 feet, and the width is 2 feet; to find the solid. Do thus: add the diameter and the 2 of thickness; they become 12. Cube these; they become 1728. From these take the diameter cubed; they become 1000; the remainder is 728. These multiplied by 11; they become 7998. The 1/50 of these; they become 159 9/10. Of so many feet is the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.40">
+<p>Otherwise. To the diameter add the one of thickness; they become 11. These upon themselves; they become 121. These multiplied by 11 they become 1331. The 1/14 of these they become 95 1/14. These twice; they become 190 and 1/7.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.41">
+<p>A portico having the length 110 feet, and the width 12 1/2 feet; to find how many cubits of flooring it takes. Do thus: the length multiplied by the width; they become 1375. Add to them in total the 10; they become 1385 1/2; having added together; they become 1385 1/2; of so many cubits it will take solid. The 10 was added because of the coming to be absence of the flooring.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.42">
+<p>Let there be a gateway lying beneath, as it is laid out, having above the lintel; on each side let there be round columns upon bases, and let the bases have the widths 5 1/2 feet, and the lengths 7 feet, and the thickness 3 1/2 feet; each of the stone becomes 114 feet. And let it have from the base 2 half-feet. I therefore subtract from the length; the remainder is 6. Of so many shall be the base of the columns. And let the height be 14 feet, and the capital 2 feet, and the interval of the gateway […] as it is demonstrated under the upper one upon the truncated cones […] and […] however many they may be. I shall set upon the same using the same measure the larger semicircle, as we have learned; but if larger or smaller, do as the sections of the circle.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.42">
+<p>The semicircle, having been measured, becomes 55 feet, for it has the whole base of 12 feet. Then I carry up the 2 feet from the summit from each side. I have now measured another semicircle smaller, as was measured on the first, and it becomes 24 feet; these I add to the larger semicircle, that is, from the 55 the 24; the remainder is 31. Of so many shall be the arch itself. And it is possible in the stereometries to follow easily, since the measurement of each one is as has been demonstrated above.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.43">
+<p>Let there be a house having the length of 20 feet and the width of 13 1/2 feet; and it is necessary to know how many tiles ascend upon this house; and let the tile be 2 feet, and the width 1 1/2 feet. Do thus: since the tile is assumed to be a half-foot under the other tile, subtract from the length of the tile the place which it occupies. And since the length is 20 feet, and the width 13 1/2 feet, multiply the 20 by 13 1/2; they become 270. Divide these by the 2 1/4; they become 120; so many tiles shall ascend upon the house.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.44">
+<p>And there is also another method concerning the tiles: if the house has the length of 30 feet, and the width 12 feet, subtract always the 1/3 part of the 30; the remainder is 20. And again similarly from the width, from the 12 the 1/3; the remainder is 8. And multiply the 20 by the 8; they become 160. So many tiles shall ascend upon the house. These also have been found by this method.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.45">
+<p>Let there be a column, and let there stand upon it a ceramic water-jar containing 60 Italian sextarii, and let it have a hole near the bottom of 1 finger. When the water is released, he says, and has reached the ground, the water-jar is immediately emptied. From this ratio, then, is to find the height of the column. It shall therefore be demonstrated thus: since the water-jar is ceramic containing 60 sextarii, and the square foot contains 60 Italian sextarii, and the cube of the solid foot of 60 has 216,000 fingers, and the hole is of 1 finger, I shall therefore take the 15 of the 216,000, so that we may have 3,240 equimeasurable units, which are 3,240 fingers. Of so many feet shall be the column; which was what it was necessary to show.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.45">
+<p>It will be evident to you from this ratio, whatever capacity the water-jar is given, and whatever size the hole may be, how it is necessary to seek methodically, as has been demonstrated also in this case.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.46">
+<p>A water-amphora hangs having a hole of 2 fingers, and it happened that the water touched the ground and the amphora was emptied. I seek from how many feet it hung from the ground. I do thus: however many fingers it says, draw them upon themselves; they become 4. And since the foot has 16 fingers, upon themselves; they become 256. Divide these by the 4; they become 64. Of so many feet was the height.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.47">
+<p>The pipe carrying one ounce has the diameter of 1 finger. If therefore anyone wishes to construct a pipe of 9 grams, to find of how many fingers we arrange the pipe having the diameter. I do thus: since the pipe of 1 ounce has 1 finger, I resolve the ounce into grams; they become 24. And I multiply the 24 upon themselves; they become 576. Since we wish to construct a pipe of 9 grams, again I do the 9 upon themselves; they become 81. These into 576; they become 64. Of so many fingers we arrange the pipe of the 9 grams.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.48">
+<p>How one must measure out sails for a ship. Let there be a mast, of which the lower part is p feet, the depth n feet; to find how many sail-cloths will fit into the ship, the sail having length d feet and width g feet. Do thus: the g upon the d; they become 12. These four times; they become 45. And the p upon the n; they become 104. Of these the 45; they become 133 3. So many sail-cloths are required.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.49">
+<p>Otherwise the same.</p>
+<p>The n upon the p; they become 104; of which 4 they become 416. And I do the g upon the d; they become 12 feet. I take of the 416 the 12; they become 133 3. It is evident.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.50">
+<p>A ship has length 24 feet, and the base 6 feet, and the descent 4 feet; to find how many keramia or how many modioi it holds. I do thus: the descent upon the base; they become 24 feet. These I multiply upon the length, upon the 24; they become 576 feet. Of these the 3 I add to the 576; together they become 579. So many keramia it holds. And the keramion holds 19 modioi, they become 10,981.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.51">
+<p>Let there be a ship, and let it have from stem to stern length n feet, and width 12 feet, and depth 6 feet. Do thus: the n upon the 12; they become x. These I do upon the depth, upon the 6, they become 106. These I do in total six times; they become 2 636. So many modioi the ship will hold.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.52">
+<p>Let us measure a ship, of which the length is 40 cubits, and the base is 4 cubits, and the width of the prow is 6 cubits, and the upper base of the stern and the heel is 7 cubits, and the middle base is 9 cubits; to find how many modioi it holds. Do thus: add the prow and the stern; they become 14. The ½ of these; they become 7. To these add the width of the middle; together they become 16 cubits. The ½ of these; they become 8; these I do upon the base, upon the 4 cubits; they become 32 cubits. Upon the length, upon the 40 cubits; they become 1280 cubits. And the cubit holds 12 ½ Italian modioi; they become 16,000 modioi. So many modioi the ship will hold.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<p>Measurement of grain being from a storehouse.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.53">
+<p>The cubic foot has 3 modioi of grain, each modios from 16 xestai; they become 48 xestai. Each xestes from 30 and 10.</p>
+<p>But if the modios is of 18 xestai, the cubic foot has 2 ½ 6' modioi of grain.</p>
+<p>But if the modios is of 20 xestai, the cubic foot has 2 3' 15' modioi.</p>
+<p>But if the modios is of 22 xestai, the cubic foot has 2 6' 66' modioi.</p>
+<p>But if the modios is of 24 xestai, the cubic foot has 2 modioi.</p>
+<p>But if the modios is of 25 xestai, the cubic foot has 1 ½ 3' 15' 20' modios.</p>
+<p>But if the modios is of 27 xestai, the cubic foot has 1 ½ 7' 14' modios.</p>
+<p>But if the modios is of 30 xestai, the cubic foot has 1 ½ 10' modios. Each xestes from 30 and 10.</p>
+<p>But if the modios is of 32 xestai, the cubic foot has 1 ½ modios.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.53">
+<p>It is therefore necessary to know upon the measurement of the boundaries and to take the area of the whole and to do it upon the height or upon the depth, and when you have found the volume of the whole of the storehouse of the grain, then toward the modios do the measures thus:</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.53">
+<p>If the modios is of 16 xestai, make the volume of the wheat or barley upon the 3; and there will be so many modioi, since the cubic foot contains 3 modioi, each modios from 16 xestai, each xestes from 30 k.</p>
+<p>But if the modios is of 18 xestai, make the volume of the wheat or barley, as has been written before, upon the 2 ½ 6'; and there will be so many modioi.</p>
+<p>But if the modios is of 20 xestai, make the volume of the foot-measure upon the 2 3' 15'; and there will be so many modioi. But if the modios is of 22 xestai, make the volume of the foot-measure upon the 2 6' 66'; and there will be so many modioi. But if the modios is of 25 xestai, make the volume of the foot-measure upon the 1 ½ 3' 15' 90'; and there will be so many modioi.</p>
+<p>But if the modios is of 27 xestai, make the volume of the foot-measure of the storehouse of the wheat or barley through the 1 ½ 6' 14'; and there will be so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.53">
+<p>It is necessary, however, to know in the storehouse of the wheat or barley that, if it is stored recently, as it cools the cubic foot gives up a part 10' 90 thus:</p>
+<p>being wheat from a storehouse the cubic foot has 90 xestai, each xestes 30 k. But if it was placed recently, the cubic foot has [...]</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<p>Measurement of various boundaries.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.54">
+<p>Wheat stored having been stored for a manifest time was found in the cubic foot to be 2 ½ modioi from 22 xestai; they become 90 Italian xestai from 30 k; they add into the cubic foot 2 Ga litrai. But in that which was stored recently in the boundaries there were found in the cubic foot 2 modioi 184 xestai 30 k; they become 80 litrai; which boundary was measured.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.54">
+<p>Boundary of barley stored before a manifest time; and they were found in the cubic foot of the barley modioi 2 ½ from xestai 22 from 30 k they become litrai Ga 2. But in the recently placed barley there were found in the cubic foot Italian xestai 100 ½ 6' 30 k; they become litrai 3 ½.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.54">
+<p>Of wine in the cubic foot Italian 16 they become xestai 10 18. Of lard in a foot 85 litrai. And these were measured during Modestus being governor of the praetorians.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.55">
+<p>Measurement of pyramids.</p>
+<p>Let us measure a pyramid placed on a square thus: each of the sides of the base is 24 feet and the slopes of the pyramid are 15 feet. Multiply the 24 by itself; they become 576; half of these become 288. And multiply the 15 by itself; they become 225. From these subtract the 288; the remainder is 351; of which the square side becomes 6 feet. Such shall be the height of the pyramid. Since therefore the height is 6 feet, take one third of the height; they become 2. Multiply these by the 576; they become 1152. Such shall be the volume.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.56">
+<p>Let there be a pyramid having a square base, and let the square have each side 80 feet, and let the pyramid have slopes leaning back 13 ½ feet; to find the height and the volume of the pyramid. I do it thus: I multiply the side of the square by itself; they become 6400. Half of these; they become 3200. And I multiply the 13 ½ by itself; they become 182.25. I subtract from these the 3200; the remainder is 182.25. Of these I take a square side; they become 13 ½.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.56">
+<p>The height shall be 13 ½ feet. The volume we shall find thus: I do the area of the square; they become 6400. I multiply these by one third of the height, which is 4 ½ feet; they become 28800. The volume of the pyramid shall be 28800.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.57">
+<p>To measure a pyramid having a square base, such that each of the sides around the base has 12 feet, and the slopes are from 6 feet: to find its height and the base. I do it thus: multiply the side around the base, the 12, by itself; they become 144. Then the other by itself; they become 144; add them together; they become 288; of these the square side becomes 17 with a difference. Such is the diagonal of the square around the base. Half of these become 8 ½. These by themselves; they become 72 ¼; write these down.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.57">
+<p>And the 6 of the slope by themselves; they become 36. From these take away the 72 ¼; the remainder is -36 ¼ with a difference; of these the square side becomes 6 with a difference. Such also is the height. Do these upon the 144 of the area; they become 864. Of these take the third; they become 288.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.57">
+<p>Such shall be the volume. But why the third? Because every solid prism is divided into 3 equal pyramids having triangular bases; but we have made it as a solid parallelepiped, and the solid parallelepiped has 2 prisms, and each prism of the pyramid itself is triple that upon the half of the underlying pyramid; for it is having a square base. Euclid demonstrated this in the twelfth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="58" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.58">
+<p>A square frustum of a pyramid, of which the sides of the base are 11 feet each and the sides of the top are 2 feet each, and the slope is 9 feet. It shall be measured thus: subtract the 2 of the top from the 11 of the base; the remainder is 9. These by themselves; they become 81; half of these become 40 ½. And the 9 by themselves; they become 81. From these subtract the 40 ½; the remainder is 40 ½; of these the square side becomes 6 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.58">
+<p>This is the height. Since then the height is 7 feet, the solid shall be found thus: add the 2 of the top and the 11 of the base; together they become 13; half of these become 6 ½. These upon themselves; they become 42 ¼. Then subtract from the 11 the 2 of the top; the remainder is 9; half of these become 4 ½. These upon themselves; they become 20 ¼; three of these become 60 ¾. Add these to the 42 ¼; together they become 103. These multiplied by the 7 of the height; they become 721. The solid shall be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="59" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.59">
+<p>To measure an incomplete pyramid, the one called a frustum, having a square base, of which the sides about the base are 16 feet and those about the top are 6 feet and the slopes are 10 feet: to find how many feet it is. Do thus: the 16 upon themselves; they become 256; and likewise the other 16 upon themselves; they become 256. Add them together; they become 512. Of these always take the square side; they become 22.62. The diagonal of the square in the base is of so much after a difference.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.59">
+<p>Then likewise the 6 about the top upon themselves; they become 36. And likewise the adjacent 6 upon themselves; they become 36. Add them together; they become 72. The square side of these becomes 8.48 after a difference. The diagonal of the square about the top is of so much.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.59">
+<p>Subtract these from the diagonal in the base, from the 22.62; the remainder is 14.14. Multiply these upon themselves; they become 199.93. And likewise the 10 of the slope upon themselves; they become 100. From these subtract the 199.93; the remainder is -99.93; of which the square side becomes 9.99 after a difference. The height is of so much.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.59">
+<p>We have therefore a truncated stone, which is of unequal thickness, of which the sides about the base are 16 feet, and those about the top are 6 feet, length of 34.4.6 feet. Do thus: those in the base by one another; they become 256. And likewise those in the top 6; they become 36. Add them together; they become 292; of which the half becomes 146. These upon the height, upon the 34.4.6; they become 4274. Of so many feet is the pyramid called truncated.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.59">
+<p>If however neither the base nor the top be square but of different lengths, having squared each of the sides you will add them in order to find the diagonal; for example: if one of those about the base be 16 feet, and the other 12 feet, you will do the 16 upon themselves; they become 256; likewise and the 12 upon themselves; they become 144. Add them together; they become 400; of which the square side becomes 20. Of so much is the diagonal of the square in the base. By the same method you will find the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="60" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>To measure a pyramid having a right-angled triangle base, of which the slopes are not necessarily to be sought the height being right. Let the height be 25 feet, and the first of those about the right angle of the triangle about the base 4 feet, and the other 5 feet. Do thus: the 4 upon the 5; they become 20; of which the half becomes 10. These upon the 25 of the height; they become 250; of which the</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>6th [part] becomes 41.6 for such a reason: every prism having a triangle base is half of a square, and it is divided into 3 pyramids having triangle bases and similar to the prism; this Euclid demonstrates in the 12th. If therefore the prism is half of a square and is divided into 3 pyramids, it necessarily becomes that of the pyramid having a triangle base [the volume is] a sixth [...] having a base.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>Having been squared, therefore, we shall take the 6th [part]. But if the triangle is isosceles; for example, let the equal sides be 12 feet, the base 7 feet, and the slopes of the pyramid 20 feet; do thus: divide the base, the 1/2 of the 7; they become 3.5. These upon themselves; they become 12.25. And make one of the sides, the 12 upon itself; they become 144. From these subtract the 3.5 upon itself; they become 12.25; the remainder is 131.75; of which the square side is 11.464. Such shall be the perpendicular in the base of the isosceles triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>The area you shall make thus: the perpendicular upon the base, the 11.464 upon the 7; they become 80.25. These upon the perpendicular of the pyramid, which you shall find thus: upon every triangle in general, taking the 1/2 of the perpendicular in the base, the 11.464; they become 5.732; these upon themselves; they become 32.86; and those of the slope upon itself; they become 400. From the remainder subtract the 32.86; they become 367.14. The square side of these; they become 19.16 with a difference. Such is the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>These upon the area of the triangle, upon the 80.25; they become 1538.5. Of these take the 6th [...] of the square; they become 256.4 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.60">
+<p>Such is the pyramid. But if the pyramid has an obtuse triangle as base, make the area of the obtuse triangle upon the perpendicular, and if you take the 3rd [part], you will have the solid of the pyramid; likewise even if it be acute-angled.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="61" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.61">
+<p>Let there be a pyramid having a right-angled triangle base, of which let the perpendicular be 6 feet, and the base 7 feet, and the hypotenuse 9 feet, and let the pyramid have each side 13 feet; to find its perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.61">
+<p>I do thus: first I find the diameter of the circle circumscribing the triangle, 10 feet, which is the hypotenuse. Of these take the 1/2; they become 5; these upon themselves; they become 25. And the 13 of the slope upon themselves; they become 169. I subtract from them the 25; remaining is 144. Of these I take a square side; they become 12 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.61">
+<p>The solid we shall find thus: first I make the area of the triangle, and it is 24 feet; and I take the 3rd [part] of the perpendicular, which is that of the pyramid; they become 4. These I multiply by the area; they become 96 cubic feet. Such is the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="62" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.62">
+<p>A pyramid placed upon an equilateral triangle we shall measure thus: let each side of the base be 12 feet and the slope 20 feet. Make the 12 upon themselves; they become 144. The 3rd [part] of these; they become 48. And the 20 upon themselves become 400. From these I subtract the 48; remaining is 352, of which the square side becomes 10 feet. Such shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.62">
+<p>Since therefore the perpendicular is 10 feet, the area shall be found thus: the 12 upon themselves; they become 144. The 3rd [part] of these and the 10; they become 158. The 3rd [part] of these; they become 53. These upon the 10 of the perpendicular; they become 530 cubic feet. Of such feet shall be the solid.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="63" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.63">
+<p>Let there be a pyramid having a pentagonal base as drawn, of which each of the sides around the base is 12 feet, and the slopes are from 30 feet; to find the perpendicular and the solid.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.63">
+<p>And let a circle be circumscribed around the pentagon having the perimeter 73 feet; therefore the diameter shall be 20 feet. Of this take the 1/2; they become 10. These upon themselves; they become 100. And the 30 feet of the slope upon themselves; they become 900. Take from these the 100; remaining is 800, of which the square side is 13 1/2 2/5 feet with a difference. Such shall be the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.63">
+<p>Do these upon the area of the pentagon thus: take the 1/2 of the 12 feet in the base; they become 6. These upon themselves; they become 36. And the 1/2 of the diameter, the 10, upon themselves; they become 100 feet. From these subtract the 36; remaining are 64 feet, of which the square side becomes 8 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.63">
+<p>Such is the perpendicular in the triangle. These upon the base, upon the 12; they become 96; of which 1/2 become 48. Such shall be the area of the triangle. Do these five times, since there are 5 triangles; they become 240 feet. Do these upon the perpendicular, upon the 13 1/2 2/5; they become 3,360 feet. Of these take the 1/3, since it is a prism of 3; they become 1,120 feet. Such shall be the solid.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.63">
+<p>But the diameter can also be found without the circumscription of the circle. For since that of the pentagon is possible from that of the hexagon and the decagon, the 1/2 of the side, and I say the 1/2 of the 12; they become 6. These upon themselves; they become 36 feet; and the 12 upon themselves; they become 144. From these subtract the 36; remaining is 108, of which the square side becomes 10 3 15 feet. Such shall be the side of the hexagon. Such is that from the center; for it is 1.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="64" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.64">
+<p>And you shall measure the hexagonal one thus, no longer seeking the diameter: let there be a hexagonal pyramid, of which each of the sides is 12 feet, and the slopes are from 40 feet; to find the perpendicular and the solid. I do it thus: the 12 upon themselves; they become 144; and the 40 upon themselves; they become 1,600. Subtract from these the 144; remaining is 1,456, of which the square side becomes 38 1/2 4 7 14 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.64">
+<p>The perpendicular results as such. Do this upon the area of the hexagon, and you shall take it thus: since the hexagon has six equilateral triangles, having taken the area of one triangle you shall do it six times, and you shall find the area of the equilateral hexagon; and you shall do</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.64">
+<p>thus the one side of it upon itself; they become 144. The third of these; they become 48; and the tenth; they become 14 3 15; together they become 62 3 15. Do this six times, since there are 6 triangles; they become 373 15. Do this upon the perpendicular, upon the 32 1/2 4 7 14. They become feet 1,284; the sixth of which, since it is a 6-sided prism; they become feet, 214 3. The pyramid shall be of so many feet, 214 3 feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="65" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.65">
+<p>To measure a pyramid upon an octagonal base. Let there be a pyramid having each of the sides in the base 10 feet, and the slopes 15 feet; to find its perpendicular and the solid. I do it thus: I take the 1/2 of the side of the octagon in the base, that is, the 1/2 of the 10; they become 5. These upon themselves; they become 25. Do these twice; they become 50; of which the square side becomes 7 14 feet. To these I add the 1/2 of the side of the octagon, the 5 feet; together they become 12 14 feet. These upon themselves; they become feet 145 with a difference.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.65">
+<p>And do the 1/2 of the side upon itself; they become 25. I add these with the 145; they become 170. And the 15 of the slope upon themselves; they become 225. From these I take away the 170; remaining is 55; of which the square side becomes 7 3. The perpendicular shall be of such amount.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.65">
+<p>The solid thus: I take the area of the octagon in the base and I do it upon the perpendicular, and the third of those that result; and it is, 474. The solid of the octagonal pyramid shall be of so many feet.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="66" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.66">
+<p>Let there be a triangular scraped pyramid upon a base of circumferences smaller than a semicircle, of which from end to end the hypotenuse of each circumference in the base is 10 feet and the falling perpendiculars are 2 feet, the slopes in width from 10 feet. Do thus: take the 1/2 of one of the straight lines in the base; it becomes 5; these upon themselves; they become 25; and the other upon itself, the 10 become 100; from these subtract the 25; remaining is 75; of these take the square side; it becomes 8 1/2 16'. Of such amount is the perpendicular from the vertex of the triangle upon the base.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.66">
+<p>Of this take the 1/2; it becomes 4 4' 16'' 32'''. These upon themselves; they become 18 1/2 4' 9''' with a difference; and the 1/2 of the base, the 5, upon themselves; they become 25; together they become 43 1/2 4' 9'''. Of these take the square side; it becomes 6 1/2 9'. Of such amount is that from the center of the circle circumscribed about the triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.66">
+<p>To find the perpendicular. Do the 6 1/2 9' upon themselves; they become 43 1/2 4' 9''' feet and those of the slope, the 10, upon themselves; they become 100; from these take away the 43 1/2 4' 9'''; remaining is 56 18'. Of these take the square side; it becomes 18 1/2 4' 9'''.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.66">
+<p>Of such amount is the perpendicular. This upon the area of the triangle, and you shall take it thus: the 1/2 of the base, the 5, upon the perpendicular of the base of the triangle, upon the 8 1/2 16'; they become 43 1/2. Of so many feet shall be the area of the triangle. These upon the 18 1/2 4' 9''' become 800 1/2 feet. Of such amount is the solid of the complement.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.66">
+<p>From these it is necessary to subtract the scrapers. You shall do it thus: add the base and the perpendicular, the 10 and the 2; they become 12 feet. These upon the perpendicular of the pyramid, upon the 15 1/2 4' 9''', they become 63' feet. These three times, since there are 3 scrapers; they become 189. The whole complement was 800 1/2 feet; if from these we subtract the 189, remaining is 611 1/2; of these the 6th, since it is of a hexagonal prism; they become 101 13/16. Of such amount is the solid of the scrapers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="67" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.67">
+<p>But it has been demonstrated in the 12th of the Elements, that every triangular prism having a base is divided into 3 equal pyramids; whence it is evident, that every pyramid is the third part of the prism having the same base and equal height. From these it is clear, that every pyramid erected upon any shape whatsoever is the 3rd part of the solid parallelepiped having the same base and equal height.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="68" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.68">
+<p>The so-called small altar we shall measure thus, of which the height is 5 feet, and the base of the small altar has the greater side 24 feet, and the lesser 16 feet, and let the top have the greater side 12 feet, and the lesser 7 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.68">
+<p>I added the greater sides of the top and the base, namely the 12 and the 24; they become 36; and again the lesser sides of the base and the top in the same way, namely the 16 and the 7; they become 23. Take the 1/2 of the 36; they become 18; likewise and of the 23 the 1/2; they become 11 1/2. Multiply these upon the 18; they become 207.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.68">
+<p>And again I subtract from the greater side the 12 from the 24; remaining they become 12. Of these the 1/2; they become 6. And again likewise the top from the base the lesser side, namely the 7 from the 16; remaining they become 9; of these the 1/2; they become 4 1/2. Multiply these upon the 6; they become 27.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.68">
+<p>Divide these by 3; they become 7. I added these to the 207; they become together 214. Multiply these by the height, by the 10; they become 2140, and of so many feet shall be the volume of the altar. Similarly also we shall measure by other numbers.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="69" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.69">
+<p>Let us find what foot upon foot brings together. Do thus: the foot has 16 fingers. Take these back; they become 16, these upon the 16 are 256. Resolve these into the 16 fingers; they become 16, one foot. We have therefore in proof from the saying that from 16 fingers is the foot, that there has become one foot.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.69">
+<p>And one 1/2 foot upon one 1/2 foot shall be calculated thus: since we have defined the foot to be 16 fingers, the one 1/2 foot becomes 8 fingers. You say then these upon themselves; they become 64. Divide these by the 16; they become 4, which make 1/4 feet.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.69">
+<p>1/4 foot upon 1/4 foot do thus: the 1/2 is 8 fingers, the 1/4 is 4, together 12, which upon themselves become 144. Take back also the foot, that is the 16 fingers, upon the 16; they become 256. Observe then now, what the 144 becomes in the 256, and we say 9/16; as it is evident that 1/4 upon 1/4 becomes 9/16.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.69">
+<p>2 1/2 1/4 1/8 1/16 upon 2 1/2 1/4 1/8 1/16; do thus: twice 16 is 32; 1/2 of the 16 is 8; 1/4 of the 16 is 4; 1/8 of the 16 is 2; 1/16 of the 16 is 1; together 47. These upon themselves; they become 2209. Arrange these into the 256 thus: eight times the 256; they become 2048; there remain also 161, and they are in the 256 5/8 and 1/256; and behold the 2 1/2 1/4 1/8 1/16 upon the 2 1/2 1/4 1/8 1/16 have become 7 5/8 and 1/256.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg010.kit-eng1:2.69">
+<p>Let it therefore be sufficient for the demonstration of the most exact calculation of the foot.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

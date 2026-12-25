@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>De lapidibus (development)</title>
+<author>Pseudo-Dioscorides</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1118.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,081 source words in 4 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1081"/><measure type="passages" quantity="4"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+        <monogr>
+          <author xml:lang="lat">Pseudo-Dioscorides</author>
+          <editor>Fernand de Mély</editor>
+          <title xml:lang="fre">Les Lapidaires de L'antiquité et du Moyen Age</title>
+          <title type="sub" xml:lang="fre">Les Lapidaires Grecs</title>
+          <imprint>
+            <pubPlace>Paris</pubPlace>
+            <publisher>Ernest Leroux</publisher>
+            <date>1898</date>
+          </imprint>
+          <biblScope unit="volume">2.1</biblScope>
+        </monogr>
+        <ref target="https://archive.org/details/lapidairesdelan21mdelrich/page/178/mode/2up">HathiTrust</ref>
+      </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1118.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1118.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 97507dd50574d8b417205b3e04622d45ec68430a7f665ac958826548cea7d352, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">      
+        <p>This pointer pattern extracts chapter and section.</p>
+      </cRefPattern>
+      <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">      
+        <p>This pointer pattern extracts chapter.</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units ba666c4690eeb586, chunks e5ad88c51cb527b3, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg1118.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<head>CONCERNING AITHON</head>
+<p>Lithargyrus; the Hagarenes call it martic; it is produced either from leaden sand, being melted until complete calcination, or from silver, or from lead; and it occurs in Attica and India and Sicily and Spain.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Agērantos stone.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Aetites stone.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Haematites stone, the Romans call it haematista; because of the similarity in color; for when scraped with sharp stones, it releases a blood-like juice. Participating in cooling as much as in astringency, this, when rubbed and when drunk, stops hemorrhage; and it is suitable for spitting of blood, and for all ulcers and dysurias; and when polished dry, it suppresses growths above the skin; and together with women's milk, it treats bloodshot eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Assios stone, that which occurred in Assos; it is like a kissos.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Armenian stone; the Hagarenes call it lazouerd.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Gaiodes stone; the Aphroi call it gagzar elar. This astringes and dries and cleanses those things which darken the pupils; and having been rubbed with water, it stops inflammations of the breasts and testicles.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Gagathes stone, that which is found in Lycia by the Gaghes river; and it dries sufficiently and softens and penetrates; and its decoction, when drunk, expels worms, and when worn as an amulet, it stops chronic headaches; and it works for tachypnea when held in the hand; and being brought to fire and quenched in wine, it benefits cardiac patients desiring wine.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Galactites stone, having a color similar to the moroxos, releases a pale and milky juice; this makes women polygalaous when they have bathed and when they have drunk it with water or wine; and it is also mixed for ophthalmic powers. They say that it, when worn as an amulet around the neck of children, prepares the growth of teeth.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Electrum stone, or lyngourion, or suchinon. When drunk, this cures dysuria and benefits stomach ailments and pallors; and electrum, when drunk with mastic, cures pains of the stomach.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Thracian stone occurs in Synthia in the river called Pontos; and it has the same power as the gagathes; and it is reported to be heated by water, and to be quenched by oil just as asphalt is.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Jasper stone; the Aphroi call it zomurad. One kind is emerald-colored, another is crystal-like and resembles phlegm; another is airy; another is smoky; another is whitish and glistening; another is terminthi-colored. They consider all of them to be amulets when worn around the body, and they effect quick delivery and heal stomach ailments, and pains[...]</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Jasper-agate stone; it is from the emerald-colored jasper and the agate. It has the power of stopping thirst; and it helps those with dropsy, and hepatic and peripneumonic conditions when drunk; and it makes the body blooming.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Hieracite stone and Indian stone, when worn around the right thigh, dry up hemorrhoids, as we ourselves have tried; and Diogenes in the work on stones says thus: "Hieracite stone is pale yellowish and inclines toward black; it has the power of drying up hemorrhoids."</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Indian stone is in color reddish; when rubbed, it releases a purple juice; and when drunk with undiluted wine, it benefits those with hemoptysis; and it dries up hemorrhoids.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Kissiris stone is of astringent power, as is the smyris. It brightens the teeth.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Jasper stone, the one brought from Ethiopia, is pale yellowish; and it releases a milky juice; and for this reason it is suitable for cleansing and astringing those things which occur in the girls without inflammation.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Lithocolla is a mixture of marble or fatty stone and bull-glue; it is able to glue hairs around a fire.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Melitite stone has participated in sweetness and warmth; and because of the taste it is so named; it acts similarly to the galactite.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Moroxos stone, which some call leukographida, occurring in Egypt; they use this for brightening linens.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Magnet stone, whether Heracleian; the Aphroi call it khazarmes; it has a power similar to the hematite, drying and astringent and attractive, cold, and dry of the second order. They say that those who are hand-gouty or foot-gouty, holding it, pass the time without pain. It also helps with spasms. The best is that which easily attracts iron, and is bluish in color; it is dense and not very heavy; it is beneficial for those things for which the slag of iron is also beneficial.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Naxian stone and the powder of the Naxian whetstone are of a cooling power; whence also, when taken with vinegar, it removes the spleen; and it is beneficial for epilepsy and is applied to those with podagra together with rose-oil.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Black stones, plate-like, producing a weak flame if they be placed over fire; those occurring in Coele-Syria near Jericho on a hill, where also asphalt occurs, whence it has also such a smell; I have used them for chronic empyemata, being drying and adhesive.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Ophite stone, some of which is hard and oily, ash-like, and some having lines. It is reported to be beneficial for lethargy and headaches; and when heated, it becomes of both an astringent and a crushing power; and when drunk with white and thin wine, it crushes the stones in the bladder.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Ostracite stone, that from tiles is of an astringent power; and more so that from ovens; but it is fleshy and difficult to use, similar to a potsherd; which women use instead of a tweezers for the removal of hairs; and it also stops the menses when drunk with wine. If anyone drinks it for four days after the menses, it causes infertility; and applying it together with honey, it is beneficial for breasts that are phlegmatic and restores the breasts.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Ostracite stone from oven potsherds, which they call hephaistiada and gagon; it is a most excellent healing medicine.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Pyrite stone, from which copper is mined; this is soaked in honey and placed in charcoal; and it is sprinkled continuously until it becomes yellow; and it has a warming power, a purgative power, and a contractive power for those things that grow excessively.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Schist stone, whether amianton, is produced in western Iberia; the best is that which is flaky, both easily crushed and easily split; and it has the same power as the hematite.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Smyris stone, that is, of Smyrna; the Aphroi call it sembedin; it is fatty, which polishes leprosies or fingers, being of an astringent power; and it is useful also for the putrefactions of ulcers and for the polishing of teeth.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Stones found in sponges are of a crushing power, though not so strong as to crush the stones in the bladder, but those in the kidneys when taken with wine.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Syringites stone is thin, pipe-shaped, perforated, found near the sea and adhered to rocks; when rubbed against the suffering part it dries excessively, it corrects the pipes. The surgeons carry this inside the scrota.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Selenite stone, which they call aphroselinon, because it is found in the moon of the night. This is produced in Arabia; white, transparent, hollow. The scraping of this they give for drinking to epileptics; and as a protective amulet women use it; and it seems that when added to trees it causes fruitfulness.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Sapphire stone, when placed with galbanum and smoothed, heals all internal ulcerations, and the external ones, and stops sweats; and smoothed it stops the fissures in the tongue; and it is of a drying power; whence when drunk it benefits those struck by scorpions.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Emerald stone, having been heated and smoothed and mixed with Attic honey, heals dimness of sight, and when worn as an amulet it stops blood, wherever it happens to be flowing.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Syrian stone, which some call kolithon; it is strong in power. Produced in the Syria of Palestine; white in color, harmonious in shape, having lines as if produced by a lathe; and it is called in Jewish tekolithos; and it is more active against the stones in the kidneys when placed through warm water; and when rubbed on podagrics with myrtle oil it helps. And Nechepsos says: "Having rubbed the tekolithos with water and having made it the thickness of a thin glue, and having shaved the hairs, rub the bladder and genitals, and you will melt the stone in the bladder."</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Smooth glass stone when drunk with white and thin wine breaks the stones in the bladder sufficiently.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1118.tlg003.kit-eng1:1">
+<p>Phrygian stone which is in Phrygia, which the kings use; but it is produced in Cappadocia; and the best is that which is pale and medium and heavy; and it is of drying and astringent power. End.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

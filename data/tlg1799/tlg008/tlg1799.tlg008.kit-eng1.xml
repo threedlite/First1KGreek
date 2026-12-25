@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg008.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+   <biblStruct>
+    <monogr>
+     <title xml:lang="lat">Euclidiis Opera Omnia</title>
+     <editor>
+      <persName>
+       <name>Johan Ludvig Heiberg</name>
+      </persName>
+     </editor>
+	     <editor>
+      <persName>
+       <name>Heinrich Menge</name>
+      </persName>
+     </editor>
+     <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+     <imprint>
+      <publisher>Teubner</publisher>
+      <pubPlace>Lepizig</pubPlace>
+      <date>1896</date>
+     </imprint>
+     <biblScope unit="volume">6</biblScope>
+    </monogr>
+    <ref target="http://www.archive.org/stream/euclidisoperaomn06eucluoft#page/190/mode/2up">Internet Archive</ref>
+   </biblStruct>
+  </listBibl>
+ 
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg008.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1799.tlg008.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f68b8f9a5486434d5823d2882cc2674a3aae7ad2c87c78738ddaaa0124031ee1, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+   <cRefPattern n="subsection" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+   <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+  </refsDecl>
+ 
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg008.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XIX. Otherwise the 19th.</head>
+<p>It is possible also in this way. Let there be three magnitudes AB, Γ, Δ, and let AB be greater than Γ by a given amount or in ratio, and let Γ be greater than Δ by a given amount or in ratio; I say that AB is also greater than Δ by a given amount or in ratio.</p>
+<p>For since AB is greater than Γ by a given amount or in ratio, let the given magnitude AE be subtracted; then of the remainder EB there is a given ratio to Γ; and Γ is greater than Δ by a given amount or in ratio; and therefore EB is greater than Δ by a given amount or in ratio. Let therefore the given magnitude EZ be subtracted; then of the remainder ZB there is a given ratio to Δ. And AZ is given; therefore AB is greater than Δ by a given amount or in ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXIV. In another way the same.</head>
+<p>Since a ratio of A to Γ is given, and as A is to Γ, so is the remainder of A to that which is under A and Γ, therefore a ratio of the remainder of A to that which is under A and Γ is also given. And equal to that which is under A and Γ is the remainder of B; therefore a ratio of the remainder of A to the remainder of B is given; so that a ratio of A to B is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXVII. In another way.</head>
+<p>For with center A and distance AB, let the circumference GBD be drawn; therefore GBD is given. And let the straight line AB also be given; therefore the point B is given.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXX. In another way the same.</head>
+<p>Let the straight line EAZ be drawn through the point A parallel to the BDG straight line; since therefore, through the given point A, the straight line EAZ has been drawn parallel to the given straight line BDG, the EAZ is therefore by position. And since the EAZ is parallel to the BDG, and the DA has fallen upon them, the angle under EAD is therefore equal to the angle under ADG. And since the angle under ADG is given, the angle under EAD is therefore also given. Since therefore, with the straight line EAZ given by position and the point A given upon it, the straight line AD has been drawn making the angle under the EAD given, the AD is therefore by position.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXX. In another way.</head>
+<p>Let the point E given on the BC be taken, and through the point E let the EZ be drawn parallel to the AD. Since the ZE is parallel to the AD, and the BED has fallen upon them, the angle under the ZED is therefore equal to the angle under the ADG; and since the angle under the ADG is given, the angle under the ZEG is therefore also given. Since therefore, with the straight line BC given by position and the point E given upon it, a straight line EZ has been drawn making the angle under the ZEG given, the EZ is therefore by position. Since therefore, through the given point A, a straight line AD has been drawn parallel to the straight line ZE given by position, the AD is therefore by position.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXX. Otherwise.</head>
+<p>Let a random point E be taken upon the BC, and let AE be joined. Since the point A is given, AE is therefore by position; and BC is also by position; the angle under AED is therefore given. And the angle under ADE is also given; and the remaining angle under EAD is therefore given. Since therefore, toward the straight line EA given by position and the point A given upon it, a straight line AD has been drawn making the angle under EAD given, AD is therefore by position.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXXIII. Otherwise.</head>
+<p>Let the point H be taken given upon the Gamma Delta, and let the HD be equal to the EZ. With the center H, and with the distance HD, let the circle DB be described; therefore the circle DB is by position; for its center is given by position and the distance from the center by magnitude. And the AB is also by position; therefore the point B is given. And the given [point] is also [given]; therefore the BH is by position. And the Gamma Delta is also by position; therefore the angle under the BHD is given. And if the EZ is parallel to the HB, the angle under EZH will also be given; so that the remaining angle under ZEB is also given. But if not, let the EZ and HB coincide according to the Theta. Since the EZ is equal to the DH, that is, to the HB, and the EB is parallel to the ZH, therefore the ZTheta is also equal to the ThetaH; so that the angle under ThetaHZ is also equal to the angle under ThetaZ. And since the angle under the ThetaHZ is given; therefore the angle under the HZTheta is also given; so that the adjacent angle under HZE is also given; and the remaining angle under the ZEB is given.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XXXIV. Otherwise.</head>
+<p>For if the AB, GD are given as parallels by position, let a straight line EHZ be drawn from a given point E; I mean, that a ratio of HE to EZ is given.</p>
+<p>For let a perpendicular ET be drawn from the point E onto the GD and let it be extended onto K. Since from a given point E onto a straight line GD given by position the straight line ET has been drawn making a given angle under the ETH, then the TEK is by position; and also each of the AB, GD is by position; therefore each of the points T, K is given. And the E is also given; therefore each of the TE, EK is given; therefore a ratio of TE to EK is given; and as the TE is to the EK, so the HE is to EZ; therefore also a ratio of HE to EZ is given.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XLV. Otherwise.</head>
+<p>Let BA be produced in a straight line, and let it be equal to AG, and let DG be joined; and since a ratio of the whole of BAG to GB is given, and GA is equal to DA, then a ratio of BD to BG is given; and the angle under ADG is given; for it is half of the angle under BAG; therefore the BDG triangle is given in form; therefore the angle under ABG is given. And the angle under BAG is also given; and therefore the remaining angle under AGB is given; therefore the ABG triangle is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XLVI. Otherwise.</head>
+<p>Let DA be equal to GA, and let DG be joined. Since a ratio of the whole of BAG to GB is given, and GA is equal to AD, then a ratio of DB to BG is also given. And the angle under DBG is given; therefore the DBG triangle is given in form; therefore the angle under BDG is given. And double of it is the angle under BAG; therefore the angle under BAG is given; therefore the ABG triangle is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. LIV. Otherwise.</head>
+<p>Let the straight line HT be given.</p>
+<p>Now A is either similar to B or it is not.</p>
+<p>let it first be similar, and let it be made as GD is to EZ, so BT is to KL, and let there be described from HT, KL the M, N similar and similarly situated to A, B; therefore each of M, N is given in form. And since it is, as GD is to EZ, so HT is to KL, and there are described from GD, EZ, HT, KL linear figures A, B, M, N similar and similarly situated, then it is as A is to B, so M is to N. And a ratio of A to B being given; therefore a ratio of M to N is also given. And M being given; for it is described from a given straight line in magnitude of a given form; therefore N is also given. Let now a square X be described from KL; therefore X is given in form; therefore a ratio of N to X is given. And N being given; therefore X is also given; therefore the KL is given. And HT is also given; therefore a ratio of HT to KL is given. And as HT is to KL, so GD is to EZ; therefore a ratio of GD to EZ is also given. And A is similar to B; and therefore the remaining sides have a given ratio to the remaining sides.</p>
+<p>let it not be similar; then according to the former proof of the first it is shown.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. LV. Otherwise.</head>
+<p>Let the area KLMNX be given in form and in magnitude; I say that its sides are also given in magnitude.</p>
+<p>For let a square MO be described from MN; it is therefore given in form. But also LN; therefore a ratio of LN to MO is given. And LN being given in magnitude; therefore MO is also given in magnitude. And that which is from MN is a square; therefore that which is from MN is given; therefore MN is given in magnitude. For the same reasons indeed each of ML, LK, KX, XN is given in magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. LXVII. Otherwise.</head>
+<p>For let the same things be constructed as before, and let a perpendicular AZ be drawn from A onto EG, and let AD be joined.</p>
+<p>And since the angle BAG is given and the half of it is the angle AGZ, and also the angle AZG is given, the triangle AZG is therefore given in form; therefore a ratio of AZ to ZG is given. And a ratio of ZG to GE is given; for it is double of it; and therefore a ratio of EG to AZ is given; so that also a ratio of that under EG, GD to AZ, GD is given. And a ratio of that under AZ, GD to the triangle AGD is given; for it is double of it; and therefore a ratio of that under EG, GD to the triangle AGD is given. But the triangle AGD is equal to the triangle ABG; for it is on the same base AG and within the same parallels AG, BD; and therefore a ratio of that under EG, GD to the triangle ABG is given. And that under EG, GD is that which is greater than the one from both BAG than the one from BG; therefore that which is greater than the one from both BA, AG than the one from GB, that area has a given ratio to the triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop LXVII. Otherwise.</head>
+<p>For the angle A is either right or acute or obtuse. Let it be first right; then that from both BAG exceeds that from BG by twice that under BAG. And a ratio of twice that under BAG to the triangle ABG is given.</p>
+<p>Now let the angle under BAG be acute, and let the perpendicular GD be drawn from G onto AB. Since the triangle ABG is acute-angled, and GD has been drawn perpendicular, then those under BAG are equal to both that from BG and twice that under BAD. Let twice that under BAG be added to both; then those under BAG together with twice that under BAG, which is that from both BAG, are equal to both that from BG and twice that under BAD and further twice that under BAG, that is, twice that under both DAG and AB; so that that from both BAG exceeds that from BG by twice that under both DAG and AB. And since the angle under BAG is given, and also the angle under ADG is given, then the remaining angle under DGA is also given; therefore the triangle ADG is given in form; therefore a ratio of AD to AG is given; so that also a ratio of both DAG to AG is given; and therefore a ratio of that under both DAG and AB to that under BAG is given, and a ratio of twice that under both DAG and AB to that under BAG is given. Now a ratio of that under BAG to the triangle BAG is given because the angle under BAG is given; and therefore a ratio of twice that under both DAG and AB to the triangle ABG is given.</p>
+<p>but let the angle under BAG be obtuse, and let the BA be produced and the perpendicular GE be drawn to it, and let AZ be equal to AE. Since then the angle under BAG is obtuse, and the GE has been drawn perpendicular, then that from the BA, AG together with twice that under the BAE, that is, twice that under the BAZ, is equal to that from the BG. Let twice that under the BAG be added to both; then that from the BAG together with twice that under the BAG, that is, that from both the BAG together with twice that under the BAZ, is equal to that from the BG together with twice that under the BAG; let twice that under the BAZ be subtracted from both; then that from both the BAG is equal to that from the BG and twice that under the BA, GZ; so that that from both the BAG exceeds that from the BG by twice that under the BA, GZ. And since the angle under BAG is given, then the angle under EAG is also given. But also the angle under GEA is given; and therefore the remaining angle under AGE is given; therefore the AKG triangle is given in form. A ratio of the GA to the AE is therefore given, that is, to the AZ; so that also a ratio of the AG to the GZ is given. And a ratio of the AG to the GE is given; and therefore a ratio of the EG to the GZ is given; so that also a ratio of that under the EG, AB to that under the GZ, AB is given. And a ratio of that under the AB, GE to the ABG triangle is given; so that also a ratio of twice that under GZ, BA to the ABG triangle is given. And twice that under the ZG, BA is that by which that from both the BAG exceeds that from the BG; therefore that area which exceeds that from the BG by that from both the BAG has a given ratio to the triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>A prop. LXVII. In another way.</head>
+<p>Let BA be produced to D, and let AD be equal to GA, and let DG be joined.</p>
+<p>Since therefore the angle under BAG is given, and half of it is each of those under ADG, AGD, each of those under ADG, AGD is therefore given; and the remaining angle under DAG is therefore given; the AGD triangle is therefore given in form; a ratio of AG to GD is therefore given. And since the angle under ADG is given, let each of those under DEG, AZG be equal to it. And since the angle under BDG is equal to the angle under DEG, and the angle under ABG is common being that of the DBE triangle and that of the DBG, the remaining angle under BDE is therefore equal to the remaining angle under BGD; the BDE triangle is therefore equiangular to the DBG triangle; it is therefore as EB is to BD, so DB is to BG; the area under EB, BG, that is, the area under EGB together with that from GB, is equal to that from BD, that is, to that from both BAG; for DA is equal to AG; the area under EGB together with that from GB is therefore equal to that from both BAG; the area from both BAG exceeds that from BG by the area under BG</p>
+<p>I say therefore, that a ratio of the area under BGE to the ABG triangle is given.</p>
+<p>For since the angle under BDE is equal to that under BGD, and the angle under ADG is equal to that under AGD, the remaining angle under GDE is therefore equal to the remaining angle under AGB. And the angle under DEG is also equal to that under AZG; the remaining angle under ZAG is therefore equal to the remaining angle under DGE. The AZG triangle is therefore equiangular to the DEG triangle; therefore as GA is to AZ, so DG is to GE; and by alternation, as GA is to DG, so AZ is to GE. And a ratio of AG to GD having been given, a ratio of AZ to GE is therefore also given.</p>
+<p>Let AH be a perpendicular from A to BG.</p>
+<p>And since the angle under AZG is given, and the angle under AHZ is also given, and the remaining angle under HAZ is therefore given; the AHZ triangle is therefore given in form; a ratio of ZA to AH is therefore given. And a ratio of ZA to GE is given; and a ratio of AH to GE is therefore given; so that also a ratio of that under AH, BG to that under BG, GE is given. And a ratio of that under AH, BG to the ABG triangle is given; and a ratio of that under BG, GE to the ABG triangle is therefore given; and that under BG, GE is that by which the area from both the BAG exceeds the area from the BG; therefore that area, in ratio to the triangle, is given.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop LXVIII. Otherwise.</head>
+<p>Let the straight line K be given.</p>
+<p>and since a ratio of A to B is given, let that of K to L be the same as it; and a ratio of A to B is given; therefore also a ratio of K to L is given. And K having been given; therefore also L is given. Again, since a ratio of GD to EZ is given, let that of K to M be the same as it; therefore also a ratio of K to M is given; and K having been given; therefore also M is given. And L is also given; therefore a ratio of L to M is given. And since A is equiangular to B, A therefore has to B the ratio composed from the sides, that is, from that which GD has ratio to EZ, and HG to HE. But indeed K also has to L the ratio composed from that which K has to M and M to L; therefore the composed ratio from that which GD has to EZ and HG to HE is the same as that composed from that which K has to M and M to L, of which the ratio of GD to EZ is the same as the ratio of K to M; it remains therefore that the ratio of HG to HE is the same as that of M to L. And a ratio of M to L is given; therefore also a ratio of HG to EH is given.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad pro LXXX. Otherwise.</head>
+<p>Let the triangle ABC be, having the angle at A given, and let the ratio of that which is under BA, AC to that from CB be given; I say, that the triangle ABC is given in form.</p>
+<p>For since the angle under BAG is given, that which is greater than that from BC by the sum of both BAG is such that that area has a given ratio to the triangle BAG. Let the area be D which is greater than that from BC by the sum of both BAG; therefore a ratio of the area D to the triangle ABC is given. And of ABC to that which is under BAG a ratio is given because the angle under BAG is given; and therefore of the area D to that which is under BAG a ratio is given; and of that which is under BAG to that from BC a ratio is given; and therefore of D to that from BC a ratio is given; and being compounded, a ratio of the area D together with that from BC to that from BC is given. But the area D together with that from BC is the sum of both BAG; therefore a ratio of the sum of both BAG to that from BC is given; so that also of the sum of both BAG to BC a ratio is given. And the angle under BAG is given; therefore the triangle ABC is given in form.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<div type="textpart" subtype="subsection" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1:18">
+<p>If two straight lines given enclose an area in a given angle, and that from the greater be given as greater than that from the lesser, then each of them will be given.</p>
+<p>For let two straight lines AB, BC given enclose the area AG in a given angle under ABC, and let that from AB be given as greater than that from BC; I say, that each of AB, BC is given.</p>
+<p>For since that from AB is given as greater than that from BC, let the given area under AB, BD be subtracted; therefore the remaining area under BA, AD is equal to that from BC. And since the area under AB, BC is given, and also the area under AB, BD is given, a ratio of the area under AB, BD to the area under AB, BC is given. And as the area under AB, BD is to the area under AB, BC, so is DB to BC; therefore a ratio of DB to BC is also given; therefore a ratio of that from DB to that from BC is also given. And since that from CB is equal to the area under BA, AD, a ratio of the area under BA, AD to that from DB is also given; and therefore a ratio of four times the area under BA, AD together with that from DB to that from DB is given. But four times the area under BA, AD together with that from DB is that from both BA, AD; therefore a ratio of that from both BA, AD to that from DB is also given; therefore a ratio of both BA, AD to DB is also given. And by adding both BA, AD together with DB, that is, two of AB to BD, a ratio is given; and therefore a ratio of AB to BD is given. And since a ratio of DB to BC is given, a ratio of AB to BC is therefore given. And since a ratio of AB to BD is given, and as AB is to BD, so is that from AB to the area under AB, BD, a ratio of that from AB to the area under AB, BD is therefore also given. And since the area under AB, BD is given—for it is subtracted having been given—that from AB is therefore also given; therefore AB is given. And a ratio of AB to BC is given; therefore BC is also given.</p>
+</div>
+<div type="textpart" subtype="subsection" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1:18">
+<head>Lemma of the above.</head>
+<p>How is the rectangle under ABC given, the angle under ABC being obtuse? Let BD be a perpendicular from the point B, and let CD be projected onto Θ, and let the rectangle BDΘA be completed; it is therefore equal to AG. And let DB be projected onto Ζ, and let BZ be equal to BC, and let the rectangle AZ be completed. Since therefore the angle under ABC is given—for it is obtuse—and also the angle under ABD is given—for it is right—the remaining angle under DBΓ is therefore given. And the angle Δ is right; the remaining angle Γ is therefore given; the triangle BGD is therefore given in form; a ratio of ΔB to BC is therefore given. And BC is equal to BZ; a ratio of ΔB to BZ is therefore also given; so that a ratio of BΘ to ZA is also given. And BΘ is equal to AG; a ratio of AG to AZ is therefore given. And AG having been given, AZ is therefore also given, that is, the rectangle under ABZ, that is, the rectangle under ABC.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XCΙ. Otherwise.</head>
+<p>Let the center of the circle be E, and let DE be joined and produced to A. And since each of E, D is given, ED is therefore given; and let also the circle ABZ be placed; each of A, Z is therefore given. And Δ is also given; each of AD, DZ is therefore given; the area under ADZ is therefore given; and it is equal to the area under BD, DG; the area under BD, DG is therefore also given.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop XCIII. Otherwise.</head>
+<p>Let AG be produced to E, and let GE be equal to BG, and let EB and BD be joined.</p>
+<p>since the angle under AGB is double each of the angles under AGD and GBE, the angle under GBE is therefore equal to the one under AGD, that is, to the one under ABD. Let the angle under ABG be common; the whole angle under DBG is therefore equal to the whole angle under ZBE. And the angle under GAB is also equal to the angle under GDB; the remainder under GEB is therefore equal to the remainder under DGB; the triangle EAB is therefore equiangular to the triangle GDB; therefore, as EA is to AB, so GD is to DB; and EA is the sum of AG B; therefore, as the sum AG B is to AB, so GD is to BD; and proportionally, as the sum AG B is to GD, so AB is to DB; and the ratio of AB to DB is given; for each of them having been given; therefore the ratio of the sum AG B to GD is also given.</p>
+<p>and since the triangle EAB is equiangular to the triangle ZBD, therefore, as EA is to AB, so BD is to DZ; and EA is the sum of AG B; therefore, as the sum AG B is to AB, so BD is to DZ; therefore the rectangle under the sum of AG B and ZD is equal to the rectangle under AB and BD; and the rectangle under AB and BD is given; for each of them having been given; therefore the rectangle under the sum of AG B and ZD is also given.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1799.tlg008.kit-eng1">
+<head>Ad prop. XCIII. Otherwise.</head>
+<p>Let AG be produced to Z, and let GZ be equal to BA, and let BD, DG, DZ be joined.</p>
+<p>since BA is equal to GZ, and DB is equal to DG, then the two AB, BD are equal to the two ZG, GD, each to its corresponding one; and the angle under AED is equal to the angle under DGZ, because the quadrilateral ABDG is in a circle; therefore the base AD is equal to the base DZ, and the triangle ABD is equal to the triangle GDZ, and the remaining angles will be equal to the remaining angles, under which the equal sides lie; therefore the angle under BAD is equal to the angle under DZG; and the angle under BAD is given; therefore the angle under DZG is also given. And the angle under DAZ is also given; therefore the triangle ADZ is given in form; therefore the ratio of ZA to AD is given; and AZ is the sum of BAG because GZ is equal to BA; therefore the ratio of the sum of BAG to AD is given.</p>
+<p>and in the same way as before we shall show, that that which is given under the sum of BAG and ED is given.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

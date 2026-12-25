@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>De Bospori Navigatione (development)</title>
+<author>Dionysius of Byzantium</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0083.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 210 source words in 1 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="210"/><measure type="passages" quantity="1"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>                            
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Karl Müller</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0083">Dionysius of Byzantium</author>                  
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1861</date>
+                            </imprint>                            
+                            <biblScope unit="volume">2</biblScope>                            
+                        </monogr>
+                        <ref target="https://archive.org/details/bub_gb_63VfAAAAMAAJ/page/n69/mode/2up">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0083.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0083.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 5eabf8ad799db419df6e8a21973c282cd92f30f8e14f71988c21e644a56983b3, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                
+                <cRefPattern n="fragment" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts fragment(s)</p>
+                    
+                </cRefPattern>
+         
+            </refsDecl>
+            
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units bcaf10a3120ea407, chunks 46d04d2ca6d398f8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0083.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg0083.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="fragment" n="1" xml:base="urn:cts:greekLit:tlg0083.tlg003.kit-eng1">
+<head>DIONYSIUS OF BYZANTIUM'S BOSPORUS NAVIGATION</head>
+<p>If it happened only that for those sailing back into the Euxine Sea and that which is called its Strait the sight were at once pleasant and marvelous, the discourse concerning the things seen would otherwise be difficult; for indeed the whole is rendered marvelous by the sight presenting itself, both according to the proximity and narrowness of the crossing and the mixing of the sea with the mainland on both sides through a short distance and the shallow overflow of gulfs and harbors, under which the current is no less easy than it is sheltered, the greater part descending, and there are times when it returns by predominance, and the passage of the capes entering as they unfold past one another and those departing from the straight course loosen the violence of the current; but since the hearing is provided no less than the sight, it seemed necessary to me to write concerning these things, so that for those who have seen them nothing may be lacking of the complete and most perfect history, and those who have not beheld them may at least have heard about them. The beginning both of this discourse and of the nature of the places is the Euxine Sea, the greatest in size of the others, unless it be equaled by the outer sea. Only the Maeotis lake overflows above it, which tradition handed down from ancient memory has called the mother and nurse of the Pontus. Its perimeter is two thousand stadia, and its boundary is the Tanais river, the border of the two continents.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

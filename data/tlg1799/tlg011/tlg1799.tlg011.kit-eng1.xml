@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg011.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Johan Ludvig Heiberg</name>
+                                </persName>
+                            </editor>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <date>1895</date>
+                            </imprint>
+                            <biblScope unit="volume">7</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/details/euclidisoperaomn07eucluoft/page/284/mode/2up?">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg011.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1799.tlg011.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 7fe955cca381714b64fb161b71d6e79f65c3995e98bd08c8bce2feda82dcbad1, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg011.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="pr" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<p>Sight is to be a straight line, of which all the middle parts are added to the ends.</p>
+<p>All things seen are seen according to a straight line.</p>
+<p>When a mirror is placed in a plane and some height is observed, which is perpendicular to the plane, they become proportional, as the straight line between the mirror and the observer is to the straight line between the mirror and the perpendicular height, so the height of the observer is to the height perpendicular to the plane.</p>
+<p>In mirroring planes, when the place is reached at which the perpendicular falls from the thing seen, the thing seen is no longer seen.</p>
+<p>And in convex mirrors, when the place is reached through which from the thing seen it is led to the center of the sphere, the thing seen is no longer seen. The same thing happens also in concave mirrors.</p>
+<p>If something be cast into a vessel and takes a distance such that it is no longer seen, if water be poured in while the same distance exists, the thing cast in will be seen.</p>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>I.</head>
+<p>From planes of mirrors, and convex and concave, the sights are reflected at equal angles.</p>
+<p>Let the eye be B, a plane mirror AG. And let a sight BK be carried from the eye and be reflected onto D. I say then that the angle E is equal to Z. Let BG, DA be drawn perpendicular to the mirror. Therefore it is, as BG is to GK, so DA is to AK; for this was contained in the definitions. Then the triangle BGK is similar to the triangle DAK. Therefore the angle E is equal to the angle [Z]; for similar triangles are equiangular.</p>
+<p>Let now AKG be a convex mirror, and the sight BK reflected onto D. I say that the angle E, Theta is equal to Z, Lambda. I have placed a plane mirror NM; therefore the angle E is equal to Z. But also Theta to Lambda; for MN touches. Therefore the whole E, Theta is equal to the whole Lambda, Z.</p>
+<p>Let now again AKG be a concave mirror, and the sight BK reflected onto D. I say that the angle E is equal to Z. For when a plane mirror is placed, the angle Theta, E becomes equal to Z, Lambda; and also Theta is equal to Lambda; therefore the remaining E will be equal to Z.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>2.</head>
+<p>Upon whatever of the mirrors a sight may fall making equal angles, it will be reflected back through itself.</p>
+<p>let AG be a plane mirror, and B the eye, and let the sight BK have fallen making equal angles the E, Z to Theta. I say that the reflected BK will come back upon itself, that is, onto B. For if it did not, but if possible, let it come onto D. And since the sights are reflected in equal angles, the angle E is equal to Theta, and the angle E, Z was also shown to be equal to Theta. Therefore the angle E, Z will be equal to the angle E, the greater to the lesser; which is impossible. Therefore BK will be reflected back through itself. And the same proof would be applicable to the convex and the concave mirrors.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>3.</head>
+<p>Toward whichever of the mirrors a falling sight makes unequal angles, it will be reflected neither through itself nor upon the lesser angle.</p>
+<p>let AKHG be a plane mirror, and let the sight BK fall making angle Z greater than Theta, Lambda. I say that the BK, being reflected, will be reflected neither through itself nor upon the Theta, Lambda angle. For if indeed it should come upon B, angle Z will be equal to Theta, Lambda; which is absurd; for it is assumed to be greater. But if through D, angle Z will be equal to Theta; but it is greater. Therefore BK will be reflected upon the greater angle Z; for it is possible from the greater to subtract that which is equal to the lesser. And the same proof is applicable to the convex and concave ones.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>4.</head>
+<p>The sights reflected upon plane and convex mirrors will neither coincide with one another nor will they be parallel.</p>
+<p>Let AG be a plane mirror, and let the eye be B, and let the reflected sights be BGD, BAE. I say that GD, AE are neither parallel nor do they coincide upon D, E. For since angle Theta is equal to it, and K to M, and Z is greater than K because the exterior is in the BAG triangle, Theta would also be greater than M. Therefore GD is not parallel to AE, nor do they coincide upon E, D.</p>
+<p>Let again AZG be a convex mirror, and let the eye be B, and let the reflected sights be BZD, BHE. I say that ZD, EH are neither parallel nor do they coincide upon E, D. For let the straight line HZ be joined and let it be extended on both sides. Since K, Theta is equal to L because of being reflected in equal angles, L, M would be greater than K. And K is greater than N, Xi, and N, Xi is greater than O, Pi; for Xi itself is equal to O, Pi; therefore L, M is greater than O, Pi. Therefore L, M is greater than O by much. Therefore the straight lines ZD, HE do not coincide nor are they parallel.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>e'.</head>
+<p>In concave mirrors, if you place the eye either at the center or on the circumference or outside the circumference, that is, between the center and the circumference, the reflected sights will coincide.</p>
+<p>let AGD be a concave mirror, and let B be the center of the sphere, and let the eye be situated at B, and let sights BA, BG, BD fall from B toward the circumference. Therefore the angles at the points A, D, G are equal; for they are of a semicircle. Therefore the reflected sights will be reflected back through themselves, BA, BG, BD, for this has been demonstrated. So that they coincide at B.</p>
+<p>let again AGB be a concave mirror, and let the eye be B, and let it be situated on the circumference thereof, and let sights BG, BA fall from B, reflecting upon the points D, E. Since the segment AGB is greater than the segment BG, the angle Z is greater than the angle. And that of K is therefore greater. Therefore Z is greater than Theta, K. Therefore the remaining L is smaller than M; and much more so than N. Therefore GD, AE will coincide at Xi; similarly it will be shown even if the eye falls outside the circumference, as in the following theorem.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>6.</head>
+<p>In concave mirrors, if you place the eye between the center and the circumference, at times the reflected sights will coincide, and at other times they will not coincide.</p>
+<p>let the concave mirror be AG, and its center be D, and let the eye B be situated between the center and the circumference, and let the sights BA, BG be reflecting upon H, Z, and let the sights AT, GK be projected as far as the mirror. Now AT is either greater than, or equal to, or smaller than GK. If therefore the sight AT is equal to the sight GK, the circumference AGT is also equal to the circumference GTK. So that the angle M is also equal to X; for the angles of equal circumferences are equal to one another. And the angles M, L are therefore equal to N, X because of the reflection. And the remaining O is therefore equal to P. Therefore R is greater than O. For since the angle R is greater than P because of being outside, and P is equal to O, then R is therefore greater than O. Let the under ORZ be common. The GZ, AH will therefore coincide as upon H, Z. The same will be the case even if the sight AT is greater than GK; for the angles L, M will be greater than N, X, and P will be greater than O and R will be greater than O. But if the straight line AT is smaller than GK, for the same reasons the angle O will be greater than P. And that of P is also greater. Nothing therefore prevents R from being equal to O or smaller than O, and AH not coinciding with GZ. It is evident, however, that whether the circumference AT be greater than GK, or whether it be equal, the coincidence of the reflections will not happen either on the circumference of the circle or outside, but only inside.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>7.</head>
+<p>Heights and depths are seen reversed from plane mirrors.</p>
+<p>Let the height be AE, and the mirror plane be AL, and the eye be B, and the sights be BG, BD reflecting upon E, K. Therefore it appears, the sights having been extended in a straight line, that E, being above, is upon Theta, being below, and K, being below, is upon Z, being above. So they are reversed in the imagination.</p>
+<p>Let again the depth be EA, and the mirror plane be AG, and the eye be D, and the sights be DG, DB reflecting upon E, Z. Similarly, the sights having been extended upon Theta, K, it will appear that E, being below, is upon Theta, being above, and Z, being above, is upon K, being below.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>8.</head>
+<p>Heights and depths are seen reversed from convex mirrors.</p>
+<p>Let the height be AE, and the mirror convex be ADG, and the lines of sight be BD, B reflecting upon E, Theta. It has been demonstrated that they will not coincide. The remaining things are similar to those in the planes.</p>
+<p>Let again the depth be AE, and the mirror convex be AG, and the eye be B, and the lines of sight reflecting upon E, Theta be BGE, BDTheta. The remaining things are as in the planes.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>9.</head>
+<p>Lateral lengths from plane mirrors appear just as they are in truth.</p>
+<p>let the eye be B, and a lateral length be DE, and the mirror be AG. therefore, when the sights have been reflected, D appears upon A, and E upon G, and it is thus in the appearance, just as it also is in truth, the nearer thing nearer, the more distant thing more distant.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>11.</head>
+<p>The lateral lengths from convex mirrors are, as is truly the case, and as it appears.</p>
+<p>let the length be ED, and the eye be B, and the mirror be convex AG, and the sights be reflected upon the E, D. And the other things are the same.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>11.</head>
+<p>Heights and depths from concave mirrors, those which are within the coincidence of the sights, appear inverted as in plane and convex mirrors; but those which are outside the coincidence, as they are, so they appear.</p>
+<p>let the concave mirror be AG, and the eye be B, and the reflected sights be BA, BG, and their coincidence upon Z, and height be both DE and KN, and KN within the coincidence of Z, and DE outside the coincidence. Therefore, the sights having been projected as in plane and convex mirrors, K appears upon M, and N upon L, so that it appears inverted. Again, regarding the height outside the coincidence, D appears upon H, and E upon Theta, as it is, so it appears.</p>
+<p>again let depth be DE and KTheta, and the mirror be concave AG, and the eye be B, and the sights be reflected and coinciding according to Z. Therefore, the sights having been projected, similarly K, Theta appear inverted, K according to G, and Theta according to A, as in plane and convex mirrors; and D, E, as they also are, E below according to A, and D above according to G.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>12.</head>
+<p>The lateral lengths from concave mirrors, so much as lie within the coincidence of the sights, appear just as they are, and so much as are outside, inverted.</p>
+<p>For let there be lateral lengths ED, TK, and a concave mirror AG, and an eye B, and sights being reflected and coinciding according to H be those BAΔ, BGE, and let the lateral length TK be within the coincidence of H, and DE outside. Therefore, T and K appear according to nature, as in plane and convex mirrors, and E and Δ inverted; for Δ appears upon A, and E upon G.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>13.</head>
+<p>It is possible through more than one plane mirror to see the same thing.</p>
+<p>Let that which must be seen be A, and the eye be B, and three mirrors be GE, ED, DZ. Let BG be drawn perpendicular from B to the mirror GE, and let BG be equal to GS. And again let AZ be drawn perpendicular from A to the mirror DZ, and let ZT be equal to AZ, and let TK be drawn perpendicular from T to the mirror ED, and let KL be equal to TK, and let LMXS be joined from L to S, and from M to T let MRT be joined, and let AR and BX also be joined. Since therefore BG is equal to GS, and the angles at G are right, then the two lines BG, GF are equal to the two lines SG, GF respectively, and the angle under BGF being right is equal to the angle under SW being right, and the remaining angles will be equal to the remaining angles under which the equal sides subtend, namely the angle at B to the angle at S, and the angle to T. But T is equal to N, for they are vertical; so that the angle N is also equal to the angle X. Therefore the sight BX will be reflected to M. Again since TK is equal to KL, and the angles at K are right, the angle O is equal to the angle P. Therefore the same sight BXM is reflected to R for the same reasons, and to A because the angle under ZRA is equal to the angle under ERM, similarly by the remaining proofs. Therefore the sight from the eye B sees A through the three mirrors being plane, GE, ED, DZ.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>14.</head>
+<p>And it is also possible, through as many plane mirrors as one may appoint, to see the same thing; but it is necessary that according to the number of the mirrors an equilateral and equiangular polygon be constructed having two more sides than the mirrors.</p>
+<p>For let that which is to be seen be A, and the eye be B, and let AB be joined, and from AB let an equilateral and equiangular polygon be described having two sides more than the mirrors; and let the polygon be ABD; and let the center of the circle described about the polygon be taken as Theta, and from it let Theta Gamma, Theta Epsilon, Theta Delta, Theta B, Theta A be joined to the angles, and let plane mirrors be placed perpendicular to those joined. Since therefore the angle Zeta Lambda is equal to Nu Kappa, for each is right; of which Nu is equal to Lambda, the remaining Zeta is therefore equal to Kappa. So that the reflection of the sight B Gamma will be upon Delta; for reflections occur through equal angles. Similarly also the angles at the points Delta, Epsilon will be shown to be equal to those at the mirrors. Therefore the sight from the eye B, having been reflected and falling upon all the mirrors, will arrive at A.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>15.</head>
+<p>And it is possible also through convex mirrors and through concave ones to see the same thing.</p>
+<p>For let it be necessary to see A, and let the eye be B, and similarly let an equilateral and equiangular polygon ABGDE be drawn, and at the points G, D, E let there be plane mirrors, from which A is seen, as has been demonstrated, and let concave or convex mirrors be placed against these according to the contacts of the sights. Therefore Z is equal to Theta, and K is equal to L; the whole KZ is therefore equal to ThetaL. The sight will therefore be reflected from the convex mirror at G upon D and from D upon E and from E upon A. It is evident then that even when all are convex or concave and mixed, it is possible to see the same thing.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>20.</head>
+<p>In plane mirrors each of the things seen is seen according to the perpendicular from the thing seen.</p>
+<p>let the plane mirror be GD, and the eye be B, and the thing seen be A, and let the perpendicular from the thing seen upon the mirror be AG. now since it was assumed among the appearances that when the place of G is occupied A is not seen, then A will be seen in a straight line by AG. but indeed he will also see in a straight line by BD; therefore according to E; for it was assumed to us the straight, of which the middle is added to the ends; so that AE and BE will be straight.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>17.</head>
+<p>In convex mirrors each of the things seen is seen according to the straight line led from the thing seen to the center of the sphere.</p>
+<p>let the convex mirror be GD, and the eye be B, and the sight be BD reflected upon A, and let A be seen, and let the center of the sphere be Z, and let AZ be joined, and let the sight BD be extended to E. now since it was assumed among the appearances that when G is occupied A is not seen, then it will be seen in a straight line by AG according to the coincidence of the sight BD and of AG upon E, as in the case of the planes.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>18.</head>
+<p>In concave mirrors each of the things seen is seen according to the straight line led from the thing seen to the center of the sphere.</p>
+<p>let the concave mirror be GD, and the reflected sight be BG upon the thing seen A, and let the center of the sphere be E, and let a straight line be joined and extended from A to E. now since it was assumed among the appearances that when the place of D is occupied A is not seen, so that it appears in a straight line by AE, it will therefore be seen according to the coincidence of the straight line AD and of the sight BG according to Z.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>19.</head>
+<p>In flat mirrors the right things appear left and the left things right, and the image is equal to the thing seen, and the distance from the mirror is equal.</p>
+<p>let the flat mirror be AG, and the eye be B, and the sights be BA, BG reflected upon the E, D, and let the thing seen be the ED, and from the E, D upon the mirror let the perpendiculars EZ, DTheta be led and extended, and let the sights BG, BA also be extended and let them coincide with the perpendiculars according to the K, L, and let LK be joined. now the E appears upon the K, and the D upon the L; for this was demonstrated. the left things therefore appear right and the right things left. and since the angle under the KGZ is equal to that under the ZIE, and the [angles] at Z are right, the ZK would also be equal to the ZE. for the same reasons and the DTheta to the ThetaA. equal therefore is the distance, which the ED is distant from the mirror, to that which the image the KL is distant. and the thing seen the ED is equal to the image the KL because the EZ is equal to the ZK, and the DTheta to the ThetaL, and the ThetaZ is common and right.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>20.</head>
+<p>In convex mirrors the left things appear right and the right things left, and the image has a lesser distance from the mirror.</p>
+<p>Let AG be a convex mirror, and T the center of the sphere, and B the eye, and BA, BC the visual rays reflecting upon D, E, and DE the thing seen; and let TD, TE be drawn from the center T upon D, E, and let the visual rays be projected upon Z, H, and let the image ZH be joined. Therefore D appears upon H, and E upon Z. The right things therefore appear left and the left things right. I say that EL is greater than LZ. For let RAK be drawn through A touching the circumference. Since therefore BA, AE make equal angles to the circumference because of the reflection, KAR touches if the angle under EAZ were divided in two. And the K angle is obtuse; therefore EK is greater than KZ, and much more EL than LZ. Therefore the image ZH is distant from the mirror by a lesser amount, and the thing seen ED by a greater.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>21.</head>
+<p>In convex mirrors the image is smaller than the things seen.</p>
+<p>For let the AOG be a convex mirror, and the B be an eye, and the reflected visual rays be the BA, BG upon the D, E. Therefore from the convex mirror the ED is seen in the angle under ABG. Let there now lie a plane mirror AG touching the visual rays at the A, G. Therefore the visual ray intending to see the E from the plane mirror is not the BAE; for it does not make equal angles toward the plane mirror. Nor indeed will it be reflected between the A, G. For let it be reflected, if possible, and let the BZE be a visual ray. Then the H angle is equal to the Theta because of the reflection. But the Theta is greater than the NI, and the M greater than the H; so that the M is also greater than the NI; which is impossible. For the I itself is greater than the M; for it is equal to the whole [angle] toward the circumference. Therefore it will be reflected outside the A. Let it be reflected and let the BKE be [the ray]. Similarly also the BLD will fall outside. Therefore the ED is seen from the plane mirror under a greater angle, that which is contained by KBL, than from the convex. But it was shown to be equal appearing in the plane mirror. It is evident therefore that from the convex mirror the image appears smaller than the thing seen.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>22.</head>
+<p>In convex mirrors, the images appear smaller from the smaller mirrors.</p>
+<p>let there be a sphere AG indeed greater, and EL smaller, about the same center Th, and let the eye be B, and let BAT be joined, and let the sight BGD be reflected from the sphere. I say that the sight which will be reflected from the smaller sphere toward D will neither fall through G nor outside it; for let it fall first, if possible, through G and let it be reflected from the smaller sphere toward D and let BED be, and let it be joined from Th toward G and let it be projected toward K. Now ThGK cuts in half the angle under BGD because of the BGD making equal angles toward the circumference because of the reflection. And for the same reasons also that which is joined from Th toward E and projected cuts in half the angle under BED. Let it cut and let THEZ be. Since the angle contained by BGD is greater than that under BED, and the half of the half is greater, the angle under BGK than that under BEZ. But it is also smaller; which is impossible. Therefore the reflected sight from the smaller sphere will not come through G.</p>
+<p>But let the same things be assumed again, and let the sight reflected from the smaller sphere, the BED, fall outside of G, and let the BE cut the larger sphere according to Z. Now the sight reflected from Z, the BZK, will not coincide with the GD, for this has been demonstrated. Let it therefore coincide with the ED according to K. Thus the BZK sight reflected from the larger mirror sees the K, and the same BEK reflected from the smaller mirror sees the same K; but this was shown above to be impossible. Therefore the reflected sight from the smaller mirror toward the D will fall between G and A. And similarly it will be shown that that from the other part does the same. Thus the angle occurring at B is observed under a smaller angle from the smaller mirror than from the larger. Therefore the image appears smaller from the smaller mirror.</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>23.</head>
+<p>In convex mirrors the images appear convex.</p>
+<p>let the mirror AG be convex, and the eye be E, and the reflected sights EA, EG be upon the D, B, and the ZE reflected by itself be upon the E. Now of the sights, the furthest are the greatest in length, and those in the middle are the least, such as the EZ. Therefore the E appears rather closer to the mirror, and the B and the D further away. So that the whole appears convex.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>24.</head>
+<p>In concave mirrors, if the eye is placed upon the center, the eye alone is seen. Let the concave mirror be ADG, and its center be B, and the sights be BA, BG, BD. Therefore the angle E is equal to Z. The reflected sight BG will therefore come upon the B. And likewise also the remaining ones. Therefore the B alone is seen.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>25.</head>
+<p>In concave mirrors, if you place the eye upon the circumference or outside the circumference, the eye is not seen.</p>
+<p>Let the AG B be a concave mirror, and let the eye B lie upon the circumference of it, and let the sights BA, BG fall upon it and be reflected. Therefore the MT angle is greater than the K, and the EL than the Z. So the BA, BG sights will not be reflected upon the B eye. For if they were reflected toward the eye, the angles at the A, G would become equal. And it will be shown that even if the eye be outside the circumference, the same things happen, that is to say, the not being seen of the eye because the reflections do not happen upon it.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>26.</head>
+<p>In concave mirrors, if having projected a diameter of the sphere from the center you raise perpendiculars and place the eye in the other part, nothing of those in the same part in which the eye is shall be seen, that is to say, neither those upon the diameter nor those outside the diameter.</p>
+<p>Let the AGD be a concave mirror, and let the AD be a diameter of the sphere, and let the ZG have been raised from the center Z perpendicular to the AD, and let the B be an eye, and the BE a sight. Therefore the BE, being reflected, will come neither upon the B nor upon the Z; for it is reflected in equal angles. It will therefore come as the ETH. Similarly also if the eye falls inside, where the TH is, or upon the diameter, where the M is, the sights THK, MN, being reflected, will come as the KL, NX. Therefore nothing of those in the same part where the eye is is seen, neither of those upon the diameter nor of those outside the diameter.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>27.</head>
+<p>In concave mirrors, if the eyes are placed upon the diameter equidistant from the center, neither of the eyes will be seen.</p>
+<p>Let the AGD be a concave mirror, and let the AD be a diameter, and let the Z be the center, and let the ZG be perpendicular, and let the B, E be eyes equidistant from the center, and let the BG be a sight. Therefore, being reflected, it will come upon the E; for it is reflected in equal angles. And no other will come reflected from the B upon the E. For if it comes as the BT, let the TE, TZ be joined; then the line under BTE will be bisected by the ZT, and it will be proportional as the BT is to TE, the BZ is to ZE; which is impossible; for the BT is greater than the TE, but the BZ is equal to the ZE. Therefore none will come reflected from the B upon the E. One sight therefore only will be reflected on each of the B, E eyes, and the E will not be seen; for the BG being cast out will not coincide with the BD upon the G, D parts, whereas each was appearing according to the coincidence alone of the things seen; nor will the EG coincide with the EA upon the G, A parts; for in concave mirrors each of the things seen is seen according to the straight line led from the thing seen into the center of the sphere.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>28.</head>
+<p>In concave mirrors, if, having bisected the line from the center and having led a perpendicular, you place the eyes equidistant from the line from the center, placing them either between the diameter and the perpendicular or upon the perpendicular itself, neither of the eyes is seen.</p>
+<p>Let the concave mirror be AGD, and the diameter be AD, and the center be K, and let the perpendicular KG be bisected at P, and let EPZ be perpendicular to it, and let the eyes B, Theta be situated between the diameter AD and the EZ in parallel lines EZ, BTheta equidistant from KG, and let the sight BG be reflected upon Theta, for it makes equal angles with the circumference because ZE is parallel to BTheta and BN is equal to NTheta. And let KB, KTheta, having been joined, be projected, and let GB also be projected upon Phi. And since BG is greater than BK, the angle Rho is greater than Iota. So that also the angle under GBTheta is greater than the angle under ThetaBK, that is, than the angle under BThetaK. Therefore BG will not coincide with KTheta. Therefore Theta will not be seen, for it is seen according to the coincidence of BG, KTheta.</p>
+<p>Let the same things be as above, but let the eyes B, Theta be upon the line bisecting and perpendicular to the line from the center upon AD. Since therefore BG is equal to BZ, and GTheta is equal to ZTheta, BG would be parallel to ZTheta. Therefore the sight BG will not coincide with the line from the center upon the thing seen, that is, with ZTheta, upon the Theta parts. So that the eye Theta is not seen; for it was seen according to the coincidence of BG, ZTheta.</p>
+<p>Let the same things be again, but let the eyes B, G lie above the bisection, being equidistant from the ZA from the center. I say then that B, G appear, and the right things left and the left things right, and the image greater than the face, and the image having a greater distance from the mirror. For let BA be a reflected sight, and let ZB, ZG be joined from the center upon B, G, and let BA be extended. Since therefore N is a bisection, BZ is greater than BA and angle K is greater than E. But K is equal to D; therefore D is also greater than E. Therefore ZB, GA, having been extended, will coincide. Let them coincide at P. For the same reasons also BA, ZG will coincide at Th. Therefore G will be seen at Th, and B at P, and the right things appear left, and the left things right. But indeed ThP is also greater than BI, for they are parallel. Therefore the image appears greater and greater as it is distant from the mirror; for MA is greater than AL.</p>
+<p>If however the eyes be placed outside the diameter, the right things appear right and the left things left, and the image smaller than the face and in the middle of the face and the mirror.</p>
+<p>For let the eyes be B, G, and let Z be the center of the mirror, and let AZD be perpendicular to the diameter, and BG perpendicular to this, and let AG be equal to AB. And let the sight BD be reflected upon G and through the center be BZK, GZE, and from E, K let KE be joined. Consequently, B is seen upon K, and G upon E. Therefore the right things appear right and the left things left, and the image EK is smaller than the face BG; for EK is parallel to BG; and the image is seen in the middle of the mirror and the face.</p>
+<p>But when the face is withdrawn, the image appears still smaller. For let MN be a face the same as BG, situated away from BG lying similarly. Consequently, that which is joined from M upon the center Z and projected will fall above K as L, and that from N upon Z above E as Th. Therefore MN is seen as ThL. And ThL is smaller than EK and nearer to the mirror.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>104.</head>
+<p>It is possible for a mirror to be constructed such that in the same there appear multiple faces, some larger, and some smaller, and some nearer, and some further away, and of some the right parts right, and the left parts left, and of others the left parts right, and the right parts left. For let AM be a plane. Therefore in this there could be mirrors convex such as AOG, TRK, and concave such as GDE, ZHT, and plane such as EZ, LM. When the face is placed where N is, it appears from the planes the images equal and equally distant, and from the convex smaller and further distant, and from the concave in every other way, as has been demonstrated.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg1799.tlg011.kit-eng1">
+<head>11.</head>
+<p>From concave mirrors placed toward the sun, fire is ignited.</p>
+<p>Let ABC be a concave mirror, and EZ the sun, and Theta the center of the mirror, and let the line Delta Theta, having been joined from some point Delta upon the center Theta, be extended to B, and let the ray Delta Gamma fall upon it and be reflected to K. It will indeed be reflected above the center Theta; for the angle Pi at the circumference is smaller than the remaining angle of B Gamma Delta at the circumference. And let the circumference AB be equal to B Gamma, and let another ray Delta A fall from Delta. It is therefore evident that the ray A Delta, being reflected, will fall upon K because the circumference AB is equal to B Gamma. Similarly it will be shown that all those falling from Delta upon the mirror and taking equal distances will converge at Theta above Theta.</p>
+<p>Let again ABC be a concave mirror, and Delta E Zeta the sun, and from some point E let E Theta B be through the center Theta, and from others [through] Delta, Zeta let there be Delta Theta Gamma and Zeta Theta A. Have we not demonstrated that the rays from E converge upon themselves because the angles Pi, Rho are equal; for they are diameters; and those from Zeta because the angles K, Lambda are equal, and those from Delta upon Delta Gamma because the angles Nu are equal. That all of them are reflected upon themselves is evident; for being from the center they make semicircles, and the angles of the semicircles are equal; therefore the reflections occur through equal angles; so they are reflected upon themselves. All therefore converge from all points upon those [rays] through the center and in the center. Therefore, from these rays being heated, fire is collected around the center. So that if tow be placed here, it will be ignited.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

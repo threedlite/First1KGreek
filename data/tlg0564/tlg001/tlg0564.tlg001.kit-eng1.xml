@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>De renum et vesicae affectionibus (development)</title>
+<author>Rufus of Ephesus</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0564.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 7,049 source words in 31 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="7049"/><measure type="passages" quantity="31"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+        <monogr>
+          <author>
+            <persName>Rufus of Ephesus</persName>
+          </author>
+          <title xml:lang="fre">Oeuvres de Rufus d'Éphèse</title>
+          <editor>Charles Daremburg</editor>
+          <editor>Émile Ruelle</editor>
+          <imprint>
+            <pubPlace>Paris</pubPlace>
+            <publisher>Imprimerie Nationale</publisher>
+            <date>1879</date>
+          </imprint>
+        </monogr>
+        <ref target="https://archive.org/details/b21948902/page/n66/mode/1up?view=theater">Internet Archive</ref>
+      </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0564.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0564.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f7ce93958f164ee006a1dc1a5e1241c7c9a5933cd63599e61a1c940082845ea5, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+     <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+        <p>This pointer pattern extracts chapter and section.</p>
+      </cRefPattern>
+      <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts chapter.</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units ba34afed33f400be, chunks 5676f4e00a37e077, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0564.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="0" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:0">
+<head>[PREFACE.]</head>
+<p>Whatever diseases occur concerning the kidneys and the bladder, I shall write concerning each, and how it is necessary to recognize them, and how to treat them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:0">
+<p>Now, as for the whole, in the kidneys diseases do not become entirely acute; yet they are indeed no less deadly than elsewhere; for both ulcers and suppurations of it, having occurred, have killed many in the course of time; since even when the kidneys are inflamed, they cause some pain and more greatly, yet the disease itself does not hasten. But the inflammations concerning the bladder are more acute; for in these it is easier for urine to be withheld, and to have fever, and to become delirious, and to vomit much and uncontrollably.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:0">
+<p>And the other diseases concerning the bladder are more acute; for the place is more susceptible, and is accustomed to be diseased immediately from childhood, in which indeed the acute diseases occur most of all; but that which is concerning the kidneys happens more to old people than to young; because of this, it is also softer than those.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:0">
+<p>All things, both those of the kidneys and those of the bladder, are not easily manageable, and especially whatever ulcers occur in them; for the urine flowing over continuously gnaws at the same time, and prevents it from going into healing. Since they are such things, it is necessary to speak beforehand and to treat.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<head>1 (Aetius, 20). Concerning inflammation of the kidneys.</head>
+<p>And now from here are the signs of inflammation of the kidneys: there is pain under the ribs, and they are able neither to stand upright nor to walk; and if a sneeze or any other shaking happens to occur, they groan, and when leaning on the belly they do not endure it, but they endure remaining on their backs;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>for the kidneys lie against the ribs. For everyone thus aching, it is more comfortable to lie without trembling.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>Concerning the inclinations they suffer such things; but the pains penetrate other things, upwards indeed, as far as the liver; for by a large vein they communicate with it, and more so if the right one is inflamed; for indeed this one is also closer to the liver, and touches the lobe; but the left one is further forward and below; other pains descend as far as the bladder and the genitals, and not indeed continuous, but scattered, most especially shaking into the loin and the hips and the spleen.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>The extremities are chilled for them, more so the calves and the feet, and they urinate continuously and with pain, and at the beginnings thin and watery; as the inflammation progresses, redder.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>When indeed they have arrived at this, the hips and buttocks become thin, and the legs become more feeble; for some the kidneys have also suppurated; and many of these end thus; but concerning the suppurations it will be spoken shortly.—</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>The inflammations are to be treated thus: to lean them as softly as possible, and to abstain from food at first; indeed not in all cases fasts are beneficial to these, as they are to other inflammations, but something also must be added, guarding the fevers, however they slacken, and however they intensify; for nothing is so good for them as fasts, as bad are the receptions from the urines having become impure.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>To diet at the beginnings indeed with thin drinks, and drink, water; but not to provide honey-mixed water, unless it seems to you already to turn toward urination, which I do not praise at the beginnings, before the pains have clearly subsided; then indeed I say it is necessary to purge with urinary agents.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>—If the stomach also should need to be emptied, no other emptying is to be devised, such as those discovered from drugs; but a warm clyster is to be introduced, having boiled either malache in water, or linseed, or boukeras; to administer a clyster with one of these together with oil, mixing a sufficient amount of this; and not to introduce a great quantity, lest the fullness of the intestine should press upon the kidneys.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>When the stomach has passed, if the pain should persist, having placed wool around in a circle, he is to rest while applying warm oil; and in another way, he is to bind with oil both piganon, and althaea, and dill, and artemisia.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>—If the vein pains more sharply, it is to be cut along the groin; and if some of the inflammation should still remain, he is to apply poultices, first with flour boiled in melikraton, or with linseed, and afterwards also to mix chamaepitys, and polion, and to mix abrotonum, and bryonia, and piganon, and absinthium, and centaurium, and artemisia, and the leaves of chamaedrys, and asarum, and the flower of schoenus; and then he is no longer to boil poultices in melikraton but either in glyke or in honeyed wine; and to mix four parts of this flour and two parts of some of the mentioned drugs; and if he wishes to use a stronger one, he is to mix more, and also dry wax [or resin] having been cut.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>The poultice of Chrysippus is also good; and it is this: fifty drachmae each of chalbanes, and terebinthine resin, and polion, and orobinum flour, thirty drachmae of dry iris, one cyathus of fragrant kerotes, a quarter choenix of Aptican wheat flour; having boiled these in glyke, he is to apply poultices, for those with kidney ailments from behind, and for those paining according to the bladder from the front.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>If the pain should not be softened by the application of poultices, he is to apply gourds to the other hip, and under the groins, and to puncture and draw off the blood; afterwards to cauterize with sponges, and to sit in warm water, having mixed with the water both mekhone, and anthemidis, and kalamos, and schoenus.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>Previously, however, he is to incline the patient while filling the bladder with oil and water, and to warm the other parts with oil.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>In addition to these things, he is to apply cerates and poultices, the cerates through Cyprian oil, [or] a perfume of rose and iris, and the poultices, such as those that are most fragrant.—</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>| In the pains, he is to drink medicines such as these: two obols of fennel seed, and one obol of frankincense, and twenty grains of gourd seed, and where available, three obols of the root of mekhone or Heraclean panax, and a short piece of melilot, and half an obol of cedar and of burnt koduas; but it is better half an obol of styrax, and as much celery as fits three fingers, and where available, as much mekhone as orobinum; grinding each of these as smoothly as possible, and boiling them in glyke [or in] water, he is to give them to be drunk; for it will benefit quickly, if it be acute, and sleep will take the man.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>When the time appears, then also he is to purge with urinary agents. —</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>| The urinary agents shall be these: root of akoros and ground-pine, and cassia, and meon, and cinnamon, and polion, and stone-parsley, and agrostis; these he is to boil in water, and to drink with wine or melikraton.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>He is to eat sea urchins, and vegetables of fennel, and of celery, and of carrot, and of radish, especially when boiled most beautifully, and cooked gourd, and all wild things; for they turn the urine well, and most especially those with grapes, and the krethma, and the skandikes.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:1">
+<p>And he must expect that with such things the urines will be both frequent and thick, and having good sediments; and most of all this distinguishes the disease; but watery and clear and transparent urinations are more difficult to distinguish.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>2 (Aetius, 15). ## Concerning kidneys that have become suppurated.</p>
+<p>Now one might treat inflammations most beautifully in this way; but for those whose kidneys become suppurated, already some thing bulges around the ureters, yet a strong burning remains in the kidneys, and they urinate red and uncontrolled, and the pains are no longer acute, as before, but are heavier and throbbing, and the fevers are not constant, but become wandering and terrifying.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>In these, many things rupture into the bladder; and this is the best of the ruptures; sometimes it ruptures into the intestine, after the suppuration has reached its peak and has rotted.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Praxagoras said that he saw in some person the urine answering through the anus, and that this person lived twelve years, though not knowing whether he would continue to live in the meantime; for he was about to depart, and nothing further would be learned afterward.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>In others it ruptures to the outside, bypassing the ureter, which it is necessary for it to fill with both pus and urine, and for it to remain there, and having been forced by time to reach the anus, and to go out through it.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>In some it does not even wish to rupture from the kidneys, but remains there a long time, unless you either burn through or stop it off in another way.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Having ruptured into the bladder, first they urinate mixed with pus and bloody, as from some other incision of suppuration, then according to the nature of the ulcers.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>If the ulcers were evil, such as in other rotting ulcers, many and foul-smelling, and muddy, and mucous, and some also long shreds of flesh, like which fibers depart; but if the ulcers were good, the pus is white, and smooth, and odorless, and a little departs.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>If it should seem to you that the kidney is turning into pus, and it should seem so by the mentioned signs, you should ripen it as quickly as possible, and arrange for some rupture in this way; for in many cases it turns into the bladder.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Therefore, to ripen continuously with sponges, and to apply poultices of barley meal with a decoction of figs; and the figs are to be boiled in honey-water or wine; it is also good to mix the figs themselves while they are softening, and to put in chopped tops of wormwood, and of chameleon plant, and cut iris, and the root of moss; these things he should both apply together and simultaneously lead toward urination.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>It is also necessary to stimulate urination, so that it is beneficial to order the patient to drink diuretics as well; most advantageous is the seed of lamb's lettuce drunk in wine or honey-water, and the root of asparagus, and couch grass, and rue, and one of each, or if you should mix two or three. —</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>And this is also good: putting a choenix of oregano and a choenix of dill, and a choenix of false dittany into fragrant white wine, and setting it aside; then when you have need, taking four cups, and mixing them with two of water, and further mixing one drachma of the smoothest leaves of plane tree, to give for drinking; this will bring out pus and much urine.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>But if, while doing these things, the abscess should not rupture more, then to cleanse with pungent enemata.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>And the enemata are: the juice of black hellebore, and of radish, and of garlic, and of cucumber; they are to be soaked in brine or in sea water, or in vinegar, and having mixed a little oil so that it may be slippery, to cleanse with these; and to order that it be retained for the longest time; for often it ruptures the abscess, and indeed it is healed.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>One must however still ripen with sponges and with poultices, until all the pain has subsided, and the pus has become easy to flow. —</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>And to give also of the diuretic purgatives, considering the ulcer; if indeed it should be easy, and the fevers and the pains are signifying by becoming relieved, and the things going in the urines are smooth and white and odorless, and urinations are departing easily; if indeed such things should be, to provide of the milder ones, for example, both the seed of the gourd with honey, and the decoction of dates, and iris with honey, and honey itself; but if one wishes to purge more strongly, both a decoction of adiantum with melikraton [or] water, and chalbanum with Heraclean nut, and turpentine resin having melted it in water, then when the water has settled, having strained and mixed it with melikraton or wine, give it thus; these are for the easier of the ulcers. —</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>For the worse ones, it is necessary to [treat] more strongly both from within and from without; from within therefore, whatever has already been said concerning ruptures is beneficial, and Ethiopian cumin with sweet wine, and piganum with honey and wine, and kachryos with leek seed in soft wine; but from without to apply poultices of orobanche flour cooked in wine and honey, and dry roses having rubbed them with lentil and honey, and myrtle cooked with some of these; for these things and whatever other such things there are, keep away the putrefactions of the ulcers, enveloping the loins and all the groins with poultices.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>It is also good to introduce some of the dysenteric medicines, if it should be spreading further.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>If however, because of pain and inflammation, the pus should not be able to pass through to the outside, to administer enemas of thin ptisane gruels, and milk, and to warm with other infusions, and to sit in warm water; for thus it would most likely come through; if however it were held back by thickness, to drink both a decoction of fennel, and celery, and ground pine, and wormwood, and oregano; these things must be done thus. —</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Afterwards, to drink milk with honey, first either donkey or horse; for it is beneficial for the cleansing of the ulcers; but when they no longer need to be cleansed, but rather the pus subsides a little, and the stings from the urines are blunted, and the man needs to drink, then already to provide bovine milk, and more so [that] of the goat; for it is thicker and less purgative; | and to provide a quantity of two, and three, and even more cups.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>And immediately to take no other food, lest this should be digested away; for the receding of the milk is the best | remedy also for the other internal ulcers, most favorable for those with difficult ichors, and quickly nourishing the body, especially in wasting diseases when it is necessary to bring the man to wellness as quickly as possible; so that, if you were to give the nephritic person this drink in addition to the other diet, you would not be erring.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>It is therefore necessary, while lying down, to rub gently every day, and to nourish, initially with milk, as has been said, and with ptisane gruels, and with amylum, and with the coarse flour boiled in milk, and with itridia crushing into a fat broth of fowl, and with pulses both from the vetch, and [those] from the dolichos, and those from the broad beans, pre-sweetening the broad beans, and boiling them by themselves, or even mixing them with some of the mentioned pulses. —</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>| As for vegetables, those suitable for the present condition are mallow, and dock, and blite, and andrachne, and asparagus, and colocynth, and boiled cucumber, and boiled thridakine; but it is not beneficial to eat anything raw.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>These things also keep the stomach quiet, and blunt the stings of the urines.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>As time progresses, and the fevers have ceased completely, and the mass is being nourished, it is necessary to feed with meats. —</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>As for meats, I praise for this disease those of kids and lambs and pigs, and tender fowls, and of fish the boiled rock-fish, and rhenes, and rays, and congers, and this kind of sea-fish. —</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>| If someone should also require a snack in a long disease, he should avoid chickpeas; for they are hostile to ulcers; but he should be provided with dates, and Pontic walnuts, and pine nuts, and raisins, and Phrygian almonds given with honey; and he should drink honey-sweetened wine; and he should avoid vinegar and everything salty, both drink and food; these, therefore, are the additions for those with kidney disease.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>The other regimen is, regarding movements, [neither] to lead them too much, nor quickly; for movement does not benefit any other ulcer, and much more so the ulcers according to the kidneys.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>But he should be moved about without trembling in every state of well-being, and with the richest frictions, and baths, and coverings. —</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>| For the fullnesses that arise, it will be sufficient to empty them with dry pyria, and vomiting; but one ought not to soften from below, except for as much as is from some of the mentioned foods per day.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Lest they be severely distressed by the vomitings, do not order him to vomit having filled himself too much, and add emetic foods; these are the thicker and sweet ones, and the seeds of cucumbers; but if these were not present, their seed ground with honey, and toasted flour, and a drink over these that is sweet and rich.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Not only for the | fullnesses do I praise vomitings, but it seems to me that someone daring to vomit vigorously would quickly dissolve even an ulcer in the kidneys, and some other injury there.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>When however he has come to this point, so that he is able to walk and endure it while moving, first he should walk quietly and little and on level ground; but he should guard against standings and runs and leaps and excessive bendings; then, according to how much he increases in strength and health, according to that much he should add to the walks and to other labors.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>The types of the other labors are, the rubbing of hands from long ago, and frictions in great quiet; this is the regimen for those with kidney disease. —</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>If however the suppuration should turn toward the outside, it swells more there, and it becomes [and | more apparent to the hand and to the sight.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>The ancients treated these by cutting them off most of all, and the [ulcers as those of the common] concave ones were healing; they were not indeed completely cured, but some part of the ulcer was tubulated.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>Eurydocus the Sicilian, and Hippo[crates also] knew how to cut those with kidney disease, so that they were advising that the kidney forming stones be cut and drained by this, treating by cutting, which I do not have confidence in, although his art was certainly good; I myself however do not say that I have ever dared this for anyone; since even for him who cuts the chest in the wasting disease along the furthest sides and rubs through inside it once went well, the pus having come out by this so that the upper ulcer was dried up.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:2">
+<p>And perhaps in the final illnesses such a thing is to be dared; where indeed there are other cures to be successfully pursued, one ought not willingly to seek here the final things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<head>3 (Aetius, 4, 5, 6). Concerning kidneys forming stones.</head>
+<p>Stones in the kidneys are formed most like small calculi; and there occur afterwards pains of the kidneys, and in the urines, for the most part thin and watery, but there is when also in black, and red and thick ones.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>Indeed, if the urinations be black, they relieve the disease; and others also relieve it, which are more cleansings than indications, except in the case of acute and feverish diseases; for in those, they send sleeplessness, and inflammations of the viscera, and spasms, and delusions, and deaths.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>For just as other things differ greatly, both toward the bad and toward the good, namely season and age, and nature of the body, and diet, so indeed it is necessary to expect concerning the urines; for the black ones are less severe for the elderly man, and for autumn, and winter, and [whoever] has become of black humors; and they would even be somewhat tolerable for those who were pained, if they did not depart; but for the young man, and spring, and whoever is of moister humors, for him they are more difficult. —</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>The art concerning the urines, being certainly more worthy to be known by the physician [entirely], I shall write later. —</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>But there are stones [and pains from inter]vals; when [however] the colon pains; and this is the [lower] belly; or by winds, or upon foods that have been omitted, and otherwise chilled, then indeed flatulence and separations, and ascending belchings relieved the pain, [but also stones] urinations of much and thick, small calculi having gone out together.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>[For the most part] men form stones according to the kidneys; but women least of all; though indeed a woman has already been seen urinating sand, some from the kidneys, and some from the bladder; but for these the disease is not entirely bad; for they have neither strangury nor strong pains.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>The cause is this: for the ureters are wider in women, as are also the other internal organs; and they are also formed according to a straight line, although they are shorter. Moreover, other diseases of the kidneys do not even occur in those who have breasts, except for those that are in common with the uteri; perhaps indeed the purgings prevent them; but the greatest thing is this: they escape more easily in the genitals of men. If indeed something else is called nephritic, it is also the compositions of the mixtures.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>For those in whom stones are larger, they provide both acute pains and strangury; for the bellies are not wide for the kidneys, but they themselves are smaller, and the kidney, because of its firmness, would not be distended, as the bladder is.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>These indeed urinate more than those [with stones] in the bladder; for they also become somewhat less and more feeble; since, being chronic, they are most painful in the kidneys, and while passing through the ureters, and again when they reach the genitals.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>Many also urinated blood because of the violence of the stone, and their thighs and hips became ulcerated, and other sufferings, as many as have been spoken of regarding ulcers.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>Those who had no pain at all, nor urinated blood, in whom pores are not formed but fine sand; these do not deal with a great matter, nor do they think themselves to be ill, since they are not in pain; but it is necessary not to neglect anyone; for by time everything is proven to be more severe. —</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>It is therefore necessary to treat those suffering from these things, and the urinations of stones, and the pains, both with the sprinklings through the funnel, and by applying poultices of warm flour moistened with sweet [liquid]; and to mix with the flour the roots of pine as smooth as possible and the bark of mandrake, and myrrh, and seed of hyoscyamus, and fragrant chamomile.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>It is also good to apply poultices of bread baked in sweet [liquid], primarily the loins and the flanks; not indeed the bladder and liver any less, and frequently to bring another and another before the first is cold; or if not, to cover from without with another warming agent, so that it may not become cold.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>For many, in order for the stone to be urinated, these things alone were sufficient; but you should also give as pre-drinks those things which are urinary: the mion, and the akoron, and the agrostis, and the decoction of nard, and of calamus, and of oreoselinum, and seed of hyperico, and libanotida, and asaron, and kykkeon, with which they dye the Phoenician cloths, together with leukoion seed, and a decoction of asphodel root with celery seed, and the leaves of pine. —</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>And to provide also whatever is able to crumble the stones; there are sition and adianton, and bdellium, and alkyonion, and agnos, and the root of the sharp myrtine, and myrrh and the root of laurel, and seed of paliouron; for often, being hindered by size, they lead to the final danger, both by the sharpness of the pains, and not allowing the urine to pass.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>I know that for a certain person, having passed the stone through the other things, it became blocked not much further inside the end of the genitals, and the man almost perished from the dysurias; but with narrow forceps we were able to extract it.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>If it had not been possible to extract it thus, we were considering making a longitudinal incision from above; for the urethra, where there is no great necessity, ought not to be cut [for it is piped as if] a tube, and later it will follow this.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>— And one should remember [concerning those with stones in the kidneys] also this: for if the stones were lying together and [obstructing the urine, it is necessary to] administer, having first flushed as much as possible and[...] of the [urinary agents], but rather to avoid the greater part of drink and urinary [agents], but to use compresses, and to empty the [belly with a clyster], so that the ureters are not pressed.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>And from here, when the stone falls out, to give poppy milk to drink; if not, horse milk, if not, goat [milk] mixed with honey, and to treat the rest of the diet more healthily as in the case of ulcers; these are the treatments concerning the urinations of stones.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>That which follows this will be told, so that the kidneys as a whole may not become stony. —</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>The greatest part of the treatment is moderation of food and digestion; for surfeits and indigestions not only exacerbate the disease, but also bring it on; for many, upon these, have urinated turbid and sandy sediments; therefore I advise also to vomit after dinner often, and to drink wormwood in large quantities, and sometimes to be medicated from below, and to choose foods from which there will be neither surfeits nor indigestions.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>I also advise to purge with urinary agents, for those eating during the day, namely, burnt daucum, and fennel, and parsley, and coriander and scolyma, and glichon, and calaminth, and of the marine things sea urchins and sea snails, and crabs and crayfishes, and the shell-skinned animals; all these are for during the day; but for a greater effect to drink a decoction of eryngium and ground pine, and dictamnus, and polium, and tribulus root, and wild cumin, and those things which are said to crush stones.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>It is also necessary that the water, both that for the other diet and in which the medicines [are mixed, to be thin] and sweet and pure; but the river and lake waters [are to be rejected; for] they would make stones not being aware; and the wine to be thin [and sweet] and white; for the black and astringent [and thick] is more urinary.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>To lead the whole man toward health by using the frictions [proportionately], and rubbing both the rest of the body and the loins, [sometimes] more dryly, sometimes more fattily, and sometimes with medicines, with the grape-must, and with nitrum, and with cassia.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>It is also beneficial to use arsenic, in the manner that women are accustomed, and to do the other things as we are accustomed in chronic cases, and to drink hellebore.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:3">
+<p>If however the disease does not cease upon these things, it becomes chronic.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:4">
+<head>4 (Aetius, 12). Concerning the hardness of the kidneys.</head>
+<p>As for those hardnesses that occur in the kidneys, they no longer provide pains, but it seems to them as if [something] is hanging from the groins, and the hips are numb, and the legs are weak, and they urinate little, and their other condition most resembles those who become dropsical; and some also clearly become dropsical over time, such as also occurs from the hardening of the other viscera.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:4">
+<p>To soften these with wax-tapers, and with emollients, and with frictions, and with cauteries, and to administer urinary agents, and to give enemas to the belly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:4">
+<p>The hopes from this are, both that the movements of the legs return, and that they do not become dropsical.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>ε′ (Aetius, β′). ## Concerning the urination of blood.</p>
+<p>And this also is a disease of the kidneys: the urines are not able to be strained, but being wider, they let through something of the blood from the vein, and other thicknesses; so that if deposits and super-sediments were to be established, they would be carried upward most especially to the sea-like lung; thus also Cleophantus, son of Cleombrotus, was afflicted.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>When the food has been digested and has passed into the veins, it is urinated as has been said; but while it is still young, it is clear and without deposit and diluted and watery; the cause is this: for the foods have not yet [nor] been strained by the drink, nor have they become blood.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>The form of [such a suffer[ing is this: they] suffer nothing, or very little indeed; and some also are prone to [the passages of urine]; indeed all become thin over time, and more so [those who urinate more blood].</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>——To these, in the beginnings, it is beneficial to remain steady and [to use astringent foods, and black wi]nes, and to abstain from urinary agents, and [from gourds; but to drink] the medicines for hemorrhages, most [especially the juice of polygonum], and tragacanth soaked in wine, and the decoction of the [root of] symphyton; and also to apply externally to the loins those things for the [fluxes] and the expectorations of blood, and whatever is able to contribute to dryness; afterwards, to nourish the constitution with apple-milk, and wheat-foods, and meats, until they are already able to accept gymnastics, and to lead the whole body [toward] strength; for thus also the kidneys will perform their proper work; for it is proper for the kidneys to strain the urines from the blood, and to let out neither the color of blood, nor blood itself, nor any other thickness whatsoever. —</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>For those in whom the urination of blood occurs periodically, before the blood is emptied, they are heavy in the loins and in pain; but having been emptied, they are relieved, as in hemorrhage. It is therefore necessary to cut a vein in the elbow, a little before the period.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:5">
+<p>The main point of the treatment is this: to manage the diet, so that plethora does not arise, and to exercise the upper parts.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>ϛ′ (Aetius, 1) ## On diarrhea of the urine.</p>
+<p>Another common disease is of the liver and of the vein that stretches over the kidneys, and of the kidneys themselves, and additionally of the ureters and of the bladder, if the man has heat, and unquenchable thirst, and having drunk he urinates immediately, and the body wastes away toward the bladder.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>And for these, the bellies are dried up, and they are without sweat, and they perish in time having become thin.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>And [that they found enteritis] near to this, they named diarrhea toward the urine [not leukuria; but] now let it be so named; for it is as enteritis [according to the intestines, so] is this other thing according to the bladder, the mentioned symptom.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>And [it happens from here] as also from enteritis to end [the sick man] having been suddenly deprived of the urines, unless someone wishes to counteract with an emetic; for this is the greatest cure for this disease, that he who drinks should vomit immediately.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>He should drink as cold as possible and use other things in the diet colder, eating cooling vegetables, and drinking kykeon, and sipping a decoction of ptisane; and he should provide nothing diuretic, but counteract and toward sweats; for if he were well able to sweat out, the urinations would be dried up.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>It is best if he were in a pit of fire, keeping the head above, so that while the rest of the body is warmed, he draws in cold air; and the other things, as one treats heatstroke, so that you may quickly become without thirst. —</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>Having therefore prepared the paste of barley meal with sour vetch, apply it as a poultice to the hypochondrium, and having rubbed soft vine leaves, and cotyledon, and helxinē, and andrachnē, and whatever other things.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>And drink beforehand and continuously a decoction of polygonum, and helenium in black wine, and symphyton, and an infusion of dates, and myrtles, and apion.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>At the beginnings, to cut a vein in the elbow. —</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:6">
+<p>Thus, then, one would most beautifully cure the nephritic things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>7 (Aetius, 25). Concerning inflammation of the bladder.</p>
+<p>Of the diseases concerning the bladder, the most difficult and most deadly is inflammation of the bladder; so that they suffer acute fever, and are sleepless, and are delirious, and vomit bilious uncontrollables, and are unable to urinate, and the [liver] is hardened for them; and strong pains strike the epigastrium; and hands and feet are no longer warmed; and most especially the pains seize around the pubis and a little in front. It kills rapidly, unless they should urinate much [urine, and thick and] purulent, and some of the inflammation should be turned toward the outside, or the pain should subside.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>Cut a vein, but do not cut it late, [but at the beginning] of the disease, and continuously [warm] with fomentations. —</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>Let [the garden cress, and] dill, and the root of marshmallow be boiled in oil, and let the belly be cleansed with a mild clyster, and afterwards let the fomentation be introduced into the intestine, so that it may be relieved from there as well.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>It is better if you also boil mallow with the oil, and if you pour in a drachma of melted fat, or of a bird.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>I myself, and wherever mallow was lacking, having rubbed with a third of hellebore with myrrh and a little saffron applied to wool, as one does pessaries for women, and immediately the pains ceased, and immediately the man slept; so that for me the remedy already suffices for other pains. —</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>To apply heat and to the bladder warm water, and warm flour in oiled bladders and rags, and to sit in warm water, encouraging him to urinate in the water; and let there be also a decoction of flax seed and water of teliu, and let some seed of the fragrant ones also be thrown in.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>This is indeed very experienced; for the bladder, being contracted by inflammation and hardness, is unable to expel the urine; and having another person press the liver, but not longer than the critical moment, lest from excess pain is produced.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>And the thought of Philomelus is the first, as I know, and the man urinated after he had done this.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>It is also necessary to introduce into the rectum solutions of the mallow, and of the hyoscyamus, and of the mandragora.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>After this, to rub with oil of cucumber, [and to apply cerates] made from hyssop and castoreum.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>[The placement of the catheter] in a man I reject; for because it is [inserted forcefully], it exacerbates the pains; but for a woman I think it is not without success to place it; for the [urethra is short and] is by nature straight, so that it is less painful to manipulate.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:7">
+<p>—Inflammations are to be treated thus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<head>18 (Aetius, 27). Hemorrhage from the bladder.</head>
+<p>There is also another acute disease in the bladder; for a vein is ruptured in it, and some of the blood it lets out externally, and some is clotted internally.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<p>In any case, such things are unhealthy, and cause sweating, and the extremities grow cold, and the bladder is seized.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<p>Therefore, by rapid means, as in the other hemorrhages, and to bind the arms, having wrapped cotton, or with under-bandages, and to add sponges, wetting them with vinegar and water, to the suprapubic region and the perineum, and to apply poultices of polygonum and bramble, and flowers of the rose, and celery and coriander, and leaves of the mastic tree.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<p>Each of these is to be applied as a poultice with barley meal, and to be removed frequently, before it becomes slimy.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<p>And to give for drinking the medicines for hemorrhages, such as of the Pontic root cut up, and shavings of lotus, and the red seed of the glycyxis, and leaves of the buckthorn, and a decoction of the wild apple, and root of the medick, and of the clymene, and horsetail, and the root of the great centaury, and bark of the storax tree.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:8">
+<p>Many other things have been discovered over a long time; and most of them, some have already been mentioned in the expectorations of the chest, and this also will be mentioned later in the women's diseases.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:9">
+<head>9 (Aetius, 27). | Concerning a clot in the bladder.</head>
+<p>For those in whom the blood clots in the bladder, first things should be attempted to disperse it with medicines, giving them to drink of the hemione, and of the wormwood, and of the everlasting, [and of the Cyrenaic] silphium, and of the conyzium, [and wormwood, and ra]dish seed, and juice of the bramble, and [juice of the mallow, seasoning each] in vinegar, [or] of the hare's-foot, or of the kid, or [of the lamb, or of some other animal].</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:9">
+<p>Afterward, if it were not dissolved, to cut from below the perineum, as [in the case of a stone in the] bladder, and having removed the clots, to attempt to treat the other [things as the he]morrhagic [cases]; and when it no longer hemorrhages, [as the bloody ulcers].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:10">
+<head>15 (Aetius, 27). [Hemorrhage from the stalk.]</head>
+<p>For hemorrhages from the stalk are cured both by a cooling poultice and by some infusion of those things which have been mentioned.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:10">
+<p>If, however, you should instill some other of the styptics, one through the cannula and another by a clyster into the large intestine, this will stop the hemorrhages.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:10">
+<p>The cannula must be as it usually is in other respects, but at the end it must have a leather attachment.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>11 (Aetius, 28, 108). Concerning tumors in the bladder.</p>
+<p>As for whatever tumors in the bladder must be ripened, the best thing is to attempt to dissolve them when they are beginning, so that they may not turn into suppuration; but if it is not possible, to ripen them by means of fast-acting agents, such as those we mentioned for the kidneys, and to add cardamon with flour, and vetch with honey, and pigeon dung with psyllium, and the pyriamas, and all the others as has been stated there.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>Many indeed suppurate around the neck of the bladder, and around the anus, and in this way they obstruct the excretion; they also suppurate elsewhere, some according to the liver, and some here or there.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>It is not difficult to infer all these things by the pain, and the heaviness, and the pulsations, and by palpating; for those that are about to suppurate become at once hard-fleshed, and protruding, and warmer.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>Whatever of the suppurations flows inward, inward it also ruptures; but those that have been blocked outward, outward they also rupture, some toward the anus, and some wherever they happened to flow.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>These therefore are also terrible [and fatal] when they suppurate; indeed those rupturing inward are more terrible; [for the pains are] acute, and the ulcers are wretched because of the fact that the urine, being nitrous and salty, continuously [touches them]; for even if one should most fully [drain the urine, the bladder cannot] be entirely emptied, but always something remains in [it, and] washes over the ulcers, and it is always full [of urine], having only [distensions] and contractions to the extent that it is nature's way to be filled [and em]ptied.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>Because of this, therefore, and because it is sinewy, the ulcers in it are not healed all at once; and the pus is discharged sometimes serous, other times mucous and thick, and having deposits like flour; and sometimes also thin membranes come away with the urine; and then indeed it smells worst, when there are putrefying ulcers.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>And they are always in pain, most especially when beginning to urinate, and when ceasing, and when the urine becomes impure; and they endure neither when standing upright, nor when reclining in any way; for neither do the supine positions profit these people much, since the bladder is suspended from the pelvis; and the lateral positions are irritating to the bladder, and the prone positions press more.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>On account of the unremitting pain, therefore, and on account of fevers, and sleeplessness, and wasting, they perish, some more quickly, and others more slowly, according as the ulcers have size, and the other evils.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>Such are the sufferings of the disease;—the therapy is the same as for the ulcers according to the kidneys; and greatest there too are the milk-diets, and the remaining useful diet, so that the urine not becoming pungent may not bite and irritate the ulcers.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>To be relieved also by medicines, this by applying to the pelvis from above waxed tablets consisting of thick oil of savin, and butter, and storax, and goat's fat; this also by pouring into the urethra and water, and milk, and rose-oil, warming them; this also by pouring into the intestine a gruel of barley, and vetch, and cucumber seed with milk very smooth, dripping into each of them rose-oil.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>One ought not to clyster while supine; for the bladders do not let the clyster pass inside, since they are hard and heavy and lying upon the intestine, but one should incline the man on his knees; for the bladders move away and loosen the intestine in such a shape, so as to receive the clyster.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:11">
+<p>Frequently also to sit in warm water; for this softens the pains; and with the ointments, as it has been stated there, to rub, and to do the other things likewise.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<head>12 (Aetius, 9). [Concerning the lithiasis of the bladder.]</head>
+<p>As for the stones that have formed in the bladder, one should first attempt to expel them with medicines; and the medicines are the seed of mild-parsley, and the root of sea-fennel, and wormwood, and fragrant chamomile, and amarakos, and agrostis, and as many as were previously mentioned regarding the kidneys.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>For those not able to urinate, one is to cut from below; for indeed in the hip-pan large and hard stones occur in the bladder, by which the bladder is ulcerated, and they have difficulty urinating, most especially if they should strain into the urethra.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>If [therefore] one does not wish to cut those who are straining, one is to push them away with the probe; and for the others it suffices either to lift them up supine, or to turn them here or there; for thus the stone will be displaced, and the man will urinate.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>While standing they are not entirely able to urinate, because the stone blocks the urethra.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>Therefore, because of the pain, they are forced to press the genitals, and at the same time they are somewhat benefited by such a thing; for the pores of the urethra are closed when the stem is stretched.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>Since the bladders of many are ulcerated because of the roughness and size of the stones, they urinate blood, and pus-like, and with mucus, and these suffer more than the others, both while urinating and while not urinating.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>For those in whom the ulcers have not yet occurred, but the stones are present, they urinate transparent and thin and watery, and sand is precipitated for them in the urine, and pains seize them while urinating.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>When [therefore] the mentioned signs are present, it is possible to recognize the lithiastic bladder.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>The method of the palpation is thus: having positioned the man supine, one is to order him to bend the legs as much as possible, and having separated them from each other as may seem appropriate, to place the fingers of the left hand forward of the pubis, then to feel the bladder with the fingers, while another standing by presses the liver until you encounter the pore.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>It is sufficient also to insert one finger, if you are an experienced physician in handling such things, and if you have long fingers, and a small apple-like [stone], and if the stone is not much larger than the average.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>It is sufficient also for him himself to press the liver with the right [hand], and this will seem more convenient, both for the patient and for the one performing the palpation.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>Having grasped it, it is necessary to drive the stone down into the urethra, and when it has reached there, then indeed holding it more firmly, lest it escape and depart, to make an incision transverse along the perineum; and, if it be at hand, to expel it with the handle of the knife, having pressed it with a handle that is rough and curved at the end, as it most benefits the work; but if not, using the instrument discovered for such things.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>While cutting, not to cut further; for there is a danger of wounding something of the bladder itself, which is above all to be guarded against.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>The incision is to be healed as [is done with] the empyemata.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:12">
+<p>This [indeed] is a most clear diagnosis and therapy of the stones in the bladder, and many who do so succeed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>13 (cf. Aetius, 14 15). ## Pores of the bladder.</p>
+<p>It is necessary, no less, to have known also how the pores are composed; for it is beneficial toward the subsequent diet, and someone having learned the cause of the disease will discover many preventions lest the bladder should also later form stones.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>A sufficient cause, therefore, is even if the water possesses sediment; for it is necessary for sediment settling in the bladder to harden; and it is enough for these people to drink the water having warmed it. —</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>Pores could also occur from other waters, clear indeed and without sediment, but colder and harder than the season; these, therefore, I consider the majority to be deposits of earth, having experienced this for myself.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>In those with thin and watery urines, the disease occurs more often in children than in men; for in many ways they drink colder than it is fitting for someone of greater growth to be able to harmonize; indeed, the deposits of raw vegetables result in the bladder, which, if they were not passed easily, harden.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>The urethra being narrow also contributes; for it does not accept the whole sediment. —</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>The signs that the colder bladder nourishes stones are these: it is likely indeed that some sediment in the bladder might once be dried by heat, just as a drop of wine, and some other sediment outside; but I have no other signs to state of this disease, unless indeed the color of the small pores; for they are likened to bleached oyster shells.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>Therefore, it is sometimes beneficial to use colder diuretics, such as celery, those of the gourd, and the seed of the hyacinth, and asparagus, and that of the white poppy, and the roots of saffron, and the leaves of violet, and to abstain from dinner continuously, and for nothing fiery to be provided, which is likely to heat the bladder; and to discover the other diet that is more free of pores. —</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>Where however the cold prevails, one should use diuretics among those that are warmer, such as iris, and Ethiopian cumin, and the fruit of balsam, and cinnamon, and cassia, and coriander, and mace; and to avoid indigestion and surfeits; and to choose spring waters that are pure, and wines that are concentrated and fragrant; and to exert the body with the greatest eagerness, and to bathe seldom, but to be anointed frequently, and sometimes to be rubbed while standing near a fire.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>In the same way also cold baths are beneficial, but hot ones are entirely worst.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>The belly in all things according to the bladder should not be moved, and most especially in those that are present; for if one were to lie on it for a long time, the urinations would become both saltier and smaller.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:13">
+<p>—Such things therefore are to be dealt with regarding the bladder that is prone to stones, and some of those things spoken of regarding kidneys prone to stones.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>14 (Aetius, 22). ## Concerning the scabby bladder.</p>
+<p>Indeed, scabby bladders have been seen; it is indicated, on the one hand, by the urinations having rough and pitted consistencies, and on the other, by the itchings of both the epigastrium and the groin.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>And as the disease progresses, it ulcerates the bladder, and causes more pain, so that it is reasonable that the things of ulcers should also accompany.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>By these things the disease is indicated; but when we proceed to its treatment, it is to be recognized that it is not entirely curable; nevertheless, one should attempt the possible things to provide relief.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>Those who are fasting, and those who demonstrate more pungent and saltier humors, are to be ordered to abstain; but one should provide sweet wines and milk, and broth of bird, or kid, or lamb, and the decoction of dates, and semolina, and amyldon, and drinks, and meats, and soft-fleshed fish, all boiled, and as many vegetables as are urinary, but fasting the least, such as boiled grapes, and barley, and fennel, and parsley, and asparagus, and gourds, and whatever others; for those with urinary conditions must cleanse the bladder, but more gently; for there is a danger of ulcerating with the stronger things, which is worst of all.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>Therefore, crabs, and mussels, and scallops, and the flesh of the sea urchin, and of the land urchin, and of the sea urchin, and locusts are good urinary things.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>He should not drink must nor boiled ox-hoof with honey; for this will blunt, and if it were to be diverted toward the bladder, it is gentler for the scabs, and the tragacanth does the same; and they rejoice drinking decoction of myrtle with wine, or decoction of quince apples, and of the wild pear, and of some other astringent fruit; for it is beneficial for itchings.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:14">
+<p>These things therefore are reliefs for the affection; but one must show the most juice-rich things in the diets, and exercising moderately and heating, and ordering them to vomit from time to time, and flushing with oxymel; for if it is not relieved thus, it is not possible by other means.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>15 (Aetius 24). Paralysis of the bladder.</p>
+<p>Since the bladder also is paralyzed, it seems to me that for this disease as well one must discover some cure.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>It is paralyzed sometimes because of the hips being slack, and sometimes because of the loins; and in a woman also because of the uteri being numb; or indeed it is paralyzed alone.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>They suffer these things: for some the urine is not able to proceed unless a catheter is inserted; for others it proceeds, but is insensible; and for some it is secreted in a stream while they perceive nothing; for others it drips constantly; and the pudenda are not distended, and the anus is not held.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>In the course of time the epigastrium, and the loins, and the hips, and the legs also become thin; they do not have pain according to the bladder; but the liver, and the intestines, and the kidneys ache, for whom indeed the urines are not willing to yield, since for others all these things are insensible.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>The sufferings are such; the therapy consists of more frictions of the lower parts, and while running, and while walking toward the slopes, and by rubbing the buttocks, and the liver, and the flanks, and through oneself, and through others; it is better if the ointment be a mixture of cucumber oil, and iris oil, and laurel oil, and castoreum; it is also beneficial to rub with nitre with vinegar; [and to instill into the places through a sweet-wine] perfume, and to [soften] with kachryi with wax [of a pungent sort].</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>Castoreum, if it were administered for the other diseases of the bladder, provides a greater and more evident benefit to the patient, such that for some to drink it is sufficient, and if having emptied [the stomach, one then] flushes the intestine with this, and if one inserts it through the urethra.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>One must use other stronger flushes; such flushes are a decoction of cucumber and [black hellebore], and of melanthium, and of centaurium; for it is beneficial for the sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>These things are inserted into the rectum, but keep away from the urethra; for there is a danger of ulceration.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>And it is necessary also to apply frequently with the heated resin both the kidney and the loins in a circle, and to warm continuously with the cautery, and to order to bathe in the sea, and in warm waters, and to fumigate the whole, and to provide drinks, which at once warm and at once flow toward the bladder, such as the fruit of the agnus, and the root of the Heracleian panax, and the root of the mint, and Ethiopian cumin, and the seed of the herpyllum, and the top of the wormwood with Celtic spikenard.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>Good are also emetics, drawing out the phlegm, and hellebore-purges.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>After such evacuations, to apply thapsia juice to the kidney, and to the loins, and especially if it is emaciated, and with wax to soften the parts that have become hard, and to place fragrant cataplasms.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0564.tlg001.kit-eng1:15">
+<p>The weak bladders, and those not able to retain the urine for a longer time, are to be cured by exercising, and by rubbing upwards, as has been said in the case of paralysis; and not to provide urinary drinks, but to try the same applications, and a diet of the other sort which is warmer; for by the warm everything becomes continent. But the cold is most incontinent for the bladder.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

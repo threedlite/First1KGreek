@@ -1,0 +1,3426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Volumina Rhetorica (development)</title>
+<author>Philodemus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1595.tlg221.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 26,484 source words in 89 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="26484"/><measure type="passages" quantity="89"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Philodemi De Musica Librorum Quae Exstant</title>
+  <editor>
+	<persName>
+	 <name>Johannes Kemke</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg1595">Philodemus</author>
+  <imprint>
+   <publisher>Teubner</publisher>
+   <pubPlace>Leipzig</pubPlace>
+	<date>1884</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/details/demusicalibrorum00philuoft">The Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1595.tlg221.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1595.tlg221.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 57b69b99564380139cca9bcfe79affef3f025a643dbdd4e72f4f88f2cda2516f, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+   <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='translation']/tei:div[@n='$1']/tei:div[@n='$2'])" />
+   <cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div[@type='translation']/tei:div[@n='$1'])" />
+  </refsDecl>
+ 
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 68d1e4f28e10bbf8, chunks 86f587aa123b2a94, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1">
+<div n="urn:cts:greekLit:tlg1595.tlg221.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] to be about mu[-</l></lg>
+<lg><l>sic]. For caution . .</l></lg>
+<lg><l>[…] [it] must be most [careful</l></lg>
+<lg><l>of] all images. [Those who err</l></lg>
+<lg><l>for] the greatest harm [to</l></lg>
+<lg><l>the] characters, a work[…]</l></lg>
+<lg><l>[…] to perceive, because the</l></lg>
+<lg><l>poet[s are more worthless [than</l></lg>
+<lg><l>the] Muses. [And] those [very</l></lg>
+<lg><l>not] would make the me[lodies</l></lg>
+<lg><l>and rhy]thms adapted to</l></lg>
+<lg><l>slaves and unfree [and</l></lg>
+<lg><l>men] and again not [would</l></lg>
+<lg><l>compose] and [of men</l></lg>
+<lg><l>and of instruments] all</l></lg>
+<lg><l>sounds]? […]</l></lg>
+<lg><l>poets [are] strongly the such [things</l></lg>
+<lg><l>involving] and together [en-</l></lg>
+<lg><l>circling]? […] s [making</l></lg>
+<lg><l>[…] distri]buting rhythm</l></lg>
+<lg><l>on the one hand and figures of</l></lg>
+<lg><l>word[ing], plain speeches . .</l></lg>
+<lg><l>. . placing [them], melody [but</l></lg>
+<lg><l>again] without words, ki-</l></lg>
+<lg><l>thara and aulos [using</l></lg>
+<lg><l>them], in which indeed [entirely</l></lg>
+<lg><l>without] speech [becoming</l></lg>
+<lg><l>rhythm and [and harmony</l></lg>
+<lg><l>to know], what [one wishes</l></lg>
+<lg><l>and to what] it resembles of the [worthy</l></lg>
+<lg><l>of esteem] imitations, [but[…]</l></lg>
+<lg><l>[…] that] the such [thing is very</l></lg>
+<lg><l>full of rustic[ity in every</l></lg>
+<lg><l>respect] quickly […]</l></lg>
+<lg><l>Plat. leg. II B "for since she is hymnized differently than the other images, she must be approached with the greatest reverence of all images. For if someone were to be most greatly harmed by erring, by being fond of bad habits, it would be hardest to perceive because of the fact that the poets are more worthless than the Muses themselves. For those [the Muses] would never err so much as to give the form of women to the words of men and to give melody, and to compose rhythms of slaves and non-free persons to the melody of free persons and to adapt them, nor again to set a free rhythm and form and to give a melody or a speech opposite to those rhythms, nor yet would they ever combine the voices of beasts and of humans and of instruments and all sounds into one, as if imitating one thing. Human poets, however, entwining and mixing such things strongly and irrationally, would prepare laughter for those men whom Orpheus says have obtained the hour of pleasure. For I see all these things revolving in this way, and yet the poets distribute rhythm on the one hand and figures of melody separately, placing plain speeches into meters, and melody on the other hand and rhythm without words, making use of plain kithara-playing and aulos-playing, in which indeed it is entirely difficult to know rhythm and harmony occurring without speech, whatever one wishes and to what it resembles among the worthy imitations; but it is necessary to assume that such a thing is full of much rusticity in every respect, how quickly it is fond of haste and lack of art and of a beastly voice, so that to use the aulos and the kithara except as far as is under dance and song, for anyone using either plainly, it would be total amusia and thaumaturgy of the use."</l></lg>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] in the pleas[ures] a</l></lg>
+<lg><l>[…] [those] not up . . on</l></lg>
+<lg><l>[…] [but if some few]</l></lg>
+<lg><l>[…] l . remembered an . . is</l></lg>
+<lg><l>[…] ious . are name . s</l></lg>
+<lg><l>[…] la of the temperate</l></lg>
+<lg><l>[…] muse, but the a</l></lg>
+<lg><l>[…] hairiness that one</l></lg>
+<lg><l>[…] of the plea-</l></lg>
+<lg><l>sant of the cold and [joyless]</l></lg>
+<lg><l>sions […] ito</l></lg>
+<lg><l>of the [orderly] muse, or of the [disorderly] one?</l></lg>
+<lg><l>Plato leg. B, when choosing from these tested things, makes his selection not among those younger than fifty years, and whatever he may think sufficient of the old poems, he approves; and whatever is lacking or more than sufficiently unsuitable, he casts away entirely, and that which he recovers he brings into rhythm, having taken with him men both poetic and musical, using their powers of poetry, and not permitting them to follow pleasures and desires, but only a few, while explaining the wishes of the lawgiver, namely that they should compose dance and song and every choral dance according to their own mind. For every disorderly thing, having taken a course concerning musical exercise, and not placing it against that which is ten thousand times better than the sweet muse; for the sweet is common to all. For whoever from childhood until the age of stability and maturity lives, hearing an orderly and arranged muse, mixes with the opposite and calls it unfree, but having been nourished in the common and sweet one, says that the opposite to this is cold and joyless.</l></lg>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] by some word and.</l></lg>
+<lg><l>[…] toward</l></lg>
+<lg><l>[…] [parts] indeed being</l></lg>
+<lg><l>from which our nature</l></lg>
+<lg><l>has [been] composed, [body] and</l></lg>
+<lg><l>soul […] work</l></lg>
+<lg><l>to be a [power] regulating</l></lg>
+<lg><l>educational; for the bo-</l></lg>
+<lg><l>dy gymnastics, and for the</l></lg>
+<lg><l>soul music, through which both</l></lg>
+<lg><l>are harmonized toward</l></lg>
+<lg><l>each other the […] souls</l></lg>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<p>use- 3 pastime making that as happen- 6 natural by Zeus it would be ridiculous if it were to appear.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>salva]tion [or] the [guarding</l></lg>
+<lg><l>of virtue. Some [however] [together-</l></lg>
+<lg><l>adorn some […]</l></lg>
+<lg><l>it would be fitting for someone to th […]</l></lg>
+<lg><l>indeed then music[ […]</l></lg>
+<lg><l>to call following […]</l></lg>
+<lg><l>according to whatever way […]</l></lg>
+<lg><l>[…] saving the[…] [from</l></lg>
+<lg><l>those that are outlying[…]</l></lg>
+<lg><l>this is not an un […]</l></lg>
+<lg><l>its cause the […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] toward the same […]</l></lg>
+<lg><l>and moves another passion from [?]</l></lg>
+<lg><l>from these it is clear[ly] […]</l></lg>
+<lg><l>in itself […]</l></lg>
+<lg><l>let it not be […]</l></lg>
+<lg><l>producing indeed passions […]</l></lg>
+<lg><l>. . of virtue […]</l></lg>
+<lg><l>he applies [himself] […] roughly;</l></lg>
+<lg><l>and in a few [matters] indeed to be masters</l></lg>
+<lg><l>of the exercises of the</l></lg>
+<lg><l>[according] to the virtues. For it is neces-</l></lg>
+<lg><l>sary in the lesser and</l></lg>
+<lg><l>the similar [matters] as [it is with] letters</l></lg>
+<lg><l>[to] […] [to] happen</l></lg>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<p>to have come not to seek for the sake of the rhythms songs but not a single teach- 12 having been led forward automatically</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] [rhythm</l></lg>
+<lg><l>and music[… ]</l></lg>
+<lg><l>as some possess[…]</l></lg>
+<lg><l>kinds to be strong[…]</l></lg>
+<lg><l>most[…]</l></lg>
+<lg><l>to be born […]</l></lg>
+<lg><l>the same as […]</l></lg>
+<lg><l>some being brought forward […]</l></lg>
+<lg><l>of the essence from which […]</l></lg>
+<lg><l>you will enjoy [and […]</l></lg>
+<lg><l>and in general […]</l></lg>
+<lg><l>[to] be most intense</l></lg>
+<lg><l>the same at once and […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] courage. But the[…]</l></lg>
+<lg><l>[and] intemperate and altogether sh[ame-</l></lg>
+<lg><l>ful ones who proclaim, as</l></lg>
+<lg><l>you bring along such</l></lg>
+<lg><l>dispositions. For you would not be equal</l></lg>
+<lg><l>nor would they appear not to be existing at</l></lg>
+<lg><l>least in truth, nor to appear more medi-</l></lg>
+<lg><l>caly than [some]</l></lg>
+<lg><l>of the medical [arts], nor more horse-</l></lg>
+<lg><l>manly than [some] of the horsemanly [arts]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>musical- 16 toward the actions of men- 25 and those who do not have the same in the soul similar and also toward this to say the music</l></lg>
+<lg><l>into that of the soul. For this</l></lg>
+<lg><l>indeed […]</l></lg>
+<lg><l>and guarding it</l></lg>
+<lg><l>of its disposition the</l></lg>
+<lg><l>one or the other to fight together</l></lg>
+<lg><l>of which the passions […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<p>each for me upon very much of the things said||[since also the form itself happens for many not to be] thought of as diligence those who are play- [ing</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] to harm […]</l></lg>
+<lg><l>[…] and to benefit</l></lg>
+<lg><l>[…] to be the dili[gence]</l></lg>
+<lg><l>of the ancient law-</l></lg>
+<lg><l>givers]? […] as a side-activity […]</l></lg>
+<lg><l>[…] having rooted […]</l></lg>
+<lg><l>[…] to be and to abstain</l></lg>
+<lg><l>. . but it in itself</l></lg>
+<lg><l>through the understanding of both the [har-</l></lg>
+<lg><l>monic] and the rhythm-</l></lg>
+<lg><l>ic to be agreed [to be</l></lg>
+<lg><l>for the educa]tion useful</l></lg>
+<lg><l>[…] the living[…]</l></lg>
+<lg><l>[…] to cooperate with education . .</l></lg>
+<lg><l>[…] how he wrote of the. .</l></lg>
+<lg><l>[…] the educa[tion] art . .</l></lg>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>whether some-</l></lg>
+<lg><l>one seeks whether certain vir-</l></lg>
+<lg><l>tues or certain plea-</l></lg>
+<lg><l>sures] […] Dam[o]n leads forward</l></lg>
+<lg><l>[…] the musical [one]</l></lg>
+<lg><l>[…] almost to think say-</l></lg>
+<lg><l>ing as himself; that it is fitting</l></lg>
+<lg><l>singing and playing the lyre</l></lg>
+<lg><l>the child not only</l></lg>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<p>complete | 9 yes the virtue indeed then was written, but in the ... he says wise ... || virtue and toward ... similarly those</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] the things according to the o […]</l></lg>
+<lg><l>and the [with] pleasure and [pain-</l></lg>
+<lg><l>... encountered […] ...</l></lg>
+<lg><l>since of the familiar d […]</l></lg>
+<lg><l>ones not from without but from . .</l></lg>
+<lg><l>something we have the causes; [of</l></lg>
+<lg><l>but common to be something and [the</l></lg>
+<lg><l>musical art; for all [Greek-</l></lg>
+<lg><l>s and barbarians not-</l></lg>
+<lg><l>use it and according to [all-</l></lg>
+<lg><l>... so to speak, age. [Already</l></lg>
+<lg><l>for before to have reason</l></lg>
+<lg><l>and understanding to touch the</l></lg>
+<lg><l>musical power […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>usefully to move oneself and also</l></lg>
+<lg><l>to be at rest in the body by the [gym-</l></lg>
+<lg><l>nastic] and the upon these</l></lg>
+<lg><l>arranged sensations</l></lg>
+<lg><l>critical to make; but by the</l></lg>
+<lg><l>graphic art the sight to teach</l></lg>
+<lg><l>to judge well many</l></lg>
+<lg><l>of the visible things, of the musi-</l></lg>
+<lg><l>cal art the necessary ... .</l></lg>
+<lg><l>[…] these to have, and the [and</l></lg>
+<lg><l>those] most, if someone applies</l></lg>
+<lg><l>[…] he uses it. To seem</l></lg>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>superior, the ... m […]</l></lg>
+<lg><l>[…] libation […]</l></lg>
+<lg><l>remaining to be gu […]</l></lg>
+<lg><l>of the remaining upon […]</l></lg>
+<lg><l>those, after but […]</l></lg>
+<lg><l>having said to connect […]</l></lg>
+<lg><l>toward man […]</l></lg>
+<lg><l>musical art that it [trans-</l></lg>
+<lg><l>fers somehow the a […]</l></lg>
+<lg><l>and by nature all p […]</l></lg>
+<lg><l>. yes he says, that […]</l></lg>
+<lg><l>as they are disposed […]</l></lg>
+<lg><l>by the same m […]</l></lg>
+<lg><l>[…] wonderful […]</l></lg>
+<lg><l>. . not clear</l></lg>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>law to the gods</l></lg>
+<lg><l>[all] to use it and</l></lg>
+<lg><l>[no one] to innovate, the</l></lg>
+<lg><l>but n[ow] […] living disposition</l></lg>
+<lg><l>from […] to have departed</l></lg>
+<lg><l>. [And the] dithyrambic</l></lg>
+<lg><l>modes but if someone com-</l></lg>
+<lg><l>pares, both that according to Pinda-</l></lg>
+<lg><l>r and that according to Philoxe-</l></lg>
+<lg><l>nus, great to be found</l></lg>
+<lg><l>the difference of the appearing</l></lg>
+<lg><l>characters, the same but</l></lg>
+<lg><l>to be the [m]ode. And con-</l></lg>
+<lg><l>cerning the other modes […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>. . time, having begun</l></lg>
+<lg><l>of the Mantineans and La-</l></lg>
+<lg><l>ke]demonian [and Pel]la-</l></lg>
+<lg><l>neans, beside these for and</l></lg>
+<lg><l>first and most the</l></lg>
+<lg><l>most exact care</l></lg>
+<lg><l>] to be of such</l></lg>
+<lg><l>pursuits [and of the</l></lg>
+<lg><l>other music [...]</l></lg>
+<lg><l>[...] therefore to be and [...]</l></lg>
+<lg><l>. . this from one another</l></lg>
+<lg><l>[...] according to raw[ness]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[...] on . the things through t . from</l></lg>
+<lg><l>[...] of such therefore</l></lg>
+<lg><l>[...] education and</l></lg>
+<lg><l>[...] gathered many-</l></lg>
+<lg><l>-... and noble [...]</l></lg>
+<lg><l>[...] as so that also to become familiar-</l></lg>
+<lg><l>-...? and to touch</l></lg>
+<lg><l>[...] until the such</l></lg>
+<lg><l>[...] no longer leaves</l></lg>
+<lg><l>room for those who oppose</l></lg>
+<lg><l>-... to exist not</l></lg>
+<lg><l>the acceptable</l></lg>
+<lg><l>[...] and of the customs both</l></lg>
+<lg><l>[...] upon-</l></lg>
+<lg><l>[...] and the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>such as not m [...] ing</l></lg>
+<lg><l>to another, to have agreed with him,</l></lg>
+<lg><l>that, the things indeed natural sensation</l></lg>
+<lg><l>to need, and the technical</l></lg>
+<lg><l>art, the hot indeed</l></lg>
+<lg><l>and the cold of the natural, the</l></lg>
+<lg><l>but harmonious and unharmonious</l></lg>
+<lg><l>of the technical. [A-</l></lg>
+<lg><l>other indeed, with the such? joined</l></lg>
+<lg><l>and following</l></lg>
+<lg><l>as for the most part, through which</l></lg>
+<lg><l>we pursue [the accompanying</l></lg>
+<lg><l>pleasure for each of the</l></lg>
+<lg><l>perceivable things, pleasure both [and pain</l></lg>
+<lg><l>being [...] the same</l></lg>
+<lg><l>not para [...] mixed two</l></lg>
+<lg><l>sensations [concerning] indeed the under[lying]</l></lg>
+<lg><l>matter to agree, such as that</l></lg>
+<lg><l>. . loud or harsh, concerning indeed the</l></lg>
+<lg><l>accompanying pleasure</l></lg>
+<lg><l>and also pain to disagree</l></lg>
+<lg><l>. a [...] to happen and</l></lg>
+<lg><l>[...] to occur</l></lg>
+<lg><l>[...] concerning music</l></lg>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>some into such a disposition</l></lg>
+<lg><l>might be moved by it [...]</l></lg>
+<lg><l>is under the appropriate</l></lg>
+<lg><l>melody, since not all</l></lg>
+<lg><l>will be moved in the same way</l></lg>
+<lg><l>toward the same, whether of [soul</l></lg>
+<lg><l>from being agitated and [carried</l></lg>
+<lg><l>... toward [that which it] indeed [drives</l></lg>
+<lg><l>to drive and into tranquility</l></lg>
+<lg><l>to settle or to move</l></lg>
+<lg><l>and to turn toward an-</l></lg>
+<lg><l>other impulse from another, the but</l></lg>
+<lg><l>existing to lead disposition</l></lg>
+<lg><l>into increase or decrease;</l></lg>
+<lg><l>in general indeed [...]</l></lg>
+<lg><l>all music [...]</l></lg>
+<lg><l>[...] nor if imitative something</l></lg>
+<lg><l>[...] this to exceed</l></lg>
+<lg><l>what it is, which</l></lg>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>to be m . and in the third more</l></lg>
+<lg><l>long indeed he has said and most</l></lg>
+<lg><l>greatly concerning the toward the divine</l></lg>
+<lg><l>music, not demonstratively</l></lg>
+<lg><l>but historically and exe-</l></lg>
+<lg><l>divinatory, it will suffice to cut through the sum-</l></lg>
+<lg><l>mary.</l></lg>
+<lg><l>And the customary and studious</l></lg>
+<lg><l>music first</l></lg>
+<lg><l>he says because of the relation to</l></lg>
+<lg><l>the divine to have been composed</l></lg>
+<lg><l>of it, then of the free</l></lg>
+<lg><l>men's education; that indeed toward the</l></lg>
+<lg><l>divine, and the names themselves to signify</l></lg>
+<lg><l>the names, both the act of contemplating</l></lg>
+<lg><l>and the spectator and the theater</l></lg>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<p>mixing of things said the aulos-listening perhaps to those listening [...] music a great multitude [...] of strikes and melodies [...] sometimes happening whole theater- being blamed there is to be nothing [...] [a multitude of sounds whistling- sometimes also for opinion- and toward the theater we do not- hearing others</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>passion strong related [...] concerning the child-making the so-called epithalamion, in which both calling and much and again in the failures of his very eros and all customary recognizing toward the failures disposition to the distinguished</l></lg>
+<lg><l>laws, both that concerning the</l></lg>
+<lg><l>military operations and that</l></lg>
+<lg><l>concerning the gymnastic and</l></lg>
+<lg><l>athletic the former old</l></lg>
+<lg><l>to a greater extent, now to a lesser extent.</l></lg>
+<lg><l>For in common indeed toward the</l></lg>
+<lg><l>military those in the trumpet-</l></lg>
+<lg><l>and now the great multitude</l></lg>
+<lg><l>of the Greeks to use, some</l></lg>
+<lg><l>also by means of the au-</l></lg>
+<lg><l>los; toward the athletic contests</l></lg>
+<lg><l>and the trumpet signifies</l></lg>
+<lg><l>the military law,</l></lg>
+<lg><l>whatever they may have, for the</l></lg>
+<lg><l>most; in the pentathlon</l></lg>
+<lg><l>to the halma and the diau-</l></lg>
+<lg><l>los to have been made with the aulos</l></lg>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[...] toward the cheironomia</l></lg>
+<lg><l>[...] the homonymous</l></lg>
+<lg><l>[...] the Argives also and toward</l></lg>
+<lg><l>the wrestling to bring in the au-</l></lg>
+<lg><l>los]. Music has been brought also the</l></lg>
+<lg><l>music and toward the choral</l></lg>
+<lg><l>movements of both the gymnopaed-</l></lg>
+<lg><l>ic and those armed</l></lg>
+<lg><l>these dramatic, tra-</l></lg>
+<lg><l>gic and satyric and co-</l></lg>
+<lg><l>mic. Now the most beautiful</l></lg>
+<lg><l>of these is the tragic</l></lg>
+<lg><l>[...] of both [...]</l></lg>
+<lg><l>[...] but the satyric</l></lg>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>every kind of material of war powers themselves</l></lg>
+<lg><l>[...] those who prophesy-</l></lg>
+<lg><l>of the household from above,</l></lg>
+<lg><l>to have] by nature the melody [moving-</l></lg>
+<lg><l>ing] something and present-</l></lg>
+<lg><l>ing] toward the actions,</l></lg>
+<lg><l>and [to] have told a myth about Or[heus</l></lg>
+<lg><l>to charm] the rocks [to move</l></lg>
+<lg><l>and not those] but [the</l></lg>
+<lg><l>who] labor to present themselves-</l></lg>
+<lg><l>themselves; therefore also Ptolemy</l></lg>
+<lg><l>commanded] those who are unable-</l></lg>
+<lg><l>to pull down [to be commanded-</l></lg>
+<lg><l>to play the aulos for Ismenia.</l></lg>
+<lg><l>Not] only however the souls</l></lg>
+<lg><l>to bring] toward &lt;actions&gt; but also</l></lg>
+<lg><l>bodies. For of a child indeed a-</l></lg>
+<lg><l>ulous] [and] some melody</l></lg>
+<lg><l>musical […]</l></lg>
+<lg><l>the face [being subject to an un- fortuitous 27 form to sing the me- lody of the wise- 33 poem-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>and toward [social gatherings […] to be summoned-</l></lg>
+<lg><l>summoned both men and wo-</l></lg>
+<lg><l>men [and] handsome youths</l></lg>
+<lg><l>for a women's [festival […] Agá-</l></lg>
+<lg><l>thonos un- […] [the</l></lg>
+<lg><l>comic poets [and […]</l></lg>
+<lg><l>and Democritus. Nikán-</l></lg>
+<lg><l>dros however the [not only […] was-</l></lg>
+<lg><l>displaying […]</l></lg>
+<lg><l>having taught by works […] but-</l></lg>
+<lg><l>also […]</l></lg>
+<lg><l>perhaps: [but] the m[usic is pow-</l></lg>
+<lg><l>erful [to tell stories of</l></lg>
+<lg><l>the in love misfortunes</l></lg>
+<lg><l>love […] [wicked-</l></lg>
+<lg><l>ly] for many &lt;it&gt; becomes a fuel-</l></lg>
+<lg><l>to be. [That] however the me[lody is com-</l></lg>
+<lg><l>posed [toward the erotic-</l></lg>
+<lg><l>virtue, [let it be shown clearly and</l></lg>
+<lg><l>fittingly and one [of the Muses</l></lg>
+<lg><l>Eratō […]</l></lg>
+<lg><l>but this deserves to cooperate also</l></lg>
+<lg><l>toward the sympotic virtue;</l></lg>
+<lg><l>for of love and generally of erotic [things</l></lg>
+<lg><l>generally of erotic […]</l></lg>
+<lg><l>[not to be found more fitting</l></lg>
+<lg><l>for free [men] . . another leisure</l></lg>
+<lg><l>and education [than that of the one to sing, the other to</l></lg>
+<lg><l>sing, the other to play the lyre, the other to</l></lg>
+<lg><l>dance. For indeed if someone does not practice-</l></lg>
+<lg><l>he would summon the wine [to call-</l></lg>
+<lg><l>forth", "very prudent [indeed always</l></lg>
+<lg><l>sing] and to laugh softly</l></lg>
+<lg><l>and] to dance", these indeed</l></lg>
+<lg><l>to do […] [out of] necessity, an-</l></lg>
+<lg><l>other however [diversion] not […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>soul] || leading in his own […] and to say</l></lg>
+<lg><l>among the melody-makers, as many as</l></lg>
+<lg><l>have usefully loved music-</l></lg>
+<lg><l>ed; for one must not badly mark-</l></lg>
+<lg><l>Chamaeleon that</l></lg>
+<lg><l>such a thing the comic poets</l></lg>
+<lg><l>allude to regarding the men</l></lg>
+<lg><l>using in their addresses the [of] lovers?</l></lg>
+<lg><l>using the [of] lovers?</l></lg>
+<lg><l>and once […] || toward all however</l></lg>
+<lg><l>the peculiarity [of] these. To have</l></lg>
+<lg><l>also something also toward [familiar] friendship.</l></lg>
+<lg><l>for since it was shown with regard to love, and</l></lg>
+<lg><l>with regard to the end of it to say a discourse —</l></lg>
+<lg><l>to say. Furthermore since with regard to [sympo-</l></lg>
+<lg><l>sia, and [with] regard to the end of them</l></lg>
+<lg><l>to appear [again] as courtesy-</l></lg>
+<lg><l>ny. If indeed [with] regard to this, and</l></lg>
+<lg><l>with regard to friendship. Otherwise [also</l></lg>
+<lg><l>the [soul] releases [and</l></lg>
+<lg><l>is not greedy]</l></lg>
+<lg><l>[…] and Terpander</l></lg>
+<lg><l>according to an oracle […]</l></lg>
+<lg><l>in the songs of friendship singing</l></lg>
+<lg><l>of the turmoil he stopped the [Lacedae-</l></lg>
+<lg><l>monians]. And concerning Stesichor-</l></lg>
+<lg><l>us it is recounted, because of those</l></lg>
+<lg><l>[…] who had been arrayed against one another [or-</l></lg>
+<lg><l>having] placed in the midst | he was</l></lg>
+<lg><l>conciliatory and loosened</l></lg>
+<lg><l>through the melody into</l></lg>
+<lg><l>tranquility them he transferred-</l></lg>
+<lg><l>ed]. Not even for the sake of . .</l></lg>
+<lg><l>. . Pindar indeed written “ the</l></lg>
+<lg><l>common” someone places in fair weather</l></lg>
+<lg><l>” and that of Sophocles-</l></lg>
+<lg><l>in the Epigoni</l></lg>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:1">
+<lg><l>[…] to arrange melodies</l></lg>
+<lg><l>so as not only commonly</l></lg>
+<lg><l>[…] with regard to the honor of the gods [to have</l></lg>
+<lg><l>something] to have, but also [to</l></lg>
+<lg><l>have] the differences of the [daemons</l></lg>
+<lg><l>] other things with regard to others. [It is useful</l></lg>
+<lg><l>to use] […] the [melody</l></lg>
+<lg><l>and] with regard to [understanding]. For indeed [boundaries</l></lg>
+<lg><l>] and divisions and [demonstrations</l></lg>
+<lg><l>] in harmonics [are most numerous […]</l></lg>
+<lg><l>. . and according to another […]</l></lg>
+<lg><l>[…] some theory […]</l></lg>
+<lg><l>pap. ined. 424 fr. 4 et V. Η. XI 70 fr. 2</l></lg>
+<lg><l>[…] for those who have understood some-</l></lg>
+<lg><l>of the things said in some</l></lg>
+<lg><l>concerning appropriate melody and</l></lg>
+<lg><l>inappropriate and concerning characters [manly]-</l></lg>
+<lg><l>and soft and concerning</l></lg>
+<lg><l>actions fitting [and</l></lg>
+<lg><l>unfitting for the underlying-</l></lg>
+<lg><l>persons], which consistently</l></lg>
+<lg><l>not far from philosophizing and</l></lg>
+<lg><l>to be far from philosophizing and para-</l></lg>
+<lg><l>[…] he says not more […]</l></lg>
+<lg><l>[…] to be evident with regard to</l></lg>
+<lg><l>all parts of life [to be useful</l></lg>
+<lg><l>] music [and</l></lg>
+<lg><l>to be able the skill concerning it</l></lg>
+<lg><l>to dispose us properly</l></lg>
+<lg><l>toward more [vir-</l></lg>
+<lg><l>tues], he thinks himself also with regard to</l></lg>
+<lg><l>all. From which he sets forth</l></lg>
+<lg><l>Dicaearchus someone could take as much</l></lg>
+<lg><l>as he wishes with regard to the present-</l></lg>
+<lg><l>hypothesis, [or]? that the an-</l></lg>
+<lg><l>cients and wise consider the singer</l></lg>
+<lg><l>to be, as it is evident</l></lg>
+<lg><l>from that which is by Clytemnestra-</l></lg>
+<lg><l>tra [having been left behind]; and</l></lg>
+<lg><l>[…] they say [to be able to] know, whoever</l></lg>
+<lg><l>[anything] of these things hears; through which indeed</l></lg>
+<lg><l>it is [agreed] and more-</l></lg>
+<lg><l>over is [considered] the melody in comparison to the other</l></lg>
+<lg><l>powers [to be]</l></lg>
+<lg><l>[and] for states and disturbances to be</l></lg>
+<lg><l>[soothing], as it appears</l></lg>
+<lg><l>among humans and among animals</l></lg>
+<lg><l>to be calming;</l></lg>
+<lg><l>therefore also he says of Archilo-</l></lg>
+<lg><l>chus "he is [called] since</l></lg>
+<lg><l>he is [skilled] in songs." […]</l></lg>
+<lg><l>[…] once in the […]</l></lg>
+<lg><l>[…] a noise has arisen, [one should]</l></lg>
+<lg><l>[begin] some of the sweetest songs</l></lg>
+<lg><l>[…] to begin, whether for the […]</l></lg>
+<lg><l>. . to become and the end [of the]</l></lg>
+<lg><l>[…] [of the] noise; and so according</l></lg>
+<lg><l>[…] to what is at hand, then</l></lg>
+</div>
+</div>
+<div type="textpart" subtype="book" n="3" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>and by nature and by law indeed</l></lg>
+<lg><l>having been distinguished, it is present.</l></lg>
+<lg><l>But toward neither of the [two,</l></lg>
+<lg><l>melody and rhythm,</l></lg>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>and chest 5 […] toward the melodies and the || rhythms the […] [through] || those having [the chest] [not even] || there is nothing for us to have, and with the one who […] [is] || speaking articulately Xenophantus (Xenophantus tibicen comme moratur Plut. u. Demetrii 53 et Senec. dial. II, 4, 6) 14 […] and what was said [about the games] || having been said.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>pauca leguntur. us. 7 through the</l></lg>
+<lg><l>ends of them . . through […]</l></lg>
+<lg><l>. . pleasure and toward […]</l></lg>
+<lg><l>. . children was it introduced? […]</l></lg>
+<lg><l>. . and previously […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>A. us. 2. 3 to the philoso||[phers] musical and indeed the melodies || [were] corrupted by music</p>
+<p>B. us. 7 philoso-</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>and more so even if we should say my philo- 12 without faith? 16, 17 philosophers in the virtues? 18 bad commonality of the soul and toward an-</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>either || or toward Dionycus nor</l></lg>
+<lg><l>[toward] this. He dreams [therefore]</l></lg>
+<lg><l>about each of the two, [that</l></lg>
+<lg><l>magnitudes indeed having sizes that sur-</l></lg>
+<lg><l>pass and tones and [rhythms</l></lg>
+<lg><l>combined t[rou-</l></lg>
+<lg><l>ble them and produce</l></lg>
+<lg><l>alarm, then indeed they [draw</l></lg>
+<lg><l>the mind irrationally,</l></lg>
+<lg><l>but the [many] from the outside [and</l></lg>
+<lg><l>according to [under]lying notions others? […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] rather familiar […]</l></lg>
+<lg><l>[…] and to those who approach . .</l></lg>
+<lg><l>even if he brings nothing of such [com-</l></lg>
+<lg><l>positions […]</l></lg>
+<lg><l>[…] sweetness in its own [nature,</l></lg>
+<lg><l>and of voice and of tone […]</l></lg>
+<lg><l>[…] and of rhythm having been elegantly inter-</l></lg>
+<lg><l>woven and [un-</l></lg>
+<lg><l>intelligible] to be, but the simple</l></lg>
+<lg><l>and un-sweet they understand […]</l></lg>
+<lg><l>[…] which also in the case of the</l></lg>
+<lg><l>poetic ones […] [con-</l></lg>
+<lg><l>ducting]? Some have been […]</l></lg>
+<lg><l>[…] having been and</l></lg>
+<lg><l>to say supra scriptum</l></lg>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>and with the homonyms which</l></lg>
+<lg><l>they themselves for the [most] part</l></lg>
+<lg><l>combined both in the har-</l></lg>
+<lg><l>monies and in the melodies</l></lg>
+<lg><l>and rhythms, as in the book</l></lg>
+<lg><l>preceding this I was demonstrating. And</l></lg>
+<lg><l>to those things being said life bear-</l></lg>
+<lg><l>s witness, placing many in</l></lg>
+<lg><l>which they praise melodies and</l></lg>
+<lg><l>rhythms continuing beyond-</l></lg>
+<lg><l>being contests, and witty indeed</l></lg>
+<lg><l>of those and to the pursued-</l></lg>
+<lg><l>-ing home [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>auloi [and kitharas]</l></lg>
+<lg><l>human . . [conduct-</l></lg>
+<lg><l>. . as much as ever [...]</l></lg>
+<lg><l>. . simple continuity . .</l></lg>
+<lg><l>. . to all those according to musi[</l></lg>
+<lg><l>c] rather [...] making [...]</l></lg>
+<lg><l>[...] and of the teach[ing-</l></lg>
+<lg><l>-ers] and of those [competing]</l></lg>
+<lg><l>. . nothing such as writes p [...]</l></lg>
+<lg><l>. . they are but to the surround . .</l></lg>
+<lg><l>[...] to live happily [pre-</l></lg>
+<lg><l>paring]. But [a</l></lg>
+<lg><l>not] indeed the Muses not [all-</l></lg>
+<lg><l>-s] we know agreed-</l></lg>
+<lg><l>-ing, as virgins re[mained-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>-ned, but Orpheus and Rhesus and</l></lg>
+<lg><l>the Sirens and some others a-</l></lg>
+<lg><l>mong them some have become pa-</l></lg>
+<lg><l>raded down. If indeed it be grant-</l></lg>
+<lg><l>-ed according to the account beautiful, a[nd</l></lg>
+<lg><l>the weaving-art and the [hunt-</l></lg>
+<lg><l>-ing sobriety [we must</l></lg>
+<lg><l>work] call, that the</l></lg>
+<lg><l>Ath]ena and Artemis [to be-</l></lg>
+<lg><l>-ing virgins have been mythologized-</l></lg>
+<lg><l>-ed. If indeed one must jest, apply[</l></lg>
+<lg><l>-ing nonsense not only musi-</l></lg>
+<lg><l>-cal but also wise have become-</l></lg>
+<lg><l>-ing the Muses will say someone as</l></lg>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] he might turn; as indeed again</l></lg>
+<lg><l>[...] being to speak in defence the</l></lg>
+<lg><l>[...] memory. Easy? saying</l></lg>
+<lg><l>[...] it was to be the one who joins-</l></lg>
+<lg><l>-ing, of those then wise con-</l></lg>
+<lg><l>sidered the such kind</l></lg>
+<lg><l>practicing. Of sobriety-</l></lg>
+<lg><l>-ty] however now it is proper</l></lg>
+<lg><l>the appropriate and inappropriate</l></lg>
+<lg><l>among] the people to distinguish[</l></lg>
+<lg><l>-ing, but music far-</l></lg>
+<lg><l>-ther [...] is distant from the of these</l></lg>
+<lg><l>med[dlesomeness] [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] [spirit] rouse-</l></lg>
+<lg><l>[...] they bring because [i-</l></lg>
+<lg><l>dia? toward bacch[alia] pro[phe-</l></lg>
+<lg><l>ts? [song? is by nature —</l></lg>
+<lg><l>[...] and . [having been] accustomed</l></lg>
+<lg><l>and] having become convinced</l></lg>
+<lg><l>-ed to those who act out in bacchic rites</l></lg>
+<lg><l>[...] these things</l></lg>
+<lg><l>and [having been] graced indeed</l></lg>
+<lg><l>-ed, of which some divine [inspiration-</l></lg>
+<lg><l>- the things indeed have been established</l></lg>
+<lg><l>as such the others [are] ecstatic</l></lg>
+<lg><l>[...] holy and false[</l></lg>
+<lg><l>-ly] on behalf of the most powerful[</l></lg>
+<lg><l>. . to those acting out in bacchic rites [...]</l></lg>
+<lg><l>- by Zeus? melody by melo[dy</l></lg>
+<lg><l>-] moreover harmony and [the?]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>-] such opinions to produce [can-</l></lg>
+<lg><l>-] about the divine such</l></lg>
+<lg><l>-] through which to enrage men-</l></lg>
+<lg><l>-] are by nature; nor toward</l></lg>
+<lg><l>-] the things of Athena and the things of Ares-</l></lg>
+<lg><l>as works, the things not existing at all as</l></lg>
+<lg><l>nor the Bacchic things of the gods</l></lg>
+<lg><l>which some assign; but it-</l></lg>
+<lg><l>leads toward these through suppositions</l></lg>
+<lg><l>. . inflated as it is</l></lg>
+<lg><l>. uto . . they do not certainly incite</l></lg>
+<lg><l>. ant . . the divine some melodies-</l></lg>
+<lg><l>to be invoked [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] they practiced, with it[self</l></lg>
+<lg><l>for dances and for spec-</l></lg>
+<lg><l>tacles they used through years</l></lg>
+<lg><l>and all. Nor does it itself the</l></lg>
+<lg><l>spirit arouse; for</l></lg>
+<lg><l>for it would the of the trumpets-</l></lg>
+<lg><l>to have. Now [the sounds] of deer</l></lg>
+<lg><l>mitai some more timid [ones]</l></lg>
+<lg><l>aanton than the a [...]</l></lg>
+<lg><l>[...] now for some . . [not</l></lg>
+<lg><l>always and everywhere; [not-</l></lg>
+<lg><l>nor in assemblies and [sacred</l></lg>
+<lg><l>and processions and the [dead</l></lg>
+<lg><l>carryings-out is any</l></lg>
+<lg><l>accompaniment made such.</l></lg>
+<lg><l>Otherwise, when [it appears</l></lg>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>to bring in the military</l></lg>
+<lg><l>being ordered, everyone who</l></lg>
+<lg><l>is presented to fight, the things through</l></lg>
+<lg><l>which he will be fearsome to the oppo-</l></lg>
+<lg><l>nents and his friends he will incite together-</l></lg>
+<lg><l>having made, into hands he rushes-</l></lg>
+<lg><l>es; to some and to the engaging-</l></lg>
+<lg><l>to be with the battles the such-</l></lg>
+<lg><l>voice and encouraging-</l></lg>
+<lg><l>sign to provide from</l></lg>
+<lg><l>supposition is aroused an accompani-</l></lg>
+<lg><l>ment [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] of Aeschylus d</l></lg>
+<lg><l>[...] of Ares he was saying</l></lg>
+<lg><l>[...] the popular</l></lg>
+<lg><l>[...] courage, not[h</l></lg>
+<lg><l>which] the philosopher deemed worthy. an[d</l></lg>
+<lg><l>the] other virtues all</l></lg>
+<lg><l>which] he mentions such</l></lg>
+<lg><l>he does not show the things set forth</l></lg>
+<lg><l>. . creating what k [...]</l></lg>
+<lg><l>. . of them, that which is philosophy</l></lg>
+<lg><l>[...] practiced [...]</l></lg>
+<lg><l>. . and to show; not indeed</l></lg>
+<lg><l>. . concerning the Lacedae-</l></lg>
+<lg><l>monian]s, when of battle [sign</l></lg>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>they give, with flutes [to] use and</l></lg>
+<lg><l>lyres there is no further need to say.</l></lg>
+<lg><l>The Tyrtaean poetry itself they ap-</l></lg>
+<lg><l>proached and have preferred</l></lg>
+<lg><l>because of music seems to be not un-</l></lg>
+<lg><l>disputed to be, of all [...]</l></lg>
+<lg><l>indeed almost agreeing</l></lg>
+<lg><l>according to oracle him from A[the-</l></lg>
+<lg><l>ns to have been sent over p[...]</l></lg>
+<lg><l>and those knowing, [that</l></lg>
+<lg><l>he was a poet and through poems</l></lg>
+<lg><l>containing noble thoughts pe-</l></lg>
+<lg><l>rch [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>and daughter[ - 7 because it was fitting for the sober [to show- 12 ]ill? to be able unworthy as 15 .to be brought by others nor on the contrary until the 19 enumeration- 20 the ... own daughters not by citharode 23 [h]andling?</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. .because of these things the Ionian</l></lg>
+<lg><l>m]en in which concerning . [A]chilles</l></lg>
+<lg><l>has] said, if indeed he [is a]ble to [co-</l></lg>
+<lg><l>habit]uate himself to that which is not false,</l></lg>
+<lg><l>testifying heavily we</l></lg>
+<lg><l>p[ass] by him, and even more [so</l></lg>
+<lg><l>because he said he was a poet and a musician,</l></lg>
+<lg><l>nor do we attend to these things with-</l></lg>
+<lg><l>out trust; the but Lacedae-</l></lg>
+<lg><l>monian, because he is a king [and</l></lg>
+<lg><l>Spartan, if indeed perhaps they [at-</l></lg>
+<lg><l>tributed to him the things not [con-</l></lg>
+<lg><l>ceived of [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>old and [...]</l></lg>
+<lg><l>to exhaust not [...]</l></lg>
+<lg><l>[...] more useful [...]</l></lg>
+<lg><l>the bodies for [...]</l></lg>
+<lg><l>of the beautiful custom [...]</l></lg>
+<lg><l>rhythms but also [...]</l></lg>
+<lg><l>grace [...] [bo-</l></lg>
+<lg><l>dy] observing some . .</l></lg>
+<lg><l>they bring and upon the [...]</l></lg>
+<lg><l>and they attempt [...]</l></lg>
+<lg><l>the other life but [...]</l></lg>
+<lg><l>[...] by neither [of</l></lg>
+<lg><l>these, nor as it first [ne-</l></lg>
+<lg><l>ver if not to the men [who</l></lg>
+<lg><l>were born, nor as from [...]</l></lg>
+<lg><l>having received [...]</l></lg>
+<lg><l>. . these things of the [...]</l></lg>
+<lg><l>those who exhaust [...]</l></lg>
+<lg><l>indeed of the concerning the [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>divine and polishing [of [...]</l></lg>
+<lg><l>ton irrationally and un[demon-</l></lg>
+<lg><l>strably, as if having been forced [...]</l></lg>
+<lg><l>upon the and of hands and feet and</l></lg>
+<lg><l>and of the other [limbs</l></lg>
+<lg><l>movements rhythmic [and or-</l></lg>
+<lg><l>dered to make. Having been</l></lg>
+<lg><l>gathered and for the pleasure of the [...]</l></lg>
+<lg><l>song and according to sight [with</l></lg>
+<lg><l>the garments they used of the [...]</l></lg>
+<lg><l>rhythmic again [...]</l></lg>
+<lg><l>they did something and k [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>nothing concerning what must happen in the bo-</l></lg>
+<lg><l>dy; softness but of bo-</l></lg>
+<lg><l>dy is not the same [as hard-</l></lg>
+<lg><l>ness and hardness [but</l></lg>
+<lg><l>the same by contrast we un-</l></lg>
+<lg><l>derstand; the one indeed by waxes</l></lg>
+<lg><l>happens, the other by a pumice [or</l></lg>
+<lg><l>a scraper irrationally pro [...]</l></lg>
+<lg><l>xing . softness but of soul if</l></lg>
+<lg><l>in power it shrinks from</l></lg>
+<lg><l>complacency and cowardice m[eta-</l></lg>
+<lg><l>phorically is placed, and [hardness</l></lg>
+<lg><l>again 〈if〉 it is brought down</l></lg>
+<lg><l>and by endurance [and strength</l></lg>
+<lg><l>] disposition [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . they say and</l></lg>
+<lg><l>parts of the soul</l></lg>
+<lg><l>they arrange || […] lo […]</l></lg>
+<lg><l>these of the para || […] nor</l></lg>
+<lg><l>toward the things of the anc[ient]? melo-</l></lg>
+<lg><l>po[ies] kinds di || […] on to examine</l></lg>
+<lg><l>t]he things according to the m||usic, al-</l></lg>
+<lg><l>l’ uncompleted||ed strongly</l></lg>
+<lg><l>pr]o toward the end[ ] || of it, nor</l></lg>
+<lg><l>t]hat one f[rom] || these and</l></lg>
+<lg><l>toward these, wh||ich they say, is ar-</l></lg>
+<lg><l>ranged, of folly much e-</l></lg>
+<lg><l>pidedemonstrated||ed and seen</l></lg>
+<lg><l>of the l||saying the one indeed</l></lg>
+<lg><l>of it m[ember]||s to be established-</l></lg>
+<lg><l>ed and [a]r[r]anged, the other</l></lg>
+<lg><l>into which indeed unbrid[led]||ed and magnitude-</l></lg>
+<lg><l>th passive? to. if me-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>me]tricity and sy […] n and</l></lg>
+<lg><l>the harmonies e […] ton</l></lg>
+<lg><l>of these grasped […] and tone-</l></lg>
+<lg><l>n appropriate e […] sthen</l></lg>
+<lg><l>to the underlying [ ] passions</l></lg>
+<lg><l>and melopo[i]a [and] rhythms</l></lg>
+<lg><l>and the others according to […] on given-</l></lg>
+<lg><l>to be. therefore in […] odes</l></lg>
+<lg><l>in them dwell together […] the . . in</l></lg>
+<lg><l>us dispositions […] [t]he one indeed</l></lg>
+<lg><l>to be middle k […] and stood-</l></lg>
+<lg><l>s]an, the other n […] e and</l></lg>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>ef[f]exes […]</l></lg>
+<lg><l>of body [to] restore?</l></lg>
+<lg><l>the gymnastic] […]</l></lg>
+<lg><l>are given […] [psy-</l></lg>
+<lg><l>chēs only the [music</l></lg>
+<lg><l>or most to educate?</l></lg>
+<lg><l>[…] [me-</l></lg>
+<lg><l>re]? of the soul […]</l></lg>
+<lg><l>toward each other […]</l></lg>
+<lg><l>to be sy […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>gy] || nastic […] but as a smoke-</l></lg>
+<lg><l>signal so […] to cooperate</l></lg>
+<lg><l>something toward t […] need but the</l></lg>
+<lg><l>parts of the [soul] symmetrical</l></lg>
+<lg><l>to these . . [to] be and to the</l></lg>
+<lg><l>bodily[ || e] it is said be[and] un-</l></lg>
+<lg><l>graspable, grasped-</l></lg>
+<lg><l>ly but not at all || s. this and yet</l></lg>
+<lg><l>more ac . . ois . nor</l></lg>
+<lg><l>for it is k || . rous […] ai</l></lg>
+<lg><l>symmetry || . . nme</l></lg>
+<lg><l>of the soul t || . . other […]</l></lg>
+<lg><l>te fights</l></lg>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>in a manner the m[us]ic m[et] with</l></lg>
+<lg><l>whatever of those the sens[</l></lg>
+<lg><l>sations tickle]ing plea[sant.</l></lg>
+<lg><l>and the to be softened say[</l></lg>
+<lg><l>ing us under] the music,</l></lg>
+<lg><l>of the souls softened-</l></lg>
+<lg><l>ing and t||he wildness a-</l></lg>
+<lg><l>ppearing, overly simple</l></lg>
+<lg><l>someone would think; only for</l></lg>
+<lg><l>the teaching discourse the non-</l></lg>
+<lg><l>ing an . . ons or terrible a-</l></lg>
+<lg><l>napping the nature en-</l></lg>
+<lg><l>softened, of those who have been hardened—</l></lg>
+<lg><l>nothing to be beyond a—</l></lg>
+<lg><l>great end remaining, it accomplishes—</l></lg>
+<lg><l>completely these things. [By] cutting short</l></lg>
+<lg><l>however it lightens according to the argument, the—</l></lg>
+<lg><l>XI 87 fr. 13 B</l></lg>
+<lg><l>pleasure indeed is not […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>nor pain—5</p>
+<p>greatest pain these are able [to produce what then since they produce] stability</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] and others</l></lg>
+<lg><l>to those who […] the laughing person</l></lg>
+<lg><l>even more [and] and despise—</l></lg>
+<lg><l>would [someone] of those who say—</l></lg>
+<lg><l>that [music] having been tuned—</l></lg>
+<lg><l>having been tuned … …</l></lg>
+<lg><l>having been mixed […] … some</l></lg>
+<lg><l>[to prepare] and [to rhythmize]—</l></lg>
+<lg><l>and [to shape] […] concerning</l></lg>
+<lg><l>for rhythm […] the truly—</l></lg>
+<lg><l>similar […] child—</l></lg>
+<lg><l>trainer […] by the</l></lg>
+<lg><l>the […] voice</l></lg>
+<lg><l>rhythm […] intelligible</l></lg>
+<lg><l>[on] the soul […] they do not</l></lg>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] and the singing</l></lg>
+<lg><l>[…] to sing</l></lg>
+<lg><l>[…] they deem worthy</l></lg>
+<lg><l>[…] the one the lyre</l></lg>
+<lg><l>. . similarly the [one]</l></lg>
+<lg><l>soul having been tuned</l></lg>
+<lg><l>[…] and having been attuned</l></lg>
+<lg><l>[…] having been arranged</l></lg>
+<lg><l>[…] such things having been</l></lg>
+<lg><l>[…] but [it is] bypassed</l></lg>
+<lg><l>[…] dexterity and</l></lg>
+<lg><l>[…] and of the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>better the things fitting for the cause […] 13 of the toward these 14 […] until and toward 15 […] useful 16 […] but by music [i-</l></lg>
+<lg><l>ke] […] not more [than</l></lg>
+<lg><l>by cookery] we shall accept—</l></lg>
+<lg><l>a mind, which also toward the [things</l></lg>
+<lg><l>of the untuned […]</l></lg>
+<lg><l>. . mind and disordered [transi-</l></lg>
+<lg><l>tions] we shall say as […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] for nor</l></lg>
+<lg><l>[…] that having been established the</l></lg>
+<lg><l>[…] of music [it brings]</l></lg>
+<lg><l>[brings] and intemperance</l></lg>
+<lg><l>some to them, this to whom it was said—</l></lg>
+<lg><l>[to] follow it showed that the</l></lg>
+<lg><l>[is] possible for the opposite</l></lg>
+<lg><l>[to be] moved by the oppo-</l></lg>
+<lg><l>site]. And it seems to him that the</l></lg>
+<lg><l>[toward] intemperance some things [lead]</l></lg>
+<lg><l>and [to be] surrounded. .</l></lg>
+<lg><l>[…] such things [the] one indeed</l></lg>
+<lg><l>[…] having been accustomed [to] intemperance-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] music]</l></lg>
+<lg><l>ke] […] those things which he</l></lg>
+<lg><l>says [are] opposite through both</l></lg>
+<lg><l>. . regarding the soul</l></lg>
+<lg><l>[…] and hearing</l></lg>
+<lg><l>[…] the other of it</l></lg>
+<lg><l>[…] but if</l></lg>
+<lg><l>[…] previously I said as</l></lg>
+<lg><l>[…] and the opposite</l></lg>
+<lg><l>to this to bring together or</l></lg>
+<lg><l>[…] and a dragging</l></lg>
+<lg><l>[toward] the opposite to become</l></lg>
+<lg><l>from opposites, nor those things which—</l></lg>
+<lg><l>gei hor]on and order em</l></lg>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] to practice</l></lg>
+<lg><l>rhetoric with vocal [arts].</l></lg>
+<lg><l>and according to his own of the wonder-</l></lg>
+<lg><l>ful to look [at] […]</l></lg>
+<lg><l>nor […]</l></lg>
+<lg><l>of a beginning pre- […]</l></lg>
+<lg><l>ron in […]</l></lg>
+<lg><l>I say [not] the opposite […]</l></lg>
+<lg><l>of the greater ones beside them</l></lg>
+<lg><l>more for women and with men-</l></lg>
+<lg><l>-drasin likened […]</l></lg>
+<lg><l>therefore rightly they give having received-</l></lg>
+<lg><l>ing as from […]</l></lg>
+<lg><l>toward virtue […] [un-</l></lg>
+<lg><l>-limitedly […]</l></lg>
+<lg><l>rather from […]</l></lg>
+<lg><l>because of the […]</l></lg>
+<lg><l>those things […]</l></lg>
+<lg><l>to say of the soul […]</l></lg>
+<lg><l>of the body into […]</l></lg>
+<lg><l>[…] of the melodies […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] ontos Theophrast[</l></lg>
+<lg><l>[…] toward virtue and to the</l></lg>
+<lg><l>children only, perhaps however</l></lg>
+<lg><l>[…] flattery cooperat-</l></lg>
+<lg><l>[…] ing seems better</l></lg>
+<lg><l>[…] having been theorized</l></lg>
+<lg><l>[…] and naturally be-</l></lg>
+<lg><l>[…] reject. And the me-</l></lg>
+<lg><l>lody of the body to be something</l></lg>
+<lg><l>[…] and that of the</l></lg>
+<lg><l>[…] in good order</l></lg>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . to construct […]</l></lg>
+<lg><l>[…] of discourses and sympho-</l></lg>
+<lg><l>[…] melodies and rhythms</l></lg>
+<lg><l>[…] bringing out […]</l></lg>
+<lg><l>[…] music prais-</l></lg>
+<lg><l>ing that it constructs</l></lg>
+<lg><l>those who have approached it</l></lg>
+<lg><l>good; if however also the […]</l></lg>
+<lg><l>good of these is inherent</l></lg>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] for I do not say [nothing</l></lg>
+<lg><l>of it to belong to poli-</l></lg>
+<lg><l>ty? But all toward ease</l></lg>
+<lg><l>and pleasure — if even I do not posit-</l></lg>
+<lg><l>that it is mimetic</l></lg>
+<lg><l>and what seems to me [not</l></lg>
+<lg><l>to coincide. For again I-</l></lg>
+<lg><l>oppose me the truth this</l></lg>
+<lg><l>saying it is necessary much to-</l></lg>
+<lg><l>stand Theophrastus, when-</l></lg>
+<lg><l>he writes that it is irrational [that</l></lg>
+<lg><l>not to move wholly and rhyth[m-</l></lg>
+<lg><l>ize the souls music-</l></lg>
+<lg><l>, since as this he-</l></lg>
+<lg><l>said […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>and the aforementioned is brought out […] [it is not reasonable nor plausible-</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . because as the concerning the grain</l></lg>
+<lg><l>foods toward health and [dis-</l></lg>
+<lg><l>ease] have power, thus-</l></lg>
+<lg><l>it will be said also music</l></lg>
+<lg><l>and toward virtue and vice</l></lg>
+<lg><l>to have; otherwise however by Zeus not</l></lg>
+<lg><l>for all it is improbable, as</l></lg>
+<lg><l>irrational powers have [mo]ti[ve-</l></lg>
+<lg><l>tive] in […] of irrational,</l></lg>
+<lg><l>thus to have irrational melodies</l></lg>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>useful the lawgiver? guard however not of instruments need- him into the frenetic? deemed mu-</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>us formidable the sys-tem</l></lg>
+<lg><l>because of the plea[sure]? he calls the whole</l></lg>
+<lg><l>. . non in […] remaining a-</l></lg>
+<lg><l>mong those who find and are fond</l></lg>
+<lg><l>of the arts to be taken up-</l></lg>
+<lg><l>in. When || however, upon meeting</l></lg>
+<lg><l>he divides || the things for the good</l></lg>
+<lg><l>existing || by the power,</l></lg>
+<lg><l>it is signi-||[fied] that the things indeed toward</l></lg>
+<lg><l>exercise of virtue to be, the</l></lg>
+<lg><l>and to follow, and the toward</l></lg>
+<lg><l>salvation or guard of the</l></lg>
+<lg><l>virtue to be pursued, the</l></lg>
+<lg><l>and to be coordinated in some-</l></lg>
+<lg><l>cases, and of the indeed to be very-</l></lg>
+<lg><l>far off, of the as a side-</l></lg>
+<lg><l>pursuit. It falls through</l></lg>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>however ca […] sa the distinc-</l></lg>
+<lg><l>]ion and [according t]o the rushing the</l></lg>
+<lg><l>according to nature virtues to the</l></lg>
+<lg><l>esteemed, which to articulate</l></lg>
+<lg><l>nothing us presses. The however</l></lg>
+<lg><l>music o […] r nor [would] be likely-</l></lg>
+<lg><l>to t […] in to bring-</l></lg>
+<lg><l>about; the indeed [to] follow</l></lg>
+<lg><l>the good [things] to save</l></lg>
+<lg><l>the virtue . . n to bring forward</l></lg>
+<lg><l>he says not […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>melodies […] such […</l></lg>
+<lg><l>lon p […] k of good things […]</l></lg>
+<lg><l>not by the […] al] but of those who spend [time-?</l></lg>
+<lg><l>g […] tious […]</l></lg>
+<lg><l>lons […] to be playing-</l></lg>
+<lg><l>ze […] ne children</l></lg>
+<lg><l>not fro […] m her or through her-</l></lg>
+<lg><l>the phi […] ons and through her-</l></lg>
+<lg><l>the o […] pein […] al</l></lg>
+<lg><l>thly p […] zontas chil-</l></lg>
+<lg><l>dren […] being measured</l></lg>
+<lg><l>if […] en if indeed</l></lg>
+<lg><l>di […] [s]yzygies not</l></lg>
+<lg><l>p […] phistatai do</l></lg>
+<lg><l>[…] but annul-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>ling […] n himself in the meet-</l></lg>
+<lg><l>ing || of the spoken; a-</l></lg>
+<lg><l>gain || [the] untiring ones he brings back in circles</l></lg>
+<lg><l>conviction, that rather the</l></lg>
+<lg><l>striving is, not only</l></lg>
+<lg><l>the [to] play, according to which he</l></lg>
+<lg><l>himself describes music.</l></lg>
+<lg><l>So that however we may not seem to over-</l></lg>
+<lg><l>look, which having been [established] he says about</l></lg>
+<lg><l>the striving, about which he thinks</l></lg>
+<lg><l>to descend […]</l></lg>
+<lg><l>therefore […]</l></lg>
+<lg><l>every […]</l></lg>
+<lg><l>soul […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] nor if for chil-</l></lg>
+<lg><l>ka [alone] the musi||[c] were</l></lg>
+<lg><l>taken up, must || be made</l></lg>
+<lg><l>this as it happened, not in the</l></lg>
+<lg><l>way [with] the strings || we approach-</l></lg>
+<lg><l>men, [since] to||[this] ridiculous-</l></lg>
+<lg><l>] and technical once</l></lg>
+<lg><l>was? […]</l></lg>
+<lg><l>[…] [but] what he says that the</l></lg>
+<lg><l>to the strings] to approach</l></lg>
+<lg><l>[…] not to be fitting</l></lg>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>if indeed for […]</l></lg>
+<lg><l>or that of this sake […]</l></lg>
+<lg><l>previously that of the […]</l></lg>
+<lg><l>only ridiculous it is […]</l></lg>
+<lg><l>to live and the art […] [technical-</l></lg>
+<lg><l>ly to call […]</l></lg>
+<lg><l>second apart from the […]</l></lg>
+<lg><l>to desire having chosen […]</l></lg>
+<lg><l>through it always […]</l></lg>
+<lg><l>to do, who is the one for […] [sa-</l></lg>
+<lg><l>ke methodizing […] [more-</l></lg>
+<lg><l>over still hunting […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>indeed in itself and in use for free men […] [un]fitting nor otherwise 10 -on therefore upon the</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>t]he things indeed to teach the things d . .</l></lg>
+<lg><l>[…] I do not have, both the [philo-</l></lg>
+<lg><l>sophers] in so far as philosophers m[usic-</l></lg>
+<lg><l>ians] not being I know;</l></lg>
+<lg><l>hearing] moreover these things each [time-</l></lg>
+<lg><l>ly only music [the</l></lg>
+<lg><l>science] being calling of good k[and</l></lg>
+<lg><l>base [m]elodies and [rhyth-</l></lg>
+<lg><l>ms] and fitting k[and</l></lg>
+<lg><l>un]fitting, I hesitate the theory</l></lg>
+<lg><l>[…] to assign […]</l></lg>
+<lg><l>[…] to educate</l></lg>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . I would have granted, but that it</l></lg>
+<lg><l>to be openly philosopher</l></lg>
+<lg><l>[…] [n]othing falsifying-</l></lg>
+<lg><l>m […] to perceive</l></lg>
+<lg><l>[…] to carry or even that in</l></lg>
+<lg><l>to be, the knowledge of these things?</l></lg>
+<lg><l>it happens just [as […]</l></lg>
+<lg><l>smells and juices [by the</l></lg>
+<lg><l>perception of the hearing whole[ly</l></lg>
+<lg><l>as from those by the [sight</l></lg>
+<lg><l>and by the touch — I am content with the</l></lg>
+<lg><l>the philosopher, that as philo-</l></lg>
+<lg><l>sopher, to be unable to recognize</l></lg>
+<lg><l>it; this moreover having taken I bring against</l></lg>
+<lg><l>the much more both of</l></lg>
+<lg><l>the two the layman [entire-</l></lg>
+<lg><l>ly and the virtue an[d the</l></lg>
+<lg><l>difference of the melo[dies and</l></lg>
+<lg><l>of the rhythms he will be ignorant of. He-</l></lg>
+<lg><l>says someone therefore perhaps and […]</l></lg>
+<lg><l>[…] philosophizing […]</l></lg>
+<lg><l>[…] philosopher[…] ; . .</l></lg>
+<lg><l>[…] soph[…] ;</l></lg>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] pleasures a. . [neither</l></lg>
+<lg><l>as in the [phi]losopher […]</l></lg>
+<lg><l>something to happen [that] music it-</l></lg>
+<lg><l>self theoretical [of melodies</l></lg>
+<lg><l>serious and base [and</l></lg>
+<lg><l>fitting and unfitting,</l></lg>
+<lg><l>nor it but the ph[ilo-</l></lg>
+<lg><l>sophy [through] music to educate</l></lg>
+<lg><l>it. Of the [philo]sophers it [will</l></lg>
+<lg><l>happen that for those who first bega[n]</l></lg>
+<lg><l>having begun previously to learn</l></lg>
+<lg><l>the [music]. . now […]</l></lg>
+<lg><l>it is necessary to lea[rn] all[…]</l></lg>
+<lg><l>the learning m […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] differs by the co […]</l></lg>
+<lg><l>[…] and even if he wishes […]</l></lg>
+<lg><l>[…] impulses to produce and</l></lg>
+<lg><l>choices to be passive-</l></lg>
+<lg><l>] after power that [...]</l></lg>
+<lg><l>[...] it is; the however beginning to be-</l></lg>
+<lg><l>be] of acquiring the proai-</l></lg>
+<lg><l>re]ses these and the[ ] power-</l></lg>
+<lg><l>]s the passions, toward courage-</l></lg>
+<lg><l>and] indeed courage, toward so-</l></lg>
+<lg><l>phr]osyne however shame</l></lg>
+<lg><l>] and order, other things however toward</l></lg>
+<lg><l>oth]er, ridiculous it is to concede-</l></lg>
+<lg><l>re]in. not that for of acquiring</l></lg>
+<lg><l>] the mentioned powers[</l></lg>
+<lg><l>being such passions will give[</l></lg>
+<lg><l>] someone beginnings[ ] but virtues or of the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] the courage[ ] and the[ ] ai-</l></lg>
+<lg><l>schy]nes and orderliness[</l></lg>
+<lg><l>and the] such pa[th]es pro[sa-</l></lg>
+<lg><l>gor]eues. and the impulses, through which[</l></lg>
+<lg><l>. . ] they acquire the power[</l></lg>
+<lg><l>ies, ] not only saying under [pa-</l></lg>
+<lg><l>th]on masters to become pra[x-</l></lg>
+<lg><l>ies]? but also under the [ho m-</l></lg>
+<lg><l>oiomata, he ignores through [homo i-</l></lg>
+<lg><l>os]e os ge thinking as has[ me-</l></lg>
+<lg><l>los] virtues some en gin[ome-</l></lg>
+<lg><l>nas]. and more yet the o [...]</l></lg>
+<lg><l>[...] phoron [a]ndre[ia]n [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>each log [...]</l></lg>
+<lg><l>ethy. remaining and [...]</l></lg>
+<lg><l>with pleasure[ ], which such</l></lg>
+<lg><l>has power[mi]n, rhythmiz[e-</l></lg>
+<lg><l>sthai somehow the[ ] characters through the</l></lg>
+<lg><l>passions, so[st]e and the according to a-</l></lg>
+<lg><l>letheian thus to have. need[ i-</l></lg>
+<lg><l>a however not even to the following to add-</l></lg>
+<lg><l>atrib ein, but having given</l></lg>
+<lg><l>to him the greatest, to be</l></lg>
+<lg><l>toward the impulse of the beau-</l></lg>
+<lg><l>tiful the to rejoice on which [it is necessary</l></lg>
+<lg><l>and to love [which] it is necessary, the [however be-</l></lg>
+<lg><l>taksi having intervened[...]</l></lg>
+<lg><l>[...] the however mo[us]ic [...]</l></lg>
+<lg><l>[...] ny to lead forward[...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>prosfe] ‖rein as [...]</l></lg>
+<lg><l>to the pleasures[ ] not more[</l></lg>
+<lg><l>placing, than the the need[</l></lg>
+<lg><l>opsartytike[ ] and my[repsi-</l></lg>
+<lg><l>ken. nor that, even if or something [prosfe-</l></lg>
+<lg><l>ron of these, not that [to move</l></lg>
+<lg><l>into change of pass[ions, upon?</l></lg>
+<lg><l>which indeed and through which we are said[</l></lg>
+<lg><l>some what to be — by Zeus [but</l></lg>
+<lg><l>not even in sleep as [ou-</l></lg>
+<lg><l>tos says the [...]</l></lg>
+<lg><l>most quickly according to it[ ][...]</l></lg>
+<lg><l>lein from ho[m]oiou m[elous? [...]</l></lg>
+<lg><l>] nothing for over [m]en ph[ysin</l></lg>
+<lg><l>] not marvel ] however, as if [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[...] the however imitations</l></lg>
+<lg><l>[...] it somehow to lead and ki[n-</l></lg>
+<lg><l>ein] the passion. So since and the[</l></lg>
+<lg><l>mi]meisthai the said t-</l></lg>
+<lg><l>en] music and the imitating-</l></lg>
+<lg><l>remain under her toward virtue</l></lg>
+<lg><l>to benefit something, rather than</l></lg>
+<lg><l>with the myriad mimetic-</l></lg>
+<lg><l>ers, having been shown false-</l></lg>
+<lg><l>we have shown, we will not accept [...]</l></lg>
+<lg><l>[...] the music</l></lg>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>for since these things p[...]</l></lg>
+<lg><l>music to do [...]</l></lg>
+<lg><l>already mind we have [...]</l></lg>
+<lg><l>to work according to itself [...]</l></lg>
+<lg><l>having been made use [...]</l></lg>
+<lg><l>of the child's age [...]</l></lg>
+<lg><l>to be placed as an example [...]</l></lg>
+<lg><l>indeed for anag [...]</l></lg>
+<lg><l>re positions analyze [...]</l></lg>
+<lg><l>upon the others [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>astonished- 8 the indeed pure</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>of not something ... to write if not [...] [pa- varying the ... containing the toward [...] we indeed and the [...] the same only ... to have, the neither ever nor until now [...]</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>pro[something] through which this indeed not to the received pre- stative-</l></lg>
+<lg><l>. . n for the sake of nothing has [pi-</l></lg>
+<lg><l>higher than the many times</l></lg>
+<lg><l>brought forward statements-</l></lg>
+<lg><l>ons. it is said for the the [mu-</l></lg>
+<lg><l>sic] to implant power [a-</l></lg>
+<lg><l>in] toward bulk and a [...]</l></lg>
+<lg><l>[...] passions and again to set</l></lg>
+<lg><l>upon good order and of the [...]</l></lg>
+<lg><l>[...] for into all [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . and not speech good pro-</l></lg>
+<lg><l>was judged indeed [...] another all-</l></lg>
+<lg><l>ways vice [...]</l></lg>
+<lg><l>was attempted and conversational to the</l></lg>
+<lg><l>themselves having heard the speech</l></lg>
+<lg><l>and ly [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>to be which ... 4 such as they are apart from the pleasure has some use- 9 to have said is not</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>most familiar</l></lg>
+<lg><l>the imitation</l></lg>
+<lg><l>of rhythms</l></lg>
+<lg><l>has shown</l></lg>
+<lg><l>and other . . ‖ goi statement</l></lg>
+<lg><l>about the [...] ‖ if indeed for e-</l></lg>
+<lg><l>men' always [...] ‖ through these</l></lg>
+<lg><l>which he thinks [...] ‖ and prepared-</l></lg>
+<lg><l>he was preparing which [provides] ‖ through the ho-</l></lg>
+<lg><l>milarity, perhaps would extend-</l></lg>
+<lg><l>tend [...] ‖ through the all-</l></lg>
+<lg><l>]in pleasant [...] || and under all-</l></lg>
+<lg><l>] the race [...] || being sought-</l></lg>
+<lg><l>ing natural || and neither from</l></lg>
+<lg><l>teaching || nor from habit, al-</l></lg>
+<lg><l>l' as if || spontaneously. e-</l></lg>
+<lg><l>peis but p || was shown indeed</l></lg>
+<lg><l>by us || many times not-</l></lg>
+<lg><l>ch [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. pax [...] ei such sym-</l></lg>
+<lg><l>have come [...] to delight the-</l></lg>
+<lg><l>us dia [...] ically always-</l></lg>
+<lg><l>sin familiar [...] a to confirm-</l></lg>
+<lg><l>ing [...] [of] these the</l></lg>
+<lg><l>impulse [...] ea [n]ever-</l></lg>
+<lg><l>has been able to prepare, not</l></lg>
+<lg><l>will be given to follow.</l></lg>
+<lg><l>but indeed not even in the en-</l></lg>
+<lg><l>thused commands</l></lg>
+<lg><l>indefinite and disturb-</l></lg>
+<lg><l>ing . . . they demonstrate the soul</l></lg>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[according] to hearing […]</l></lg>
+<lg><l>more so and according to m […]</l></lg>
+<lg><l>less far than those</l></lg>
+<lg><l>necessary by taste.</l></lg>
+<lg><l>For those indeed according to touch</l></lg>
+<lg><l>neither […] has it been […]</l></lg>
+<lg><l>zo […] in the passions</l></lg>
+<lg><l>of them […] flows just</l></lg>
+<lg><l>as if […] it seems someone</l></lg>
+<lg><l>is producing a divine possession, he</l></lg>
+<lg><l>overlooks that […] indeed the</l></lg>
+<lg><l>great and harsh voices</l></lg>
+<lg><l>of the divine […] in a way</l></lg>
+<lg><l>. log […] the soul</l></lg>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>they disturb and after</l></lg>
+<lg><l>a combination of opinions, but those of the</l></lg>
+<lg><l>tympana and rhombi</l></lg>
+<lg><l>and cymbals and some</l></lg>
+<lg><l>melodies and rhythms</l></lg>
+<lg><l>specifically and through instruments</l></lg>
+<lg><l>of a certain kind the whole by a combination</l></lg>
+<lg><l>of crude conceptions</l></lg>
+<lg><l>they provoke and lead toward Bacchic</l></lg>
+<lg><l>frenzy, and these women</l></lg>
+<lg><l>as for the most part and womanly</l></lg>
+<lg><l>men […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>. . through words [of a counselor?</l></lg>
+<lg><l>. . divine possessions or […]</l></lg>
+<lg><l>[…] they become, but through melody</l></lg>
+<lg><l>itself and sweetness to the</l></lg>
+<lg><l>whole they do not differ</l></lg>
+<lg><l>from such things. And</l></lg>
+<lg><l>some are seated from the</l></lg>
+<lg><l>divine possessions having been</l></lg>
+<lg><l>carried away somehow, not [because] of the melody</l></lg>
+<lg><l>bringing forth such a</l></lg>
+<lg><l>power, for where</l></lg>
+<lg><l>is it possible to change an opinion</l></lg>
+<lg><l>terrifyingly by the voice</l></lg>
+<lg><l>alone appropriately? It is [due] to</l></lg>
+<lg><l>having been handed over just</l></lg>
+<lg><l>as if such a thing is a sign of</l></lg>
+<lg><l>having been struck by a demon</l></lg>
+<lg><l>and cha […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] even by us […]</l></lg>
+<lg><l>[…] beside this doing […]</l></lg>
+<lg><l>[…] it is far from it that […]</l></lg>
+<lg><l>[…] irrational toward […]</l></lg>
+<lg><l>. . or qualities and […]</l></lg>
+<lg><l>[…] voice settles […]</l></lg>
+<lg><l>[…] foolish chance</l></lg>
+<lg><l>[…] being absurd conceptions</l></lg>
+<lg><l>changing […]</l></lg>
+<lg><l>[…] much more […]</l></lg>
+<lg><l>[…] writes just as […]</l></lg>
+<lg><l>[…] indisputable […]</l></lg>
+<lg><l>[…] of those suffering […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>some indeed and […]</l></lg>
+<lg><l>tes the same, some […] decorous,</l></lg>
+<lg><l>some temperate and</l></lg>
+<lg><l>courageous, some humble me-</l></lg>
+<lg><l>mentioning eu […]</l></lg>
+<lg><l>will be under nature the</l></lg>
+<lg><l>conversation being applied</l></lg>
+<lg><l>revealing it and the rhetor;</l></lg>
+<lg><l>there were also foods and</l></lg>
+<lg><l>drinks nea […]</l></lg>
+<lg><l>and noble […]</l></lg>
+<lg><l>and unrestrained […]</l></lg>
+<lg><l>. and many […] [to-</l></lg>
+<lg><l>to[the] and others […]</l></lg>
+<lg><l>[…] nature […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>[…] upon common</p>
+<p>[…] writing the</p>
+<p>[…] already where</p>
+<p>[…] signifying</p>
+<p>[…] that the hearers</p>
+<p>[…] passions . .</p>
+<p>toward two […] months we-</p>
+<p>hold […] having said the pas-</p>
+<p>sions the of the body and of the</p>
+<p>soul similarly to have toward</p>
+<p>one another both in powers-</p>
+<p>and and the causes and the</p>
+<p>happening from them. And</p>
+<p>this which before […] is constructed-</p>
+<p>having … and the</p>
+<p>such …</p>
+<p>VIII 155 fr. 21 Β</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>it under- virtue pleasure-</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<p>deception according to the argument as it is possible to say never such a thing not</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>being flattened or ex-</l></lg>
+<lg><l>panded or not</l></lg>
+<lg><l>well otherwise being added-</l></lg>
+<lg><l>of bodily m […]</l></lg>
+<lg><l>removing […]</l></lg>
+<lg><l>vices. Nor will […]</l></lg>
+<lg><l>because also more […]</l></lg>
+<lg><l>passions someone nor for […]</l></lg>
+<lg><l>describes the x […]</l></lg>
+<lg><l>but also with […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>that the … ready to receive the causes the but the causes entirely … readily be worthy</l></lg>
+<lg><l>for those born by nature</l></lg>
+<lg><l>beyond nature, just as</l></lg>
+<lg><l>he says, being prominent not</l></lg>
+<lg><l>first wisdom the poetic-</l></lg>
+<lg><l>first but wise</l></lg>
+<lg><l>the poets have become to be</l></lg>
+<lg><l>able that one would be or</l></lg>
+<lg><l>that the metrical rhetoric-</l></lg>
+<lg><l>. And previously he said</l></lg>
+<lg><l>unmetrical not […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>and pleasure […] [Greek-</l></lg>
+<lg><l>toward argument […]</l></lg>
+<lg><l>of most Greek authors</l></lg>
+<lg><l>they say such a thing</l></lg>
+<lg><l>beautiful and wonderful</l></lg>
+<lg><l>considering the harmonious</l></lg>
+<lg><l>melody […]</l></lg>
+<lg><l>but the nature of that which is</l></lg>
+<lg><l>by it, which also […]</l></lg>
+<lg><l>to work the […]</l></lg>
+<lg><l>for what must be said […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>useful . . to attack and to co||[operate] the mind not even in sleep however to harm</l></lg>
+<lg><l>[…] about these things and dili-</l></lg>
+<lg><l>gence of the ancient law-</l></lg>
+<lg><l>givers? […] many times we have spoken</l></lg>
+<lg><l>on their behalf. But it [if</l></lg>
+<lg><l>it is available the of that which is harmonious</l></lg>
+<lg><l>and unharmonious and</l></lg>
+<lg><l>rhythmic understanding not much</l></lg>
+<lg><l>more is manifested than those worthy-</l></lg>
+<lg><l>of words and useful things toward</l></lg>
+<lg><l>the cooperating into the ca-</l></lg>
+<lg><l>the the living education, more than the</l></lg>
+<lg><l>of both the seasoned and the refined-</l></lg>
+<lg><l>food and perfume.</l></lg>
+<lg><l>Not indeed nor when melody is brought toward</l></lg>
+<lg><l>is brought toward the […]</l></lg>
+<lg><l>. . benefit brings […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>[…] address</l></lg>
+<lg><l>[…] as much as the</l></lg>
+<lg><l>[…] all humans</l></lg>
+<lg><l>. . for if indeed also some of the non-</l></lg>
+<lg><l>rational animals, it is unattainable</l></lg>
+<lg><l>[…] and this accompanying-</l></lg>
+<lg><l>bring] unslanderable […]</l></lg>
+<lg><l>[…] to learn</l></lg>
+<lg><l>Aristoxenus […] the vision</l></lg>
+<lg><l>and] the hearing saying [to have-</l></lg>
+<lg><l>become the chief of the</l></lg>
+<lg><l>thought and more divine than the</l></lg>
+<lg><l>other senses, not [only-</l></lg>
+<lg><l>only because of being puffed up […]</l></lg>
+<lg><l>. . nothing else but also because of the . .</l></lg>
+<lg><l>[…] to lead forward and to educate-</l></lg>
+<lg><l>ing and] entirely without cause</l></lg>
+<lg><l>[…] preparation</l></lg>
+<lg><l>[…] who would toward this</l></lg>
+<lg><l>[…] received, and because the</l></lg>
+<lg><l>evils indeed entirely without-</l></lg>
+<lg><l>cause provide and because the</l></lg>
+<lg><l>the name-making […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>us. 7 to surround the virtues</l></lg>
+<lg><l>[…] to be necessary singing</l></lg>
+<lg><l>and playing the lyre the […]</l></lg>
+<lg><l>[…] not only courage</l></lg>
+<lg><l>to appear and temper-</l></lg>
+<lg><l>ance but also justice</l></lg>
+<lg><l>VIII 7 fr. 1 VIII 160 fr. 26 A</l></lg>
+<lg><l>rightly cause as if color toward to have been thrown reception source something rather measure of the poetry-</l></lg>
+<lg><l>us. 18 benefit […] persuades and</l></lg>
+<lg><l>allures toward the || reception</l></lg>
+<lg><l>of the fa […] having demonstrated</l></lg>
+<lg><l>nor entirely by its own || of the poem-</l></lg>
+<lg><l>to have been born and to have</l></lg>
+<lg><l>preceded […] and to have been nourished</l></lg>
+<lg><l>every virtue and educa-</l></lg>
+<lg><l>tion and understanding; the and also</l></lg>
+<lg><l>now entirely to be useful toward</l></lg>
+<lg><l>the characters? false || being we have observed-</l></lg>
+<lg><l>we, not the […] all […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>to be alone in […]</l></lg>
+<lg><l>they would be ashamed says […]</l></lg>
+<lg><l>according to all well-governed? […]</l></lg>
+<lg><l>nor in the side-works […]</l></lg>
+<lg><l>side-works if not also […] [harm-</l></lg>
+<lg><l>ful according to zeal […] [harmful-</l></lg>
+<lg><l>to the harmful indeed they have zealed being […]</l></lg>
+<lg><l>this this . indeed . be […]</l></lg>
+<lg><l>stupidity the and also fa […]</l></lg>
+<lg><l>. . something about it not […]</l></lg>
+<lg><l>[…] material but as if also pa […]</l></lg>
+<lg><l>[…] city on […]</l></lg>
+<lg><l>[…] just as […]</l></lg>
+<lg><l>[…] sati […]</l></lg>
+<lg><l>fr. 2 A</l></lg>
+<lg><l>for in indeed if t . .</l></lg>
+<lg><l>ras into paei</l></lg>
+<lg><l>phongs the a</l></lg>
+<lg><l>menon to say</l></lg>
+<lg><l>of a serious man</l></lg>
+<lg><l>eta agno</l></lg>
+<lg><l>un and even teu</l></lg>
+<lg><l>for Clean</l></lg>
+<lg><l>ou despite be</l></lg>
+<lg><l>ing incomplete</l></lg>
+<lg><l>fr. 2 B</l></lg>
+<lg><l>the education […]</l></lg>
+<lg><l>not toward temperance hypo-</l></lg>
+<lg><l>pun nature e […]</l></lg>
+<lg><l>toward courage […]</l></lg>
+<lg><l>and the Muses-related […]</l></lg>
+<lg><l>of those e . being […]</l></lg>
+<lg><l>chas [k] and t . . esth […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:3">
+<lg><l>ta and toward […]</l></lg>
+<lg><l>first me […]</l></lg>
+<lg><l>understood and et […] [ka-</l></lg>
+<lg><l>tholou toward […]</l></lg>
+<lg><l>of the soul to be […]</l></lg>
+<lg><l>caring into […]</l></lg>
+<lg><l>if indeed and toward […]</l></lg>
+<lg><l>and toward ther […]</l></lg>
+<lg><l>haaxnon […]</l></lg>
+<lg><l>reion nor en- […]</l></lg>
+<lg><l>xein hegoteion […]</l></lg>
+<lg><l>krousin oikm […]</l></lg>
+<lg><l>and katastol […]</l></lg>
+<lg><l>xin epit[et]ame</l></lg>
+<lg><l>tonon tina ka […]</l></lg>
+<lg><l>Pythagoras however […]</l></lg>
+<lg><l>pro]agogoteron […]</l></lg>
+<lg><l>[…] onton kale […]</l></lg>
+<lg><l>aul]etrida n […]</l></lg>
+<lg><l>[…] nan […] pa […]</l></lg>
+<lg><l>[…] ous to sp […]</l></lg>
+<lg><l>[…] and this […]</l></lg>
+<lg><l>onton ka</l></lg>
+<lg><l>dy]nameis bli</l></lg>
+<lg><l>n ancient</l></lg>
+<lg><l>and el […]</l></lg>
+<lg><l>the opposites</l></lg>
+<lg><l>non and of the</l></lg>
+<lg><l>ta xeno […]</l></lg>
+<lg><l>lazein […]</l></lg>
+<lg><l>teron those of the</l></lg>
+<lg><l>twon hericoiseh</l></lg>
+<lg><l>twon into bel.</l></lg>
+<lg><l>for those kal . . s</l></lg>
+<lg><l>t]o to be healthy</l></lg>
+<lg><l>un that which fau</l></lg>
+<lg><l>ai synto</l></lg>
+<lg><l>dio . otateen</l></lg>
+<lg><l>os’ to say and</l></lg>
+<lg><l>b]adizon that […]</l></lg>
+<lg><l>ton epol[it]eu</l></lg>
+<lg><l>t]hen kallí[sthen</l></lg>
+<lg><l>mousi]kēs eure</l></lg>
+<lg><l>n and tei</l></lg>
+<lg><l>and to those indeed</l></lg>
+<lg><l>[…] others and philo</l></lg>
+<lg><l>[…] e . the not […]</l></lg>
+<lg><l>[…] then and many</l></lg>
+<lg><l>[…] otosin […]</l></lg>
+<lg><l>[…] of the music</l></lg>
+<lg><l>[…] s and the called</l></lg>
+<lg><l>[…] of those indeed ho . .</l></lg>
+<lg><l>[…] on and sym […]</l></lg>
+<lg><l>[…] s such a […]</l></lg>
+<lg><l>[…] en . on . me . .</l></lg>
+<lg><l>[…] tosinon and ka</l></lg>
+<lg><l>[…] ple separately not</l></lg>
+<lg><l>[…] nai enokeis</l></lg>
+<lg><l>[…] ena enkomi . .</l></lg>
+<lg><l>[…] about the marriages</l></lg>
+<lg><l>[…] epi tekno po […]</l></lg>
+<lg><l>[…] icm […] le sy . .</l></lg>
+<lg><l>[…] ian […] gore .</l></lg>
+<lg><l>[…] ton tis k .</l></lg>
+<lg><l>[…] tontai</l></lg>
+<lg><l>[…] ou kai nym</l></lg>
+<lg><l>[…] gar ontōn</l></lg>
+<lg><l>[…] ode</l></lg>
+<lg><l>[…] ou gar</l></lg>
+<lg><l>[…] s ha phe</l></lg>
+<lg><l>[…] n poli</l></lg>
+<lg><l>[…] ra pros</l></lg>
+<lg><l>[…] la pha-</l></lg>
+<lg><l>. nian pa</l></lg>
+<lg><l>[…] nōn ou</l></lg>
+<lg><l>proska […]</l></lg>
+<lg><l>phasin</l></lg>
+<lg><l>tas pol […]</l></lg>
+<lg><l>peri tōn</l></lg>
+<lg><l>menōn k . .</l></lg>
+<lg><l>an tōn di . .</l></lg>
+<lg><l>dia syn</l></lg>
+<lg><l>[…] n autōn</l></lg>
+<lg><l>[…] a . enche</l></lg>
+<lg><l>[…] dō to</l></lg>
+<lg><l>[…] n poiē</l></lg>
+<lg><l>[…] sēmai</l></lg>
+<lg><l>[…] di te</l></lg>
+<lg><l>[…] kai the</l></lg>
+<lg><l>[…] tois kai</l></lg>
+<lg><l>[…] ta . u</l></lg>
+<lg><l>[…] sōphron</l></lg>
+<lg><l>[…] tinōn</l></lg>
+<lg><l>stōn kai tous kai</l></lg>
+<lg><l>[…] ideon</l></lg>
+<lg><l>[…] te . . en</l></lg>
+<lg><l>kai men</l></lg>
+<lg><l>telon</l></lg>
+<lg><l>ti kai t</l></lg>
+<lg><l>chelo</l></lg>
+<lg><l>tōn kai</l></lg>
+<lg><l>lōn dia</l></lg>
+<lg><l>pros philo</l></lg>
+<lg><l>tois ou l</l></lg>
+<lg><l>aut’ en po</l></lg>
+<lg><l>pros m</l></lg>
+<lg><l>listhai . .</l></lg>
+<lg><l>rous per</l></lg>
+<lg><l>zontes […]</l></lg>
+<lg><l>tentoige […]</l></lg>
+<lg><l>apherys […]</l></lg>
+<lg><l>tes hyl […]</l></lg>
+<lg><l>menon […]</l></lg>
+<lg><l>. . ginesthai.</l></lg>
+<lg><l>im allōn tōn</l></lg>
+<lg><l>. lis u […] tois</l></lg>
+<lg><l>[…] eta men</l></lg>
+<lg><l>anandron on . .</l></lg>
+<lg><l>kosmion thrasku tēs</l></lg>
+<lg><l>eidōtōn eis […]</l></lg>
+<lg><l>tin . diairē […]</l></lg>
+<lg><l>mallon t’eis anē-</l></lg>
+<lg><l>iōseōs ena […]</l></lg>
+<lg><l>testhai kai tōn</l></lg>
+<lg><l>. s allo nyn . .</l></lg>
+<lg><l>ano . lythet […]</l></lg>
+<lg><l>alazoneia […]</l></lg>
+<lg><l>. . pes . thras […]</l></lg>
+<lg><l>. . tōn auton dia</l></lg>
+<lg><l>[…] rigōn . os</l></lg>
+<lg><l>[…] dygoina</l></lg>
+<lg><l>tōn mallon kai […]</l></lg>
+<lg><l>kai pollakis t […]</l></lg>
+<lg><l>pros kai kathape[r […]</l></lg>
+<lg><l>eiper hōs […]</l></lg>
+<lg><l>monon ta tōn […]</l></lg>
+<lg><l>gon kai Hesiodo […]</l></lg>
+<lg><l>kai ta tōn poli […]</l></lg>
+<lg><l>ais hysteron hōs […]</l></lg>
+<lg><l>probas to tēn […]</l></lg>
+<lg><l>katha . . aise […]</l></lg>
+<lg><l>tin . [o]ude dō […]</l></lg>
+<lg><l>lōn kai tōn pol […]</l></lg>
+</div>
+</div>
+<div type="textpart" subtype="book" n="4" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1">
+<head>PHILODEMUS ON MUSIC D</head>
+<p>the psych[i]- 9 -mian and [and] of the musical bōmolocheu? 13 whether singing? (eitllon) 17 if anything matters n] yes by Zeus toil[</p>
+<div type="textpart" subtype="section" n="1B" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>by drunkenness and satiety the</l></lg>
+<lg><l>musicians both [and phil]o mu-</l></lg>
+<lg><l>sous toil to have [and to] toil</l></lg>
+<lg><l>for the acceptance of the [decent-</l></lg>
+<lg><l>monos both and burdensome ki-</l></lg>
+<lg><l>nesis proper being-</l></lg>
+<lg><l>ing but not the opposite.</l></lg>
+<lg><l>He indeed finds no</l></lg>
+<lg><l>music of characters noble-</l></lg>
+<lg><l>ity and diligence im[po-</l></lg>
+<lg><l>sing, so that not even being drawn together-</l></lg>
+<lg><l>together [with] this through</l></lg>
+<lg><l>the occupations nor</l></lg>
+<lg><l>[…] soul […]</l></lg>
+<lg><l>[…] has been said m […] [and the] mu-</l></lg>
+<lg><l>sical and the po[et]ic […]</l></lg>
+<lg><l>[from] a power concerning the</l></lg>
+<lg><l>sense to grasp</l></lg>
+<lg><l>the qualities of which they perceive,</l></lg>
+<lg><l>ceive, and the plea-</l></lg>
+<lg><l>sures and annoyances</l></lg>
+<lg><l>the [from] them, of the auto-</l></lg>
+<lg><l>genous, of the technical-</l></lg>
+<lg><l>kind. For by natural and.</l></lg>
+<lg><l>irrational it is judged […]</l></lg>
+<lg><l>.. etes of its [nature? by but</l></lg>
+<lg><l>technical […]</l></lg>
+<lg><l>.. mind rather e […]</l></lg>
+<lg><l>[to] the evident […]</l></lg>
+<lg><l>.. on most ready at hand; according to rea-</l></lg>
+<lg><l>son and the […]</l></lg>
+<lg><l>on which it says evident to be</l></lg>
+<lg><l>taken. Similar indeed are</l></lg>
+<lg><l>sensation according to the disposi-</l></lg>
+<lg><l>tion not that indeed [bad] the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>under[lying] they agree-</l></lg>
+<lg><l>if indeed annoyingly or pleasantly-</l></lg>
+<lg><l>how [it has] they disagree,</l></lg>
+<lg><l>but the same they make-</l></lg>
+<lg><l>judgment. And concerning indeed these-</l></lg>
+<lg><l>things for some predisposi-</l></lg>
+<lg><l>tions it is possible varying-</l></lg>
+<lg><l>to happen perceptions,</l></lg>
+<lg><l>but concerning the hearings not-</l></lg>
+<lg><l>is there at all any difference, but-</l></lg>
+<lg><l>all the similar of the</l></lg>
+<lg><l>similar melodies percep[tion-</l></lg>
+<lg><l>] they make and the plea-</l></lg>
+<lg><l>sures similar they enjoy-</l></lg>
+<lg><l>ing, so that even &lt;concerning&gt; the enar-</l></lg>
+<lg><l>monian and the chromatic</l></lg>
+<lg><l>they differ [not] according to the</l></lg>
+<lg><l>irrational percep[tion] but</l></lg>
+<lg><l>according to the opin[ions], some as-</l></lg>
+<lg><l>as those similar to this</l></lg>
+<lg><l>the one saying to be</l></lg>
+<lg><l>solemn and [noble] and.</l></lg>
+<lg><l>simple and [pure], the [but</l></lg>
+<lg><l>unmanly [and bur]densome</l></lg>
+<lg><l>and unfree, while others the</l></lg>
+<lg><l>one severe and mas[ter-</l></lg>
+<lg><l>ly, the other [gentle] and per-</l></lg>
+<lg><l>suasive naming them, an-</l></lg>
+<lg><l>both of them what neither to-</l></lg>
+<lg><l>are bringing, the more natu-</l></lg>
+<lg><l>ral [ones] the things pertaining to hearing from ea-</l></lg>
+<lg><l>ch side to pluck they command-</l></lg>
+<lg><l>ing, therefore nothing of the connected</l></lg>
+<lg><l>things is considered either</l></lg>
+<lg><l>to be according to its own nature they</l></lg>
+<lg><l>spurious-making; the irra-</l></lg>
+<lg><l>tional also regarding the rhythms</l></lg>
+<lg><l>and melodies. And [it is] evident</l></lg>
+<lg><l>that music is,</l></lg>
+<lg><l>even if it be most multi-formed and</l></lg>
+<lg><l>[...] attending to</l></lg>
+<lg><l>. . the manifestations of characters</l></lg>
+<lg><l>never produced [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>[...] as if unalter-</l></lg>
+<lg><l>able [ones] having established. And</l></lg>
+<lg><l>for this reason seeking a musician</l></lg>
+<lg><l>such understanding by which</l></lg>
+<lg><l>he will be able to distinguish</l></lg>
+<lg><l>the qualities of perceptions</l></lg>
+<lg><l>how they will be disposed, of the non-</l></lg>
+<lg><l>existent [things] knowledge he seeks</l></lg>
+<lg><l>and the things toward this in vain</l></lg>
+<lg><l>they hand down, since</l></lg>
+<lg><l>no melody, insofar as melody,</l></lg>
+<lg><l>being irrational, the soul</l></lg>
+<lg><l>neither from motionless and quiet-</l></lg>
+<lg><l>ing awakens and leads toward</l></lg>
+<lg><l>the certain nature in character dis-</l></lg>
+<lg><l>position, nor from agitated and being car-</l></lg>
+<lg><l>ried toward whatever</l></lg>
+<lg><l>it makes mild and into tranquility</l></lg>
+<lg><l>settles it, nor from one impulse to another turns</l></lg>
+<lg><l>it, nor is it possible</l></lg>
+<lg><l>as it is nor the existing disposition</l></lg>
+<lg><l>to lead into increase</l></lg>
+<lg><l>and diminution. For not</l></lg>
+<lg><l>indeed is music imitative</l></lg>
+<lg><l>as some dream</l></lg>
+<lg><l>[say], nor as this [one], the</l></lg>
+<lg><l>similarities of characters not imitative</l></lg>
+<lg><l>indeed it has, but in any case all</l></lg>
+<lg><l>qualities of characters it</l></lg>
+<lg><l>manifests such in which there is</l></lg>
+<lg><l>magnificent and base</l></lg>
+<lg><l>and manly and un-</l></lg>
+<lg><l>manly and orderly and</l></lg>
+<lg><l>bold, more than the ma-</l></lg>
+<lg><l>gic. Therefore neither according to</l></lg>
+<lg><l>themselves do they have differently nor</l></lg>
+<lg><l>according to their mixture with one another</l></lg>
+<lg><l>nor the opposite</l></lg>
+<lg><l>dispositions, as much as regarding the</l></lg>
+<lg><l>perceptions pertaining to hearing</l></lg>
+<lg><l>which alone it is</l></lg>
+<lg><l>productive of. And what it says toward</l></lg>
+<lg><l>[...] motion</l></lg>
+<lg><l>[in</l></lg>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>another place we shall see.</l></lg>
+<lg><l>Concerning therefore the honor through the musi-</l></lg>
+<lg><l>cal [means] of the divine has been said</l></lg>
+<lg><l>indeed sufficiently and before</l></lg>
+<lg><l>and again something will be said,</l></lg>
+<lg><l>the things so many let be said</l></lg>
+<lg><l>and now; that the divine indeed</l></lg>
+<lg><l>does not require any honor, we</l></lg>
+<lg><l>indeed naturally it is to honor it</l></lg>
+<lg><l>most especially with holy</l></lg>
+<lg><l>suppositions, and then also</l></lg>
+<lg><l>to those according to the ancestral handed-</l></lg>
+<lg><l>down to each of the</l></lg>
+<lg><l>according to part, (but</l></lg>
+<lg><l>music has not been handed down. For this</l></lg>
+<lg><l>reason it is not gathered that to those</l></lg>
+<lg><l>according to part it to use</l></lg>
+<lg><l>themselves, but if indeed, to the</l></lg>
+<lg><l>public. And to this neither</l></lg>
+<lg><l>every form of it nor how</l></lg>
+<lg><l>ever it is received</l></lg>
+<lg><l>has been varied. a . .</l></lg>
+<lg><l>la . [by] . . lit [...] and not</l></lg>
+<lg><l>by all [but] by some</l></lg>
+<lg><l>Greeks and according to</l></lg>
+<lg><l>appropriate times and [...] now</l></lg>
+<lg><l>through hired [men].</l></lg>
+<lg><l>And someone will say many expe-</l></lg>
+<lg><l>riences according to the argument [toward</l></lg>
+<lg><l>the honor of the divine to cooperate, and.</l></lg>
+<lg><l>more indeed and much more</l></lg>
+<lg><l>numerous becoming and</l></lg>
+<lg><l>lasting, of the mus-</l></lg>
+<lg><l>ic art already [toward] indeed such things</l></lg>
+<lg><l>having been abandoned insofar as not</l></lg>
+<lg><l>-ting the contests. But indeed also.</l></lg>
+<lg><l>long ago of the Olym[pians</l></lg>
+<lg><l>the greatest gift was not of the me-</l></lg>
+<lg><l>lodies and the strikings.</l></lg>
+<lg><l>[...] of seeing [and] of the spec-</l></lg>
+<lg><l>tator] and of the thea[ter] and</l></lg>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>to be named someone would say</l></lg>
+<lg><l>and from the going the seeing</l></lg>
+<lg><l>and the spectator and the thea-</l></lg>
+<lg><l>ter]; for the divine does not share</l></lg>
+<lg><l>with them more than the going;</l></lg>
+<lg><l>and the spectacles to be gathered</l></lg>
+<lg><l>for the sake of the honor have been</l></lg>
+<lg><l>received from the gods, but not the</l></lg>
+<lg><l>music audible indeed existing;</l></lg>
+<lg><l>rather; more indeed from the</l></lg>
+<lg><l>seeing with the eyes and by the</l></lg>
+<lg><l>intellect to be called these things.</l></lg>
+<lg><l>Since indeed sufficiently and</l></lg>
+<lg><l>concerning being educated through music</l></lg>
+<lg><l>has been said, concerning the ep[</l></lg>
+<lg><l>igraphic] these same things let us say;</l></lg>
+<lg><l>that also by the poems</l></lg>
+<lg><l>it was done, but not by those according to</l></lg>
+<lg><l>music the now being examined</l></lg>
+<lg><l>and by those mean-</l></lg>
+<lg><l>ly and foolishly to those</l></lg>
+<lg><l>being praised; and this</l></lg>
+<lg><l>and of the rhetorical [is and</l></lg>
+<lg><l>generally of the writers</l></lg>
+<lg><l>common. Into the weddings</l></lg>
+<lg><l>both cooks and crafts-</l></lg>
+<lg><l>men are taken, and</l></lg>
+<lg><l>the poems are there, not the mus-</l></lg>
+<lg><l>ic, those the mentioned</l></lg>
+<lg><l>by him providing need</l></lg>
+<lg><l>in the wedd[ings]; and short-</l></lg>
+<lg><l>some beginning of the genre</l></lg>
+<lg><l>it occurred also among some, but not</l></lg>
+<lg><l>all, and for those marrying</l></lg>
+<lg><l>ing, not also for the others, if</l></lg>
+<lg><l>indeed also marriage simply good</l></lg>
+<lg><l>were to be called. Now indeed</l></lg>
+<lg><l>almost and entirely having been</l></lg>
+<lg><l>abandoned of the epithalamia</l></lg>
+<lg><l>because the lesser we have</l></lg>
+<lg><l>no one would attribute.</l></lg>
+<lg><l>And indeed the erotic</l></lg>
+<lg><l>passion is neither pious but […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>[…] it was said</l></lg>
+<lg><l>also by this one to be disturbed</l></lg>
+<lg><l>to exist, nor that which happen</l></lg>
+<lg><l>he says through music to be</l></lg>
+<lg><l>completed but by the poems</l></lg>
+<lg><l>nor is it helped through</l></lg>
+<lg><l>music and poetry love</l></lg>
+<lg><l>but by the most and</l></lg>
+<lg><l>for the most is burned. And</l></lg>
+<lg><l>the things to happen indeed in the erotic</l></lg>
+<lg><l>matters by this one said</l></lg>
+<lg><l>present each, when standing</l></lg>
+<lg><l>of discourse and entirely</l></lg>
+<lg><l>all. And the laments indeed</l></lg>
+<lg><l>to be poems to have happened</l></lg>
+<lg><l>and for all nothing</l></lg>
+<lg><l>to cure of grief, but</l></lg>
+<lg><l>sometimes also to restrain, the many</l></lg>
+<lg><l>indeed to increase, and indeed</l></lg>
+<lg><l>toward this of the writing</l></lg>
+<lg><l>competing, good</l></lg>
+<lg><l>order and modesty</l></lg>
+<lg><l>from these not to follow</l></lg>
+<lg><l>but rather the opposite</l></lg>
+<lg><l>toward beyond […] being called out</l></lg>
+<lg><l>music</l></lg>
+<lg><l>indeed not even receiving. But</l></lg>
+<lg><l>indeed sufficient concerning the</l></lg>
+<lg><l>toward the wars cooperation</l></lg>
+<lg><l>has been written beforehand, other things</l></lg>
+<lg><l>and also will be spoken toward</l></lg>
+<lg><l>other philosophers. The</l></lg>
+<lg><l>indeed of the athletic contests genre</l></lg>
+<lg><l>is not by all accepted</l></lg>
+<lg><l>we seek common</l></lg>
+<lg><l>utility</l></lg>
+<lg><l>and for each, nor good</l></lg>
+<lg><l>has anything for all, not</l></lg>
+<lg><l>indeed cooperates toward the clarion</l></lg>
+<lg><l>[…]</l></lg>
+<lg><l>[…] of the unfree? experience</l></lg>
+<lg><l>and very lowly</l></lg>
+<lg><l>and shameless […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>and in those concerning the athletic</l></lg>
+<lg><l>contests, and even us by it we</l></lg>
+<lg><l>confess to be delighted; and because</l></lg>
+<lg><l>having been removed of the dancing</l></lg>
+<lg><l>from the plays we have nothing</l></lg>
+<lg><l>lesser, since not</l></lg>
+<lg><l>was in any toward the beautiful</l></lg>
+<lg><l>and noble cooperation.</l></lg>
+<lg><l>For the women, if also the poems</l></lg>
+<lg><l>according to the continuous were composed</l></lg>
+<lg><l>by so much I differ from the</l></lg>
+<lg><l>to think something useful concerning</l></lg>
+<lg><l>to come about through music toward</l></lg>
+<lg><l>nobility and temperance-</l></lg>
+<lg><l>and good order, so that even</l></lg>
+<lg><l>a smooth slip I am persuaded</l></lg>
+<lg><l>and the teaching is suspect,</l></lg>
+<lg><l>lest ever a great occasion</l></lg>
+<lg><l>I give toward intemperance</l></lg>
+<lg><l>and [dis]orderly bacchic revelry,</l></lg>
+<lg><l>of which I shall remind somewhere as I proceed-</l></lg>
+<lg><l>ing. Now however having turned I say,</l></lg>
+<lg><l>that of the things collected under</l></lg>
+<lg><l>Diogenes [...] from above?</l></lg>
+<lg><l>. If melody has something moving</l></lg>
+<lg><l>and stimulating</l></lg>
+<lg><l>toward [the actions], if indeed under</l></lg>
+<lg><l>the [intellect] it is said to be introduced</l></lg>
+<lg><l>he says, for this reason it is not easy-</l></lg>
+<lg><l>[opportune] to examine, if</l></lg>
+<lg><l>but as fire by [nature] caustic</l></lg>
+<lg><l>is called because it has by nature caustic</l></lg>
+<lg><l>nature we name,</l></lg>
+<lg><l>so also melody claims, [yea</l></lg>
+<lg><l>by Zeus it greatly lies.</l></lg>
+<lg><l>For to be presented</l></lg>
+<lg><l>toward the [actions] is to be impelled [and</l></lg>
+<lg><l>is [and] to choose, the</l></lg>
+<lg><l>but melody does not exhort</l></lg>
+<lg><l>as [discourse] nor is it thought</l></lg>
+<lg><l>to produce choice [...]</l></lg>
+<lg><l>to relax [that eagerness</l></lg>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>prepares those speaking.</l></lg>
+<lg><l>For indeed having distinguished melody he</l></lg>
+<lg><l>says it to be moving by nature.</l></lg>
+<lg><l>Toward then the suspicion</l></lg>
+<lg><l>so dull it seems</l></lg>
+<lg><l>to have been applied to those rowing</l></lg>
+<lg><l>in the ships and to those harvesting</l></lg>
+<lg><l>long ago and the wine</l></lg>
+<lg><l>working and many</l></lg>
+<lg><l>others of the laborious performing-</l></lg>
+<lg><l>ing works of the instruments</l></lg>
+<lg><l>some to yoke together-</l></lg>
+<lg><l>ing; which also Ptolemy this</l></lg>
+<lg><l>writes as having been done for those</l></lg>
+<lg><l>hauling. But not that it</l></lg>
+<lg><l>moves and presents the melodies</l></lg>
+<lg><l>toward the actions, nor [do] those</l></lg>
+<lg><l>facilitate who provide</l></lg>
+<lg><l>the music, nor then do they accomplish</l></lg>
+<lg><l>those performing, but</l></lg>
+<lg><l>without however music less able</l></lg>
+<lg><l>they are, for those relaxed</l></lg>
+<lg><l>toward the toil to become and.</l></lg>
+<lg><l>to toil more lightly by the [inter-</l></lg>
+<lg><l>mixture of pleasure]. Even if</l></lg>
+<lg><l>Orpheus [not] because of the pre-</l></lg>
+<lg><l>eminence of his melody we obey</l></lg>
+<lg><l>as having been reputed [and</l></lg>
+<lg><l>the stones and the trees to charm,</l></lg>
+<lg><l>as also now we</l></lg>
+<lg><l>are accustomed hyperbolically to say,</l></lg>
+<lg><l>but for the trierarchs,</l></lg>
+<lg><l>as the Stoic, proportionally</l></lg>
+<lg><l>we make [them] set [like builders,</l></lg>
+<lg><l>builders, for these reasons we shall say,</l></lg>
+<lg><l>not because of the nonsense of this.</l></lg>
+<lg><l>graceful indeed that not only to seem</l></lg>
+<lg><l>that the souls are disposed</l></lg>
+<lg><l>how the melody 〈but〉 and the</l></lg>
+<lg><l>bodies, just as they were ap-</l></lg>
+<lg><l>proach[ing] the a[…]</l></lg>
+<lg><l>those toward body […]</l></lg>
+<lg><l>. .sensation ...] ...</l></lg>
+<lg><l>. .therefore also [...] ha</l></lg>
+<lg><l>right] the bo[dy] be [disposed]-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>having shown the para-</l></lg>
+<lg><l>dox[ical] to bring forward, "not [on-</l></lg>
+<lg><l>ly indeed the body," saying [ "al-</l></lg>
+<lg><l>so also the soul how he [dis-</l></lg>
+<lg><l>poses." Indeed not but worthy of</l></lg>
+<lg><l>wonder, how from what he</l></lg>
+<lg><l>says] it is shown that also the bo-</l></lg>
+<lg><l>dies. For the face which</l></lg>
+<lg><l>was fashioned as that of those</l></lg>
+<lg><l>sing[ing] moved and pa-</l></lg>
+<lg><l>rred toward the activity</l></lg>
+<lg><l>of the song, not the melody mo-</l></lg>
+<lg><l>ved the body and disposed</l></lg>
+<lg><l>it how, if not a melody</l></lg>
+<lg><l>is the fashioning. But that the</l></lg>
+<lg><l>pain[ter] to succeed in the li-</l></lg>
+<lg><l>keness, when he was the kith-</l></lg>
+<lg><l>ara[dist], by indeed the melody</l></lg>
+<lg><l>the success [he] wishes to make,</l></lg>
+<lg><l>but of the [soul] this is [be-</l></lg>
+<lg><l>ing] rather than that</l></lg>
+<lg><l>of those who pull down; strength</l></lg>
+<lg><l>for he makes apparent seized,</l></lg>
+<lg><l>which is bo[dy]ly;</l></lg>
+<lg><l>so it was necessary to have exchanged</l></lg>
+<lg><l>and through indeed the p[ainter]</l></lg>
+<lg><l>the moving of the soul</l></lg>
+<lg><l>to convey, through indeed those</l></lg>
+<lg><l>who pull down also [the</l></lg>
+<lg><l>bodies]. Otherwise indeed he would have inquired</l></lg>
+<lg><l>someone with excessive zeal,</l></lg>
+<lg><l>what of the song combining</l></lg>
+<lg><l>he wrote similar a-</l></lg>
+<lg><l>bility before; for not indeed</l></lg>
+<lg><l>also more technical</l></lg>
+<lg><l>to make the melody he thought</l></lg>
+<lg><l>nor was he fortunate in the</l></lg>
+<lg><l>[un]derstanding. But he who brings to</l></lg>
+<lg><l>the wonders these other</l></lg>
+<lg><l>marvels, saying moving</l></lg>
+<lg><l>more to be of the [logi]cal</l></lg>
+<lg><l>reason[...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>[...] ma and the only</l></lg>
+<lg><l>[...] the poem of Crexus</l></lg>
+<lg><l>although not being disjointed</l></lg>
+<lg><l>much more dignified to appear</l></lg>
+<lg><l>than] the melody added</l></lg>
+<lg><l>to it, and the hymns those in</l></lg>
+<lg><l>Ephesus [and those] under the ones in</l></lg>
+<lg><l>Lacedaemon[ia] choirs sing[ing]</l></lg>
+<lg><l>nothing to do po-</l></lg>
+<lg><l>etical if removed,</l></lg>
+<lg><l>it was necessary he thought toward a-</l></lg>
+<lg><l>proof of the more mo-</l></lg>
+<lg><l>ving, nothing [pre]faced,</l></lg>
+<lg><l>having, that easily toward him</l></lg>
+<lg><l>the one indeed will say not even one toward se-</l></lg>
+<lg><l>mity and logical</l></lg>
+<lg><l>emphasis to make the melody [con-</l></lg>
+<lg><l>cerning], but pleasure</l></lg>
+<lg><l>of hearing to add only,</l></lg>
+<lg><l>the one indeed through the [pro]supposition-</l></lg>
+<lg><l>apparent honor of the</l></lg>
+<lg><l>gods and of men, not</l></lg>
+<lg><l>because the melody appears</l></lg>
+<lg><l>the reconciliation, but the</l></lg>
+<lg><l>and this indeed to happen</l></lg>
+<lg><l>the thought of the poe-</l></lg>
+<lg><l>try heard and to be</l></lg>
+<lg><l>[…] perceived. And that the</l></lg>
+<lg><l>music was honored by the</l></lg>
+<lg><l>ancients is for a private person and</l></lg>
+<lg><l>uneducated a proof</l></lg>
+<lg><l>he considers its utility to be</l></lg>
+<lg><l>well-known, but for one who is</l></lg>
+<lg><l>educated and even more so a phi-</l></lg>
+<lg><l>losopher it would be a great disgrace</l></lg>
+<lg><l>to bring forward. And the</l></lg>
+<lg><l>mantic art is accorded by the Stoics</l></lg>
+<lg><l>honor and ten thousand other</l></lg>
+<lg><l>things of those who prepare nothing good,</l></lg>
+<lg><l>and some indeed</l></lg>
+<lg><l>and very wretchedly pre-</l></lg>
+<lg><l>determined and not honored by philosophy</l></lg>
+<lg><l>[…]</l></lg>
+<lg><l>[…] the perceptions</l></lg>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>[…] worthy</l></lg>
+<lg><l>[…] of more seriousness</l></lg>
+<lg><l>. . on the contrary as greatest?</l></lg>
+<lg><l>music even to the</l></lg>
+<lg><l>symposia proceeding.</l></lg>
+<lg><l>And for him also raging</l></lg>
+<lg><l>always the many thinking-</l></lg>
+<lg><l>and completely it is not possible</l></lg>
+<lg><l>to flee to the judgments</l></lg>
+<lg><l>of them. To those however fleeing-</l></lg>
+<lg><l>nothing less it to be</l></lg>
+<lg><l>rejected, music</l></lg>
+<lg><l>because of the negligence of the later</l></lg>
+<lg><l>people. Not however but the</l></lg>
+<lg><l>poetic is present,</l></lg>
+<lg><l>and the music the things</l></lg>
+<lg><l>entwined made to look around</l></lg>
+<lg><l>it made, and because of the pleasure</l></lg>
+<lg><l>and ... and the soul-</l></lg>
+<lg><l>soothing but not because of the things toward</l></lg>
+<lg><l>these spoken nonsense it was disproved-</l></lg>
+<lg><l>having been overlooked nor otherwise</l></lg>
+<lg><l>the construction of the chapter-</l></lg>
+<lg><l>. Perhaps however also previously</l></lg>
+<lg><l>to others useless it appeared. For</l></lg>
+<lg><l>they say from the Muses music-</l></lg>
+<lg><l>which all education-</l></lg>
+<lg><l>and arts as many as they bring forward</l></lg>
+<lg><l>[…] beginning […]</l></lg>
+<lg><l>[…] and for all</l></lg>
+<lg><l>necessary to receive,</l></lg>
+<lg><l>not even Themistocles not</l></lg>
+<lg><l>to receive I say although being</l></lg>
+<lg><l>and most prudent and stra-</l></lg>
+<lg><l>tegic, having heard,</l></lg>
+<lg><l>if indeed and […]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>of those who say that it blunts the spirit</l></lg>
+<lg><l>blunting and voice</l></lg>
+<lg><l>in wine and sweet pastime-</l></lg>
+<lg><l>to be they say-</l></lg>
+<lg><l>at dinners, this-</l></lg>
+<lg><l>this indeed to speak as if arousing-</l></lg>
+<lg><l>of some melodies and</l></lg>
+<lg><l>the thought intensifying-</l></lg>
+<lg><l>toward the conversation</l></lg>
+<lg><l>and the fitting turn-</l></lg>
+<lg><l>. This therefore under</l></lg>
+<lg><l>the ancients and toward</l></lg>
+<lg><l>education to be taken</l></lg>
+<lg><l>of children for model</l></lg>
+<lg><l>he has already attained a discourse of virtues</l></lg>
+<lg><l>except perhaps that of piety,</l></lg>
+<lg><l>concerning which I would gladly have heard</l></lg>
+<lg><l>from him what opinion</l></lg>
+<lg><l>he would compare with</l></lg>
+<lg><l>at least the musical kind as a model.</l></lg>
+<lg><l>And also with regard to</l></lg>
+<lg><l>the men, so that even then</l></lg>
+<lg><l>it might be active, how the co-</l></lg>
+<lg><l>medians testify that they seek</l></lg>
+<lg><l>it. For to be musically trained only</l></lg>
+<lg><l>they praise, and that which is not</l></lg>
+<lg><l>they do not revile and of the unskilled</l></lg>
+<lg><l>they are ignorant; of which</l></lg>
+<lg><l>one has indeed come about, and the other</l></lg>
+<lg><l>in no way while children are present</l></lg>
+<lg><l>and youths can</l></lg>
+<lg><l>be said ... thus</l></lg>
+<lg><l>For indeed toward the manly</l></lg>
+<lg><l>virtue that is to come they set as a model.</l></lg>
+<lg><l>What indeed is need to say</l></lg>
+<lg><l>on behalf of the philosopher</l></lg>
+<lg><l>considering more trustworthy than himself</l></lg>
+<lg><l>the statements of the most luxurious banqueters</l></lg>
+<lg><l>as proofs</l></lg>
+<lg><l>to think? [...]</l></lg>
+<lg><l>[...] to condemn</l></lg>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>and to have become wicked</l></lg>
+<lg><l>those philosophers of that time</l></lg>
+<lg><l>and the others as many as</l></lg>
+<lg><l>were dissolute. Having passed over</l></lg>
+<lg><l>indeed therefore the things concerning prudence</l></lg>
+<lg><l>mentioned and</l></lg>
+<lg><l>courage, since he has attained a discourse,</l></lg>
+<lg><l>let us proceed to the things concerning</l></lg>
+<lg><l>the loves.</l></lg>
+<lg><l>First indeed the bad</l></lg>
+<lg><l>and great of the erotic</l></lg>
+<lg><l>desire being such, which indeed</l></lg>
+<lg><l>the Panhellenes think, virtue</l></lg>
+<lg><l>erotic to be</l></lg>
+<lg><l>to think laughable not</l></lg>
+<lg><l>moderately; then again that it seems</l></lg>
+<lg><l>melodies to cooperate toward correct</l></lg>
+<lg><l>upbringing of love, of which</l></lg>
+<lg><l>some lying in the voice</l></lg>
+<lg><l>only by quality, of the</l></lg>
+<lg><l>other by the discourse teaching</l></lg>
+<lg><l>the vain and harmful</l></lg>
+<lg><l>and unbridled being produced</l></lg>
+<lg><l>and provoked</l></lg>
+<lg><l>up to folly</l></lg>
+<lg><l>and not to see how much it has given</l></lg>
+<lg><l>an opportunity for disorder</l></lg>
+<lg><l>and dissoluteness, by which</l></lg>
+<lg><l>it seems to be a rival</l></lg>
+<lg><l>music according to nature;</l></lg>
+<lg><l>And besides these as if shameless</l></lg>
+<lg><l>indeed fittingly if</l></lg>
+<lg><l>he is ... of men</l></lg>
+<lg><l>of free names</l></lg>
+<lg><l>to attach love</l></lg>
+<lg><l>he wishes, and Timotheus</l></lg>
+<lg><l>because of the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>noble distinguished, but the companions,</l></lg>
+<lg><l>it is not by nature and</l></lg>
+<lg><l>not according to arrangements</l></lg>
+<lg><l>empty; nor did this one set forth examples</l></lg>
+<lg><l>of such things, but</l></lg>
+<lg><l>only of thoughts —</l></lg>
+<lg><l>speaking he drew along “and</l></lg>
+<lg><l>the melody” — nor did he show the youths</l></lg>
+<lg><l>corrupting by melodies</l></lg>
+<lg><l>he pointed out Ibicus</l></lg>
+<lg><l>and Anacreon and.</l></lg>
+<lg><l>those of the same kind, but by the</l></lg>
+<lg><l>thoughts; for indeed what Persa-</l></lg>
+<lg><l>os he said in words, to these he</l></lg>
+<lg><l>nurtured, if indeed. Melody being a-</l></lg>
+<lg><l>follower being in quality of voice-</l></lg>
+<lg><l>is [cause] not able to be-</l></lg>
+<lg><l>nai. [Therefore not] through melodies</l></lg>
+<lg><l>similarly but of words</l></lg>
+<lg><l>and of thoughts pleasing-</l></lg>
+<lg><l>to be and those who are loved,</l></lg>
+<lg><l>if they wish, will agree-</l></lg>
+<lg><l>we, and Aristophanes</l></lg>
+<lg><l>the ancients to show</l></lg>
+<lg><l>as having been broken as</l></lg>
+<lg><l>the ancients used the voice</l></lg>
+<lg><l>and with the eyes to lead forward</l></lg>
+<lg><l>themselves, [not with the</l></lg>
+<lg><l>melodies; if but to these he said-</l></lg>
+<lg><l>he spoke, to weep for him we add-</l></lg>
+<lg><l>we add; for these things neither into what</l></lg>
+<lg><l>he says as if disordered</l></lg>
+<lg><l>having, he calls out as much as upon himself-</l></lg>
+<lg><l>to be, nor toward intercourse</l></lg>
+<lg><l>[...] and men and women-</l></lg>
+<lg><l>and beautiful youths</l></lg>
+<lg><l>for womanizing; nor</l></lg>
+<lg><l>for neither this man nor the comic poets</l></lg>
+<lg><l>showed anything of Agath-</l></lg>
+<lg><l>onos and Democritus</l></lg>
+<lg><l>of such a kind, but only say-</l></lg>
+<lg><l>they; nor did Nicander nor-</l></lg>
+<lg><l>did ... this present through-</l></lg>
+<lg><l>the [...] but he misled-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>he led astray, if indeed. And indeed nor</l></lg>
+<lg><l>is able to console.</l></lg>
+<lg><l>Music the things in love bad-</l></lg>
+<lg><l>practices, for of discourse only</l></lg>
+<lg><l>the such, but uninhibited-</l></lg>
+<lg><l>it makes turning about as</l></lg>
+<lg><l>aphrodisiacs and drunkenness; drinks-</l></lg>
+<lg><l>if he chooses, give-</l></lg>
+<lg><l>them, and Philoxenus, if of this-</l></lg>
+<lg><l>he hinted, not completely to deceive-</l></lg>
+<lg><l>himself, just as neither Me-</l></lg>
+<lg><l>nander wicked under-</l></lg>
+<lg><l>burning many her saying-</l></lg>
+<lg><l>that she gives some as-</l></lg>
+<lg><l>pretext. But Erato indeed,</l></lg>
+<lg><l>I wonder how the combining</l></lg>
+<lg><l>the specifically called</l></lg>
+<lg><l>music with the erotic-</l></lg>
+<lg><l>virtue was said clearly</l></lg>
+<lg><l>more than the poetic</l></lg>
+<lg><l>or better still the philo-</l></lg>
+<lg><l>sophy, for all indeed to the</l></lg>
+<lg><l>Muses is dedicated; and</l></lg>
+<lg><l>to instill desire</l></lg>
+<lg><l>but not to struggle</l></lg>
+<lg><l>against the passion? I am silent for</l></lg>
+<lg><l>that every impulse and</l></lg>
+<lg><l>desire by the an-</l></lg>
+<lg><l>cients is called love,</l></lg>
+<lg><l>most foolish however this toward</l></lg>
+<lg><l>the acquisition of education to be</l></lg>
+<lg><l>thought, and that not very</l></lg>
+<lg><l>befitting virgins the</l></lg>
+<lg><l>later only love</l></lg>
+<lg><l>named; if indeed</l></lg>
+<lg><l>it was fitting and from the names</l></lg>
+<lg><l>to hang, and</l></lg>
+<lg><l>from these, whatever someone erotic i-</l></lg>
+<lg><l>he set it just as the oth-</l></lg>
+<lg><l>ers according to their own addi-</l></lg>
+<lg><l>tions, to be persuaded that such are</l></lg>
+<lg><l>divine spirits or in any case</l></lg>
+<lg><l>conventionally named. But</l></lg>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>for since toward erotic</l></lg>
+<lg><l>virtue music does not appear</l></lg>
+<lg><l>to be cooperating, it is clear as</l></lg>
+<lg><l>that not even toward which he says proper</l></lg>
+<lg><l>to be its the sympotic-</l></lg>
+<lg><l>companionship and the symposia in general;</l></lg>
+<lg><l>I however neither to be the called-</l></lg>
+<lg><l>named sympotic virtue</l></lg>
+<lg><l>to consider, but not the by these-</l></lg>
+<lg><l>people to be fashioned from</l></lg>
+<lg><l>prudence I think, perhaps</l></lg>
+<lg><l>however not even falling into pru-</l></lg>
+<lg><l>dent, nor to symposia erotic</l></lg>
+<lg><l>to harmonize as if those</l></lg>
+<lg><l>turbulent and unpleasant and.</l></lg>
+<lg><l>divisive of those together-</l></lg>
+<lg><l>being. The indeed-</l></lg>
+<lg><l>music proper indeed</l></lg>
+<lg><l>to be of symposia and the things from</l></lg>
+<lg><l>Homer rightly pointed-</l></lg>
+<lg><l>out. Therefore having given still indeed and</l></lg>
+<lg><l>the need to relax and play-</l></lg>
+<lg><l>among them, I will not give that</l></lg>
+<lg><l>none to be fitting-</l></lg>
+<lg><l>less for free men leisure and</l></lg>
+<lg><l>and play of the one</l></lg>
+<lg><l>indeed to sing, the other to lyre-</l></lg>
+<lg><l>play, the other to dance, or those</l></lg>
+<lg><l>working better to be</l></lg>
+<lg><l>and according to music</l></lg>
+<lg><l>that upon listenings, not the</l></lg>
+<lg><l>of them. I will not admit</l></lg>
+<lg><l>however even to call forth the wine-</l></lg>
+<lg><l>from necessity and the</l></lg>
+<lg><l>prudent all things to do,</l></lg>
+<lg><l>as he says</l></lg>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>not clumsily but musically to-</l></lg>
+<lg><l>turn around. And that indeed</l></lg>
+<lg><l>usefully is said the</l></lg>
+<lg><l>to relax indeed and the private</l></lg>
+<lg><l>individuals by the intimacy,</l></lg>
+<lg><l>to accept indeed also</l></lg>
+<lg><l>listenings into the symposia-</l></lg>
+<lg><l>, to fail however by the not</l></lg>
+<lg><l>Homer and Hesiod</l></lg>
+<lg><l>and the other poets</l></lg>
+<lg><l>of meters and melodies;</l></lg>
+<lg><l>for better will be the using-</l></lg>
+<lg><l>symposia with these;</l></lg>
+<lg><l>but how better music</l></lg>
+<lg><l>uses poets but not musi-</l></lg>
+<lg><l>cians those indeed of meters</l></lg>
+<lg><l>introducing? And in the remaining</l></lg>
+<lg><l>life therefore from certain</l></lg>
+<lg><l>times, if even not from al-</l></lg>
+<lg><l>most all, as this one wrote,</l></lg>
+<lg><l>a varied way of life</l></lg>
+<lg><l>by the musicians to be pro-</l></lg>
+<lg><l>vided we expect</l></lg>
+<lg><l>the varied and more</l></lg>
+<lg><l>by those intertwining</l></lg>
+<lg><l>to happen we shall say, not</l></lg>
+<lg><l>by the music</l></lg>
+<lg><l>itself, what indeed then writes</l></lg>
+<lg><l>the soul-leading proper-</l></lg>
+<lg><l>to be perplexed among the</l></lg>
+<lg><l>melodists and to happen</l></lg>
+<lg><l>to have skill under Chamaele-</l></lg>
+<lg><l>on, almost all</l></lg>
+<lg><l>devoid of thought to be and po-</l></lg>
+<lg><l>etic colors. Again</l></lg>
+<lg><l>we say, since toward the</l></lg>
+<lg><l>love the music not</l></lg>
+<lg><l>anything we would find use-</l></lg>
+<lg><l>ful, nor toward friend-</l></lg>
+<lg><l>ship appropriately to be brought forward</l></lg>
+<lg><l>toward</l></lg>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>symposia giving adorn-</l></lg>
+<lg><l>ment it, the only</l></lg>
+<lg><l>end of them to be friend-</l></lg>
+<lg><l>liness not setting,</l></lg>
+<lg><l>but also some others, toward the</l></lg>
+<lg><l>pleasure, not toward that we</l></lg>
+<lg><l>shall admit it to be used; just as</l></lg>
+<lg><l>not even toward friendship; and of these</l></lg>
+<lg><l>each is evident, both the</l></lg>
+<lg><l>pleasantly us listening</l></lg>
+<lg><l>to the music to dispose</l></lg>
+<lg><l>and that never nothing</l></lg>
+<lg><l>they have co-understood for themselves toward</l></lg>
+<lg><l>friendliness and friendship</l></lg>
+<lg><l>credible from melodies and rhyth-</l></lg>
+<lg><l>ms having; nor would</l></lg>
+<lg><l>you say these also unthinking,</l></lg>
+<lg><l>but the interwoven with them</l></lg>
+<lg><l>thoughts, but on the</l></lg>
+<lg><l>contrary it is sung and</l></lg>
+<lg><l>and heard reaches</l></lg>
+<lg><l>of all relaxed</l></lg>
+<lg><l>and lying cheerfully.</l></lg>
+<lg><l>It is not indeed, but even if it relieves and</l></lg>
+<lg><l>makes cheerful just as from</l></lg>
+<lg><l>enjoyment of drinks and</l></lg>
+<lg><l>foods and all pleasure, friendship</l></lg>
+<lg><l>and concord we would not</l></lg>
+<lg><l>consider, nor this</l></lg>
+<lg><l>alone, unless by others according</l></lg>
+<lg><l>to the cheerfulnesses we</l></lg>
+<lg><l>most become reconciled-</l></lg>
+<lg><l>ing. Lacedaemonians</l></lg>
+<lg><l>however with the unthinking we do not</l></lg>
+<lg><l>accept as witnessing-</l></lg>
+<lg><l>that, that also useful</l></lg>
+<lg><l>they had to send for Tha-</l></lg>
+<lg><l>les and upon arrival</l></lg>
+<lg><l>of the discord they ended;</l></lg>
+<lg><l>if indeed they witness, but not</l></lg>
+<lg><l>only they said to those who were struck</l></lg>
+<lg><l>by the ancient and musi-</l></lg>
+<lg><l>cal; for others contradict-</l></lg>
+<lg><l>boasting</l></lg>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>through a dedication,</l></lg>
+<lg><l>if indeed he dedicated having acted thus</l></lg>
+<lg><l>as these people say.</l></lg>
+<lg><l>We are not persuaded either by Ter-</l></lg>
+<lg><l>pandros according to an oracle</l></lg>
+<lg><l>to have been called toward cessation</l></lg>
+<lg><l>of civil strife, even if</l></lg>
+<lg><l>now many agree about.</l></lg>
+<lg><l>this of the music-lovers,</l></lg>
+<lg><l>this man however almost alone in</l></lg>
+<lg><l>the love-poems makes himself</l></lg>
+<lg><l>a singer. And indeed for it has been appropriate</l></lg>
+<lg><l>to the philosophers writing,</l></lg>
+<lg><l>having written, in what way</l></lg>
+<lg><l>can stop irrational melodies</l></lg>
+<lg><l>a rational difference, so</l></lg>
+<lg><l>to persuade and that Thales and</l></lg>
+<lg><l>Terpandros stopped the</l></lg>
+<lg><l>of the Laconians, or to accept</l></lg>
+<lg><l>the of the Sybarites under</l></lg>
+<lg><l>and Apollo having commanded-</l></lg>
+<lg><l>them to become some after-</l></lg>
+<lg><l>the fifth cooks and.</l></lg>
+<lg><l>perfumers, and moreover -</l></lg>
+<lg><l>something all would feast</l></lg>
+<lg><l>the many to agree. al-</l></lg>
+<lg><l>la indeed even if the god pro-</l></lg>
+<lg><l>we accept having commanded</l></lg>
+<lg><l>and Lacedaemonians homo-</l></lg>
+<lg><l>minded having come together-</l></lg>
+<lg><l>now, it is easy much pi-</l></lg>
+<lg><l>more probable the indeed peri-</l></lg>
+<lg><l>spain musical psychagogy-</l></lg>
+<lg><l>by choosing and pe-</l></lg>
+<lg><l>ri these most commanding-</l></lg>
+<lg><l>to become and through words</l></lg>
+<lg><l>being sung persuaded</l></lg>
+<lg><l>them by those protra-</l></lg>
+<lg><l>to be led and the indeed whatever</l></lg>
+<lg><l>they may be commanded to do all</l></lg>
+<lg><l>as remembering god and</l></lg>
+<lg><l>a pause at the end to make,</l></lg>
+<lg><l>to have been pleased the inscription-</l></lg>
+<lg><l>the] perhaps</l></lg>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>of contests</l></lg>
+<lg><l>delighted Terpandros, the</l></lg>
+<lg><l>but Laconians not to disobey cho-</l></lg>
+<lg><l>sing to the oracle</l></lg>
+<lg><l>and by word indeed perhaps led-</l></lg>
+<lg><l>to lay aside the sta-</l></lg>
+<lg><l>sis. But indeed and the indeed</l></lg>
+<lg><l>according to Stesichorus not accu-</l></lg>
+<lg><l>rately is recounted, the but Pindar-</l></lg>
+<lg><l>ian if of the discord ceased-</l></lg>
+<lg><l>we do not know; if but then e-</l></lg>
+<lg><l>ither happened, through words</l></lg>
+<lg><l>constructed poet-</l></lg>
+<lg><l>ically they persuaded, not through melodies,</l></lg>
+<lg><l>and still they would be more appropriate,</l></lg>
+<lg><l>if through prose they turned away. Not</l></lg>
+<lg><l>for them did fear of la-</l></lg>
+<lg><l>wlessness, as Solon</l></lg>
+<lg><l>concerning Salamis as frenzied-</l></lg>
+<lg><l>to counsel they say</l></lg>
+<lg><l>through elegy. The but from the Ep-</l></lg>
+<lg><l>igoni song — we write-</l></lg>
+<lg><l>we not more improbable</l></lg>
+<lg><l>other reasoning, but we leave-</l></lg>
+<lg><l>we as this after</l></lg>
+<lg><l>the significance of the com-</l></lg>
+<lg><l>edy-writer — mythical is.</l></lg>
+<lg><l>So that on which he writes about the eu-</l></lg>
+<lg><l>sebeia having turned we say-</l></lg>
+<lg><l>we, as if for the sake of honoring-</l></lg>
+<lg><l>the divine through music</l></lg>
+<lg><l>by the many native</l></lg>
+<lg><l>to be the music of the eu-</l></lg>
+<lg><l>sebeia we shall think, and ma-</l></lg>
+<lg><l>geiric we shall think and</l></lg>
+<lg><l>stephanopo[i]c and</l></lg>
+<lg><l>myrepsic and sito-poi-</l></lg>
+<lg><l>ic, yet also agriculture oiko-</l></lg>
+<lg><l>domic graphic pla-</l></lg>
+<lg><l>stic the most of the er-</l></lg>
+<lg><l>gasiōn; would be left out</l></lg>
+<lg><l>but perhaps better by philo-</l></lg>
+<lg><l>sophers and especially these,] since</l></lg>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>through it not even one is honored,</l></lg>
+<lg><l>because according to the Stoics the</l></lg>
+<lg><l>many being enemies to gods.</l></lg>
+<lg><l>and senseless the true</l></lg>
+<lg><l>honors of the of the best nor o-</l></lg>
+<lg><l>neiro... and toward</l></lg>
+<lg><l>these that through the poems-</l></lg>
+<lg><l>of honor is rather produced the hon-</l></lg>
+<lg><l>or, but short indeed the melody has</l></lg>
+<lg><l>addition. And [the] Pin-</l></lg>
+<lg><l>darus thus to think, that</l></lg>
+<lg><l>he said while sacrificing to make a di-</l></lg>
+<lg><l>thyramb, but indeed also the [one</l></lg>
+<lg><l>arranging the melodies of the gods</l></lg>
+<lg><l>for each comic; if</l></lg>
+<lg><l>otherwise, let them be [to be</l></lg>
+<lg><l>with the others who at least rave</l></lg>
+<lg><l>among the musicians; if</l></lg>
+<lg><l>not Diogenes then agreed</l></lg>
+<lg><l>also that for the gods different</l></lg>
+<lg><l>melodies to offer</l></lg>
+<lg><l>and to be fitting for each [one</l></lg>
+<lg><l>their own. And why must one marvel at the other</l></lg>
+<lg><l>things of him? And in conjunction</l></lg>
+<lg><l>for to be useful he thinks</l></lg>
+<lg><l>with the fact that there are also limits [and divisions]</l></lg>
+<lg><l>and many proofs</l></lg>
+<lg><l>to exist in harmonic [art] just</l></lg>
+<lg><l>as that mo [...]</l></lg>
+<lg><l>something of these or [...] rem-</l></lg>
+<lg><l>ained otherwise, according to it indeed di-</l></lg>
+<lg><l>alectically to attain</l></lg>
+<lg><l>something of those set forth among the [mu]si-</l></lg>
+<lg><l>cians not unintelligibly [and] ri-</l></lg>
+<lg><l>diculously set out; or</l></lg>
+<lg><l>having used many experiences [con]cerning</l></lg>
+<lg><l>these, [about which it will be]</l></lg>
+<lg><l>examined all proportionately</l></lg>
+<lg><l>to be fond of the arts[...]</l></lg>
+<lg><l>to be useful [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>if he finds such if even</l></lg>
+<lg><l>not these pretending,</l></lg>
+<lg><l>and some indeed and deep, but not</l></lg>
+<lg><l>about all will he demand to be fond of the arts</l></lg>
+<lg><l>to be fond. If however the from prudence</l></lg>
+<lg><l>of wisdom, nothing will he demonstrate the things of the</l></lg>
+<lg><l>musicians toward this</l></lg>
+<lg><l>cooperating more than the</l></lg>
+<lg><l>accuracies of the others.</l></lg>
+<lg><l>And to the critical [art] saying [a]</l></lg>
+<lg><l>certain similar theory</l></lg>
+<lg><l>to have those fond of music</l></lg>
+<lg><l>ing, not only does he ignore in so far as</l></lg>
+<lg><l>as in melodies and rhythms</l></lg>
+<lg><l>fitting and unfit being</l></lg>
+<lg><l>and beautiful and ugly</l></lg>
+<lg><l>their critical</l></lg>
+<lg><l>theory he left out, [but] also in so far as</l></lg>
+<lg><l>as if anything such were, not</l></lg>
+<lg><l>to those philosophizing he assigned</l></lg>
+<lg><l>the judgment, and by Zeus</l></lg>
+<lg><l>in so far as the critical</l></lg>
+<lg><l>or something similar to have</l></lg>
+<lg><l>music he said [that], not</l></lg>
+<lg><l>for these but for those named</l></lg>
+<lg><l>critics he consented.</l></lg>
+<lg><l>And to the poet[ic art] however</l></lg>
+<lg><l>writing to be analogous</l></lg>
+<lg><l>both according to imitation [and]</l></lg>
+<lg><l>according to the other discovery</l></lg>
+<lg><l>according to imitation indeed</l></lg>
+<lg><l>he would not have demonstrated, [but] according to</l></lg>
+<lg><l>the discovery not this [art] more</l></lg>
+<lg><l>than the other [arts].</l></lg>
+<lg><l>according to however the forming</l></lg>
+<lg><l>and to give back the mel-</l></lg>
+<lg><l>ody let there be something analogous to it-</l></lg>
+<lg><l>and to grammar.</l></lg>
+<lg><l>For what is it necessary to think [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>let us grant to him acting and</l></lg>
+<lg><l>the art of acting. Let us say indeed if</l></lg>
+<lg><l>all these things have obvious the</l></lg>
+<lg><l>affinity toward near-</l></lg>
+<lg><l>thought and understanding, it is necessary-</l></lg>
+<lg><l>for us to appear</l></lg>
+<lg><l>to be fond of those things also and</l></lg>
+<lg><l>to be fond of painting</l></lg>
+<lg><l>and sculpture. For indeed these-</l></lg>
+<lg><l>have analogies toward these things</l></lg>
+<lg><l>and more other things</l></lg>
+<lg><l>proper to understanding, and many</l></lg>
+<lg><l>others of the arts. But those</l></lg>
+<lg><l>about Archestratus and</l></lg>
+<lg><l>saying philosophically to be of the</l></lg>
+<lg><l>music the things about the voice</l></lg>
+<lg><l>and sound nature and in-</l></lg>
+<lg><l>terval and the like</l></lg>
+<lg><l>were certain unbearable,</l></lg>
+<lg><l>not because only into foreign-</l></lg>
+<lg><l>most they entered theory-</l></lg>
+<lg><l>and childishly they spoke-</l></lg>
+<lg><l>about them and toward</l></lg>
+<lg><l>the science uselessly,</l></lg>
+<lg><l>but also because alone they called</l></lg>
+<lg><l>music the</l></lg>
+<lg><l>theory of these things. What indeed-</l></lg>
+<lg><l>Diogenes says, having understood-</l></lg>
+<lg><l>us the written-</l></lg>
+<lg><l>things by Heracli-</l></lg>
+<lg><l>dus about fitting melody</l></lg>
+<lg><l>and unfit and of men</l></lg>
+<lg><l>and soft characters and</l></lg>
+<lg><l>actions harmonizing</l></lg>
+<lg><l>and not harmonizing with the</l></lg>
+<lg><l>underlying persons,</l></lg>
+<lg><l>not far from being hung</l></lg>
+<lg><l>from philosophy we would consider</l></lg>
+<lg><l>that with regard to most things</l></lg>
+<lg><l>in life to be useful</l></lg>
+<lg><l>music and the</l></lg>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>artistic fondness toward it properly</l></lg>
+<lg><l>to arrange toward</l></lg>
+<lg><l>more virtues, rather indeed</l></lg>
+<lg><l>and all, having set forth we</l></lg>
+<lg><l>in the third of the reminders-</l></lg>
+<lg><l>and the things by others also</l></lg>
+<lg><l>similarly said we showed</l></lg>
+<lg><l>how much they are full of</l></lg>
+<lg><l>nonsense. Laughable therefore</l></lg>
+<lg><l>now also the about justice</l></lg>
+<lg><l>of some opinion</l></lg>
+<lg><l>to have happened. For not even</l></lg>
+<lg><l>conceivable of hearing of irrational alone</l></lg>
+<lg><l>moving sounds to be combined</l></lg>
+<lg><l>with something toward disposition</l></lg>
+<lg><l>of soul theoretical of the</l></lg>
+<lg><l>profitable and unprofitable</l></lg>
+<lg><l>toward their mutual</l></lg>
+<lg><l>cohabitations and of the indeed</l></lg>
+<lg><l>desirable and the avoidable</l></lg>
+<lg><l>through which we were accustomed to write</l></lg>
+<lg><l>theories. But the demonstrations</l></lg>
+<lg><l>to the demonstration analogous</l></lg>
+<lg><l>appear. For indeed if</l></lg>
+<lg><l>Plato said toward justice</l></lg>
+<lg><l>to benefit, proof</l></lg>
+<lg><l>we would accept from him</l></lg>
+<lg><l>tha. Now in another way analogous</l></lg>
+<lg><l>he says the just to the musical</l></lg>
+<lg><l>ion, not the musical [to be] just-</l></lg>
+<lg><l>ion to be, just as neither</l></lg>
+<lg><l>the just musical, nor-</l></lg>
+<lg><l>does either cooperate with either</l></lg>
+<lg><l>other toward its own</l></lg>
+<lg><l>science. Perhaps indeed he would</l></lg>
+<lg><l>to the shoemaker and animal-</l></lg>
+<lg><l>painter and every craft</l></lg>
+<lg><l>expert the just</l></lg>
+<lg><l>he would say to be like [...]</l></lg>
+<lg><l>[...] [of]-</l></lg>
+<lg><l>craftsmen greed [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>na it is to be obeyed on the un-</l></lg>
+<lg><l>just and unmusical saying-</l></lg>
+<lg><l>to be said. And indeed not lawful</l></lg>
+<lg><l>is music by nature.</l></lg>
+<lg><l>and unlawful, just as the</l></lg>
+<lg><l>just things, the sights, nor transgressing</l></lg>
+<lg><l>those which some have ordained</l></lg>
+<lg><l>for it, as [for] those,</l></lg>
+<lg><l>we are troubled [but] we benefit,</l></lg>
+<lg><l>we are benefited, nor remaining</l></lg>
+<lg><l>we make good use [but] we are harmed-</l></lg>
+<lg><l>we are harmed. If therefore nothing is found</l></lg>
+<lg><l>is found cooperating toward the</l></lg>
+<lg><l>unity of the virtues, [nor] with the</l></lg>
+<lg><l>all will it be combined through</l></lg>
+<lg><l>the inseparability of one another</l></lg>
+<lg><l>from one another. Otherwise not, if [they] have mutual consciousness</l></lg>
+<lg><l>with one another these, and the things</l></lg>
+<lg><l>with the virtues [co-]operating</l></lg>
+<lg><l>and with all necessary. The</l></lg>
+<lg><l>philosophers however neither all</l></lg>
+<lg><l>assumed it to be useful nor-</l></lg>
+<lg><l>toward all nor toward some,</l></lg>
+<lg><l>nor did those who said demonstrate.</l></lg>
+<lg><l>showed. Those who attempted</l></lg>
+<lg><l>to understand this</l></lg>
+<lg><l>through the pa . if [...] [but] neither did</l></lg>
+<lg><l>learn all, nor did those who</l></lg>
+<lg><l>learned as something necessary</l></lg>
+<lg><l>toward the virtues seem to be-</l></lg>
+<lg><l>ing. Of those however who did not [learn],</l></lg>
+<lg><l>if someone either old or after the</l></lg>
+<lg><l>age of a child wished</l></lg>
+<lg><l>to learn, [he] was acting ridiculously or</l></lg>
+<lg><l>having the mind of an infant he was not</l></lg>
+<lg><l>wisest, and [...]</l></lg>
+<lg><l>to one and grieving [...]</l></lg>
+<lg><l>and to this [...]</l></lg>
+<lg><l>was he seeking? And not [...]</l></lg>
+<lg><l>not to become a late-learner [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>it has been said regarding every virtue</l></lg>
+<lg><l>and vulgar and base</l></lg>
+<lg><l>things fighting, and much</l></lg>
+<lg><l>more among some. Not</l></lg>
+<lg><l>indeed but neither would one know according to how</l></lg>
+<lg><l>these are made, not that</l></lg>
+<lg><l>according to how musical. And for the</l></lg>
+<lg><l>thoughts, not for the melodies</l></lg>
+<lg><l>and rhythms do they benefit. These things</l></lg>
+<lg><l>pass by in another way, more-</l></lg>
+<lg><l>moreover and surround being entwined</l></lg>
+<lg><l>with toward the</l></lg>
+<lg><l>thoughts [to] follow</l></lg>
+<lg><l>to follow. I heard some say-</l></lg>
+<lg><l>having been born, as if they were being made rustic-</l></lg>
+<lg><l>, the melodies and the rhy-</l></lg>
+<lg><l>thms without meaning were thought to</l></lg>
+<lg><l>to say that some [phi]lo-</l></lg>
+<lg><l>sophers or the prudent</l></lg>
+<lg><l>musical lead to virtue, pro-</l></lg>
+<lg><l>duce, of the men the</l></lg>
+<lg><l>melodious and rhythmic</l></lg>
+<lg><l>speeches deeming this</l></lg>
+<lg><l>to be offered, Plato's</l></lg>
+<lg><l>also openly, as if they were demanding</l></lg>
+<lg><l>from them fighting against the</l></lg>
+<lg><l>philosophers, and wondering-</l></lg>
+<lg><l>that the instrument-maker</l></lg>
+<lg><l>we call musical and we</l></lg>
+<lg><l>consider worthy to</l></lg>
+<lg><l>teach meaningless things to the</l></lg>
+<lg><l>musicians, or Pindar and</l></lg>
+<lg><l>Simonides and all the</l></lg>
+<lg><l>melody-makers we do not wish</l></lg>
+<lg><l>to call musicians. I</l></lg>
+<lg><l>however those of this sort to have been swept away</l></lg>
+<lg><l>by the impulse I think and</l></lg>
+<lg><l>small-minded</l></lg>
+<lg><l>I have supposed and toward reason</l></lg>
+<lg><l>saying nothing; the first</l></lg>
+<lg><l>first, that [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>these are moving things of the pa-</l></lg>
+<lg><l>thons and the genera of the harmoni-</l></lg>
+<lg><l>es, but indeed also of the instruments,</l></lg>
+<lg><l>as both the beliefs and commonly the</l></lg>
+<lg><l>accounts clarify them,</l></lg>
+<lg><l>in which many things indeed not even</l></lg>
+<lg><l>touch the thoughts,</l></lg>
+<lg><l>of the mind, there is however when remembering</l></lg>
+<lg><l>the thing happening under</l></lg>
+<lg><l>either they clarify, so that</l></lg>
+<lg><l>it was better to say something of themselves</l></lg>
+<lg><l>to be the opinion</l></lg>
+<lg><l>and not the private narrow-mindednesses</l></lg>
+<lg><l>joining to those things we</l></lg>
+<lg><l>ourselves rustic address-</l></lg>
+<lg><l>to be; the second, that they</l></lg>
+<lg><l>thought it sufficient for those</l></lg>
+<lg><l>about the melodies and the rhy-</l></lg>
+<lg><l>thms dealing with,</l></lg>
+<lg><l>if what happens ever</l></lg>
+<lg><l>tools of those educating</l></lg>
+<lg><l>and urging on</l></lg>
+<lg><l>and cooperating toward</l></lg>
+<lg><l>virtue were recognized. The</l></lg>
+<lg><l>third, that [the things signifying]. ?</l></lg>
+<lg><l>through the voices? never</l></lg>
+<lg><l>they neglected and t [...] a to do</l></lg>
+<lg><l>knowing . . I think . . sin themselves</l></lg>
+<lg><l>all [...] ai pa-</l></lg>
+<lg><l>re[l]apsed . . ll [...] a the</l></lg>
+<lg><l>things sometimes surrounded,</l></lg>
+<lg><l>sometimes however by themselves produced-</l></lg>
+<lg><l>na — then indeed by themselves we say</l></lg>
+<lg><l>we say, then however from the words</l></lg>
+<lg><l>with which it is intertwined taking</l></lg>
+<lg><l>up nothing to add</l></lg>
+<lg><l>of the things implied. If however</l></lg>
+<lg><l>not previously [...]</l></lg>
+<lg><l>now to us is suggested [...]</l></lg>
+<lg><l>[...] non loid[or] [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>if not by that which is said by Cleanthes</l></lg>
+<lg><l>to be [equal] they will wish, as he says</l></lg>
+<lg><l>better also to be the poetic</l></lg>
+<lg><l>and musical examples,</l></lg>
+<lg><l>and of the [speech] of the philosoph-</l></lg>
+<lg><l>y sufficiently indeed to proclaim-</l></lg>
+<lg><l>able the divine and</l></lg>
+<lg><l>human], not having however</l></lg>
+<lg><l>plain of the divine magnitudes</l></lg>
+<lg><l>words proper, the measures and</l></lg>
+<lg><l>the melodies and the rhythms</l></lg>
+<lg><l>as most to approach</l></lg>
+<lg><l>toward the truth of the of the</l></lg>
+<lg><l>divine theory, of which to mock at-</l></lg>
+<lg><l>is not easy to find.</l></lg>
+<lg><l>“neither for the thoughts indeed not-</l></lg>
+<lg><l>benefit, when however melo-</l></lg>
+<lg><l>dyed from both the</l></lg>
+<lg><l>impulse [becomes]; and for</l></lg>
+<lg><l>by the thoughts themselves</l></lg>
+<lg><l>it becomes not moderate, with however</l></lg>
+<lg><l>the melodies greater.” But if</l></lg>
+<lg><l>indeed mild were someone, he will say</l></lg>
+<lg><l>the [equal], if however bluntly</l></lg>
+<lg><l>true, relaxed and</l></lg>
+<lg><l>through the [pleasure] and through</l></lg>
+<lg><l>the [distraction] the under</l></lg>
+<lg><l>this and of the magnitude and</l></lg>
+<lg><l>of the [voices]? and of the charac-</l></lg>
+<lg><l>teristics and because continuously</l></lg>
+<lg><l>nor [according to] nature the words</l></lg>
+<lg><l>to be uttered and through the</l></lg>
+<lg><l>places [and the] times in</l></lg>
+<lg><l>which we listen and through oth-</l></lg>
+<lg><l>er more causes. [And] indeed</l></lg>
+<lg><l>for no one would be, who not-</l></lg>
+<lg><l>would be poured out with laughter with-</l></lg>
+<lg><l>the ode and of some instruments</l></lg>
+<lg><l>counseling hearing</l></lg>
+<lg><l>or consolation [the] sor-</l></lg>
+<lg><l>rowing [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>. . remaining. nor for if tra-</l></lg>
+<lg><l>gic someone or comedy-maker-</l></lg>
+<lg><l>we would endure these,</l></lg>
+<lg><l>although more to the madness</l></lg>
+<lg><l>approaching, not as much</l></lg>
+<lg><l>if of cithara-players. I leave for the</l></lg>
+<lg><l>of all passing by the</l></lg>
+<lg><l>benefit nothing differing</l></lg>
+<lg><l>to become to the musical</l></lg>
+<lg><l>or to the unmusical, through which indeed per-</l></lg>
+<lg><l>suade to the teaching to approach-</l></lg>
+<lg><l>to be. now therefore I say</l></lg>
+<lg><l>and the rhythm-makers</l></lg>
+<lg><l>not myself only, but</l></lg>
+<lg><l>and the custom and the</l></lg>
+<lg><l>Aristoxenus whom they name [the</l></lg>
+<lg><l>living the musical &lt;to call musicians&gt;, and.</l></lg>
+<lg><l>musicians and meaningless</l></lg>
+<lg><l>indeed to produce, just as</l></lg>
+<lg><l>the through the instruments and the</l></lg>
+<lg><l>teretizing? and when however</l></lg>
+<lg><l>speeches they produce, the be-</l></lg>
+<lg><l>coming around to the speeches to-</l></lg>
+<lg><l>construct], not only however m-</l></lg>
+<lg><l>usical the about Simon-</l></lg>
+<lg><l>[des and] Pindar to have become-</l></lg>
+<lg><l>[ed, but also musicians to have be-</l></lg>
+<lg><l>and poets, and</l></lg>
+<lg><l>that which indeed musicians have made cheerful-</l></lg>
+<lg><l>according to which poets have made</l></lg>
+<lg><l>made the speeches, to benefit</l></lg>
+<lg><l>indeed perhaps not even according to this, or wholly</l></lg>
+<lg><l>entirely to a small extent, nor only</l></lg>
+<lg><l>the musicians, nor</l></lg>
+<lg><l>rather, but all equally</l></lg>
+<lg><l>the educated</l></lg>
+<lg><l>. How then someone called</l></lg>
+<lg><l>was [...] the whole ...</l></lg>
+<lg><l>... from thoughts</l></lg>
+<lg><l>melodies bare and the rhythms</l></lg>
+<lg><l>... I say [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<p>[...] by the [...] sweetened-</p>
+<p>having been called [...] always.</p>
+<p>and often I have met as much as</p>
+<p>[...] have approached</p>
+<p>uneducated-? [...] as . has been foolishly said</p>
+<p>has been said indeed to those to whom it was once said</p>
+<p>and the things concerning the similarity to the heavenly</p>
+<p>things. And for indeed</p>
+<p>let it be granted that the motion and distance of the sun and moon</p>
+<p>motion and distance</p>
+<p>to be analogous to that of the sounds</p>
+<p>and the zodiac to that of the</p>
+<p>canon’s division; the</p>
+<p>of the kinship is not shown</p>
+<p>because many</p>
+<p>analogy are offered,</p>
+<p>which as much as possible have been separated.</p>
+<p>and to perceive the difference</p>
+<p>in heaven existing</p>
+<p>seems in no way useful</p>
+<p>to prepare for it</p>
+<p>acquisition of virtues and</p>
+<p>correction of characters nor as</p>
+<p>... but as ...</p>
+<p>... thus it is nor [...]</p>
+<p>but does not destroy? Therefore many about the gods rather ...</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>intervals him smooth much</l></lg>
+<lg><l>are said by some otherwise?</l></lg>
+<lg><l>nor thus the things of virtue? ..</l></lg>
+<lg><l>[...] am-</l></lg>
+<lg><l>both arts]. But indeed if</l></lg>
+<lg><l>results for ease</l></lg>
+<lg><l>benefit [...] syn-</l></lg>
+<lg><l>... not the musical</l></lg>
+<lg><l>according to these analogies</l></lg>
+<lg><l>straight has and the theory of the heavenly</l></lg>
+<lg><l>bodies. No one indeed</l></lg>
+<lg><l>nor of the ancient musicians</l></lg>
+<lg><l>recognized these nor demonstrated having prepared,</l></lg>
+<lg><l>but what they say</l></lg>
+<lg><l>from some Pythagoreans</l></lg>
+<lg><l>transmitted some</l></lg>
+<lg><l>enumerate. If indeed according to</l></lg>
+<lg><l>the converse argument it is shown that those who have not known how</l></lg>
+<lg><l>things are in heaven</l></lg>
+<lg><l>straight and of musical theory</l></lg>
+<lg><l>truly to be blind [...]</l></lg>
+<lg><l>of knowledge musical- 28. 29 melodies most-</l></lg>
+<lg><l>soul [...]</l></lg>
+<lg><l>but if someone presents all things [...]</l></lg>
+<lg><l>on provides and the [...]</l></lg>
+<lg><l>the soul musical. a . .</l></lg>
+<lg><l>now through [...]</l></lg>
+<lg><l>alone [...]</l></lg>
+<lg><l>. . to have said [...]</l></lg>
+<lg><l>such things with me [...] ... into</l></lg>
+<lg><l>makes and mal [...] [sou-</l></lg>
+<lg><l>ls, but by the [...]</l></lg>
+<lg><l>gifts and more [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>tone[...] [un-</l></lg>
+<lg><l>altered[ly [...]</l></lg>
+<lg><l>[...] but the dispositions</l></lg>
+<lg><l>themselves [...] to themselves</l></lg>
+<lg><l>and not by those [who]-</l></lg>
+<lg><l>came to be. b[e] it-</l></lg>
+<lg><l>is seen also according to the clar-</l></lg>
+<lg><l>ity, how neither [of the] competi-</l></lg>
+<lg><l>tions] those who are famous for these-</l></lg>
+<lg><l>for the [things] said</l></lg>
+<lg><l>they have defects nor of the [p-</l></lg>
+<lg><l>rivately] those graceful, not as-</l></lg>
+<lg><l>much as the wise and philosophers,</l></lg>
+<lg><l>just as neither [those] who such things under-</l></lg>
+<lg><l>performing [one] listen-</l></lg>
+<lg><l>ing, even less those who hear-</l></lg>
+<lg><l>ing, as if neither by words-</l></lg>
+<lg><l>ugly nor by forms-</l></lg>
+<lg><l>nor by thoughts? they are accustomed-</l></lg>
+<lg><l>[ed]. and indeed if these</l></lg>
+<lg><l>voice[...] are nature . a-</l></lg>
+<lg><l>ly [...] to the persons them-</l></lg>
+<lg><l>selves [...] almost</l></lg>
+<lg><l>twelve [...] having un-</l></lg>
+<lg><l>worthy a [...] [s]earch and k[i-</l></lg>
+<lg><l>thara[ist [...]</l></lg>
+<lg><l>if but someone thinks that also syllables</l></lg>
+<lg><l>imitative, and the many-</l></lg>
+<lg><l>things similar to [music]-</l></lg>
+<lg><l>to imitations [and] forms-</l></lg>
+<lg><l>and [demonstrations] immediately over-</l></lg>
+<lg><l>thrown [and] melted</l></lg>
+<lg><l>the spirited [part] and the not-</l></lg>
+<lg><l>so unalterable so-</l></lg>
+<lg><l>phia by [the most dangerous]-</l></lg>
+<lg><l>most being dragged around [...]</l></lg>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>having suffered similar things, that</l></lg>
+<lg><l>[...] the souls merciful-</l></lg>
+<lg><l>and sympathetic [and] [entirely]-</l></lg>
+<lg><l>as gentle instead of those [oppo-</l></lg>
+<lg><l>sitely disposed</l></lg>
+<lg><l>will establish, vain therefore</l></lg>
+<lg><l>something to make a fool of oneself being evident-</l></lg>
+<lg><l>as not more than smells</l></lg>
+<lg><l>and juices melodies these which</l></lg>
+<lg><l>they say [work] nor the oppo-</l></lg>
+<lg><l>site. It is believed then</l></lg>
+<lg><l>by those who say it and the alone-</l></lg>
+<lg><l>of the arts completely-</l></lg>
+<lg><l>benefit. For agri-</l></lg>
+<lg><l>culture and weaving and house-</l></lg>
+<lg><l>building and politics</l></lg>
+<lg><l>[and] many others; and the</l></lg>
+<lg><l>indeed benefit someone might say</l></lg>
+<lg><l>necessarily necessary poor-</l></lg>
+<lg><l>people helping, the music to please-</l></lg>
+<lg><l>only naturally, not-</l></lg>
+<lg><l>necessarily. And according</l></lg>
+<lg><l>to the argument philosophy</l></lg>
+<lg><l>benefits few and.</l></lg>
+<lg><l>of music and of many</l></lg>
+<lg><l>[experiences] worthless be-</l></lg>
+<lg><l>are the hands. It is also easy and.</l></lg>
+<lg><l>for those who learn to be made contemptible-</l></lg>
+<lg><l>to be about the great-</l></lg>
+<lg><l>ness of it, because also.</l></lg>
+<lg><l>to children they hand-</l></lg>
+<lg><l>over. For indeed they are able to boast-</l></lg>
+<lg><l>and to be-</l></lg>
+<lg><l>deceived. And many say-</l></lg>
+<lg><l>that nothing is corrected-</l></lg>
+<lg><l>for the unskilled nor [...]</l></lg>
+<lg><l>[...] many indeed that they think-</l></lg>
+<lg><l>it appropriate for it to be undertaken by-</l></lg>
+<lg><l>the graceful-</l></lg>
+<lg><l>and having taken part</l></lg>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>and Damon if such things</l></lg>
+<lg><l>toward the true Areo-</l></lg>
+<lg><l>pagites he said and not the</l></lg>
+<lg><l>fabricated ones, he was mocked-</l></lg>
+<lg><l>without hesitation. It is not wonderful</l></lg>
+<lg><l>that it nor that by Athen-</l></lg>
+<lg><l>ians it was honored and by all</l></lg>
+<lg><l>the Greeks and of the equals</l></lg>
+<lg><l>and to those winning in the games it was deemed-</l></lg>
+<lg><l>worthy]. For indeed other things are shameful-</l></lg>
+<lg><l>many and great</l></lg>
+<lg><l>evils. And philosophy indeed</l></lg>
+<lg><l>because it has not achieved the</l></lg>
+<lg><l>whole prizes it is despised-</l></lg>
+<lg><l>time. And because of the things that happened together</l></lg>
+<lg><l>they led them strongly.</l></lg>
+<lg><l>And of that praised by these</l></lg>
+<lg><l>they give not one</l></lg>
+<lg><l>thing. It has been said about this-</l></lg>
+<lg><l>in part and here indeed,</l></lg>
+<lg><l>more in the second</l></lg>
+<lg><l>of the memoranda.</l></lg>
+<lg><l>But indeed a god indeed not-</l></lg>
+<lg><l>was found to be inventor of the</l></lg>
+<lg><l>music nor did he hand-</l></lg>
+<lg><l>over to humans, but-</l></lg>
+<lg><l>they learned it thus as</l></lg>
+<lg><l>we previously gave.</l></lg>
+<lg><l>Reason indeed and understanding</l></lg>
+<lg><l>and educational sciences</l></lg>
+<lg><l>no pious person thinks.</l></lg>
+<lg><l>Hermes and Athena</l></lg>
+<lg><l>and the Muses. If indeed the</l></lg>
+<lg><l>reason or calculation brought forth</l></lg>
+<lg><l>music, it is not already</l></lg>
+<lg><l>useful because also the worst-</l></lg>
+<lg><l>things. But reason I would deem-</l></lg>
+<lg><l>worthy and understanding and the educa-</l></lg>
+<lg><l>tional sciences to take two,</l></lg>
+<lg><l>let them state the reasons.</l></lg>
+<lg><l>If indeed gods found music</l></lg>
+<lg><l>and the other arts they handed-</l></lg>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>over, and they as this alone</l></lg>
+<lg><l>having given hymn.</l></lg>
+<lg><l>I leave for the many and of the</l></lg>
+<lg><l>absurd things gods to have been introduced</l></lg>
+<lg><l>demonstrated. The</l></lg>
+<lg><l>indeed Athena and-</l></lg>
+<lg><l>to have hated the flutes</l></lg>
+<lg><l>they have mythologized and the</l></lg>
+<lg><l>Hermes to another they handed over-</l></lg>
+<lg><l>the lyre. This indeed</l></lg>
+<lg><l>and toward the one using gods for music</l></lg>
+<lg><l>saying to use</l></lg>
+<lg><l>let it be mocked and the two the</l></lg>
+<lg><l>let it be transferred before him</l></lg>
+<lg><l>and that the musical art is noth[ing]</l></lg>
+<lg><l>to be let it be said. But apart</l></lg>
+<lg><l>from the last the same things also.</l></lg>
+<lg><l>toward those who magnify</l></lg>
+<lg><l>on the rejoicing through mu-</l></lg>
+<lg><l>sical art being honored let it be ap-</l></lg>
+<lg><l>plied, and that not to trust</l></lg>
+<lg><l>the such nor</l></lg>
+<lg><l>to fall upon them, and</l></lg>
+<lg><l>that to be wondered at because of these</l></lg>
+<lg><l>things and the honor of the barbarians</l></lg>
+<lg><l>is absurd for the Hellenes</l></lg>
+<lg><l>to be — for indeed &lt;barbarians&gt; because of these</l></lg>
+<lg><l>gods to honor they think —</l></lg>
+<lg><l>and that the lawgivers and</l></lg>
+<lg><l>politicians perhaps have been misled</l></lg>
+<lg><l>this having agreed</l></lg>
+<lg><l>to, and that it was enacted, as</l></lg>
+<lg><l>as we by hearing</l></lg>
+<lg><l>by it are delighted, and</l></lg>
+<lg><l>those, otherwise not at all,</l></lg>
+<lg><l>and the other things about that not</l></lg>
+<lg><l>to piety proper</l></lg>
+<lg><l>to have said until</l></lg>
+<lg><l>the now. The heroes neither</l></lg>
+<lg><l>children of gods were[...]</l></lg>
+<lg><l>[...] rather than ph [...]</l></lg>
+<lg><l>[they desired</l></lg>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>to wonder and to</l></lg>
+<lg><l>practice vain</l></lg>
+<lg><l>from poets handed down</l></lg>
+<lg><l>is not trustworthy. If</l></lg>
+<lg><l>but not, it was necessary the reasons through</l></lg>
+<lg><l>by which they were taught the mu-</l></lg>
+<lg><l>sical art to say and to make appear</l></lg>
+<lg><l>as reasonable. They appear</l></lg>
+<lg><l>indeed then the musical</l></lg>
+<lg><l>ones who have become not well-born</l></lg>
+<lg><l>nor fortunate, but</l></lg>
+<lg><l>craftsmen some and liturgical</l></lg>
+<lg><l>servants beside the banquets, if not</l></lg>
+<lg><l>some they fashioned those who these</l></lg>
+<lg><l>understood, of the great</l></lg>
+<lg><l>ones one or a second who</l></lg>
+<lg><l>uses moderate lyre and</l></lg>
+<lg><l>melody,</l></lg>
+<lg><l>all however accept</l></lg>
+<lg><l>these things through pleasure. The?</l></lg>
+<lg><l>for of the good men</l></lg>
+<lg><l>deeds and the other? thoughts</l></lg>
+<lg><l>have work? ha-</l></lg>
+<lg><l>has. Democritus indeed</l></lg>
+<lg><l>then, a man not natural philosopher</l></lg>
+<lg><l>only of the ancient</l></lg>
+<lg><l>ones but also of those who are historians</l></lg>
+<lg><l>no less than anyone</l></lg>
+<lg><l>inquisitive, musical art</l></lg>
+<lg><l>he says to be more recent and.</l></lg>
+<lg><l>the reason he assigns saying</l></lg>
+<lg><l>that not to answer the</l></lg>
+<lg><l>necessary but from the</l></lg>
+<lg><l>superfluous already to come into being.</l></lg>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>[...] seems indeed</l></lg>
+<lg><l>and the most worthless things have been honored</l></lg>
+<lg><l>in the beginning as if</l></lg>
+<lg><l>by more beastly ones, later</l></lg>
+<lg><l>indeed by the more understanding</l></lg>
+<lg><l>ones the hard-to-know things indeed all</l></lg>
+<lg><l>of things insofar as more fortunate</l></lg>
+<lg><l>. Of small-souled ones however and.</l></lg>
+<lg><l>nothing worthy of mention having</l></lg>
+<lg><l>to whom they will send</l></lg>
+<lg><l>them, for what must we say</l></lg>
+<lg><l>they will make happy, —</l></lg>
+<lg><l>the fact that because of their own at some time</l></lg>
+<lg><l>preparation for pleasure-</l></lg>
+<lg><l>to labor they learn,</l></lg>
+<lg><l>and the abundance not see-</l></lg>
+<lg><l>ing how much of the hearings-</l></lg>
+<lg><l>is of the public-</l></lg>
+<lg><l>ly presented, nor</l></lg>
+<lg><l>the power of through all-</l></lg>
+<lg><l>time if we wished to share</l></lg>
+<lg><l>in the city, nor those attaining-</l></lg>
+<lg><l>ing to the point of and through long-</l></lg>
+<lg><l>periods of time nature</l></lg>
+<lg><l>to cut into and quickly to approach-</l></lg>
+<lg><l>proficiency, because of which also</l></lg>
+<lg><l>while extending many-</l></lg>
+<lg><l>times the contests something else</l></lg>
+<lg><l>we do. I leave for the pleasure is not necessary,</l></lg>
+<lg><l>indeed pleasure not necessary-</l></lg>
+<lg><l>to be, the learning and</l></lg>
+<lg><l>practice in order that we may enjoy-</l></lg>
+<lg><l>ourselves laborious</l></lg>
+<lg><l>and to be and of the most important</l></lg>
+<lg><l>for well-being excluding-</l></lg>
+<lg><l>ing, and the continuously inappropriateness?</l></lg>
+<lg><l>of the youthful-</l></lg>
+<lg><l>like singing or lyre-playing-</l></lg>
+<lg><l>ing actively. And concerning the fact that not-</l></lg>
+<lg><l>at all more different to enjoy?</l></lg>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg1595.tlg221.kit-eng1:4">
+<lg><l>we shall examine later somewhere-</l></lg>
+<lg><l>we shall examine. When but wealth-</l></lg>
+<lg><l>and reputation from the</l></lg>
+<lg><l>subject it is said to arise,</l></lg>
+<lg><l>we say that commonly</l></lg>
+<lg><l>they are brought forward by many</l></lg>
+<lg><l>occupations and</l></lg>
+<lg><l>lacking in more, and.</l></lg>
+<lg><l>with labors profitable-</l></lg>
+<lg><l>to be, and more by a myriad</l></lg>
+<lg><l>the contestants than the harmonists.</l></lg>
+<lg><l>The fact that in symposia</l></lg>
+<lg><l>and other gatherings to have</l></lg>
+<lg><l>something to say and to begin</l></lg>
+<lg><l>is common to others</l></lg>
+<lg><l>and not from all, as I</l></lg>
+<lg><l>have said, worthy, perhaps</l></lg>
+<lg><l>even laughed at, if</l></lg>
+<lg><l>one makes it philosophical, the theoretical</l></lg>
+<lg><l>is by the most</l></lg>
+<lg><l>not understood and.</l></lg>
+<lg><l>for being completed needing</l></lg>
+<lg><l>practice, or of those toward</l></lg>
+<lg><l>happiness striving</l></lg>
+<lg><l>it departs; and by a myriad better</l></lg>
+<lg><l>to have cheerfulness</l></lg>
+<lg><l>than the uselessness displaying-</l></lg>
+<lg><l>ing or of the others</l></lg>
+<lg><l>something of those from the exit cross-</l></lg>
+<lg><l>ing. So many things</l></lg>
+<lg><l>now having said to those whom</l></lg>
+<lg><l>have undertaken to extend-</l></lg>
+<lg><l>us properly, as much as for the sake</l></lg>
+<lg><l>of their plausibility</l></lg>
+<lg><l>not even a small part we</l></lg>
+<lg><l>lacked to extend, because of</l></lg>
+<lg><l>the opinion of the superiors</l></lg>
+<lg><l>and the of the most</l></lg>
+<lg><l>people co-adornment</l></lg>
+<lg><l>of people and to those speaking</l></lg>
+<lg><l>wonderful things […] having believed</l></lg>
+<lg><l>ing] […]</l></lg>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

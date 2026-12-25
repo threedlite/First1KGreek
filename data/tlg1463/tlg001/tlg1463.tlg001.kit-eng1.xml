@@ -1,0 +1,828 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Apocalypsis Enochi (development)</title>
+<author>Liber Enoch</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1463.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 6,051 source words in 24 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="6051"/><measure type="passages" quantity="24"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+  <monogr>
+   <title xml:lang="deu">Das Buch Henoch</title>
+   <editor>
+	<persName>
+	 <name>Johannes Flemming</name>
+	</persName>
+   </editor>
+	  <editor>
+	<persName>
+	<name>Ludwig Radermacher</name>
+	</persName>
+	</editor>
+   <imprint>
+	<publisher>Hinrichs</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1901</date>
+   </imprint>  
+  </monogr>
+   <series>
+     <title>Die Griechischen christlichen Schriftsteller der ersten drei Jahrhunderte</title>
+     <biblScope unit="volume">5</biblScope>
+   </series>
+   <ref target="https://archive.org/details/dasbuchhenochhrs00flemuoft/page/18/mode/2up?">The Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1463.tlg001.1st1K-grc2.xml, edition urn:cts:greekLit:tlg1463.tlg001.1st1K-grc2, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b0a8f1db38ecaa95da85f37d78722a92b1651582ec26ba0a9b70a993586c0023, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units a82d8d9a10755ca4, chunks 33612674c0ab4b29, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1463.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<head>ENOCH</head>
+<p>Word of blessing of Enoch, as he blessed the chosen righteous, who shall be for the day of need to lift up all the enemies and the righteous shall be saved.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And taking up his parable, Enoch, a righteous man, said, there is a vision from God opened to him, which having the vision of the holy according to the heavens * * * they showed me, and I heard the holy-speaking ones of the holy and as I heard from them, I knew all things beholding. And I do not think for the present generation but concerning that which is far off I speak.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And concerning the chosen now I speak and concerning them I took up my parable; and my holy one shall come forth, the great one, from his dwelling,</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>and the God of the age shall tread upon earth upon Mount Sin and he shall appear from his encampment and he shall appear in the power of his strength from the heaven of heavens.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And all shall be afraid, and the Watchers shall believe and they shall reveal hidden things in all the ends of the earth and all the ends of the earth shall be shaken and there shall seize them trembling and great fear until the ends of the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And high mountains shall be shaken and they shall fall and they shall be dissolved, and high hills shall be brought low to dissolve the mountains and they shall be melted as wax from the face of fire in flame.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And the earth shall be split asunder with a rift and all that is upon the earth shall be destroyed. And there shall be judgment against all.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>And with the righteous he shall make peace, and upon the</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:1">
+<p>because he comes with his myriads and with his holy ones to make judgment against all and he shall destroy all the impious and he shall rebuke all flesh concerning all the works of their impiety which they committed and concerning the hard words which they spoke and concerning all that the impious sinners spoke against him.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:2">
+<p>You shall understand all the works in the heaven, how they did not change their ways, and the luminaries which are in the heaven, how all things rise and set, each having been ordered in the ordered time and in their feasts they appear and they do not transgress their own order.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:2">
+<p>Look at the earth and reflect concerning the works which happen in it from the beginning until completion, [they are perishable,] how nothing on the earth is changed but all works of God appear to you. Look at the summer and the winter * * *</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:3">
+<p>Learn and see all the trees, * * *</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>* * * how the green leaves cover the trees within themselves and all their fruit is for honor and glory. Reflect and know concerning all his works and understand, that a living God made them thus and lives for all the ages;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>and all his works, as many as he made for the ages] from year to year happening, all thus, and all, as many as the works complete for him;</p>
+<p>and the desolate things of them are not changed,] but as if according to a command all things happen.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>See how the sea and the rivers finish likewise and the works of them are not changed from his words.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>But you did not remain nor did you act according to his commandments, but you departed and spoke great and hard words in the mouth of your impurity against his greatness. Because you spoke in your lies, hard-hearted ones, there shall be no peace for you.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>For you have cursed your days, and the years of your life shall be destroyed, and the years of your destruction shall be multiplied in an eternal curse, and there shall be no mercy and peace for you.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>Then your names shall be for eternal curse to all the righteous, and in you shall be cursed all those who are cursed, and all the sinners and impious shall be gathered together in you. [And all the undefiled shall rejoice, and there shall be for them a release of sins and all mercy and peace and forbearance, there shall be for them salvation, a good light, and they shall inherit the earth, and for all you sinners there shall not exist salvation, but upon all of you a curse shall descend.]</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>And to the elect there shall be light and grace and peace and they shall inherit the earth, but for you impious there shall be a curse.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>Then there shall be given to the elect light and grace, and they shall inherit the earth; then there shall be given to all the elect] wisdom, and all these shall live and they shall not sin anymore, neither by forgetfulness nor by arrogance, and there shall be in a man who is enlightened light and in a man who is knowledgeable understanding.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:5">
+<p>And they shall not stumble nor shall they sin all the days of their life and they shall not die in wrath of anger but they shall fulfill the number of their days of life, and their life shall be increased in peace, and the years of their joy shall be multiplied in exultation and eternal peace in all the days of their life.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>Part I.</p>
+<p>In those days there were born to them daughters fair and beautiful.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>And the angels, sons of heaven, saw them, and they desired them and said to one another: "Come, let us choose for ourselves wives from among the humans, and let us beget children for ourselves."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>And Semiazas, who was their leader, said to them: "I fear that you will not be willing to do this thing, and I alone shall be the debtor of a great sin."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>So they all answered him: "Let us all swear by an oath and let us all place a curse upon one another not to turn back from this purpose, until we fulfill it and do this thing."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>Then they all swore together and placed a curse upon one another in it.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>And these are the names of their leaders: Semiazas, this was their leader, Arathak, Kimbra, Daniel, Aredros, Semiel, Jomiel, Kokhariel, Ezekiel, Batriel, Sathiel, Atriel, Tamiel, Barakiel, Anannatha, Ramiel, Aseal, Rakeiel, Turiel.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:6">
+<p>These are their leaders, those over ten.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>And they took for themselves wives, each of them having chosen.</p>
+<p>And it happened, when the sons of men increased, daughters were born to them who were beautiful, and the Watchers lusted after them and were led astray after them and said to one another: "Let us take for ourselves wives from the daughters of the women of the earth." And Semiazas their leader said to them: "I fear lest you be unwilling to do this thing, and I alone shall be the debtor of a great sin." And they all answered him and said: "Let us all swear by an oath and let us place a curse upon one another not to turn back from this purpose, until we fulfill it." Then they all swore together and placed a curse upon one another. And these were two hundred who descended in the days of Jared to the summit of the Hermonieim mountain and they called the mountain Hermon, as they swore and placed a curse upon one another on it. And these are the names of their leaders: 1 Semiazas their leader. 2 Atarchouf. 3 Arakihel. 4 Chobabiel. 5 Horammame. 6 Ramiel. 7 Sampsich. 8 Zakiel. 9 Balkiel. 10 Azahel. 11 Pharmaros. 12 Amariel. 13 Anagemas. 14 Thausahel. 15 Samiel. 16 Sarinas. 17 Thoemiel. 18 Turiel. 19 Jumiel. 20 Sariel. These and all the rest in the one thousand seven hundred and seventy year of the world took for themselves wives and began with them until the flood. And three generations were born to them: first great giants. And the giants fathered Nephilim, and to the Nephilim were born Elioud. And they were increasing according to their greatness and they taught themselves and their women pharmacies and incantations.</p>
+<p>wives for themselves, and they began to go in to them and to be defiled with them and they taught them pharmacies and incantations and root-cutting and they made known the herbs to them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>And those having conceived in the womb gave birth to great giants of three thousand cubits,</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>who consumed the labors of men. And as the men were not able to provide for them,</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>the giants dared against them and consumed the men.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>and they began to sin among the birds and the beasts and reptiles and the fish, eating the flesh of one another, and they drank the blood.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:7">
+<p>Then the [one] encountered against the lawless.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:8">
+<p>Azahël taught the men to make swords and weapons and shields and breastplates, [teachings of angels,] and to them the metals and the working of them and bridles and ornaments and antimony and the eyeliner and various choice stones and the dyes.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:8">
+<p>And there came to be much impiety, and they committed fornication and were led astray and they perished in all their ways.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:8">
+<p>Semiazas taught incantations and root-cutting, Armoros incantations, Rakiel astrology, Kokiel the signs, Sathiel Seriel selenography.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:8">
+<p>Therefore, while the men were being destroyed, the [one] ascended into the heavens.</p>
+<p>First Azahël, the tenth of the rulers, taught to make swords and breastplates and every weapon of war and the metals of the earth and gold, how they should work them and make them as ornaments for the women, and silver. And he showed them also the polishing, the applying of antimony and the beautifying and the choice stones and the dyes. And the sons of men made these for themselves and for their daughters and they transgressed and led astray the holy ones, and there came to be much impiety upon the earth. And they perished in their ways. Furthermore, their first leader Semiazas taught incantations according to the mind and roots of plants of the earth. And the eleventh Pharmaros taught pharmacies, incantations of wisdom and solutions of incantations. The ninth taught astroscopy. And the fourth taught astrology. And the eighth taught aeroscopy. And the third taught the signs of the earth. And the seventh taught the signs of the sun. And the sixteenth taught the signs of the moon. All these began to reveal the mysteries to their women and to their children. After these things, the giants began to eat the flesh of the men. And the men be-</p>
+<p>[the] men were diminished upon the earth. And the remaining ones cried out toward heaven concerning their affliction, saying that their memorial be brought before the Lord. And having heard, the four great archangels Michael and Uriel and Raphael and Gabriel descended upon the earth from the holy ones of heaven. And having seen much blood poured out upon the earth and all impiety and lawlessness having come upon it, having entered they said to one another: that the spirits and the souls of the men groan, supplicating and saying, that you bring our judgment before the Most High and our destruction before the glory of the greatness, before the Lord of all lords in greatness. And they said to the Lord of the ages: you are the God of gods and the Lord of lords and the King of kings and God of the ages, and the throne of your glory is for all the generations of the ages and your name is holy and blessed for all the ages.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>Then having looked down Michael and Uriel and Gabriel, these from heaven beheld much blood being poured out upon the earth,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and they said to one another: a voice of those crying out [from the] earth [reaches] even to the gates of heaven;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>the souls of the men supplicate saying: bring our judgment before the Most High</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and they said to the Lord: you are Lord of lords and the God of gods and King of the ages. The throne of your glory is for all the generations of the age and your name the holy and great and blessed for all the ages;</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>for you made all things having all authority and all things are manifest and uncovered before you and all things you see * * *</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>what Azazel did, who taught all injustices upon the earth and revealed the mysteries of the age, those which they perform in heaven,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and men came to know [them], and Semiazas, to whom you gave the authority to rule over those being with him together.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and they went to the daughters of the humans of the earth and they slept with them and they were defiled and they revealed to them all the sins.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and the women gave birth to titans, by whom all the earth</p>
+<p>giants, monsters upon the earth [of] the humans is poured out. and all the earth is of injustices. and now behold the spirits of the souls of the humans who died supplicate, and up to the gates of heaven their groaning has ascended, and it is not able to go out from before the face of the injustices being done upon the earth. and you</p>
+<p>was filled with blood and injustice.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and now behold the souls of those who have perished cry out and they supplicate up to the gates of heaven, and their groaning has ascended, and it is not able to go out from before the face of the lawlessnesses being done upon the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:9">
+<p>and you know all things before they come to be and you see these things and you leave them and you do not even say to us what they must do concerning these things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>Then the Most High, the great holy one, spoke [concerning these things] and he spoke and [he spoke and] he sent Israel to the son of Lamech;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>to him in my name: hide yourself. and reveal to him an approaching end, that the earth is all being destroyed and a flood is about to happen of all the earth and it will destroy all that is in it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>and teach him, so that he may escape and his seed may remain for all the generations of the age.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>and to Raphael he said: bind Azazel with feet and hands and cast him into the darkness, and open the desert which is in Dudael and there cast him,</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>and place under him rough and sharp stones and cover him with the darkness, and let him dwell there for the ages, and blind his sight, and let him not behold light.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>and on the great day of the judgment he shall be led to the burning.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>and the earth shall be measured, which the angels vanished, and reveal the healing of the earth, so that they may heal the wound, so that not from-</p>
+<p>Watchers and they taught their sons. And the whole earth was laid waste in the works of the teaching of Azazel. And upon her [1. him] write all the sins. And to Gabriel he said: go, Gabriel, against the giants against the Kibdeloi against the sons of fornication, and destroy the sons of the Watchers from the sons of men. Send them against one another, from them against them, in war and in destruction. And length of days shall not be to them, and every question shall not be to their fathers, because they hope to live an eternal life and that each of them shall live five hundred years. And to Michael he said: go, Michael, bind Semiazas and the others with him who have mingled with the daughters of</p>
+<p>are cleansed all the sons of men in the whole mystery which the Watchers spread and taught their sons.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And the earth was laid waste being vanished in the works of the teaching of Azazel, and upon him write all the sins.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And to Gabriel the Lord said: go against the Mazereans against the Kibdeloi and the sons of fornication, and destroy the sons of the Watchers from among men. Send them in a war of destruction. For length of days is not theirs.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And every question shall not be to them and concerning them because they hope to live an eternal life and that each †of them shall live five hundred years.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And he said: Michael, go and bind Semiazas and the remaining ones with him who have mingled with women to be defiled in them in their impurity.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And when their sons are slain and they see the destruction of their beloved ones, bind them seventy generations into the depths of the earth until the day of their judgment and consummation, until the judgment of the age of ages is fulfilled.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>Then they shall be led away into the chaos of fire and into torture and into the prison of eternal confinement.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And whoever is condemned and vanished, from now on they shall be bound with them until the completion of a generation.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>Destroy all the spirits of the deceivers and the sons of the Watchers because they wronged the humans.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And destroy all unrighteousness from the earth and let every work of wickedness vanish, and let the plant of righteousness and of truth appear * * * * it shall be planted for the ages with joy.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And now all the righteous shall escape and shall be living, until they beget thousands, and all the days of their youth, and their sabbaths, they shall fulfill with peace.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>Then</p>
+<p>of humans to be mingled in them in their impurity. And when their sons are slain and they see the destruction of their beloved ones, bind them for seventy generations into the depths of the earth until the day of their judgment, until the day of the completion of the fulfillment, until the judgment of the age of ages is fulfilled. Then they shall be led away into the chaos of the fire and into the torture and into the prison of the confinement of the age. And whoever is condemned and vanished, from now on they shall be bound together with them until the completion of their generation.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And all the trees of the earth shall rejoice, it shall be planted] and they shall be planting vines, and the vine which they plant, they shall make thousands of jars of wine, and the seed shall make according to each measure * * * of olives it shall make ten per step.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And you cleanse from all impurity and from all unrighteousness and from &lt;all sin and impiety and all the impurities that occur upon the earth, wipe them away * * * *</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And all the peoples shall be serving and all shall be blessing me and worshipping.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:10">
+<p>And all the earth shall be cleansed from every pollution and from every impurity and wrath and scourge and I shall no longer send them for all the generations of the age.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:11">
+<p>And then I shall open the storehouses of blessing which are in heaven [and] bring them down [upon the works] upon the labor of the sons of men.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:11">
+<p>and then truth and peace shall commune together for all the days of the age and for all the generations of men.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:12">
+<p>Before these words Enoch was taken, and none of men knew where he was taken and where he is and what happened to him.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:12">
+<p>and his works were with the Watchers, and with the holy ones were his days.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:12">
+<p>and I, Enoch, was standing blessing the Lord of greatness, the King of the ages, and behold the Watchers of the great holy one were calling me:</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:12">
+<p>"Enoch the scribe of righteousness, go and say to the Watchers of heaven, those who having left the high heaven, the sanctuary of the station of the age, were defiled with the women and, as the sons of the earth do, so also they do and they took for themselves wives; you have manifested a great destruction upon the earth,</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:12">
+<p>and there shall be for you neither peace nor forgiveness;"</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>And Enoch said to Azazel: "Go, there shall be no peace for you; a great filth has come forth against you, bind yourself"</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>"and forbearance and petition shall not be for you concerning those things which you showed of the forbidden and concerning all the works of the impieties and of the unrighteousness and of the sin, as many as you showed to the men."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>Then having gone I spoke to all of them, and they all were afraid, and trembling and fear seized them.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>And they asked how I might write for them memorials of petition, so that there might be for them forgiveness &lt;and leniency&lt;, and so that I might read to them the memorial of the petition before the Lord of heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>because they are no longer able to speak nor to lift up their eyes toward heaven from shame concerning those things in which they had sinned and were condemned.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>Then I wrote the memorial of their petition and the supplications concerning their spirits and concerning those things for which they pray, so that there might be for them forgiveness and leniency.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>And having gone I sat upon the waters of Dan in the land of Dan, which is from the right of Hermoneia toward the west. I was reviewing the memorial of their petitions until I fell asleep.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>And behold dreams came upon me and visions fell upon me and I saw visions of mountains, and a voice came saying: "I have spoken to those of the heaven to rebuke them."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>And having become awake I went to them, and all having been gathered they were sitting mourning in Ebel sata, which is between Lebanon and Seneshel, having covered their face</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:13">
+<p>* * * * * * * * * before them and I announced to them all the visions which I saw during the sleeps, and I began to speak the words of righteousness rebuking the Watchers of heaven.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>A book of words of righteousness and of rebuke of the Watchers from the aeon according to the command of the holy one the great in this vision.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>I saw during my sleeps that which I now speak in fleshly tongue in the spirit of my mouth, which the great one gave to humans to speak among themselves and to understand in heart.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>I wrote the petition of you [the angels] and in my vision this was shown and neither your petition was accepted * * *</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>so that you may no longer ascend into heaven for all the aeons and it was spoken in the bonds of the earth to bind you for all the generations of the aeon.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And so that before these things you may see the destruction of your beloved sons, and that there shall be no profit for you from them, but they shall fall, they shall fall more than you by the sword.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And the petition of you concerning them shall not be nor concerning you and you weeping and praying and not speaking any word from the writing which I wrote.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And to me in vision it was shown thus: behold clouds in the vision were calling me and mists were shouting at me, and the paths of the stars and lightnings were rushing toward me and were making a noise to me, and winds in the vision spread me out and lifted me up and brought me into heaven,</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>and I entered until I approached a wall of a building in crystal stones, and tongues of fire around them, and they began to terrify me.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And I entered into the tongues of the fire and I approached a great house built in crystal stones, and the walls of the house were like stone slabs, and all were of snow and the floors were snowy.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And the roofs were like paths of stars and lightnings, and between them fiery cherubim, and the sky above them was water,</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>and burning fire around the walls and doors burning with fire.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>I entered into that house, hot as fire and cold as snow, and all luxury of life was not in it. Fear covered me and trembling seized me,</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>and I was shaking and trembling and I fell 〈on my face and〉 I was beholding in my vision.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And behold another door opened before me and the house was greater than this one and all built in tongues of fire,</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>its floor was of fire, and the upper part of it were lightnings and paths of stars, and its roof was burning fire.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And I beheld and saw a high throne and its appearance was like crystal and a wheel like a shining sun and a mountain of cherubim.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And beneath the throne were flowing rivers of burning fire and I was not able to see.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And the great glory was seated upon it; its garment [as an appearance] was brighter than the sun and whiter than all snow.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And no angel was able to pass into this house and to see his face because of the honor and glory. And no flesh was able to see him.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>The burning fire in a circle. And a great fire stood beside him, and no one shall approach him &lt; the circle; ten thousand myriads stood before him, and every word of him is a deed.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And the holy ones of the angels who approach him do not depart by night nor do they stand away from him.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And I was until this point cast down upon my face and trembling. And the Lord with his mouth called me and said to me: come hither, Enoch, and hear my word.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:14">
+<p>And having approached me, one of the holy ones raised me and set me up and led me as far as the door, but I bent my face downward.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>And having answered he said to me [the man the true one of the truth the scribe,] and I heard his voice: do not be afraid, Enoch &lt; man true and scribe of the truth, come hither and hear my voice;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>go and say to those who sent you * * * * it was necessary for you to ask concerning the humans and not for the humans concerning you.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>Why did you leave the heaven the high the holy one of the age and with the women you slept and with the daughters of humans you were defiled and you took for yourselves wives &lt; as sons of the earth you acted and you begot for yourselves children sons giants.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>[Töchtern der Menschen euch verunreinigt, und habt euch Weiber genommen und wie die Kinder der Erde gethan und Riesensöhne] And you were yet holy, spiritual, partakers of the eternal spirit &lt; living &lt; living eternally; in the blood of the women you were defiled, in the blood of flesh you begot, and in the blood of humans you lusted &lt; and you acted &lt; as also they act flesh and blood who die and are destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>For this reason I gave to them females so that they might seed into them and bring forth children in them thus, so that every work upon the earth might not fail for them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>But you are spirit &lt; living eternally, and not dying throughout all the generations of the age.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>And for this reason I did not make females among you; the things of heaven, in heaven is their dwelling.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>And now the giants born from the spirits and flesh, upon the earth, and in it their dwelling shall be.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>Evil came forth from their body, because they came from the higher ones and from the holy Watchers was the beginning of their creation and the beginning of the foundation. They shall be called evil spirits.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>Of heaven, in heaven shall be the dwelling of their creation, and the spirits born upon the earth, in it shall be their dwelling.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>And the spirits of the giants Nephilim, doing injustice, destroying and falling upon and wrestling and fighting upon the earth [hard spirits of giants] and doing and doing and nothing else but hungering and thirsting and stumbling.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:15">
+<p>Spirit and these toward the sons of humans and the women, because they have come forth from</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:16">
+<p>From the day of slaughter and destruction and death of Nephilim, the spirits coming forth from the soul of their flesh, they destroy without judgment. Thus they shall destroy until the day of the day of the great judgment, in which the great age shall be fulfilled.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:16">
+<p>And now to the Watchers who sent you to ask about them, those who were in heaven;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:16">
+<p>You were in heaven, and every mystery that was not revealed was revealed to you, and the mystery that came from God you knew, and this you whispered to the women in your hard-heartedness, and by this mystery the females multiply and the humans also evils upon the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:16">
+<p>I said therefore to them: there shall not be peace.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>And having taken me, they led me to a certain place, in which those who are there become as burning fire and, when they wish, they appear as if humans.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>And they led me to a dark place and to a mountain, whose peak reached into heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>and I saw the place of the luminaries and the treasures of the stars and of the thunders and into the † heights of the air, where is a bow of fire and the arrows, and their quivers and all the lightnings.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>and they led me as far as living waters and as far as a fire of the west, which is also providing all the settings of the sun.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>and we came as far as a river of fire, in which the fire rushes like water and flows into a great sea of the west.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>I saw the great</p>
+<p>the spirits proceeding from their soul as from the flesh they shall be vanishing without judgment. Thus they shall vanish until the day of completion, the time of the great judgment, in which the great age shall be fulfilled, once and all together it shall be fulfilled.</p>
+<p>And again: concerning the mountain, in which they swore and cursed against their neighbor, that for the age there shall not depart from it cold and snow and frost, and dew shall not descend upon it, unless it descends for a curse upon it, until the day of the great judgment. In that time it shall be burned up and humbled and shall be burning and melting like wax from fire; thus it shall be burned up concerning the seas of its works. And now I say to you sons of men: great wrath is against you, against your sons, and this wrath shall not cease from you until the time of the slaughter of your sons. And your beloved ones shall be destroyed and your honorable ones shall die from all the earth, because all the days of their life from now shall not be more than one hundred and twenty years. And do not think that you shall still live for more years. For there is not for them any way of escape</p>
+<p>from now because of the wrath, with which the king of all the ages became angry with you; do not think that you shall escape these things.</p>
+<p>and these things are from the first book of Enoch concerning the Watchers pergit Syncellus.</p>
+<p>rivers [and until the great river] and until the darkness I reached and I went, where all flesh does not walk.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>I saw the winds of the caverns, the winter ones, and the outpouring of the abyss of all waters.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:17">
+<p>I saw the mouth of the † earth of all the rivers and the mouth of the abyss.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>I saw the treasures of all the winds; I saw that with them he adorned all the creations, and the foundation of the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And the stone I saw of the corner of the earth; I saw the four winds carrying the earth and the firmament of the heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And they stand between earth and heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>I saw winds turning the celestial sphere and rotating the wheel of the sun and all the stars.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>I saw the winds upon the earth carrying in a cloud; I saw the ends of the earth, the support of the heaven above.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>I passed by and I saw a place burning night and day, where the seven mountains are from precious stones, 〈three〉 casting toward the east and three toward the south.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And those toward the east were of a color from Me, and one was from Me of pearl, and that which was placed from Me, and those toward the south were from Me of fiery red.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>But the middle of them was toward heaven as a throne of God, from Me of sapphire. And the summit of the throne was from sapphire stone.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And burning fire I saw; and beyond those mountains</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>there is a place, the end of the great earth. There the heavens shall be completed.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And beyond this chasm I saw a place, where neither firmament of heaven was above nor earth was founded beneath it, nor was there water under it nor a bird, a bird. But it was a place desolate and terrible.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>There I saw seven stars as great burning mountains; concerning which, when I inquired,</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>the angel said: this is the place, the end of heaven and earth; this became a prison for the stars and the powers of the heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And the stars rolling in the fire, these are those who transgressed the commandment of the Lord at the beginning of their rising, [for the place outside of heaven is empty] because they did not come forth in their times.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:18">
+<p>And it was decreed for them and he bound them until the time of the completion of their sins, [of ten thousand years].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:19">
+<p>And Uriel said to me: here the angels who mixed with the women shall stand, and their spirits, having become manifold in form, shall harass the humans and shall lead them astray to desire the solitary demons until the great judgment, in which they shall be judged for completion.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:19">
+<p>And their women, of the angels who transgressed, shall become sirens.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:19">
+<p>And I, Enoch, saw the sights alone, the ends of all things, and not one of humans shall see as I saw.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Angels of the powers:</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Uriel, one of the holy angels, who is over the world and over Tartarus.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Raphael, one of the holy ones, who is over the spirits of humans.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Raguel, one of the holy angels, who avenges the world of the luminaries.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Michael, one of the holy angels, who is appointed over those of the people who sin and over the chaos.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Sariel, one of the holy angels, who is over the spirits, those who sin in the spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:20">
+<p>Remiel, one of the holy angels, a god over those who are raised up. Seven names of archangels.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>And I ascended until the unconstructed [place]</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>and there is a terrible work; terrible; I saw neither heaven established above, but an unconstructed and terrible place.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>And there I beheld seven of the stars of heaven bound and cast into it, like great mountains and burning in fire.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>Then I said: for what cause were they bound? And why were they cast down?</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>Then Uriel, one of the holy ones who was with me and he himself was their guide, said to me: Enoch, of whom do you ask, or concerning whom do you eagerly seek the truth?</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>These are those of the stars of heaven who transgressed the command of the Lord and were bound here until they fulfill ten thousand years, that of their sins.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>And from there I ascended into another [place], more terrible than this, and I beheld terrible works, a great fire there burning and flaming, and the place had a breach down to the abyss full of great columns of fire descending. Neither measure nor breadth was I able to see nor imagine.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>Then I said: how terrible is this place and how dreadful to the sight.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>Then Uriel, one of the holy angels who was with me, answered me, and said to me: Enoch, were you thus afraid and terrified? And I answered: concerning this terrible place and concerning the dreadful appearance.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:21">
+<p>And he said: this place is a prison of angels. Here they shall be held fast for eternity of eternities.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And from there I ascended into another place and he showed toward the west another mountain, great and high, of solid rocks.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>Then Raphael, one of the holy ones who was with me, answered and said to me: these places are hollows, so that into them the spirits of the souls of the dead, for this very thing they were judged, all the souls of men might be gathered here.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And these places were made for their gathering until their judgment and until the [appointment and] in which the great judgment shall be. In them</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>I saw the &lt;spirit&gt; of a dead man supplicating, and his voice proceeded and supplicated as far as heaven.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And I asked Raphael the angel, who was with me, and I said to him: this supplicating spirit, of whom is it, why does his voice proceed and supplicate thus until the</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And he answered me saying: this spirit is that which came forth from Abel, whom Cain the brother murdered. And Abel supplicates concerning the perishing of his seed from the face of the earth and that his seed be vanished from the seed of men.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>Then I asked concerning all the hollows: why were they separated one from another?</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And he answered me saying: these are to separate the spirits of the dead. And this was separated for the spirits of the righteous, whose spring of water is in it</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>and this was created for the sinners, when they die and are buried into the earth, and judgment was not made upon them in life</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>and this was separated for the spirits of those supplicating, who manifest concerning destruction, when they are murdered in the days of the sinners.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>And this was created for the spirits of men, who shall not be [but sinners as many as] are silent and shall be partners with the lawless. But the spirits [that those here having been afflicted are punished less] shall not be punished on the day of judgment, nor from here.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:22">
+<p>Then I blessed the Lord of glory and said: you, Lord, who rule over righteousness</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:23">
+<p>And from there I ascended into another place toward the ends of the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:23">
+<p>And I saw fire running and it did not leave the path day and night but</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:23">
+<p>and I asked, saying: what is this which has no rest?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:23">
+<p>then Raguel, one of the holy angels, answered me, that this course of fire toward the west is fire chasing all the luminaries of the heaven.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:24">
+<p>and he showed me mountains of fire burning * * * * * by night.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:24">
+<p>and I went beyond them and I beheld seven mountains all together, each one differing from the other, which were in beauty, and all honorable and glorious and well-formed, &lt;three toward&gt; the east established one by one, and three toward the south one by one. deep and rugged, one not approaching the other.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:24">
+<p>and [ori] a seventh mountain in the midst of these, and it surpassed in height as a seat of a throne, and its fragrance surrounded the surrounding.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:24">
+<p>and there was among them a tree, which I have never smelled and no other person and nothing else similar to it. It had a fragrance more fragrant than spices, and its leaves and the flower, and the tree not for the age. † but those concerning the fruit as clusters of palms.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:24">
+<p>then Michael answered, &lt;the&gt; one of the angels, holy angels, who was leading with me.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>and he said to me: Enoch, what do you ask? and what did you marvel at in the fragrance of the tree and why do you wish to learn the truth?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>then I answered him: concerning all things I wish to know, and most especially concerning this tree very much.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>and he answered saying: this high mountain, whose summit is like a throne, is the seat of God, where the great Lord the holy one of glory, the king of the age, when he descends to visit the earth for good.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>and this tree is of fragrance, and no flesh has authority to touch it until the judgment, in which is the vindication of all and completion until the age; then to the righteous and the holy shall be given</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>its fruit to the elect for life for food, and it shall be replanted in a holy place beside the house of God the king of the age;</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>then they shall be gladdened, being glad and they shall rejoice and into the holy place they shall enter. its [fruits] in their bones, and they shall live a greater life upon earth, as your fathers lived, and in their days sorrows and tortures and wounds and scourges shall not touch them.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:25">
+<p>then I blessed the God of glory, the king of the age who prepared such things for men, for the righteous, and he created them and said to give them to them.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>And from there I ascended into the midst of the earth and I saw a blessed place, in which trees having offshoots remained sprouting from the tree having been cut.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>and there I beheld a holy mountain. Below the mountain was water from the east and its flow was toward the south.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>and I saw toward the east another mountain higher than this one and between them a deep ravine not having width, and through it water flows below under the mountain.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>and toward the west of this another mountain lower than it and not having height and a deep and dry ravine between them and another ravine Baum und herrlich anzusehen, lieblich seine Blätter, und seine gar ergötzlich für den Blick des Auges!« 6 Da einer von den heiligen ud hehren Engeln, der bei mir war, er der über sie war, und sprach zu mir:</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>and all ravines are deep from solid rock, and no tree was planted upon them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:26">
+<p>and I marveled concerning the ravine and I marveled very much</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:27">
+<p>and I said: why is this land, this blessed one and all full of trees, but this ravine is cursed * * * * *</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:27">
+<p>* * * * * * * * * * * land cursed for the cursed ones is until the age. Here shall be gathered together all those who shall speak with their mouth a voice unbecoming against the Lord and concerning his glory they shall speak harshly. Here they shall be gathered together, and here shall be the dwelling place</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:27">
+<p>in the last ages [in the days of the true judgment] opposite the righteous for all time. Here the pious shall bless the Lord of glory, the King of the age,</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:27">
+<p>in the days of their judgment they shall bless, for the mercy which he has apportioned to them.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:27">
+<p>Then I blessed the Lord of glory and I praised his glory and I hymnized magnificently.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:28">
+<p>From there I further journeyed into the midst of Mandobara and I saw it desolate and it alone, full of trees,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:28">
+<p>and from the seeds water not brought by rain coming from above</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:28">
+<p>as a flowing aqueduct as toward the north upon the west everywhere it brings water and dew.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:29">
+<p>And from there I journeyed to another place in Babdera and toward the east of this mountain I went,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:29">
+<p>trees breathing fragrant frankincense and myrrh and the † trees similar to walnuts.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:30">
+<p>And beyond these I went toward the east far, and I saw another great place, a ravine of a path,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:30">
+<p>in which also is a tree of greenery of fragrances similar to the box-tree,</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:30">
+<p>and beside the lips of these I saw fragrant cinnamon. And beyond these toward the east.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:31">
+<p>And I saw other mountains and in them forests of trees from which there flows nectar called sarra and chalbane.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:31">
+<p>And beyond these mountains I saw another mountain toward the east of the ends of the earth and all the trees full † from it in the likeness of almonds,</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:31">
+<p>when they crush them. Therefore it is a more fragrant aroma.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>* * * * * * * * * toward the north toward the east I beheld seven mountains full of good spikenard and box-tree and cinnamon and pepper.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>And from there I ascended upon † Tasarchas, being far from all these toward the east of it and I crossed over the Red Sea and I went to † Akron and from this I crossed over Zotiel.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>and I came to the paradise of righteousness and I saw from afar more and larger of these trees growing there † very large, beautiful and glorious and magnificent, and the tree of understanding, of which the holy ones eat its fruit and they possess great understanding.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>That tree is like a spiral in height, and its leaves are like hornbeam, its fruit as if clusters of vine very joyful. And its aroma spread far from the tree.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>Then I said: how beautiful is the tree and how pleasing to the sight.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1463.tlg001.kit-eng1:32">
+<p>Then Raphael the holy Angel who was with me answered: this is the tree of understanding, from which your father ate * * * * *</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>23 works (development)</title>
+<author>Origen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2042.tlg072.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 382,993 source words in 1,661 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="382993"/><measure type="passages" quantity="1661"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Origenis Opera Omnia</title>
+       <editor>Charles de La Rue</editor>
+       <editor>Charles Vincent de La Rue</editor>
+       <author ref="urn:cts:greekLit:tlg2042">Origen</author>
+       <imprint>
+        <publisher>J. P. Migne</publisher>
+        <pubPlace>Paris</pubPlace>
+        <date>1857</date>
+       </imprint>
+       <biblScope unit="volume">7</biblScope>
+      </monogr>
+        <series>
+          <title level="s" xml:lang="lat">Patrologiae cursus completus (series
+          Graeca)</title>
+         <biblScope unit="volume">17</biblScope>
+        </series>
+      <ref target="https://archive.org/stream/patrologiae_cursus_completus_gr_vol_017#page/n13/mode/2up">The Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2042.tlg072.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2042.tlg072.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f5ec3ae544b4ce200b5e7f87f6b0490299532eb4f3bebcac3078ade7a188afeb, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern n="verse" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl> 
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dee6e2f85de2fb6f, chunks f2a4ac34bdaa379d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2042.tlg072.kit-eng1">
+<div n="urn:cts:greekLit:tlg2042.tlg072.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg072.kit-eng1">
+<div type="textpart" subtype="verse" n="19" xml:base="urn:cts:greekLit:tlg2042.tlg072.kit-eng1:15">
+<head>SELECTIONS OF ORIGEN FOR THE JUDGES.</head>
+<head>CHAP. 15.</head>
+<p>Verse 19. "And God broke the wound in the jaw, and water went out of it."</p>
+<p>Instead of: "He broke the ground with the blow of the jaw, and waters went out."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg2042.tlg072.kit-eng1">
+<div type="textpart" subtype="verse" n="21" xml:base="urn:cts:greekLit:tlg2042.tlg072.kit-eng1:20">
+<head>CHAP. 20.</head>
+<p>Verse 21. "And the sons of Benjamin went out." For what reason are they justly defeated having come forth? Or clearly because of preceding causes. And the psalm says: "When I take a time, I will judge uprightly." Then it says: after having been defeated both a first and a second time, the anger came upon those who had wronged, they conquer with just judgment. And it is worthy of wonder concerning the multitude of the Israelites, that, having come upon the Benjaminites justly, and having been defeated, they did not conceive anything evil against God, but rather they did not even cease from weeping, until they took vengeance upon those who had wronged.</p>
+<p>Not blaming God they said: "But this is necessary." They were beseeching to learn the manner. Benjamin is a ravening wolf; he is given to be gentle, and the [letter] epsilon will give food, there it is fulfilled. For having conquered previously, he has become the last food of the people.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

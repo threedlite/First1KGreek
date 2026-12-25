@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistula ad Phyllidem (development)</title>
+<author>Myia</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0509.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 292 source words in 1 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="292"/><measure type="passages" quantity="1"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/608/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0509.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0509.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0fa77d518bf595e2833c7a27660a2421e5f71acb7aff94f7d563415e4f3b7efd, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+        <p>This pointer pattern extracts section.</p>
+      </cRefPattern>
+    </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units b30e6fe721b3af08, chunks aced6dfff720f26c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0509.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0509.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0509.tlg001.kit-eng1">
+<head>12. Myia greetings to Phyllis.</head>
+<p>Since your mother has become a parent, I advise these things to you. Let her choose a nurse who is the most favorable and clean, and furthermore modest and not accustomed to sleep nor to wine; for such a woman would be judged best able to nourish children freely, if indeed she has nourishing milk and is not overcome by the beds with her husband. For there is a great part in this, and first and more primary for the whole of life, in the nurse that we may be well nourished; for she will make all things beautiful in the appropriate time.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0509.tlg001.kit-eng1">
+<p>(2) Let the nurse and the breast and the food be given not according to whim, but with some foresight; for thus she will bring the infant to health. Let her not be overcome when she herself wishes to sleep, but when the newborn has a need for rest; for this will be no small remedy for the child. And let the nurse be neither angry nor talkative nor indifferent in the taking of foods, but orderly and temperate, and if possible not a barbarian but a Greek woman.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0509.tlg001.kit-eng1">
+<p>(3) It is best if, while drinking the milk well, the newborn is thus turned to sleep, for such feeding would be pleasant and beneficial for infants; but if it be otherwise, it is necessary that it be given most simply. As for wine, let her who has strong strength abstain from it, or if it is given sparingly, let it be of a milky mixture. And let the baths not be continuous; for the mixture of those that are infrequent and well-tempered is better.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0509.tlg001.kit-eng1">
+<p>(4) Furthermore, let the air be favorable, having symmetry of heat and cold, and the dwelling neither too airy nor too covered. Not only this, but let the water be neither too hard nor too flowing, and the bedding not rough, but falling upon the skin harmoniously; for in all these things nature desires what is appropriate, but not what is luxurious. Therefore, O Phyllis, it is not useless to write to you at present these hopes arising from nourishment and feeding, and with the god assisting for the sake of the upbringing of the child, we shall again bring reminders of the things that are likely and appropriate.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

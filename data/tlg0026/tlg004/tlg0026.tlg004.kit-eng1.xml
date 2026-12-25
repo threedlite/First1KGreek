@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistolae (development)</title>
+<author>Aeschines</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0026.tlg004.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 4,264 source words in 16 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="4264"/><measure type="passages" quantity="16"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Aeschines</author>
+<title xml:lang="lat">Aeschinis. Orationes.</title>
+<editor>
+<persName><name>Friedrich Blass</name></persName>
+</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1896</date>
+</imprint>
+<biblScope unit="volume" />
+</monogr>
+   <ref target="https://archive.org/details/aeschinisoration00aesc/page/288/mode/2up">The Internet Archive</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0026.tlg004.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0026.tlg004.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 92e11cc0511f626ba512db9e5f9502ae3762b26ef4c3284905dbcafb9f0c4512, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+ <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts section</p>
+  </cRefPattern>
+   <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts epistle</p>
+</cRefPattern>
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 1f11d9be73e751fc, chunks feb18b2c840d0386, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div n="urn:cts:greekLit:tlg0026.tlg004.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:1">
+<p>AESCHINES GREETS PHILOCRATES.</p>
+<p>Having set sail from Munychia in the evening, we were driven about midday, in a very bright wind, to Coressus of the Keians. Having remained there for nine days (for the wind was adverse), then having set sail again in the evening, we arrived at Delos together with the dawn.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:1">
+<p>The Delians were suffering from some pestilential disease; their faces were being covered with whiteness and their hair became white, but the neck and the chest did not pale, nor did they become feverish nor suffer great pains, nor did it alter the lower parts in any way. They were persuaded that these things had happened to them according to the anger of Apollo, because someone among the illustrious had been buried on the island, which was not the previous custom; from this, they believed the god had struck them with this disease.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:1">
+<p>We, however, as if we had arrived at some foreign nation or an island in the outer sea, and having suddenly seen a diverse variety of people, we departed still by night, asking one another according to the way whether each possessed the same color as he had brought from home, and the same hair. But a storm and a sudden wind falling upon us carried us away beyond Crete, near where it was fading.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:1">
+<p>And as we were already in sight of it, a Dibycus wind blew against us. Then, after it had blown for us from the north again, having spent five nights at sea, we approached Aerone, so that we might learn not to be meddlesome, whether anyone in his own fatherland is crowned according to the laws or not. And from there in four days we arrived at some coastal area of Rhodes, where it happened that I fell ill with the disease concerning the breath.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:1">
+<p>As the disease did not subside while I remained there, I sailed across to Rhodes, and the place received us kindly; for as soon as I arrived, I became much better. And these are the things we have for now to write to you; the other things, as each of them happens, we shall declare. Fare thee well, and do not engage in politics nor clash either with those more powerful than you or those less powerful.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:2">
+<p>TO CTESIPHON.</p>
+<p>Nicostratus, my maternal uncle, sent to us that you were attacking him not moderately, and were reproaching me for the misfortune that befell me because of you. I, however, marvel at what he must have suffered that they from home wish that you spoke such things to us, so that I might be persuaded that you were fashioned to speak nothing, nor to think otherwise, seeing first my misfortune, which it is likely that even enemies would pity, and second the expression of your face, which is gloomy and like that of one who has wept;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:2">
+<p>so much so that I myself inquired of some of those who belong to us whether they had need to approach you, and I promised them that they would lack for nothing, and I myself sent many times from Athens concerning the things they required; now, since they are no longer an obstacle to us, nor do they disturb you or any other of the Athenians, you attack, and you look neither to fortune nor to anything else of human things, but you still contend against those who have fallen from the fatherland and have been deprived of penalties and city and citizens and friends.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:2">
+<p>And as for the things you blasphemed against me while I was absent, you perhaps bring upon yourself some rightful envy and hatred, as if you were attempting to blaspheme someone among the dead, in so good and philanthropic a city; I, however, would not be considered more worthless because of these things, being reviled by you in absence, though indeed more unfortunate and more pitifully so, […] at one time inferior to no one, but now unable to send out any voice against him, nor even to hear while being reviled.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:2">
+<p>And as for the old man to be insolently treated, having no longer any hope that he might ever be able to defend himself, he who has the whole of his hope upon us, who are not even able to save themselves, how is this not shameful? But for the sake of Zeus, may you, O Ctesiphon, not wish to annoy us further, if at least nothing of our misfortunes has filled you,</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:2">
+<p>you add this pollution to yourself and to your children, whom you are rearing obviously expecting them to be helpers to your old age. And remember that neither Aeschines ever hoped to reach this, nor did many others, and even more so those who flourished in their own city and became much more illustrious than both I and you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:3">
+<p>AESCHINES TO THE COUNCIL AND TO THE PEOPLE.</p>
+<p>All the others, as many as flee unjustly, either beg the citizens that they may return, or, having failed in this, they revile their own fatherlands, as treating them basely; I, however, since I once happened to hold office while being unworthy, and while accusing others was myself caught, I grieve, as is fitting, but I resent nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:3">
+<p>For I am certainly not so foolish as to think that Aeschines the son of Atrometus, fleeing from this city from which Themistocles, he who freed Greece, was exiled, and where Miltiades, because he owed a small amount to the public, died in prison being an old man, should resent this city, if he suffered anything of the things that are customary in Athens.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:3">
+<p>But I certainly might rightly consider it illustrious for me that this happened, to be among those in obscurity according to later men and to have become worthy to suffer like them.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>Since it seems to you to wish to inquire about Cleocrates, who is Cleocrates, listen; for you will not cease soon of being meddlesome, nor will you go away before hearing a long account. For the lineage is not among the most obscure of all Greek men; if you happen to inquire about Ariphron the son of Damagetus, whom Pindar the great also mentions. But lest you should be afraid of laughing while seeking who Pindar is.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>For I think that you once learned from Mantias the grammarian together with me; and if you no longer remember anyone from Mantias, you nevertheless hear Melanopus speaking in every assembly, "O you fair and unsung rivals of the sea, Athenians?"</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>and that this is the poem of Pindar the Theban, and that the Thebans fined him for having composed this poem, whereas our ancestors gave him a double fine in return, along with honoring him with a bronze statue; and this [statue] is still among us, Pindar sitting before the royal stoa in a garment and with a lyre, wearing a fillet and with a scroll wound upon his knees.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>This Pindar indeed sings of that Damagetus, toward whom the lineage of Cleocrates ascends. And the same Pindar says somewhere also the things concerning the Diagoreans and the things concerning the elder woman, to whose maternal lineage his lineage is attached. And if you were not extremely proud of poets, and more accustomed to these marketplace matters and the pursuits that have ruined us, it would have been sufficient to assume that you would remember only by mentioning the words of Pindar spoken concerning the Diagoreans; but now I know that we shall tell these things to you in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>It seems therefore to me to be necessary to relate this story to you; for it is worthy to be heard, even if it were not fitting for Cleocrates. For it is said that a certain elder woman once, having gone to the Olympic games, stood in the stadium together with the men and watched those competing, and when the Hellanodikai questioned her because she had dared to enter the stadium, she answered, "For to what other woman has this god given cause to boast, that she has both a father and three brothers who are Olympic victors, and brings a son to the Olympics?"</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:4">
+<p>From this elder woman and from this lineage is Cleocrates descended, as it is more likely for anyone else than for him to find out. And I do not wish to say more, lest you should be angry—you who have deemed it fitting only to wish to know who Cleocrates is, but also to have ridiculed him—as Thrasymachus did the stranger, having been arranged to dine and to pay this favor for the sake of dining splendidly, I think. I would however say this much, that if that elder woman had known this Cleocrates, she would have been far more honored by this than by the five Olympic victors.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>As for Ouliades, in whom you trust most, he was not present when we arrived at Rhodes, but he was near Aindos; nor, having returned to Rhodes, did he assist us excessively, except to order these public matters, to say, if we should have need of anyone. But as for Cleocrates, by the gods I could not have sent you a sufficient description of the excess of philanthropy with which he has used toward me.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>For he arranged for a house to be given to me publicly and a plot of land in Camirus, and he himself sent us the necessities and in abundance for a year, not to me alone, but also to Teuthrantus and Pleistias; some things, even if they are of lower quality than those in Athens, such as oil and honey, but others of such a kind that we would lack nothing from there, certainly wine which is much better than that with you, and also from the cone, cakes made in molds of flour and spices, of which I have also sent some to you.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>He sent these things to us, and medimnoi of wheat, as many medimnoi as I would be able to sustain not only myself, but all the Cothocidai; and many other things besides these, which I am ashamed to write, lest I seem to reveal some pettiness of my own. For I say that to be very overly grateful for small things is a kind of pettiness and lack of nobility, but as for small courtesies, I admit that I am very much inferior.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>He provides us with other more beautiful things, both the enjoyment of wild boar and gazelles from the opposite side. Furthermore, he himself is with us now, and he imparts his wisdom to us, or he is wiser than we are. For while I was taught having suffered, he guards against suffering these things before, being taught by wisdom and not, as the foolish, by experience.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>for he does not participate in civic life. And as for Cleocrates, I do not desire any other city nor other people, but I also greatly admire the misfortune, and the liberation from the civic life there seems to me the beginning of life. And at times I love the present things excessively, and I seem to have been liberated from the pleasure of participating in civic life like a dog that has been cured of rabies, as they say Sophocles said when he was already an old man over any other pleasure; and when the mind prevails, I appear to myself as thrice-blessed for the flight, if indeed I were fleeing.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>But when again calculation and memory of those things there come over me, not only of companions, but also of kinsmen and the assembly and Kollus, in which I dwelt for forty-five years, and of the place Halēs and of the times spent there with you and Philinus, all the blood flows again to the other side of the viscera, and to me surely even the insults, by which I was insulted by Demosthenes, seem sweetest, and the mockeries, at which no one except Ktesiphon ever laughed.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>But indeed let there be another stream of tears, while you may be fortunate, and flee not only all civic life, but also Leptines, because he is toward us excessively fond of strife, and because in other things he is such that to avoid him is nothing more brilliant, but to be defeated by him is most ignoble. And most of all I advise, flee the associations with him; but if you should come together with him by chance and say something against us, try to remain silent, if you are able, and to laugh.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:5">
+<p>But he gives a fitting punishment to all men and seems to be an object of laughter and at the same time worthy of hatred; you, however, if you do not fear the sea entirely, should arrive with us sometime, and having granted yourself to be seen by us, return again.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:6">
+<p>AESCHINES TO PHILOCRATES.</p>
+<p>This Ariston, who is bringing the letter to you, is the first of those who welcomed us in Rhodes. He has sailed to Athens according to the need of an elderly guardian, having received money from the banker Charmolus. See, therefore, that you welcome him courteously (and he is a messenger of humble means and fitting for us, O Athenians) and in other dealings, so that he may learn that he did not assume himself to be entirely deserted by friends, but that there is some memory and mention of Aeschines in Athens.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:7">
+<p>AESCHINES TO THE COUNCIL AND THE PEOPLE.</p>
+<p>I have learned the things spoken to Melanopus concerning you, and I have accepted your philanthropy; as for Melanopus, I consider that not only by returning to you should I render a fitting gratitude to those who have supported him, but even while still unfortunate and deprived of his fatherland, I shall likewise try to be sufficient.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:7">
+<p>For I, O Melanopus, according to the laws, admit that I have used this misfortune, but I say that I have suffered these things while helping the laws, and while contending so as not to be crowned by anyone among them. For me, therefore, to have been unfortunate while participating in public life is common with Themistocles and Aristides and many others of the most brilliant who were once in the city;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:7">
+<p>but for you, that until yesterday and previously your mother was already in charge of you as a lawgiver, and that your father fell three times into the prison, and that you, having been sold, were the target of the peak of three thousand drachmae, I consider these things to be common with the young men around Timarchus, not with those around Themistocles or Aristides the Just.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:7">
+<p>But with Melanopus I shall converse again, if it seems so to you, being present; but for your goodwill, which you provide for me from afar, always making a noise and not wishing to listen to those who revile us, I have much gratitude, though it is more just and better to let me myself speak to those who revile, since you have already voted many times by many votes the greatest things against those who sin against you.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:7">
+<p>But if not, I would request a second thing, that it is much better to endure those who revile us, than to please those who seem to do so because you do not listen to the blasphemies, which makes the suspicion of those able to speak greater.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:8">
+<p>You have not yet arrived to us, and even now, but both diseases and lawsuits and everything [prevent you], rather than wishing to come to us for meals; but Nikias has arrived long ago and Andronidas. If therefore you have now at least agreed with Philinos (for I understand him to be departing) to arrive to us, it would be quick for you still to have a defense and the war would be resolved; but if you have not agreed to depart even with him, you shall send word that you will arrive to us at any cost, and I shall once again be anxious.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:9">
+<p>Having crossed over to Physkos, having rested that day, not because of leisure, but because it seemed the disease concerning the crime was prolonged, as it had given way during the night and I became recovered, having walked into Amon I saw the estates. And it seemed to me that the estates were otherwise beautiful and varied (for there are many olive plantings and frequent vines and more crops and beautiful pastures), but the dwelling was not even moderate, but everything was ruins.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:9">
+<p>Myonides received us very philanthropically. As for the estates, I bought them for two talents, and now I am devising some dwelling such as I would devise if I had possessed a small amount and were nevertheless intending to dwell here, by the gods, not gladly being deprived of my own city, and especially of such a city, though one could suffer less by assuming to dwell. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>Now Kimon has observed us in such a way according to each city and shore, not respecting any custom or law. According to the sight I arrived at Ilion, both by land and sea. And if I saw things there that I should write, since it seems it has abundant material, I shall remain silent; for I fear that, having taken up poetic nonsense, I may seem to be calling for an infinite amount. But as for the deeds of Kimon and his lack of restraint, even if I had ten tongues, I would not be able to suffice in speaking.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>For while we were spending many days in Ilion and not having completed the sight of the tombs (for it was my opinion to remain until I had examined all the words in the Iliad regarding each of them, for which the words are occurring), there falls a day on which the Ilian men attempt the marriages of those daughters whom the season permits to marry.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>And those being married were frequent. It has been established as custom in the land of Troas that the maidens being married should go to the Scamander, and having washed themselves from it, to utter this word as if something sacred, "take from me, Scamander, my virginity"; now among the others there was a maiden of great name called Kallirrhoe, not of the distinguished fathers, who came to the river to wash herself.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>And we, together with the kinsmen of those being married and other crowds, were observing from afar the festival and the baths of the maidens, where it is lawful to see them from the outside. But the fair and good Kimon hides himself in a thicket of the Scamander, and crowns himself with reeds; for this stratagem and the ambush from the day toward Kallirrhoe were clearly well-adapted for him.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>While she was washing herself and saying the customary word, as I learned after these things, saying, "take from me, Scamander, my virginity", Kimon the Scamander, leaping out from the thickets, said, "gladly do I receive and take Kallirrhoe, being Scamander, and I will do many good things for you." Saying these things and having seized the girl, he becomes invisible.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>Now the matter does not remain invisible, but four days later there was a procession of Aphrodite, and the newly married women were conducting the procession, and we were observing the procession. And the bride, seeing Kimon, as if she were aware of nothing evil concerning him while I was also observing, greeted him, and looking back at the nurse, she said, "do you see, Titthe, Scamander, to whom I gave my virginity?" And Titthe, having heard, cried out, and the matter becomes revealed.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>As I enter home, I seize Kimon, and I do what it is likely I should do, calling him impious and saying that we have been ruined because of him. He, however, feared nothing because of this, nor was he ashamed of the things he had done, but he set himself to tell long stories, enumerating those which he had performed everywhere as being worthy of a wheel.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>For in Magnesia also he said that this very thing had happened concerning the river Maeander by some one of the young men there, since which time even today Attalon the athlete, he said, his father believes him to be not his own son, but the son of the Maeander, and because of this he thinks him to be so very well off in terms of flesh and strength; and when he has received many blows and goes out having been defeated, he says that the river has dealt justice to him, because in winning he did not proclaim him as father. Thus he is not lacking for a pretext when he is defeated.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>And concerning Epidamnus likewise, having gone down again, he said that he had been persuaded by a musician's straightforwardness that the child born to him from an adulteress should be a rakleus. I did not father a child, he said, but once I conversed with a girl already over-aged, and having seen her washing herself with a goat. And it seemed to me otherwise, he said, as if the things in Ilium were not entirely tragic and terrible, and that we too must play a bit and do something like in comedies concerning the Scamander.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:10">
+<p>And I, for my part, wondered nothing other than where such great shamelessness would end, having come to be stony through lack of faith; and he seemed to me as if he would bring a third adultery of Apollo and of Dionysus, until seeing a crowd approaching the door, "that thing" I said, "is coming to burn us up," and through some back-room I departed immediately, fleeing toward Melanippides, and from there in the evening to the sea, then to the place before. Then we were seized by a strange and contrary wind, while no one would be able to endure sailing otherwise than fleeing the shame of the Kimonian. Having suffered such things, I thought it necessary to write to you, as it will cause laughter, and for me even more so; but you, I think, would laugh sufficiently.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>TO THE COUNCIL AND THE PEOPLE OF THE ATHENIANS.</p>
+<p>As for other things, I thought it necessary to write to you concerning those matters about which I wished, and previously I thought (for I did not assume that this would be taken away from those who were unfortunate with you) that to give advice and to be meddlesome appeared to be the work of no small lack of self-control for me, having given such a penalty for participating in public life, unless something is lacking from those of you calling;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>otherwise, I thought it was not proper to give advice to any particular persons among the influential, not to the city. But seeing you, others are able both to speak and to act for the common affairs; for I left behind not a few. Since however some have died, and many have been unfortunate as I, and the city has remained in a desolation of those participating in public life, and I hear those who are present there, and those also by means of letters, attempting to move something of the city's affairs, I am already ready to say by means of letters, as is the only way possible for me, the things that seem to benefit the city.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>If indeed even now they will say that I care for the Macedonians, and some will write again of my absence as a parallel embassy or of a betrayal of Greece, I am already ready to flee toward Rhodes and all the land of Hellas, if they wish, and I will go to those among the Persians and to the king of the Medes. Yet no one ever said that I care for the Persians and the Medes, and least of all Demosthenes. But not even there will I cease writing, if I seem to benefit the city, not ingratiating myself with you while appearing to attack, as some others do, but freely admonishing.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>For it is well to know that those among the citizens who wish to seem as if they are attacking you rather than ingratiating themselves with you, these people speak most of all for pleasure, having chosen the way of flattery under a pretext of frankness (for this is a much more wicked choice than that of ingratiating oneself with citizens and leaders); if some, walking in Athens while I remain away from you (for thus I must speak), and now, as far as it depends on you, as if dead, they indeed blame you for your smallness as those not wishing to rule Greece, but they urge you toward the leadership as those who are able.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>You, however, prefer to be thought able to rule the Greeks after having seemed to have become idle, rather than for your eagerness to remain lacking in power. For I hear that after Alexander died, some were urging you to grasp at newer affairs; I would have wished to advise the same things to you, provided that these things were beneficial.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>For I was not ignorant, by Zeus and the other gods, that it is glorious to war against the barbarians and to free the Greeks, and that our fathers chose these very things; but while the will was sufficient for the opinion to be the strongest, for the ability you lacked good fortune.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>It was therefore fitting to remember, and I assumed you did, that we are writing to Athenians, but not to those Athenians in whom Themistocles exercised his citizenship, but to those who have the same opinions and islands as those men, yet do not have similar means for wars. Since they gave us three hundred triremes, writing to us that such is fitting for Greece, and they gave thirty thousand talents of silver and two thousand of gold, and they gave so great a number of men in their prime, already trained in arms; let them no longer give advice.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>For we ourselves shall know what it is necessary to do, being able to do the things that are thought best. Nor let them rhapsodize in vain praising our ancestors and the land, that they existed in it and strove for it as gods; since you know of them, what the city of the Athenians bought in the battle at Chaironeia, that Ares was judged against Poseidon over Halirrhodion in the Areopagus.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>But if we are capable of contending against Antipater, or whoever else is king of the Macedonians, it is necessary to desire to test this; and if we are capable, having taken up arms with good fortune, let us immediately liberate the Greeks. If however we shall fall short of this, and instead be gratified by flattery, how shall we not be unfortunate, along with the appearance to themselves of having become the cause of the misfortunes, which alone has no consolation for those who fare badly?</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>And it is the work of both a city and a man of sound mind always to deliberate over the present opportunities for the sake of the present things; but that one should have boldness in the matters which one attempts from former strength, and that one had great strength long ago, seems similar to as if someone, having won many times at the Olympic games, later being old, would still enter his name and challenge his opponents, remembering the strength he once had, not the present strength.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>I find it worthy and right to ask them to consider with you, how new and how marvelous is the power they wish to gather for the things they wish to do, while claiming that you must be of one mind, as if you did not know that this is the most advantageous for every city, whether it wishes to wage war or to conduct peace.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>But it is not this that must be examined, whether you ought to be of one mind with those warring on behalf of the Greeks; for one must be of one mind both with those who war and not for every purpose; but if those wishing to war also wish to think alike, as we all know, power is self-sufficient. Until they show either that we shall have armies with which to war, or resources of money, but instead give Athens as a guarantee for the war, you may consider them to differ in nothing from Demosthenes.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:11">
+<p>But that man, as he was a diversion of mind worthy of the one he was, you have rightfully dismissed; but let these men, in order to suffer no evil, study paradoxical speeches, and let them not leave us anything of the affairs, but they envy even these things, wishing always to act until they have governed the constitution of the Thebans, having forced our land to become a producer of apples and the city to be dug up. For if affairs are going badly, it is not for this reason that one should not care lest they go worse.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>AESCHINES TO THE COUNCIL AND THE PEOPLE OF THE ATHENIANS.</p>
+<p>I entered into citizenship having become thirty years old, by Zeus, not having learned to compete in the triagon, as Demosthenes was saying, but having been nourished freely, and having cared for a moderate education, and for what kind of speeches it was fitting to speak in Athens.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And I did not train in these for sycophancy; nor shall I be found to have judged any lawsuit of the citizens having received silver, nor as payment for outrages, nor indeed having been outraged at all nor having provided an opportunity for insolence, nor having pushed any of the citizens into a lawsuit, except Timarchus alone.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And I do not boast to you that it was possible for me to receive very many things in money without receiving them, but that I received justice according to the laws, as was fitting. And after these things again, having suffered many things from Ctesiphon and many things from Demosthenes, I wrote a lawsuit against him, the most just lawsuit, as the gods are witnesses.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And it is nothing surprising if the cleverness of Demosthenes became superior both to your laws and to my speeches. But it appeared that the things on which I was previously accused by Demosthenes were clearly much greater than these, because of which I have now failed; this is no small evidence of what it is to be considered as citizenship conducted well, that he did not prevail even with Demosthenes accusing him.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And after this misfortune, I consider myself to have become completely manifest to all the Greeks, not only to you. For who does not know that when men die and flee from their fatherlands, then indeed and especially, what their ways became is revealed?</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>For the things which they themselves were previously concealing are revealed clearly when those [people] are gone from the midst. For each of the enemies accuses them much more, while they are unable to answer anything. And indeed, those who flee on such charges, as always preferring the things of the enemy, demonstrate completely and clearly both their ways and the opinions they held in their citizenship; for both how they bear their misfortunes, and how they stand toward their own fatherlands, are examined plainly.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>Did I then, having betrayed my own fatherland to Philip, and having acted as an ambassador improperly with such things against the city, and having always served the Macedonians, since I departed from you fleeing most swiftly, go to Alexander, because of the things for which I was admitted by him being cared for and clearly obtaining foresight from him?</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And it is not possible that I did not see Demades in Boeotia having a full house and possessing twenty pairs of fields and having golden bowls, and Hegemon and Kallimedon, the one in Pella, the other in Beroea, having both received gifts and having married most fitting women.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And indeed I did not go from you to the Thebans nor into Thessaly, nor to any others, among whom I would have had to either revile my own fatherland, or hear it being reviled, but I arrived at Rhodes, which, by Zeus, is neither a city of men hostile to you nor otherwise not loving guests.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>For it seemed that to be standing nearest to one's own fatherland was more likely to be for those mocking my misfortune than for those loving the city; but he who truly loves his own city needed rather to go away from it as far as possible, and to have no reminder in his eyes that would dull his resolve.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>For I would not have been seen remaining even here, but having taken a small fort on the opposite side, Amon; and there, having bought fields of so many talents, as is likely for one who had previously become a mercenary of Philip, and later of Alexander, and having betrayed the Phocians and the liberty of the Greeks to the Macedonian, I sit here with seven attendants and only two acquaintances and my mother,</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>or thirdly having her seventy-third year, she sailed with me, sharing the misfortune that has happened to me through you, and with a woman, or she departed with me despite the opposition of her father and perhaps the compulsion of the laws to remain, knowing the custom of the city rather than the laws, and with three children who even now do not cease from their own misfortune, nor from what sort of thing God has granted them in becoming citizens of the city of the Athenians, and what sort of thing they have been stripped of again upon having become such.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And others, as it seems, send their children, those born either in Boeotia or in Aetolia, to you to share in the education there; but for those to whom these things were contrary to nature, being neither the children of a public figure nor having been captured on shameful grounds, they flee while still infants, and are nourished as paupers in both solitude and paternal flight.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>And concerning the children of Aukourgos Demosthenes writes to you, and asks, doing well, for the paternal debt to be granted to them, and you did nothing other than the work of Athenians, having pitied them and having granted it; for it is a habit of you to become angry easily and to be gracious again.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>I, however, for my own children would not persuade you by begging, that they should not be nourished not only in orphanhood, but being both orphans and fugitives, nor being children who have committed an injustice, but not having been captured in any other way, yet having suffered all the things of those who have been captured; that if I should die, you would then remember me, and grant the requests, not attending to us now? But rather act. Men of Athens, and be persuaded, making the things that are customary for them and moderate.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>For you would not indeed depart from your customs and destroy the reputation of the city, if the city had always possessed greater kindness and philanthropy than all other virtues. Nor would Melanopos be able to prevent you more from imitating your own kindness and philanthropy,</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0026.tlg004.kit-eng1:12">
+<p>than by appealing—not Aeschines, by no means by the gods; for I am not self-sufficient nor fortunate enough to persuade my own fatherland, and especially now, seeming to persuade for my own sake; but rather the custom of the city and your ancient name and the character of the ancestors, to which it is certainly more necessary to attend than to Melanopos begging on our behalf.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Antiochus Epistolographus</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0044.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 478 source words in 2 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="478"/><measure type="passages" quantity="2"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/108/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0044.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0044.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 aefa9216838259e3f4e5404389344f095f1cb1387f438bfaf899ce2ea83fc1dc, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0a94ea75f3a4c58e, chunks dfe28b0b38181c95, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0044.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0044.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0044.tlg001.kit-eng1">
+<p>1. King Antiochus sends greetings to Ptolemy. Regarding the Jews, since, when we entered their land, they demonstrated their honor toward us, and having arrived in the city, they received us splendidly and met us together with the senate, and provided abundant provisions for the soldiers and the elephants, and since they also dismissed the Egyptian guards in the citadel, we deemed it fitting that we too should reciprocate these things to them and let them recover their city, which had been ruined by those who fell during the wars, and to resettle those of the dispersed who have come back into it. First, we decreed for them, for the sake of piety, to provide the allotment for the sacrifices, of sacrificial animals and wine and oil and frankincense, a value in silver of twenty thousand, and six sacred artabae of semidale according to the local law, and one thousand four hundred and sixty medimnoi of wheat, and three hundred seventy-five medimnoi of barley. I wish these things to be performed for them as I have sent, and the work concerning the temple to be completed, and the porticoes and if anything else needs to be built. And let the supply of timber be brought from Judea itself and from the other nations and from Dibanu without any tax being collected; likewise also in other things in which the repair of the temple may need to become more evident. And let all those from the nation live according to the ancestral laws, and let the senate and the priests and the scribes of the temple and the temple-singers be exempt from those taxes they pay for the head-tax and the crowned tax and for the others. And so that the city may be resettled more quickly, I grant to both those now inhabiting it and those who will arrive, until the month of Hyperberetaios, exemptions from taxes for up to three years. And we also exempt them for the remainder from one third of the taxes, so that their loss may be repaired. And as for those who were seized from the city and are serving as slaves, we set both these and those born under them free, and we command that their properties be returned to them.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0044.tlg001.kit-eng1">
+<p>2. King Antiochus to Zeuxis the father, greetings. If you are strong, it would be well; and I myself am healthy. Having heard of those innovating in Lydia and Phrygia, I considered it a matter of great urgency that I must attend to this. And having deliberated with my friends as to what must be done, it seemed right to transport two thousand households of Jews from Mesopotamia and Babylonia, together with equipment, to the forts and the most necessary places. For I am persuaded that they will be well-disposed guards for us because of their piety toward their god, and I know their faith, attested by their ancestors, and their eagerness in the things for which they are called upon. I wish therefore, even though it is laborious, to transport these, promising that they shall use their own laws. When you lead them to the aforementioned places, for the building of houses you shall give a place to each one and land for farming and the planting of vineyards, and you shall leave them exempt from the fruits of the land for ten years. And let it be measured out, and until they receive bread from the land, grain for the sustenance of the servants shall be given, and also to those who exceed the self-sufficient amount for their needs, so that, experiencing philanthropy from us, they may offer themselves more eagerly on behalf of our affairs. And provide care for the nation according to what is possible, so that it may be disturbed by no one.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Isagoge artis musicae (development)</title>
+<author>Bacchius Geron</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2136.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,954 source words in 12 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2954"/><measure type="passages" quantity="12"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+					<biblStruct>
+						<monogr>
+							<title xml:lang="lat">Musici scriptores Graeci</title>
+							<editor>
+								<persName>
+									<name>Karl von Jan</name>
+								</persName>
+							</editor>
+							<author ref="urn:cts:greekLit:tlg2136" xml:lang="lat">Bacchius Geron</author>
+							<imprint>
+								<publisher>Teubner</publisher>
+								<pubPlace>Leipzig</pubPlace>
+								<date>1895</date>
+							</imprint>
+						</monogr>
+						<ref target="https://hdl.handle.net/2027/mdp.39015020213206?urlappend=%3Bseq=397%3Bownerid=3163459-393">Hathi Trust</ref>
+					</biblStruct>
+				</listBibl>
+			
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2136.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2136.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 451585c81834a6c3b37bfdff5701de7421726c50b311fee7545fbe11c97274d3, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+)" n="fragment" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+			</refsDecl>
+		
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units d044a97cdf1ec4f0, chunks 5c3936af2d4df280, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg2136.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="fragment" n="1" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<head>INTRODUCTION TO THE MUSICAL ART BY BACCHIUS THE ELDER.</head>
+<p>What is music? — The knowledge of melody and of the things that happen concerning melody.</p>
+<p>And what is a musician? — He who knows the things that happen according to melodies.</p>
+</div>
+<div type="textpart" subtype="fragment" n="2" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How does it exist? — Some things by nature, and some by our use.</p>
+<p>What then by nature? — Both the acutenesses and the gravenesses and the intervals.</p>
+<p>And what by our use? — The composition of melody concerning sounds.</p>
+</div>
+<div type="textpart" subtype="fragment" n="3" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And from what is music itself composed? — From melodic sounds and systems.</p>
+</div>
+<div type="textpart" subtype="fragment" n="4" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a sound in general? — ⟦(p. 2)⟧ The fall of a melodic voice upon one tension. For one tension, having been taken in a voice, constitutes a melodic sound.</p>
+</div>
+<div type="textpart" subtype="fragment" n="5" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a system? — That which is melodized from more than two sounds.</p>
+</div>
+<div type="textpart" subtype="fragment" n="6" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is an interval? — The difference of two sounds unlike in acuteness and graveness.</p>
+</div>
+<div type="textpart" subtype="fragment" n="7" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What then is the smallest of the things melodized? — A sound.</p>
+</div>
+<div type="textpart" subtype="fragment" n="8" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is the smallest of the intervals? — A diesis.</p>
+<p>And what is a diesis? That which our nature is able to raise and lower melodically by the smallest amount.</p>
+<p>And what is double the diesis? — A semitone.</p>
+<p>And what is double the semitone? — A tone.</p>
+</div>
+<div type="textpart" subtype="fragment" n="9" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a tone? — That by which the harmony through five is greater than the harmony through four.</p>
+</div>
+<div type="textpart" subtype="fragment" n="10" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is harmony? The mixture of two sounds unlike in acuteness and graveness being taken, in which the melody does not seem to be more of the graver sound than of the acuter, nor of the acuter than of the graver.</p>
+</div>
+<div type="textpart" subtype="fragment" n="11" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>⟦(p. 3)⟧ How many kinds of harmonies are there then in the perfect system? — Six. — Which are these? — Through four, through five, through all, through all and through four, through all and through five, twice through all.</p>
+<p>What then do the sounds themselves signify? The one through four ?? and ΦF4, and the one through five ?? and ??, and the one through all ?? and ??, and the one through all and through four ?? and ??, and the one through all and through five ?? and ??, and the one twice through all ?? and ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="12" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Out of how many tones then is the one through four composed? —??.</p>
+<p>And the one through five out of how many? — Out of ??.</p>
+<p>And the one through all out of how many? — 6</p>
+<p>And the one through all and through 4? — Out of tones ??.</p>
+<p>And the one through all and through 5? — (p. 4) Out of tones ??.</p>
+<p>And the one twice through all? — Out of tones 12.</p>
+</div>
+<div type="textpart" subtype="fragment" n="13" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many then are the intervals through four among them? — 12. — Which are these? — First, the one from ?? to ??; second, the one from ?? to ??; third, the one from ?? to ??; fourth, the one from the ?? to ??; fifth, the one from ?? to ??; sixth, the one from to ??. Seventh, the one from ?? to ??; eighth, the one from ?? to ??; ninth, the one from ??12 to ??; tenth, the one from ?? 13 to ??; eleventh, the one from ?? to ??; twelfth, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="14" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many through five? — Ten. — Which are these? First, the one from ???- to ??; second, the one from V to ze; third, the one from ??- to ??; fourth then, the one from ?? (p 5) to ??; fifth, the one from to ??; sixth, the one from ?? to ??. Seventh, the one from lD to 185-. Eighth, the one from G to s. Ninth, the one from G to d; tenth, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="15" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And through all, how many? — Eight. Which are these? First, the one from ??8 to ??; second, the one from ?? to ??; third, the one from V to Gl; fourth, the one from ?? to ??; fifth, the one from ?? to ??; sixth, the one from ?? to ??; seventh, the one from ?? to ??; eighth, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="16" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And through all and through four, how many? — Five. Which are these? First, the one from ?? to ??; second, the one from ?? to ??; third, the one (p. 6) from ?? to ??; fourth, the one from ?? to ??; fifth, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="17" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And through all and through five, how many? — Three. Which are these? First, the one from ?? to ??; second, the one from VL to ??; third, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="18" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Twice through all, how many? — One, the one from ?? to ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="19" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a melody? — A relaxation and a tension occurring through melodious sounds.</p>
+</div>
+<div type="textpart" subtype="fragment" n="20" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a pyknon? — That which consists of two smallest intervals in each genus.</p>
+</div>
+<div type="textpart" subtype="fragment" n="21" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a genus? — The division occurring in the tetrachord.</p>
+<p>How many then are the genera that are sung? Three. — Which are these? — Enharmonic, chromatic, diatonic.</p>
+</div>
+<div type="textpart" subtype="fragment" n="22" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Then how is the enharmonic sung? — Toward the acute according to a diesis and a diesis and a ditone, and toward the grave according to the opposite. (p. 7)</p>
+</div>
+<div type="textpart" subtype="fragment" n="23" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how is the chromatic sung? — Toward the acute according to a semitone and a semitone and a sesmitone, and toward the grave according to the opposite.</p>
+</div>
+<div type="textpart" subtype="fragment" n="24" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how is the diatonic sung? — Toward the acute according to a semitone and a tone and a tone, and toward the grave according to the opposite.</p>
+</div>
+<div type="textpart" subtype="fragment" n="26" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a tetrachord? A sequence of sounds sung in this manner, of which the extremes are consonant to one another according to the interval of four.</p>
+</div>
+<div type="textpart" subtype="fragment" n="27" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many are the kinds of tetrachords? — Three. — Which are these? — First, that which is contained by barypyknons; second, that which is contained by mesopyknons; and third, that which is contained by oxypyknons.</p>
+</div>
+<div type="textpart" subtype="fragment" n="28" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many then are the tetrachords in the immutable system? — According to number, indefinite; but according to power, five.</p>
+<p>Which are these? — Hypaton, meson, synemmena, diezeugmena, hyperbolia.</p>
+</div>
+<div type="textpart" subtype="fragment" n="29" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many sounds are in the immutable system? Eighteen. (p. 8)</p>
+<p>Which are these? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??18.</p>
+<p>Of these, how many are standing? η.</p>
+</div>
+<div type="textpart" subtype="fragment" n="30" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Which are these: — ?? ?? ?? ?? ?? ?? ?? ??18.</p>
+</div>
+<div type="textpart" subtype="fragment" n="31" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many are moving? — Ten.</p>
+<p>Which are these? ??. ?? ?? ?? ?? ?? ??17.</p>
+</div>
+<div type="textpart" subtype="fragment" n="32" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many are the barytonoi of pyknons? Five. — Which are these: ?? ?? ?? ?? ??16.</p>
+</div>
+<div type="textpart" subtype="fragment" n="33" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many are the highest of enharmonic pyknons? — Five. Which are these: — ??20 Η?21 ??22 ??23.</p>
+<p>And how many are the highest of inscribed chromatic [pyknons]? — Five. Which are these? — ?? ?? ?? ?? ?? (p.9)</p>
+<p>And how many are the highest of diatonic pyknons? — Five. — Which are these? ?? ?? ?? ??</p>
+</div>
+<div type="textpart" subtype="fragment" n="34" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many are the apyknons? — Three. Which are these? — ?? ??</p>
+<p>The middle one, however, seems to have some difference toward the others; for according to the contacts it is barypyknos, but according to the separation it is apyknos.</p>
+</div>
+<div type="textpart" subtype="fragment" n="35" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Why then do we say that the sounds are standing? — Because the tetrachords and pentachords are contained by them.</p>
+</div>
+<div type="textpart" subtype="fragment" n="36" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And those contained by these [are] moving. Through which all the intervals are loosened and tightened except two.</p>
+</div>
+<div type="textpart" subtype="fragment" n="37" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Which of these? — Eklysis and ekbole.</p>
+<p>How? — For eklysis is loosened, and ekbole is tightened. — In which genus? — In the enharmonic; but in another genus, not.</p>
+</div>
+<div type="textpart" subtype="fragment" n="38" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many synaphaes do you say exist among them? — Three. — Which are these? — Those in which the community is according to the sound. (p. 10) I say it thus: when a sound is common to two tetrachords of similar form on either side, being the sharper of the lower tetrachord and the flatter of the sharper tetrachord. — Which sounds then connect them? The hypaton toward the meson ??, and the meson toward the synhemmenon when connected, and toward the hyperbolaion when separated.</p>
+</div>
+<div type="textpart" subtype="fragment" n="39" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is diazeuxis? — When there is a tone in the middle of two barypyknos sounds. — How many diazeuxeis then shall we say there are? — Two. — Which are these? The meson and the synhemmenon. — Under which sounds then are the meson and the separated? — Under l and ??. — And the synhemmenon and the hyperbolaion under which sounds? — Under ?? ?? and ??.</p>
+</div>
+<div type="textpart" subtype="fragment" n="40" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>[…] How do the kinds of these agree with themselves? — The synhemmena according to the ratio of four, and the diazeuxmena according to the ratio of five. (p. 11)</p>
+</div>
+<div type="textpart" subtype="fragment" n="41" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What then is eklysis? — When three dieses are raised from some sound of harmony, for example from ?? to ??.</p>
+</div>
+<div type="textpart" subtype="fragment" n="42" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is ekbole? — When five dieses are added from some sound of harmony, for example from ?? to ??. And eklysis consists according to loosening, and ekbole according to tightening.</p>
+</div>
+<div type="textpart" subtype="fragment" n="43" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many kideh of sounds? — Three.</p>
+<p>Which are these? — Tpatoeides, parypatoeides, lichanoeides.</p>
+<p>What then do we say the tpatoeides to be? — The flatter of the pyknos. — And the parypatoeides? — The middle of the pyknos. — And the lichanoeides? — The sharpest of the pyknos.</p>
+</div>
+<div type="textpart" subtype="fragment" n="44" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many places of the voice do we say there are? — Three. — Which are these? — Sharp, middle, flat.</p>
+</div>
+<div type="textpart" subtype="fragment" n="45" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many affections of the melody do we say there are? — Four. — Which are these? — Loosening, tightening, remaining, standing.</p>
+<p>What is loosening? (p. 12) — A movement of melodies from the sharper sound toward the flatter.</p>
+<p>And what is tightening? — Tightening is a movement of melodies from the flatter sound toward the sharper.</p>
+<p>And what is remaining? — When more words are sung upon the same sound.</p>
+<p>And what is standing? — Standing is the existence of a non-melodic sound.</p>
+</div>
+<div type="textpart" subtype="fragment" n="46" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Those then who sing the three modes, which do they sing? — Lydian, Phrygian, Dorian.</p>
+<p>And those who sing the seven, which? — Mixolydian, Lydian, Phrygian, Dorian, Hypolydian, Hypophrygian, Hypodorian.</p>
+</div>
+<div type="textpart" subtype="fragment" n="47" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of these, which is sharper? — The Mixolydian.</p>
+<p>And which is flatter than this? — The Lydian. — By how much flatter? — By a semitone.</p>
+<p>And which is flatter than the Lydian? — The Phrygian. By how much? — By a tone, and than the Mixolydian by a sesquitone.</p>
+<p>And which is flatter than this? — The Dorian. — By how much flatter? — Than the Phrygian by a tone, than the Lydian by two tones, and than the Mixolydian by four semitones.</p>
+<p>And which is flatter than this? — The Hypolydian. ⟦p. 13⟧ By how much? — By a semitone. — And than the Phrygian by how much? — By a sesquitone, than the Lydian by four semitones, and than the Mixolydian by three tones.</p>
+<p>And which is flatter than the Hypolydian? — The Hypophrygian. — By how much flatter? — By a tone, than the Dorian by a sesquitone, than the Phrygian by four semitones, than the Lydian by five semitones, and than the Mixolydian by four tones.</p>
+<p>And which is flatter than the Hypophrygian? — The Hypodorian. — By how much? — By a tone, than the Hypolydian by two tones, than the Dorian by four semitones, than the Phrygian by five semitones, than the Lydian by four tones and a semitone, and than the Mixolydian by five tones.</p>
+</div>
+<div type="textpart" subtype="fragment" n="48" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a mode?</p>
+<p>A form of non-melodic weaving.</p>
+</div>
+<div type="textpart" subtype="fragment" n="49" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is the melody of weaving? — That which is sung through the nearest [notes], sometimes with the melody raised, and sometimes with it tightened.</p>
+</div>
+<div type="textpart" subtype="fragment" n="50" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many changes then do we say there are? — Six. — Which are these? — Systematic, general, according to mode, according to ethos, according to rhythm, according to the conduct of rhythm, according to the position of rhythm-making.</p>
+</div>
+<div type="textpart" subtype="fragment" n="51" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is the systematic [change]? — ⟦p. 14⟧ When the melody departs from the underlying system into another system, constructing another middle one.</p>
+</div>
+<div type="textpart" subtype="fragment" n="52" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is the general [change]? — When it passes from genus to genus, for example from harmony to chroma or into something of that sort.</p>
+</div>
+<div type="textpart" subtype="fragment" n="53" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And that according to mode, what is it? When it passes from Lydian into Phrygian or into any of the remaining.</p>
+</div>
+<div type="textpart" subtype="fragment" n="54" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And that according to ethos? — When it becomes from humble into magnificent, or from quiet and harmonious into agitated.</p>
+</div>
+<div type="textpart" subtype="fragment" n="55" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And that according to rhythm, what is it? — When it passes from choreius into dactyl or into any of the remaining.</p>
+</div>
+<div type="textpart" subtype="fragment" n="56" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And that according to the conduct of rhythm, what is it? — […] When rhythm becomes from arsis or from thesis.</p>
+</div>
+<div type="textpart" subtype="fragment" n="57" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And that according to the position of rhythm-making, what is it? — […]. When the whole rhythm is stepped according to basis or according to dipodia.</p>
+</div>
+<div type="textpart" subtype="fragment" n="58" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is a change? A making different of the underlying things, or also a transposition of something similar into an dissimilar place.</p>
+</div>
+<div type="textpart" subtype="fragment" n="59" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is diaponia? — When two dissimilar sounds are struck and the melody is that of the lower sound or that of the higher. (p. 15)</p>
+</div>
+<div type="textpart" subtype="fragment" n="60" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is homophonia? — When two sounds are struck together and are neither higher nor lower than one another.</p>
+</div>
+<div type="textpart" subtype="fragment" n="61" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is paraphonia? — […] When two dissimilar sounds are struck and the melody is not any more that of the lower sound or that of the higher.</p>
+</div>
+<div type="textpart" subtype="fragment" n="62" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a diagram? A model of a system. Or thus: a diagram is a flat figure, upon which every genus is melodized. And we use a diagram so that things difficult to grasp by hearing may appear before the eyes of those learning.</p>
+</div>
+<div type="textpart" subtype="fragment" n="63" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many strings is the connected [system]? — Seven-stringed. — And the separated? — Eight-stringed.</p>
+</div>
+<div type="textpart" subtype="fragment" n="64" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What do we say a compound interval to be in general? — The divisible one. — And what is an uncompound one? — The non-divisible one.</p>
+</div>
+<div type="textpart" subtype="fragment" n="65" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And we say there are middle terms; of three connected tetrachords, the highest of the middle one is it. And they are thus: the middle is that which lies between tone and uncompound ditone. And that which, of three tetrachords lying in sequence, the highest sound is lower than the harmony through four. And from which it is tightened through d and (p. 16) through e. And from which tone and pyknon will be tightened. And from which there is both connection and separation. And from which it is loosened through all and is tightened through all.</p>
+</div>
+<div type="textpart" subtype="fragment" n="66" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of how many dieses is the tone? — Four. — And of how many semitones? — Two.</p>
+</div>
+<div type="textpart" subtype="fragment" n="67" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is the first element according to music? — The sound; which is the tension of the voice according to one fall of a melody. And every sound has form, name, and power.</p>
+</div>
+<div type="textpart" subtype="fragment" n="68" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>In how many ways do we say that tone exists in music? — In two ways: the one according to pitch, and the other according to interval.</p>
+<p>What is that according to pitch? — The one sound being sharper or flatter than another, or an instrument being tuned to another instrument flatter or sharper by any interval.</p>
+<p>And what is that according to interval? That where the harmony through e is greater than that through four.</p>
+</div>
+<div type="textpart" subtype="fragment" n="69" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many kinds do we say there are of sounds? Two. Of these, some we call melodic, and others prose.</p>
+<p>What are those that are melodic? — Those which singers use and those who produce something through instruments. For without this (p. 17) existing, it is impossible to receive anything according to music.</p>
+<p>And what are those that are prose? Those which rhetoricians use and with which we ourselves speak to one another. And the melodic ones have defined intervals, while the prose ones have undefined ones.</p>
+</div>
+<div type="textpart" subtype="fragment" n="70" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many types of sounds do we say there are? — Three. — Which are these? Final, middle, leading.</p>
+</div>
+<div type="textpart" subtype="fragment" n="71" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many types of harmonies? Three. Which are these? — From final to final, from middle to middle, from leading to leading.</p>
+</div>
+<div type="textpart" subtype="fragment" n="72" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Is the interval itself therefore intelligible or audible? — Intelligible. For if it were audible, even the layperson hearing flute-players or lyre-players or singers would know what the interval is. — To some, however, it seems to be both intelligible and audible; for it is impossible to conceive it without hearing it.</p>
+</div>
+<div type="textpart" subtype="fragment" n="73" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>By what then is it known in size? — . (p. 18)</p>
+</div>
+<div type="textpart" subtype="fragment" n="74" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many therefore are the perfect systems in the immutable system? — Two. — Which are these? — The conjunct and the disjunct. — And what are the differences between these? — Of the conjunct, through all and through four; of the disjunct, through all and through five.</p>
+</div>
+<div type="textpart" subtype="fragment" n="75" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many are the kinds of tetrachords? — Three. In the diatonic, first that where the semitone is toward the grave; second that where it is toward the acute; and third that where it is contained within.</p>
+</div>
+<div type="textpart" subtype="fragment" n="76" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of the through-five there are four kinds. First that where the first tone is toward the right, such as the hypate and paramese; second that where the second is, the paryphate and trite; third that where the third is, the lichanos and paranete; fourth that where the fourth is, such as the mese and nete.</p>
+</div>
+<div type="textpart" subtype="fragment" n="77" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of the through-all there are seven kinds. First that where the first tone is toward the acute, such as the hypate hypaton and paramese, and it was called mixolydian by the ancients. Second (p. 19) that where the second is toward the right, such as the paryphate hypaton and trite of the disjuncts, and it was called lydian. Third that where the third is, such as the lichanos hypaton and paranete, and it was called phrygian. Fourth that where the fourth is, such as the hypate mesos and nete, and it was called dorian. Fifth that where the fifth is, such as the paryphate and trite of the hyperbolai, and it was called hypolydian. Sixth that where the sixth is, such as the lichanos and paranete of the hyperbolai, and it was called hypophrygian. Seventh that where the seventh is, such as the mese and nete of the hyperbolai, and it was called hypodorian and common and locrist. These therefore are the kinds of harmonies in the musical art, through which all melody is composed.</p>
+</div>
+<div type="textpart" subtype="fragment" n="78" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is melody? — That which is composed of sounds and intervals and times.</p>
+</div>
+<div type="textpart" subtype="fragment" n="79" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And genus? — A certain general accompaniment of melody, having within itself diverse forms.</p>
+</div>
+<div type="textpart" subtype="fragment" n="80" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>The positions of tetrachords by which the melody is defined are seven: synaphe, diazeuxis, hypodiazeuxis, episynaphe, hyposynaphe, paradiazeuxis, hyperdiazeuxis. Of these, four are defined and three are undefined. Therefore, the undefined are (p. 20) both the synaphe and the diazeuxis and the hypodiazeuxis; and the defined are both the episynaphe and the hyposynaphe and the paradiazeuxis and the hyperdiazeuxis. The undefined positions of the tetrachords have this difference from the defined ones: when in the immutable system the same melody is able to occur in another place, such a melody is called undefined.</p>
+</div>
+<div type="textpart" subtype="fragment" n="81" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is synaphe? Synaphe therefore is when, of two tetrachords lying consecutively, a common sound is more acute than the lower tetrachord and more grave than the more acute one, and the forms of the sounds toward one another constitute the harmony of the fourth. There are three synaphes. For the mesos is joined by synaphe to the hypaton, and the syneimmenon to the mesos, and the hyperbolai to the diezeugmenon. Therefore, the hypaton and mesos are joined by the hypate of the mesos, being their common sound; and the mesos and syneimmenon are joined by the mese according to the same proportion, and likewise the diezeugmenon and the hyperbolai are joined by the nete of the diezeugmenon.</p>
+</div>
+<div type="textpart" subtype="fragment" n="82" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is diazeuxis? Diazeuxis is when a tone is in the middle of two tetrachords and the forms of the sounds agree toward one another according to the harmony of the fourth. (p. 21) There are two diazeuxes. For the mesos tetrachord is separated by diazeuxis from the diezeugmenon, and the syneimmenon from the hyperbolai.</p>
+</div>
+<div type="textpart" subtype="fragment" n="83" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is hypodiazeuxis? Hypodiazeuxis is when the harmony of the fourth is placed between two tetrachords and the sounds agree toward one another according to the harmony of the eighth. There are two hypodiazeuxes. For the hypaton tetrachord is separated by hypodiazeuxis from the diezeugmenon, and the mesos from the hyperbolai.</p>
+</div>
+<div type="textpart" subtype="fragment" n="84" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is episynaphe? - Episynaphe is when three tetrachords are melodized in succession according to synaphe, for example, the hypaton, the mesos, and the syneimmenon.</p>
+</div>
+<div type="textpart" subtype="fragment" n="85" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is hyposynaphe? - Hyposynaphe is when the harmony of the fourth comes to be between two tetrachords and the homogeneous sounds are joined to one another according to the tones. And the hypaton tetrachord is joined by hyposynaphe to the syneimmenon.</p>
+</div>
+<div type="textpart" subtype="fragment" n="86" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is paradiazeuxis? — Paradiazeuxis is when the forms of the sounds constitute a tonic interval toward one another. And the syneimmenon is separated by paradiazeuxis from the diezeugmenon.</p>
+</div>
+<div type="textpart" subtype="fragment" n="87" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Hyperdiazeuxis is when the harmony of the octave exists between two tetrachords. ⟦p. 22⟧ And the hypaton tetrachord is separated by hyperdiazeuxis from the hyperbolai.</p>
+</div>
+<div type="textpart" subtype="fragment" n="88" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>[…] change[…]</p>
+<p>How many causes, then, do you say there to be? — Four.</p>
+<p>Which are these? Place, tone, system, melody. Sometimes all these are causes of change, and sometimes the first or the second or the third.</p>
+</div>
+<div type="textpart" subtype="fragment" n="89" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And in mixed meters and rhythms, all forms are measured by some number of syllables and endings.</p>
+</div>
+<div type="textpart" subtype="fragment" n="90" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is a syllable? — The joining of two or more letters, always with one of the vowels being taken.</p>
+<p>What is a word? — The sound of a part of a written discourse.</p>
+</div>
+<div type="textpart" subtype="fragment" n="91" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is a basis? — The arrangement of two feet or of a foot and an ending.</p>
+</div>
+<div type="textpart" subtype="fragment" n="92" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is an ending? — The final syllable of any remaining meter.</p>
+</div>
+<div type="textpart" subtype="fragment" n="93" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And what is rhythm? — (a) A measurement of time occurring with some kind of movement. (b) And according to Daidron, rhythm is the metrical placement of syllables lying in some way toward one another. (c) And according to Aristoxenus, it is time divided among each of those things capable of being rhythmed. ⟦p. 23⟧ (d) And according to Nicomachus, it is an orderly movement of times. (e) And according to Aeophanthon, it is a composition of times according to proportion and symmetry when viewed toward themselves. (f) And according to Didymus, it is the shaping of the voice in some way. — The voice, therefore, having been shaped in some way, constitutes a rhythm, and this happens either concerning the word or concerning the melody or concerning bodily movement.</p>
+</div>
+<div type="textpart" subtype="fragment" n="94" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And from how many times is this woven? — Three. — Of what kind of times? — Of the short-syllabled, the long, and the irrational.</p>
+</div>
+<div type="textpart" subtype="fragment" n="95" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What is a short [time]? — The smallest and that which does not fall into divisions.</p>
+<p>And what is a long [time]? — That which is double this.</p>
+<p>And what is an irrational [time]? — That which is longer than the short, but shorter than the long.</p>
+<p>Because it is difficult to render by ratio as to how much shorter or greater it is, it was called irrational from the fact of its occurrence.</p>
+</div>
+<div type="textpart" subtype="fragment" n="96" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>And how many combinations of times occur in rhythms? — Four.</p>
+<p>For short is combined with short, long with long, long with short, and irrational with long.</p>
+</div>
+<div type="textpart" subtype="fragment" n="98" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>What do we say an arsis to be? — When the foot is raised, whenever we are about to step. And what a thesis? — When it is placed. The time between the arsis and the thesis is not worth seeking as being some one of the partials; for because of its brevity, it escapes both sight and hearing.</p>
+</div>
+<div type="textpart" subtype="fragment" n="99" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of rhythms, some are simple and some are combined.</p>
+</div>
+<div type="textpart" subtype="fragment" n="100" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>How many then are the rhythms? — Ten. — Which are these? — Hegemon, iambos, choreios, anapaistos, orthios, spondeios, paian, bakcheios, dochmios, enoplios. — Of these, how many are simple? — Six: hegemon, iambos, choreios, anapaistos, orthios, spondeios. — And how many are combined? — Four: paian, bakcheios, dochmios, enoplios.</p>
+</div>
+<div type="textpart" subtype="fragment" n="101" xml:base="urn:cts:greekLit:tlg2136.tlg001.kit-eng1">
+<p>Of the simple ones, which begins? — First is the hegemon. It is composed of two ⟦p. 25⟧ smallest times. It begins from an arsis and has in it one smallest time, likewise also in the thesis; and we say its example is "logos".</p>
+<p>And which is the second? — Iambos. It is composed of a short and a long time, and it begins from an arsis, such as "theon".</p>
+<p>And which is the third? — Choreios; it consists of a long and a short time, and it begins from a thesis, such as "polos".</p>
+<p>The fourth is anapaistos, from two short arsises and a long thesis, such as "basileus".</p>
+<p>The fifth is orthios[...] from an irrational arsis and a long thesis, such as "orge".</p>
+<p>The sixth is spondeios, from a long arsis and a long thesis, such as "spendō".</p>
+<p>The seventh is paian, composed of choreios and hegemon, such as "euplokame".</p>
+<p>And the eighth is bakcheios, from hegemon and spondeios, such as "theodōrō".</p>
+<p>And the ninth is dochmios, from iambos and anapaistos and paian according to the step, such as "emenen ek Troias chronon".</p>
+<p>And the tenth is enoplios, from iambos and hegemon and choreios and iambos, such as "ho ton pityos stephanon".</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

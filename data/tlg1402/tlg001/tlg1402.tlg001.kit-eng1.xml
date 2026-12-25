@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Hephaestion</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1402.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,946 source words in 44 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9946"/><measure type="passages" quantity="44"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <author><persName>Hephaestion</persName></author>
+                        <title xml:lang="lat">Hephaestionis Enchiridion</title>
+                        <editor>Maximilian Consbruch</editor>
+                        <imprint>
+                            <pubPlace>Leipzig</pubPlace>
+                            <publisher>Teubner</publisher>
+                            <date>1906</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/hephaestionisenc00hephuoft/page/n33/mode/1up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1402.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1402.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 6eecb70db2be74be10cfabd4d0e3afb33d8d1cfeaaca4b093a4547a140107a3f, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+               <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                   <p>This pointer pattern extracts chapter and section.</p></cRefPattern>
+               <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+               <p>This pointer pattern extracts chapter.</p></cRefPattern>
+           </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 30aff0f8508ea378, chunks 3a9005fd5f042280, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1402.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<head>HEPHAESTION'S HANDBOOK ON METERS.</head>
+<head>〈On the short syllable.〉</head>
+<p>A short syllable is that which has a short vowel or a shortened vowel not at the end of a word, in such a way that there is not between this vowel and the one in the following syllable a consonant more than one single, but rather one or even none.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<head>On the long syllable.</head>
+<p>A syllable is long if it has a long vowel or one being lengthened or one of those called diphthongs, in such a way that there is following a consonant either ending that syllable itself or beginning the following [for example θ̅η̅ς θ̅ω̅ς ̅κ̅α̅ὶ ̅ν̅α̅ῦ̅ς]. But if not, they are not opposites of long syllables, but common, as will be said next.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>They become long by position when, the vowel being short or being shortened, there falls a consonant between it and the vowel of the following syllable more than one single. And this happens in five ways.</p>
+<p>For either it ends in two consonants, for example “Tiryns neither a wall nor anything else will have fortified, and that man remaining in 〈many〉 disturbances is happy,” and from the epigrams of Timocreon “to whom the hand is far from consulting, and the mind is beside himself,” and Empedocles “the salt was carried away by the gusts of the rising sun.”</p>
+<p>Or these are in the following syllable, for example He–ktor or these are in the following syllable, for example He–ktor [in the huts]. There also it must be observed that the first is not voiceless and the second liquid; for such are common, as will be said next.</p>
+<p>Or one ends in one, and it also has the following beginning from another, for example al-los, or it ends in a double, for example hex, or it has the following beginning from a double, for example exo.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<head>Concerning the common syllable.</head>
+<p>A syllable becomes common according to three ways: either when a vowel is carried over to a long vowel or a long-vowel-like sound or a diphthong, for example “Andra moi ennepe mousa (),” “plangchthe epei Troies hieron ptoliethron (),” “tou kera ek kephales hekkaidekadora ().” Such a common syllable is therefore more easily made, if the syllable is limited to a part of a word as in the presented examples, and more rarely in the middle of a word; yet nevertheless it is found, and especially in the other meters: in iambic, Aeschylus in Niobe “Istros toiautas parthenous [locheuetai].” And in ionic, that from the elder Sotades from Adonis this “tina ton palaion historion thelet’ esakousai;” and in the antispastic of Anacreon () “he kou nun epi Lethaiou;”</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>and in the epics more rarely, so much so that Sophocles did not think the name of Archelaus to fit in elegiacs, neither into a verse nor into an elegiac; for he says () “Archeleos; for it was symmetrical to speak thus;” and Parthenius, writing a funeral song for Archelaidus, made the last line alone iambic instead of elegiac, in which he intended to say the name () “unshameful shall be the name of Archelaidus.” Because of this also with Homer we contract the “of king Peneleios ()”. For Rhinthon even in iambic deemed such a thing worthy of distinction; for in the drama Orestes he says () “that Dionysus himself might drive you away as a goddess” then “the meter of Hipponax; I care for nothing.”</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>Nevertheless it is found also in iambics, as with Theocritus, "sing such things while looking out upon the high sea," and with Homer "I know what virtue you possess; why must these things be said to you?" and with Anacreon in elegiacs "nothing for your spirit, although indeed as if without cloud"; for upon such things "the swift-footed ground-grazing cattle are assigned to you" and "to eat, such as ground-grazing pigs always give," perhaps because of the fact that it provides a certain impression of the word being truncated in the *chamai*, as *chamai* is heard as one. However, if such a thing follows the diphthong *ui*, the line becomes completely rough, for example "Hector son of Priam."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>A second way is when two consonants are brought upon a short or short-sounding vowel in the following syllable, of which the first is voiceless and the second is liquid, for example *h-plon*, *a-kron*, "Patroclus for me with a wretched [fate]." When however the preceding one is semi-voiceless, the one presented is no longer common, but completely long. Now the semi-voiceless of a liquid is first *m* of *n*, for example *amnos*, then *s* of *m*, for example *hesmos*, and *s* of *l* according to nature as in *maslys*, and rarely *n* as in *Pasnes* and *Masnes*, which indeed are names with Xanthus in the Lydian works.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>Already indeed the arrangement through *m* has somewhere produced a short, as with Cratinus in *Panoptai* "with foreign-judging mindful reminders" and with Epicharmus in *Megaridi* "well-hymned and having all musical [skill] lyre-loving" echo and with Callimachus "thus the Mnesarcheian stranger said." If however in the preceding syllable the voiceless is final, and in the second the liquid is initial, a common syllable is no longer made, but on the contrary a long one, as with Alcaeus "you drove me away grieving. [going from a rose-bush]"</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>But Heliodorus says that the *m* following a voiceless [consonant] makes common syllables in verse less so than the other liquids; for this reason also Cratinus in the *Cheirones* has composed "we have come for a viewing of the Cheirones as you pledged" instead of *elelythmen*; which we have demonstrated to be false. For besides the fact that we have shown the usage to be ten thousandfold among others, it is also frequently present with Cratinus himself, as in the *Cleobulinae* "there is an anvil and a hammer for a youth with a soft-haired neck" and in the *Panoptai* "to carry two skulls, and eyes are not numbered" and in the *Horae* "nor indeed was there anything evident to the appearance"; furthermore we have shown that *elelyumen* is usually spoken by them in other meters, as with Achaeus in the *Cycnus* "and first we have come to the houses of Cycnus," with whom also the second [instance] is consecutively [found], "you have come to the houses of such a light."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:1">
+<p>A third way is when the final syllable of a word is short, and the poetic consonants of the long [syllable] are not following, but rather either one or none, as in "and the great ones shouting rushed upon," or "but when there arose a shout of the Danaans," "and the shout did not escape Nestor even while he was drinking," "but the asparta and the anerota all grow," "and the Lycians cut the precinct." Here also the common [syllable] has ended in part of a word and is the last of the foot; for the other common [syllables] which I mentioned were the arctic [syllables] of the foot, but this one is also the lektike of the foot.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:2">
+<head>On syn-ekphonia.</head>
+<p>Syn-ekphonia is when two syllables, not having a consonant between one another, are taken instead of one.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:2">
+<p>The ways of syn-ekphonia are these: for either two longs are taken as one long, as in "or not the sea that women of feeble strength ()" and "herdsmen since neither by evil ()"; or a short and a long as one long "sailing upon the wine-dark sea ()"; or two shorts as one long () "newly for me Poseidawn [in the sea] has shaken"; &lt;the long and short as one long () "to break breastplates more strongly about the chests."&gt;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:2">
+<p>Or two shorts as one short, which is found in other meters, as by Sotades in the Iliad "shaking the honey-sweet Pelias on the right shoulder," but in the epode it occurs rarely; so that Critias in the elegy concerning Alcibiades did not think the name of Alcibiades to fit; for he says () "and now the son of Cleinias the Athenian I shall crown, having praised Alcibiades in new ways; for in no way was it possible to fit the name to the elegy; now however it shall lie in the iambic not out of measure." It is indeed also in the epode, as by Corinna in the fifth () "or do you sleep disjointedly? not long ago were you Corinna," and by Praxillus in dithyrambs in the song inscribed Achilles () "but your spirit never I persuaded in the chests."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:2">
+<p>For such things as "O you hundred-handed having called ()" and "shores upon the grey sea ( )" have syn-ekphonia no more than syn-aloiphē.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:2">
+<p>There is also where both a short and a common are taken instead of a short, as in "sitting in the tree they send a lily-like eye ()" and "upon the golden scepter" ( ).</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:3">
+<head>Concerning feet.</head>
+<p>The feet are from the syllables; of these, four are disyllabic: "one is dichronous, from two shorts, [the] pyrrhic. Two are trichronous: from a long and a short, trochaic; from a short and a long, iambic. One is tetrachronous, from two longs, spondaic."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:3">
+<p>The trisyllabic are eight, double these: "one is trichronous, from three shorts, tribrachs and choreic. Three are tetrachronous: from a long and two shorts, dactyl; from a short and a long and a short, amphibrach; from two shorts and a long, anapaest. Three are pentachronous, equal to these: from a short and two longs, bacchic; from a long and a short and a long, amphimacrus or cretic; from two longs and a short, palimbacchic. One is hexachronous, from three longs, molossus."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:3">
+<p>The tetrasyllabic are fifteen, double these, of which one is tetrachronous, from four shorts, prokeleumatic; "four are pentachronous: from a long and three shorts, first paeon; from a short and a long and two shorts, second paeon; from two shorts and a long and a short, third paeon. From three shorts and a long, fourth paeon." Six are hexachronous: "from two shorts and two longs, Ionic a minore; from a short and two longs and a short, antispast; from two longs and two shorts, Ionic a maiore; from a long and a short and a long and a short, trochaic tautopodia or ditrochaic; from a short and a long and a short and a long, iambic tautopodia or diiambic; from a long and two shorts and a long, choriamb." Four are heptachronous: "from a short and three longs, first epitrite; from a long and a short and two longs, second epitrite or also trochaic heptasemus, which is also Caric; from two longs and a short and a long, third epitrite or iambic heptasemus, which is also Rhodian; from three longs and a short, fourth epitrite or antispastic heptasemus, which is also monogenes. One is octachronous, from four longs, spondaic tautopodia or dispondeic."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<head>On the catalexis of meters.</head>
+<p>Meters are called acatalectic, as many as have the final foot complete, for example in a dactylic [meter] "Mose age Kalliope daughter of Zeus,"</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<p>and catalectic, as many as have the final foot diminished, for example in an iambic [meter] "rejoice nymph, and let the husband rejoice;" for here the final syllable -bros is placed instead of a whole iambic foot. If however the foot constituting the meter is trisyllabic, the catalectic can also be by two syllables, for example in a dactylic [meter] "and in Batousiades;" for here the syllable -des in and in Batousiades; for here the syllable -des is placed instead of a trisyllabic [dactylic]. In such cases, that which is by one syllable is called catalectic to a disyllable, and that which is by two syllables catalectic to a syllable.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<p>And they are called brachycatalectic, as many as are diminished by a whole foot at the end from a dipody, for example in an iambic [meter] "come then home to Kleisippos;" for here the foot -sippos is placed instead of a whole iambic dipody.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<p>And hypercatalectic are those which, in addition to the complete [meter], have received a part of a foot, for example in an iambic [meter] "I am as if released from the pussakos;" I am as if released from the pussakos; this therefore exceeds by a syllable [more]; and it can also exceed by a disyllable, when each of the feet in the pair is trisyllabic, for example in an anapaestic [meter] "these things Artemis, O maidens;" for this has a disyllable [the final] in addition to the complete pair, which lacks one syllable of an anapaest. All these are called catalexes. —</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<p>The final syllable of every meter is indifferent, so that it can be both short and long, for example "some indeed gods and men horse-crowned slept all night; but Zeus did not have gentle sleep;" for in the former the final syllable is long, and in the latter short.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:4">
+<p>Every meter is completed to a full word; whence such things are captured from the epigrams of Simonides "the great light became for the Athenians, when Aristogeiton killed Hipparchus and Harmodius," and again from Nicomachus who composed the elegy concerning the painters "this indeed is for you the famous Apollodorus for all Greece; you recognize this name upon hearing it;" these things therefore happened because of the necessity of the names—for it did not allow—but in some cases the comic poets also play, as Eupolis in Baptai "but it is not possible; for they carry not but a great counsel of the city."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:5">
+<head>Concerning the iambic.</head>
+<p>The iambic accepts in the odd places [that is, the first, third, fifth] an iamb, a tribrach, and a spondee, a dactyl, an anapaest, and in the even places [that is, the second, fourth, sixth] an iamb and a tribrach and an anapaest; this latter is continuous among the comic poets, but rarer among the iambic poets and the tragic poets. When therefore it is acatalectic, it accepts on the last place the iamb alone or a pyrrhic because of the indifference, when however it is catalectic, it omits the iamb—or rarely a tribrach—so that the close becomes either an amphibrach or a bacchic.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:5">
+<p>There are distinguished within it acatalectic ones: dimeters, for example all the songs written by Anacreon "I shall love you and I shall not love and I am mad and I am not mad"; trimeters for example "you are like mild strangers"; and a tetrameter such as that of Alcaeus "receive me slumbering, receive, I beseech you, I beseech you."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:5">
+<p>A catalectic dimeter is that called Anacreontic, for example "he who wishes to fight, for he is present, let him fight"; a trimeter for example that of Archilochus "a heap of an evil old man removes"; and a tetrameter for example that of Hipponax "if there should happen to me a maiden both beautiful and tender."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:5">
+<p>There is also distinguished among the acatalectic that called the lame, which some say is a discovery of Hipponax, and others of Ananius; it differs from the straight in that the latter has the last iamb or a pyrrhic because of the indifference, while this has either a spondee or a trochee. The lame does not accept the omitting of trisyllabic feet, neither a dactyl nor a tribrach nor an anapaest, but mostly an iamb, when it is also graceful, "to hear Hipponax; for I have come not otherwise," and when also a spondee, when it also becomes rougher, "drawing to the end, as those who blow souls."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<head>Concerning the trochaic.</head>
+<p>The trochaic, in the odd places, accepts a trochee, a tribrach, and a dactyl, and in the even places these and a spondee and an anapaest. When it is catalectic, it accepts in the penultimate foot mostly a trochee, and it is sometimes also a tribrach; [and] if it is short-catalectic, it does not wish to have the penultimate foot tetrasyllabic.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<p>There are also distinguished within it catalectic forms: the catalectic dimeter is that called Euripidean or Lekythian, such as is "now for me before the walls has come Ares in his fury"; and the catalectic trimeter, such as is that of Archilochus, which some call acephalous iambic, "Zeus father, a marriage indeed I did not feast." And the catalectic tetrameter such as "Erxieh, behold, without a curse the army is gathered." This tetrameter also becomes lame when the penultimate foot becomes a spondee, such as is "to Metrotimos behold it is necessary for me to litigate in the darkness." And it has happened that many have used the pentameter, even though it is hypermetrical, such as is that of Callimachus "there comes much, having crossed the Aegean from wine-dark Chios."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<p>There is also distinguished within it the short-catalectic dimeter, that called Ithyphallic; which Archilochus was the first to use, joining it with a dactylic tetrameter thus "you no longer bloom with tender skin; for it is already withered." And those after him also added to it an iambic, as Callimachus "Hermas who is Phaean, I am the god of the fugitive."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<p>Similarly also the short-catalectic tetrameter is distinguished, such as "nor do you see Ameipsias being poor before you"; and among the acatalectic the tetrameter is well-known, such as this one of Anacreon "hear me, old man, well-built gold-robed maiden." These, therefore, are the most distinguished within it.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<p>But the dactyl falling upon the odd space was used least of all by the iambic poets, and rarely by the tragic poets, but the comic poets [used it] continuously, just as also in the iambic upon the even anapaest; for each is irrational; for neither was it necessary in the iambic to use an anapaest upon the even space, upon which not even a spondee fits, of which the anapaest is the resolution, nor in the trochaic upon the odd the dactyl, upon which not even a spondee fits, of which likewise the dactyl is the resolution.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:6">
+<p>Yet still, even in the catalectic, the tribrach also fits, as we have mentioned previously, not only the trochee, as some think; this is an example "I will show you the men of the citizens as craftsmen"; for the cadence being ͞͞͞a͞p͞o͞f͞a͞n͞ῶ it is clear that the adjacent foot is ͞a͞p͞o͞f͞a, a tribrach as has been mentioned previously.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<head>Concerning the dactylic.</head>
+<p>The dactylic accepts dactyls and spondees in every space except the last; but upon this one, if it were acatalectic, it will have a dactyl or, because of the indifferent, a cretic; if however it is catalectic, those diminished from it either by one syllable or by two syllables; and the former is called catalectic to one syllable, and the latter catalectic to two syllables.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>Most distinguished in it are both the hexameter catalectic to two syllables, which is called the epic, such as "sing, goddess, the wrath of Achilles son of Peleus," (for upon the last word *lēos* the dactyl is lacking by one syllable) and the pentameter catalectic to two syllables, which is called the Simian, such as "hail, king, companion of the swift, blessed youth," and the tetrameter catalectic to two syllables, which Archilochus first used in epodes "a visible evil to be brought home"; later moreover Anacreon composed entire songs in this meter "sweet-honeyed, graceful swallow" and "surely bald Alexis remembers." These then are examples of those catalectic to two syllables.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>Of those to one syllable, Archilochus has used the penthemimeres [where there are two quantities of the syllables] in an epode "and in Batousiades," and Alcman the hepthemimeres "these things indeed as the whole people."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>And of the acatalectic, Archilochus made the tetrameter famous because he placed it first in that which is called the trochaic ithyphallic, thus "you no longer bloom equally with soft skin; for it is already withering." Alcman moreover measured entire strophes by this meter "Muse, come, Calliope, daughter of Zeus, begin lovely words, and upon the desire set a hymn and a graceful chorus." These then are common dactylics.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>Those called Aeolic have the first foot in any case one of the disyllables as indifferent, either a spondee or an iamb or a trochee or a pyrrhic, and all those in the middle as dactyls, and the last, toward the cadence, either a dactyl or a cretic because of the indifference of the last, if it be acatalectic; if however it is catalectic, also those diminished from this to two syllables and one syllable.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>The Aeolic verse, therefore, the catalectic one is such: "I desire to call the graceful Menon if it is necessary for me to have been born for the benefit of drinking-parties." And the catalectic pentameters into a disyllable: "By what means, O dear companion, shall I well liken you? Most of all I shall liken you to a nocturnal bird." And the tetrameter: "The doorkeeper's feet were seven-sandaled and the sandals five-sounding and ten swift-footed ones have labored."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>Of those that are acatalectic, the pentameter is called Sapphic, twenty-four syllables, in which the second whole [part] has been written by Sappho: "I loved you, Atthis, long ago." And the acatalectic tetrameter is such: "Love now shakes me, the sweet-bitter, helpless, creeping thing, the one who is mindful of release." — "Atthis, for you my care has indeed departed, but for Andromeda [it is] drinking."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:7">
+<p>There are also some called logaoedic dactylics, which in the other [parts] have dactyls, and at the end a trochaic pair. And the most distinguished of them is that which has a trochaic pair after two dactyls, called Alcaic decasyllable: "And someone in the outermost houses," and that after three, called Praxillean: "O maiden, having looked beautifully through the windows at the heads, and below [at] the nymphs."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<head>Concerning the anapaestic.</head>
+<p>The anapaestic in every region accepts a spondee, an anapaest, and rarely also a proceleusmatic, and among the dramatists also a dactyl. There are six arrangements of it when divided by pair: hypercatalectic to a disyllable, hypercatalectic to a monosyllable, acatalectic, catalectic to a disyllable, catalectic to a monosyllable, brachycatalectic.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>The most distinguished in it is the tetrameter catalectic to a monosyllable, which is called Aristophanic "when I, speaking just things, was flourishing and prudence was established as law"; it is called Aristophanic not because Aristophanes himself found it first, since it is also present in Cratinus "greetings, spirits who are the void of the unploughed Boeotian Lebadeia," but because Aristophanes used it greatly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>And before Cratinus it is in Epicharmus, who wrote two entire plays in this meter, both the Dancing Men and the Victorious One. Aristoxenus the Selinuntine became a poet older than Epicharmus (of whom Epicharmus himself mentions in Logos and Logina "those who [introduced] iambs and the best manner, which I first introduced, Aristoxenus) and of this Aristoxenus some things are remembered written in this meter "who among men provides the greatest arrogance? The prophets."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>Those who call it Laconian are those who have the spondee but do not omit the anapaest, bringing forward as an example "come now, O armed youths of Sparta, toward the movement of Ares"; for indeed in that which is called Aristophanic, Cratinus will show that the omitted anapaest or spondee is found indifferently; for entering among the Odysseans he used this meter "which winds again hold the sea? I see this heavenly cloud," and he composed a certain line having used the omitting spondee "so that our ship may rather obey the rudders." Concerning the tetrameter, therefore, these are the things.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>In the trimeter Simias the Rhodian wrote an entire short poem "Pure sails, from within the walls of Euxine."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>The catalectic dimeter is indeed called proverbial because some proverbs are in this meter "when did Artemis not dance in a circle" () — "and the pebble among the vegetables" () —, but there are also proverbs that are both epic and iambic and not of this meter alone; so it is not reasonable that they call this one alone proverbial. Cratinus however in the Odysseans () used it continuously: "keep silence now entirely keep silence and quickly you will escape all speech; for to us Ithaca is the fatherland, and we sail together with divine Odysseus."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>Archilochus was the first to use this size, having placed it before the tetrameters of the ithyphallic; for indeed "Erasmonides Charilae" () is a short anapaestic; and he used the first foot both as an iamb, as is clear also from the example, and as a spondee "and I will stretch out the hands of Demetrius," but he seems to have used the first as an anapaest in only two lines "I will speak many dearest things of companions" and "to love although he is grim;" both of these according to syncope have the first foot as an iamb.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>To the anapaestic there might also be subordinated that which is called prokeleusmatic by some, such as this Aristophanic tetrameter "who of mortals has come to these deep-bosomed mountains;" [for it happens, each of the first three anapaests having been resolved into the prokeleusmatic, to be an acatalectic anapaestic dimeter;] and some, dividing it by foot, call it pyrrhic; but to those who are more refined it seems to be anapaestic, instead of each prokeleusmatic anapaest being received in the other places, while in the last place it is guarded as pure and not resolved.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:8">
+<p>Just as in the dactylic there was something logaoedic, so also among the anapaestics is that which proceeds to a bacchius, in which it is most characteristic that after four feet it has the bacchius; of these the first becomes both a spondee and an iamb. It is therefore called Archebouleian from Archeboule the Theban poet having used it extensively; and it has been written also by Callimachus "let the god come, for I cannot sing without this"; this then is from an anapaest; from a spondee "nymph, you have already driven the starry one under the wagon," and from an iamb "for now Enna is dearer to the Sicels." But those who have written the meter in continuity have kept the three after the first foot entirely as anapaests, while Alcman somewhere also accepts spondees.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:9">
+<head>Concerning the choriambic.</head>
+<p>The choriambic is composed both pure and also mixed with iambics; as a general rule, when it is catalectic it ends in the iambic cadence, that is, in an amphibrach or a bacchius because of the indifferent [syllable]; — for indeed it also ends in its own [cadence], the dactyl or the cretic, such as in the dimeter "web-weary girls," and in the trimeters "neither the strength of lions nor the nourishment," and in the tetrameters "which breathe upon Cythera the rites of the white-armed one." But because these are more continuous, they are less appropriate. —</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:9">
+<p>And those [that end] in the amphibrach or bacchius; such as in the dimeters from Aristophanes of Aeolis "not every year, O women, do husbands cherish us all in our misfortunes; for we shall be taken to perform terrible deeds by them." and trimeters such as that of Anacreon "and while she was tearful, the spear struck"; and tetrameters, which are also more continuous, such as these of Sappho "come now, delicate Graces and fair-haired Muses."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:9">
+<p>Anacreon however practiced making the first couplet throughout a whole song out of a tribrach and an iamb, so as to be a common resolution of both the choriambic and the iambic "I fly indeed toward Olympus with wingless wings." And there is much also which has the second couplet as iambic before the cadence, such as it is in Anacreon "from the river I come up carrying all things bright," and in Aristophanes in the Amphiaraus "I know indeed that I am doing something ancient, and I have not forgotten myself."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:9">
+<p>And in the pentameter Callimachus composed a whole poem to Brânchos "most well-sung spirits, Phoebus and Zeus, progenitors of the Dioscuri." But Philicus the Corcyraean, being one of the Pleiad, composed a whole poem in hexameters "the secret gifts to the chthonic Demeter and Persephone and to Clymenus." And he boasts of having discovered this, Philicus saying "of the new composition of Philicus, grammarians, I bring gifts to you"; but he lies; for before him Simmias the Rhodian used it both in the Pelekus "the Phocian brought a gift to Androthea, having torn from the strong cunning of Hera for Athena," and in the Pteryges "release the king of the deep earth and Akmonides seated on another's throne," unless perhaps Philicus does not say that he discovered the meter as first, but that he wrote whole poems in this meter as first.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<head>Concerning the antispastic.</head>
+<p>The antispastic has the first pair varying according to the first foot into the four forms of the disyllable, those in the middle pure antispastics, and the last, when it is acatalectic, iambic. If however it is mixed with iambics, it has not only the first pair varying according to the first foot, but also that which follows the iambics; and there are times when the first foot is also resolved into a tribrach.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>And there are these distinctive marks in it: the one called dochmiac is five-part, such as "the native hears the midwife"; and the one called Pherecratean is six-part "men, apply your mind to a new discovery in compressed anapaests." The acatalectic dimeter called Glyconean, from Glycon having discovered it "the raging boar with a dog-killing tooth destroyed the blossom of Cyprus"; and the hypercatalectic dimeter called Sapphic enneasyllable or Hipponactean, such as "and if he should brush someone having burned incense."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>Of the trimeters, the catalectic one, having only the first antispastic and the other six iambics, is called Phalaicean, such as "Hail, O golden-haired babacta, black Pan, entering Pelasgian Argos"; and the acatalectic one, having only the last iambic, is called Asclepiadean, such as that of Alcaeus "you came from the ends of the earth, having taken an ivory hilt for the gold-decorated sword"; and that which has the antispastic in the middle, varying according to the other foot into the four forms of the disyllable, and on either side the iambics, of which the first also begins from a spondee, is called Alcaic dodecasyllable, such as "the pure Graces of Cronus received you in their bosom."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>Of the tetrameters, the catalectic one is pure, such as "Adonis, the delicate one of Cythera, is dying; what shall we say? Strike your breasts, maidens, and tear your chitons"; and that which has the second iambic is called Priapean, such as "I have gathered indeed a small break of thin celery, and I have drunk a jar of wine; now I play delicately a lyre for the dear girl, reveling with her." They make it indeed multi-formed, but that which is purely formed is such. ―</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>And there is also the pycnon, which has only the second antispastic, in which meter Sappho also wrote songs upon the seventh "sweet mother, I am not able to subdue the warp of the loom from longing for the girl's night-dress because of Aphrodite."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>The acatalectic one is called the Sapphic hexadecasyllable, in which the whole third [work] of Sappho has been written, and many songs of Alcaeus also "He says to the nymphs born from the goatskin of Zeus." Simias moreover has used the hypercatalectic "the grim murder of Melanippus, the boast of the fathers-slayers," which is also called Simiac. ―</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:10">
+<p>Alcaeus also used the acatalectic pentameter "Ajax, the lineage of the king Cronion, and the best on the plain, Achilles."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:11">
+<head>Concerning the aeolic from the larger.</head>
+<p>The aeolic from the larger is composed indeed pure, and it is also composed mixed with the trochaics; however, when it is acatalectic, it rarely reaches the aeolic end in general because the aeolic being at the end is inappropriate.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:11">
+<p>There are therefore well-known in the aeolic those that are six-half-measures, which Telesilla used, "these things Artemis, O maidens, fleeing the Alpheios," and the acatalectic dimeter called Cleomachian, in which also the molossi fall upon the even places and the choriambs, for example "who broke our water-jar? I, while drinking,"</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:11">
+<p>and short-catalectic trimeters called Praxillean, which have the first as aeolic and the second as trochaic, such as those of Sappho "full indeed appeared to me the moon; and they as around an altar they stood"; but the acatalectic trimeters the Aeolians composed in two ways; for some they made from two aeolics and a trochaic, for example "at Cressae now desire thus with gentle feet to dance around the flowing altar"; others from one aeolic and two trochaics, for example "more turbulent; for to the Arcadians there is no pride."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:11">
+<p>Of the tetrameters, the most well-known is the short-catalectic called Sotadean; this, according to the three places, accepts an aeolic pair, or a trochaic, or that from an anapaest and a pyrrhic, or that from a tribrach and a trochee, or that from a long and four shorts, or that from six shorts, for example "Hera once they say Zeus the pleasure-thunderer."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:11">
+<p>And acatalectic tetrameters they composed in different ways; for either they added one trochaic as the last to three ionics—and it is called Aeolic, because Sappho used it greatly—for example "more beautiful than the soft women of Gyrinna is Mnasidika; never did I see one more clear-skinned coming from there;" (it is necessary to observe that they make the first pair even when beginning from a short, just as also in the trimeters "to tread the soft flower of the meadow") but sometimes they take the ionics alternately with the trochaics, for instead of the ionics there are times when they take paionics as the second, and instead of the six-sign trochaics there are times when they take seven-sign trochaics, for example "the moon and the Pleiades have indeed set; it is the middle of the night, and the hour is coming; but I alone am sleeping."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:12">
+<p>The ionics from the lesser are composed indeed purely, and they are also composed mixed with the [dipodic] trochaics in such a way that the one before the trochaic always becomes five-sign, that is, a third paionic, and the trochaic, when it is placed before the ionic, becomes a seven-sign [trochaic], the one called the second epitritus; and there are times when the third paionic is contracted into a palimbakkeion, and of the following trochaic the first is resolved into a tribrach; and molotti also fall upon the odd places in the ionics from the lesser, just as in those from the greater upon the even.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:12">
+<p>And indeed entire poems have been written in ionics, as for AlcaManus "One hundred saffron-robed Muses [sing] of this son of Zeus," and for Sappho "why did the swallow, daughter of Pandion, see me," and for Alcaeus many, as also this "me cowardly, me subject to the worst of all misfortunes."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:12">
+<p>Of the sizes in the meter, the most distinguished is the catalectic tetrameter, such as is this of Phrynichus the tragedian "that indeed, giving hospitality, it is said as a word, to destroy and to cut off the head with sharp bronze," and by Phrynichus the comic poet "what things are necessary for priests to purify we shall declare"; this however is called both galliambic and metroiac [and anaclastic] — later it was called anaclastic — because the younger writers wrote many things in the mother of the gods in this meter (in which they also indiscriminately accept those having third paeons and palimbakkeion and the trochaics alongside the pure ones), as these well-known examples also show "Gallae, philothyrsoi dromades of a mountain mother, by whom divine things are rattled and bronze crotala."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:12">
+<p>And in the brachycatalectic Anacreon composed entire songs "greatly indeed love has cut me as if with a bronze axe, and in winter he washed me in a ravine." Of the trimeters, the acatalectic "†a dream having shaken the Cyprus-born" is by Sappho, while by Anacreon it is formed otherwise "may it happen for me to die; for no other release from these pains would ever happen." And the catalectic "the bassarides are the revels of Dionysus."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:12">
+<p>The acatalectic ⟨dimeter in the⟩ anaclastic character is found much by Anacreon "by indeed Pythomandros I descended fleeing love"; and in the pure hephthimere Timocreon composed an entire song "a refined Sicilian man spoke to the mother."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<head>Concerning the paeonic.</head>
+<p>The paeonic has three types, the cretic and the bacchiac and the palimbacchiac; which is also unsuitable for melody-composition, but the cretic is suitable; it also accepts resolutions for those paeons that remain beautiful; and it is called cretic even by the poets themselves, as by Cratinus in Trophonius "awaken now, muse, a cretic song," then he brings on "hail indeed, muse; you have come for a long time, yet you came not before it was necessary, let it be clear; but however."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>Some of the poets practice taking those called the first paeons except for the final place, into which they take the cretic; thus indeed they compose the much-celebrated tetrameter, of which examples are from the Georgics of Aristophanes "O city beloved of Cecrops, native Attica, hail rich soil, of a good earth." (And Aristophanes has used it also in other plays and in the Sphinx "O blessed Automenes how we bless you," and Eupolis in the Colax "but I say that I provide for mortals far more and far greatest goods; these we shall demonstrate")</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>however in the Georgics Aristophanes composed 〈somewhere〉 the fourth paeon instead of the first, not observing the first † requirement, "and in the marketplace here we shall plant well a plane tree." And in the second Thesmophoriazusae he also took cretics many times in the middle of the tetrameters "neither to call upon the spiral-curled Muses nor to call the Graces into the chorus of Olympia; for they are here, as the teacher says." Simias practiced taking the most cretics in some poems, "mother O Pontian hear the delicate nymph Dori, the wave-beating depths of the seas took her," and again "for you the well-horsed well-leading spear-bearing Enyalius gave to have a keen-sighted spear."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>But he practiced composing one poem in such a way that, having resolved the two longs on either side of the cretic, he takes the one consisting of five shorts except for the last, upon which he takes the fourth paeon; — and at times he also used it upon the penultimate; — "you once across the surges of Zeus, young maiden of the fawn-skin garment." And some compose the tetrameter in another way, so that there are three called fourth paeons, and finally the cretic "to the altar go, blessed one, with a friendly mind into the strife."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>The way in which we said they used the tetrameter continuously, so as to bring a cretic after the first three paeons, this also the comic poet Theopompus used in the Paisin, from which it is also called Theopompeian, "indeed all good things have come to men from my union."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>And the meter is able to progress even up to the hexameter because it does not exceed the thirty-sign mark, and there would be a catalectic hexameter called [...] that of AlcaManus from alone amphimacs "Aphrodite indeed is not, but Eros is a rogue like how a child plays when descending upon the blossoms, which do not touch me, I am longing."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>Let it be made clear that also entire songs are composed of cretics, as also by Bacchylides "O Pericleides, I do not expect you to be ignorant of the deceits."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:13">
+<p>The bacchiac is rare, so that, if it should happen to occur anywhere, it is found for a short time, for example "the bull seems to bellow and having reached some beginning in the works he will leap forward at it."</p>
+<p>These are the things concerning the nine single-form and similar-form meters.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<head>Concerning the mixture according to antipathy.</head>
+<p>Now we shall set forth the most frequent examples of the mixture according to antipathy. The eleven-syllable meter called Sapphic is therefore epichoriambic, for example "Ornamented-throne immortal Aphrodite"; this has the first couplet trochaic, six- or seven-sign, and the second choriambic, and the close from an iamb and the indifferent; so that there are two forms concerning the fourth syllable, whether it becomes short or long. One form, "Ornamented-throne, immortal Aphrodite," is presented; the other is "but come back if ever and loving"; so that the canon is such: "short-short-long long-short-long short-long-long short-long-long long-short-long short-long-short." And it is also found in Alcaeus—and it is unclear of whom it is the discovery, even if it is called Sapphic—for example "Hail Cyllanas who rule, for you to me." They use three such lines in each strophe; then they bring the fourth, a five-syllable line, a penthemimeres choriambic, coinciding with the dactyl in the second trochaic, such as is "Mistress of spirit." This therefore is mistress of spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>This therefore is an epichoriambic from a trochaic; and from an antispastic is the called Pindaric eleven-syllable, which has the first antispastic, and the remaining parts similarly to the Sapphic, a choriambic and iambic close, for example "The Musagetas calls me to dance lead the way O renowned servant of Leto."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>An epionically from a major is a catalectic trimeter, the called Alcaic eleven-syllable, which has the first couplet iambic, either six- or seven-sign, and the second ionic from a major or the second paeonic, and the close from a trochee and the indifferent, for example "how we go to Apollo, son of great Zeus" - "Dark-hued worthy of modesty in the city." So that there are four forms of it, and such a canon: "short-long-short-long long-short-long-long short-long-long-half long-long-short-short long-short-long-long short-long-long-half short-long-short-long short-long-short-short long-long-half long-short-long-long short-long-long-half."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>A trimeter acatalectic is that which exceeds this by the last syllable, and is called the Alcaic twelve-syllable, for example "bow-armed, pure, honey-sweet-smiling Sappho," of which this is the canon: "short-long-short-long long-short-long-long short-long-short-long-half long-short-long-long short-long-short-long-long-long-long."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>A tetrameter acatalectic epionic is that which has the first as an iambic, either six-sign or seven-sign, and the second as an ionic or a second paeonic, and the third as a trochaic six-sign or seven-sign, then the close of a trochee and of the indifferent, for example "this boy to Thebes shall drive his chariot" - "Malis indeed has on the spindle a thin flax." And its canon is "short-long-short-long long-short-long-long short-long-short-long long-short-long-long short-long-long-half long-short-long-long short-long-short-long-half."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>From a smaller one, a trimeter acatalectic epionic is found in Alcaeus, which has the first as an iambic six-sign or seven-sign, and the following two as pure six-sign ionics, for example "excessive. For Apollo the Lycian" - "Ino with the sea-shaking [hands] from the breasts." And its canon is "short-long-short-long short-short-long-long short-short-long-long-half long-short-long-long short-short-long-long short-short-long-long-half."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:14">
+<p>This is when the ionic is pure; but when it is anaclastic, a six-sign or seven-sign iambic placed first makes such a thing, for example in Sappho "Andromeda indeed has a beautiful exchange" - "Sappho, why [do you seek] the very fortunate Aphrodite?"; and its canon is "short-long-short-long short-short-long-short long-short-long-long-half long-short-long-long short-short-long-short long-short-long-long-half."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<head>Concerning unconnected [verses].</head>
+<p>It also happens that they are unconnected, when two cola, not being able to be connected to one another nor having a union, are taken instead of one single line.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Archilochus was the first to make use of these; for in some places he composed from both a seven-part anapaestic and a sesquialter trochaic, that which is called ithyphallic: "Erasmonides Charilaos, your matter is laughable."</p>
+<p>But those after him did not write in the same way as he. For he made use of the cut throughout [of the seven-part] and he accepted spondees in the anapaestic colon, such as "the some were standing behind; and the many;" but those after him used the cut indifferently, as Cratinus: "farewell, O great useless-laugher, mingle with the insults, the best of all judges of our wisdom; a mother has still luckily begotten you who will make a noise with coarse garments;" (for here the third is cut in the same way as in the Archilochean [verses], but the two before it are before the syllable).</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And indeed those after Archilochus also rejected the spondees in the middle, as not considering them anapaestic, but prosodiak, that which is from an ionic and a choriambic, the ionic accepting the first as short. It can also be divided into a third anapaest, if it should begin from a spondee, such as that of Sappho "but you yourself, Calliope," being of the prosodiak type [that which is composed from an ionic and a choriambic].</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Therefore, if anyone should divide the anapaestic in this way, he will find it conforms to the prosodiak. For if it has a spondee as the first, and the following six as anapaests, by adding the two shorts of the second anapaest to the spondee you will make an ionic a minore, and the following six a choriamb. The anapaestic can be taken as a resolved ionic whether it begins from an anapaest or from a dactyl, the following six becoming a choriamb. For this reason they also begin from an iamb in the anapaestic, as Archilochus in "Erasmonides Charilaos," as the second paean is also able to be taken instead of the ionic a minore [so that the anapaestic does not become similar to the prosodiak].</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Therefore they avoid the spondees in the middle, so that the anapaestic does not become similar to the prosodiak, which consists of an ionic and a choriamb. However, someone forcing it is able, even when two spondees are following, as in Archilochus "the ones behind are standing," having made the first a molossus and taking it instead of the ionic a minore, to make the following one a choriamb, unless the contraction of the ionic, that is the molossus, happens to fall within the prosodiak.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Someone might also suggest that there is a third difference for Archilochus compared to those after him, according to which he seems to use the anapaest in the first place, "I will speak of many dearest companions, and you will be delighted hearing," — "to love although he is grim, nor to converse," which those others did not use. But it appears that he himself has not used it; for both are able to be reduced by syncope into an iamb, and the appearance of the anapaest has come about through the ionic division in each. So that only the previously mentioned two are differences for the newer poets compared to the iambist Archilochus.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>But when Cratinus says in the Archilochoi "Erasmonides Bathippus of the a-o-rho-leioi," he is ignorant of this meter because he does not imitate Archilochus's Erasmonides directly.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>This indeed is among the disconnected things in Archilochus; another thing is that from dactylic tetrapody and the same ithyphallic "you no longer bloom equally with soft skin; for it is already withering"; and the last of the tetrapody becomes so through the indifferent and cretic "and having stepped on the hard-to-tread mountains as he was in youth." This meter is very common among the newer poets, as also in Callimachus "the god who wrestled me will kiss me seven times," while in Cratinus in the Seriphioi the dactylic leading the ithyphallic is no longer acatalectic, but catalectic into a disyllable, "greetings to all you who are in much-woven Pontian Seriphos."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>A third thing in Archilochus is disconnected, from a dactylic penthemimerous and an acatalectic iambic dimeter "but the honey-sweet desire, O wretched one, masters me."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>It is also distinguished as a compound the dipenthemimerous, which is called the comic, which consists of a dactylic penthemimerous and an equal iambic; Alcaeus has used this in a poem, the beginning of which is "Or if still to the Tyrrhenian Dinnomene the bright joys are longing in Myrsinus," and Anacreon has also used it in more poems "Orsolopos indeed Ares loves the sword."</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>That which is inverted from this is called the iambelegeos; we know of no one who has used this in continuity, but sporadically: "first indeed the well-willed heavenly Themis" — "having been loosened from those by your hands, O king."</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>There is also produced a tripenthemimerous from these, which is called the Platonic, in which the two on either side are dactylic penthemimerous, and the middle one is iambic; Plato has used it in the Chantria "hail, assembly of all-wise spectators of ancient-born men."</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Inverted from this is that which is called the Pindaric, "who also, having been struck by a pure axe, begat xanthous Athanan" — "and the wise have also praised excessively the word that is not too much."</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>From the dactylic penthemimerous being taken twice, the elegiac is produced; but the second part of it always remains seven syllables, from two dactyls and a syllable, while the first part has the two feet moving, so that they become either both dactyls or spondees, or the first a dactyl and the second a spondee; or conversely the first a spondee and the second a dactyl; for this reason the second part always, by being doubled, makes it an elegiac, but the first part no longer does, unless it consists of two dactyls; for example "Nēidēs who did not become friends of the Muses" the second part having been doubled makes it an elegiac, but the first part does not; so that it becomes sometimes fourteen syllables, sometimes thirteen syllables, sometimes twelve syllables.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And of the fourteen-syllable [meter] there is one form "strike, for the ten of years is not a few." Similarly, of the twelve-syllable [meter] one is produced: "it is not the thunder of me, but of Zeus." Of the thirteen-syllable [meter] there are two forms: sometimes the first is a dactyl "Nereids who did not become friends of the Muses." Sometimes the second is [a dactyl] "to root, and crowning in a pleasant way for Paris."</p>
+<p>The elegiac must always be cut according to one of the five-part divisions; if not, it will be flawed, such as that of Callimachus "shrines, but now of Dioscurides the generation."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Another uncombined [meter] [similarly] according to the first antipathy, from an acatalectic iambic dimeter and a seven-part trochaic, that which is called Euripidean, such as is that in the Iobakchoi referred to Archilochus "honoring the festival of pure Demeter and of Kore."</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Another, shorter than this by the final syllable, is the so-called fourteen-syllable Euripidean, such as with Euripides himself "The morning star shone forth when the horsemen [appeared];" and with Callimachus "Apollo is in the chorus; I hear the lyre; and I perceived the Erotes; Aphrodite is also there."</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Another uncombined [meter] similarly according to the first antipathy, from an acatalectic trochaic dimeter and a seven-part iambic, which, if it shifts the cut, becomes a procataleptic trochaic, "for me there are beautiful things child, I had a form adorned with golden flowers, beloved Cleeis, instead of her whom I am not even all Lydia nor the most lovely."</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Of these, the second is evident from the cut that it is composed thus as has been said before, from the acatalectic trochaic dimeter and the seven-part iambic; but the first, because it has the cut before a syllable, became procataleptic, from a seven-part trochaic, "for me there are beautiful things child," and an acatalectic dimeter of "with golden flowers;" and the third from a hypercatalectic, "instead of her whom I am not even Lydia" and a brachycatalectic, "all nor the most lovely."</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>Anacreon, however, did not bring in the ithyphallic with an iambic but with a mixed choriambic toward the iambics "I asked Strattinus the lyre-maker if he would keep [it]."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>But larger than this by the final syllable is that which is called Cratinean; for it is from a mixed choriambic, which has the second as an iambic, and a seven-part trochaic: "Euie, ivy-haired lord, hail, Ekphantides said () — all things are portable, all things are daring in this chorus () — except the agreement of Xenius and Schoinionos, O Charon (). —"</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>The pure Cratinean, therefore, is such; but the comic poets have made it multi-formed. For they take the spondees that fall into the iambics and the trochaics out of order in the middle couplets, in the trochaic and the iambic. Eupolis, however, in the Astraeteutai, combined the form most disorderly; for in some places he makes such things () "men, companions, come now promise the opinion, if possible, and let nothing greater happen to be done," and in other places such things () "and I was always together with the beautiful feasts," so that the whole of it became a mixed choriambic, similar to this one of Anacreon () "I saw Simalon in a chorus having a beautiful garment," and in other places he used very disorderly forms.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And that which is double-catalectic from the catalectic antispastic dimeters, which Pherecrates, having joined them, calls a folded anapaest in the Koriannoi () "men, apply the mind to a new discovery in folded anapaests."</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And the double-catalectic from the seven-part iambics is Callimachus (, ) "to Demeter at the gate, not of these Pelasgians," which he placed before a composite one, that from a dactylic tetrapod and an ithyphallic, this one (, ) "Acrisius had the ship destroyed; this [was] the Naucratite."</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And from two ithyphallics Sappho has made () "come here, I say, Muses, leaving the golden [lyre]."</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:15">
+<p>And that from seven-part choriambics in the iambic cadence, the same poetess (), "happy you, gambler, for indeed there is a marriage for you, as you have wed. You have completed it, and you have a virgin, if you have wed;" and where she joined the word () "honey-colored and poured upon a longing face." These are the things concerning the unconnected.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<head>Concerning the multi-schematic.</head>
+<p>Those things are called multi-schematic which, according to calculation, admit no fixed number of schemes, but according to choice vary according to the poets who used them; of these, the most distinguished are these.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<p>The Priapeion, using not only the second iambic, but also the choriambic; and also the antispaston when they end the first of the whole meter in a spondee, whether it begins from an iamb, whether from a trochee, according to what is given, or whether from a spondee, as in Euphorion the Chersonesian "not profane, O initiates of the young Dionysus, and I have come, having flourished from beneficence, traveling toward Pelusium as a neighbor to the lake."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<p>Similarly also in the Glyconeia such schemes are received, as in Corinna "beautiful old age will always be for the Tanagridians of white robes. A great city has bound me, she who has a longing-voice." Thus also this "and fifty of high-flying [birds]" (). Furthermore, this woman has used even more schemes "like a spear on a horse. — while shouting. — we reached the city. — † having appeared; some nightingale is singing. — it is shaken by axes. —"</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<p>Perhaps also the comic [meter] called the epionicon was composed as multi-schematic; most of all in it there is much disorder, which has the spondees in an even space of iambic pairs, as in Eupolis in Golden Race "O most beautiful city of all those which Cleon oversees, as you were fortunate before, now you shall be more so."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<p>And the Eupolideion [meter] called the epichoriambic is multi-schematic, in which they make the trochaics receive the spondee contrary to order; — and sometimes they also make it a pure antispaston — as "he sent us home joyful one after another" (). "the prudent man of the country heard best" ().</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg001.kit-eng1:16">
+<p>And the Cratineion the unconnected, from the choriambic and trochaic, is multi-schematic. To show this, the whole parabasis in the Astrateutai of Eupolis will suffice, so that we may not now prolong by presenting examples.</p>
+<p>This much concerning the meters; concerning the poem it is to be spoken of next.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Gnomologium Epicteteum (e Stobaei libris 1-2) (development)</title>
+<author>Epictetus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0557.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,180 source words in 8 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2180"/><measure type="passages" quantity="8"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epicteti Dissertationes ab Arriano Digestae</title>
+            <editor>Heinrich Schenkl</editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1916</date>
+            </imprint>
+          </monogr>
+          <ref target="https://babel.hathitrust.org/cgi/pt?id=mdp.39015065316021&amp;view=2up&amp;seq=598">HathiTrust</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0557.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0557.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4b5c4837561faef5806687881a6148339c48ae6571345e8656d4869d4dc0a974, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8a215b760cb24309, chunks 3bc11f7d8d88ea96, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0557.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of Epictetus. A life entwined by chance resembles a winter torrent; for it is both turbulent and muddy, impassable and tyrannical, noisy and short-lived.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>A soul conversing with virtue resembles an everlasting spring; for it is both pure and undisturbed, potable and refreshing, communal and rich, harmless and indestructible.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish to be good, first believe that you are bad.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is better to err few times while admitting it and remaining prudent many times than to sin few times while saying you err many times.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Curb the passions, lest you be punished by them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Do not be so ashamed of that which comes from opinion as you avoid that which comes from truth.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish to hear well, learn to speak well; and having learned to speak well, attempt to act well, and thus you will reap the fruit of hearing well.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Examine yourself, whether you wish to be rich or to be happy. And if to be rich, know that it is neither a good thing nor entirely up to you; but if to be happy, that it is both a good thing and up to you; since the one is an opportune loan of chance, while the other is of the choice of happiness.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as when seeing a viper or a scorpion in an ivory or golden casket, you do not love it and rejoice because of the luxury of the material, but because the nature is venomous, diverting and biting, so also when you see wickedness existing in wealth and the bulk of chance, do not be dazzled by the brilliance of the material, but despise the fraud inherent in the manner.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Wealth is not of the good, luxury is of the bad, prudence is of the good. Now prudence calls toward simplicity and the acquisition of the good, while wealth calls toward luxury and the absence of prudence. It is therefore difficult to be prudent while being rich or to be rich while being prudent.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as, if you were cast or placed in a ship, you would not hasten to be its captain, […] for neither there will the ship be naturally yours nor here wealth, but everywhere the logos. Therefore, since the logos is what is natural and kindred to you, having considered this to be your own, take care of this.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Having been born among Persians, you would not have hastened to dwell in Greece, but to be happy while spending your time there; having been born in poverty, why do you hasten to be rich, rather than to be happy while remaining there?</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as it is better to be healthy while being pressed upon a small pallet than to be sick while rolling upon a wide bed, so also it is better to be cheerful while being contracted in small possessions than to be wretched while happening to be in great ones.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Not poverty produces grief, but desire; nor does wealth remove fear, but reasoning. Having acquired a disciplined reasoning, you will neither desire wealth nor blame poverty.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Neither does a horse upon fodder and mangers swell and pride itself, nor a bird upon food and a perch, but both upon excellence, the one of feet, the other of wings. And you likewise do not swell greatly upon food and shelter and simply the external possessions, but upon virtue and goodness.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Living well differs from living luxuriously; for the one arises from temperance and self-sufficiency and order and decency and simplicity, while the other from intemperance and luxury and disorder and indecency; and the end of the one is true praise, and of the other censure. If therefore you wish to live well, do not seek to be praised along with luxury.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Let the measure for you of all food and drink be the first filling of the appetite, and let the relish and pleasure be the appetite itself; and you will neither add more than is necessary nor will you need a cook, and you will be satisfied with the drink that falls by the way.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Make your meals not luxurious and gloomy, but bright and simple, so that neither may the souls be disturbed because of bodily things nor, being deceived toward bodily pleasures, become foolish, and subsequently be harmed by the bodies being immediately pampered and shortly thereafter falling sick.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Take care that you are not uplifted by the foods in the belly, but by the cheerfulness in the soul; since the former is cast away and the praise is mixed, while the latter, even if the soul be separated, remains forever pure.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>In meals remember that you receive two things, body and soul; and whatever you give to the body, you immediately pour out, but whatever you give to the soul, you preserve forever.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Do not bring anger combined with luxury at once. For luxury, having leaped upon the body, departs after not much time, but anger, having clothed itself in the soul, remains for the longest time. Therefore take care, lest being driven out by anger you insult the nobles luxuriously, but rather with simplicity feast modestly.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is shameful, while sweetening the act of swallowing with the gifts of bees, to embitter the gift of the gods, which is speech, with wickedness.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Let it be your care in meals that those serving you do not prove to be more than those being served; for it is absurd for many souls to slave for a few bellies.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is best, if even while being fed by the preparations of cooks and by nourishments you share with those who serve the present ones. But if such a thing should be difficult at the time, remember that you do not serve while being tired by those who are tired, eat while those who do not eat serve, drink while those who do not drink serve, [eat] speak while those who are silent serve, be relaxed while those who are contracted serve; and neither will you yourself, having become inflamed, persuade absurdly, nor will you work another to be savage harshly.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>To strive and to be contentious is in every way alien, and most of all in conversations over drink it is inappropriate. For neither would a drunken man teach a sober man, nor again would a drunken man be persuaded by a sober man. Where there is no end to persuasion, you expose yourself to stretching out in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>The grasshoppers are musical, but the snails are voiceless; and some rejoice when moistened, while others when oiled; then the dew summons the former and upon it they shed their skins, while again the sun, reaching its peak, awakens the latter and upon it they sing. Therefore if you wish to be a musical and harmonious man, whenever in drinking the soul is moistened by the wine, then do not allow it to become polluted while it is ahead; but whenever in gatherings it is fired by speech, then command it to decree and sing the words of justice.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Examine the person conversing with you in three ways, whether as better, or as worse, or as equal; and if better, it is necessary to listen and be persuaded by him; if worse, to persuade; if equal, to agree; and never let yourself be caught by contentious spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is better, having conceded opinion to the truth, to conquer than, having conceded truth to opinion, to be defeated.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Seeking the truth, you will not seek to conquer by every means, and having found the truth, you will possess the state of not conquering.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Truth conquers by itself, but opinion among those outside.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Freedom and slavery, the one is the name of virtue, the other of vice, but both are works of the prohairesis. But for those with whom the prohairesis does not associate, it touches neither of these; for chance is accustomed to rule the body and those things around the body that are unassociated with the prohairesis. For no one is a slave while the prohairesis exists as free.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>A bad bond of the body is chance, but of the soul it is vice. For he who has been released from the body but bound in the soul is a slave; whereas he who has been bound in the body but released in the soul is free.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>The bond of the body is released both by nature through death and by vice through possessions, but that of the soul by virtue through learning and experience and exercise.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish to live undisturbed and pleasantly, strive to have all those dwelling with you be good; and you will have them good if you educate those who are willing, and later release those who are unwilling once they have been handled. For wickedness together with slavery will flee with those who escape, while kindness and freedom will remain with those staying with you.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is better, living with one free person, to exist fearless and free than to serve with many.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>That which you avoid suffering, do not attempt to impose; if you avoid slavery, guard against serving. For by enduring to serve, you are first likely to be a slave yourself; for neither does virtue associate with vice nor freedom with slavery.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as the healthy man would not wish to be treated by those who are sick nor those dwelling with him to be sick, so neither would the free man tolerate being served by slaves or those living with him to serve.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish to be outside of slaves, release yourself from slavery; and you will be free if you are released from desire. For neither Aristides nor Epaminondas nor Lycurgus were called—the one just, the other a savior, the other a god—while being wealthy and being served; but rather because, being poor, they released Greece from slavery.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish for your house to be well-inhabited, imitate the Spartan Lycurgus. For just as he did not fence in the city with a wall, but fortified those dwelling within by virtue and throughout always kept the city free, so you also do not surround yourself with a great courtyard and raise high towers, but support those dwelling within by goodwill and faith and friendship; and nothing harmful will enter into it, nor will the whole multitude of wickedness array itself.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Do not surround your house with tablets and inscriptions, but inscribe it with temperance. For the one is a timely deception of the eyes, but the other is an innate and indelible and eternal adornment of a house.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Instead of a herd of cattle, strive to have herds of friends laughing together in your house.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as a wolf is similar to a dog, so also a flatterer and an adulterer and a parasite are similar to a friend. Take care to be vigilant, lest instead of dogs as guards you unwittingly welcome wolves.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is the effort of the unsightly to make the house be admired by whitening it with gypsum, but it is the effort of one both beauty-loving and philanthropic to make the character shine by the goodness of fellowship.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you admire small things before great things, you will be despised; but if you despise small things greatly, you will be admired.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Nothing is smaller than love of gain and love of pleasure and arrogance; nothing is better than magnanimity and openness and philanthropy and benevolence.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>No one who is a lover of money and a lover of pleasure and a lover of glory is a philanthropist, but only the beauty-lover.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as you would not wish to be shipwrecked while sailing in a great and polished and gold-rich ship, so also do not wish to be ruined while dwelling in a house of excessive size and luxury.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Epictetus. Just as a true yoke neither aligns with a true yoke nor is judged by a false one, so also the just judge neither aligns with the just nor is judged by the unjust.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as that which is straight has no need of the straight, so also the just has no need of the just.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Do not judge in another court before you yourself have been judged according to justice.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>If you wish to make your judgments just, do not recognize any of those being judged or those pleading their case, but only justice itself.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>You will err least in judgments if you yourself remain unerring in life.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is better, judging justly, to be blamed by the one unjustly condemned than, judging unjustly, to be justly censured according to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as the stone that tests gold is no longer itself tested by the gold, so also is the one who possesses the criterion.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>It is shameful for the judge to be judged by others.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Just as nothing is straighter than that which is straight, so also nothing is more just than that which is just.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Epictetus. Just as the torches at the harbors, having kindled a great flame from a few brushwoods, work a sufficient aid for the ships tossed upon the sea, so also a brilliant man in a city enduring winter, contenting himself with few things, benefits the citizens greatly.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Epictetus. Just as if you were attempting to steer a ship, you would have learned the art of steering in any case, [...] for it will be possible for you, just as you learned all of it there, so also here to steer a city in its entirety.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. If it is proposed to you to adorn the city with dedications, first dedicate to yourself the most beautiful dedication of nobility and justice and benevolence.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. You will do the greatest benefits for the city if you do not raise the roofs, but increase the souls. For it is better for great souls to dwell in small dwellings than for base slaves to nest in large houses.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Do not embellish the walls of the construction with stones from Euboea and Sparta, but rather adorn the breasts of the citizens and those who govern with the education from Greece. For cities are well governed by the thoughts of men, but not by stones and woods.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Just as, if you wished to rear lions, you would not care for the luxury of the enclosures, but for the condition of the animals; so, if you attempt to lead citizens, do not care so much for the luxury of the monuments as you take care for the courage of those who dwell within.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Just as a good horse-trainer does not feed the good horses and allow the wretched ones to starve, but rather feeds both equally, and instead corrects the latter, striving to make him equal to the former by means of a portion; so also a man who is caring and skilled in the political power of citizens attempts to make some well-disposed, and again not to let the others be utterly ruined, but he is least grudging of nourishment for both, and he educates and more vigorously corrects the one who opposes reason and law.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Just as a sheep is startled neither by a loud cry nor by a shout, so let you not be terrified by the voice of an ignorant multitude.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Just as a crowd unjustly demanding why you do not look miserable regarding your own affairs does not distress you, so let you not be disturbed by a mob unjustly making you look miserable.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. That which he contributes to the city, let him bring in upon arriving; and he will never be asked for things that he does not contribute.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg0557.tlg005.kit-eng1">
+<p>Of the same. Just as the sun does not wait for prayers and incantations in order to rise, but immediately shines and greets all, so you also do not wait for applause and noise and praises in order to do good, but willingly do good and you will be loved equally to the sun.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

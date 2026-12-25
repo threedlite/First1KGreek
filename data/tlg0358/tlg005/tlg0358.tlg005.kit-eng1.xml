@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Nicomachus of Gerasa</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0358.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 33,383 source words in 144 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="33383"/><measure type="passages" quantity="144"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+  <monogr xml:lang="lat">
+   <title>Introductio arithmetica</title>
+  <editor>
+	<persName>
+	 <name>Richard Hoche</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0358">Nicomachus of Gerasa</author>
+  <imprint>
+	<pubPlace>Leipzig</pubPlace>
+   <publisher>Teubner</publisher>
+	<date>1866</date>
+  </imprint>
+ </monogr>
+  <ref target="https://archive.org/stream/autolycidesphaer00autouoft#page/n609/mode/2up">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0358.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0358.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 cf8c162cf0c063ceb67052e7e34e2ad110d0c0279f42c191e4c0a6a137183d77, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units a4ca59e2e914caa9, chunks e8a64314315d608e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0358.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<head>ARITHMETICAL PROBLEMS.</head>
+<lg><l>α. THE DOG.</l></lg>
+<lg><l>Given any numbers in succession from the unit, to find how much the sum is.</l></lg>
+<lg><l>Let there be from the unit α in succession β, γ, δ, ε, ζ, η, θ, ι; now their number is either even or odd; let it first be odd; for it is evident that α and ι are double ε, and β and θ [are double] ε and in succession; therefore, however much the number of all is, the sum composed is that many times ε; so as ι is to the unit, the sum is to ε. Therefore that which is under ι and ε is equal to that which is under the unit and all, that is, to the total number. Let us take then the one in succession to ι, namely κ; it is evident then that κ is double ε, for it is equal to ι and α. Since therefore ι, having multiplied ε, makes the sum, if one, having multiplied κ, makes someone, the one who becomes will be double the sum. Whenever therefore we are asked, given a multitude of numbers in succession from the unit, how much the sum composed is, if their number be odd, we shall multiply the greatest by the one greater than it in succession and, having taken the half of that which becomes, we shall have the sum; similarly indeed we shall do even if the number be even; for the proof is the same:</l></lg>
+<lg><l>α β γ δ ε ζ η θ ι — κ</l></lg>
+<lg><l>α| β| γ| δ| ε| ϛ| ζ| η| θ|— ι|.</l></lg>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<p>β. How one might, by the most ready method, know accurately the quantity resulting from numbers composed from the unit and in succession, up to the point where the inquiry is made.</p>
+<p>Let him do thus: let him multiply the number, up to the point where the inquiry is made, by itself, and from that which results let him take the half; to this let him add also the half of the multiplied number, and let him know the resulting [sum] to be the composition of the numbers from the unit, up to the point where the inquiry is made. For example, let it be: that the inquiry be from the unit until 15, how much is the composition of the numbers according to the continuous; 15 by itself results in 225; the half of this is 112.5; add the half of 15, that is 7.5, they result together in 120; such is the composition of the continuous numbers from the unit until 15. ISAAC.</p>
+<p>Or also thus: let him take the half of the number up to which the inquiry is made and let him add to this the half of a unit, and let him multiply the resulting [sum] by the number of which he took the half; and let him know the resulting [sum] again to be the composition of the numbers. For example, as in the previously demonstrated number 15, the half of this is 7.5; add the half of a unit, they result in 8; multiply these by 15, they result in 120. And the discovery is also thus most certain, as it was in the former method; which was to be demonstrated. BY THE SAME.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<p>γ. To take the sum resulting from the composition of any number of numbers set out in equal excess.</p>
+<p>Do thus: take the extremes of those set out and, having added together their halves and multiplying by the number of the multitude of those set out, you will have the composition of the whole. For example, let them be 2, 4, 6, 8, 10, 12; the halves of the extremes are 7; these, being multiplied by the multitude of the set out numbers, which are 6, make 42. Again, let them be 1, 4, 7, 10, 13, 16, 19; the halves of the extremes are 10 and the multitude is 7; therefore ten times the 7s make 70; and upon the others similarly. BY THE SAME.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<p>δ. 1, 1, 1, 3, 3, 5, 5, 5, 6, 9;</p>
+<p>These ten elements, being composed, make units 31; it is said, therefore, that King Leo set these out, and sought how they might be divided in two, namely into five and five elements, and the number of each part to be equal.</p>
+<p>All those from that time until now, being ignorant of his aim and seeking so that each part of units should be 15, namely the half of the total quantity, seemed to attempt it in vain; but we, not being ignorant of his aim, since he did not propose to seek impossible things, but rather possible things, although not ready-at-hand for all, but only for those experienced in arithmetic studies, divided them in two thus: so that each part, having five elements, the first is multiplying, and the remaining are multiplied by it, as to bring together each part to units 30; and they have them thus:</p>
+<p>—is —is</p>
+<p>5, 1, 1, 3, 6; — 3, 1, 5, 5, 9;</p>
+<p>The quantity of units of one part is therefore 12, namely of the five elements being composed except the first, and being five-times-multiplied by the first they make 30; likewise also of the other part 10, and being three-times-multiplied by the first they make 30.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0358.tlg005.kit-eng1">
+<p>e. A method by which you will cleverly find, for example, a number that someone has in mind.</p>
+<p>Seeking to find how great a number is, which someone has taken in mind from 6 to 300, you shall obtain it by such a method: command the one who has the number in mind to cast out secretly from it 3, as often as it goes in, and having voiced the things remaining below 3, if indeed anything should remain, to say them to you; and upon his saying them, you take with your hand for each unit of those remaining the number 10; for example, if one unit should remain, the 10 alone, or if two, the 10 twice, that is, the 20, or if none should remain, in any case you shall take nothing; and you must guard this also in the remaining subtractions that shall happen, in which indeed no unit might remain; then command similarly to cast out from it also 5, as often as it goes in, and to say the things remaining below this, of which also for each unit take the 60, adding also that which results from this to the one previously taken, if it happens, with your hand; then command similarly the one casting out to say also the things remaining below 7; and having taken for each unit of these the 42, and having combined all those which you have, let go from the sum, as often as it is possible, 300, if indeed it goes in, and know the thing remaining below this to be the number which you seek, namely that which you are to find taken in the calculation of the seeker; it must be known however, that if nothing should remain in any subtraction, when you shall in any case take none of the aforementioned numbers, 300 is the one taken by that person.</p>
+<p>But let the things being said become clearer through an example, and let the 67 be taken by us in mind; since someone wishes to find it using the method mentioned, he commands the 3 to cast out from it as often as it fits; and while it is being cast out nine times by us, with us shouting out also the remaining unit, he takes the 0 with his hand instead of it; then also with the 5 similarly being cast out five times, taking the 40 instead of each of the three remaining units, he adds the resulting 53 to the 0 previously taken; since however, with the 6 being cast out according to the method four times, nothing remains, nor does he take anything instead of this, but from the composition alone of those, namely the 0 and the 53, that is to say from the 53, having cast out the 25, he says the remaining 28 to be undoubtedly the number which we have held in mind; not being surprised, we seek the reason for which this is found by such a method.</p>
+<p>6. To one dying, having left to 6 children, of whom 3 were male and 3 female, and having given instructions concerning the gold coins in his chest, for the first of the children, the one of the males, to place so many gold coins in the chest as there are in it, then to take 250; and for the one after him to place so many as remained, and to take 150; and for the third similarly to place so many as remained, and to take 150; and for the first of the daughters to place so many as remained, and to take 196; and for the one after her to place so many as remained, and to take 196; and for the third similarly to place so many as remained, and to take 196, so that no gold coin should thus remain, there were 472 gold coins, and one third of a gold coin, and one twelfth, and one hundred and ninety-second.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Pseudo-Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0751.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 3,295 source words in 13 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="3295"/><measure type="passages" quantity="13"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+        <monogr>
+          <author>Hippocrates (Pseudo)</author>
+          <editor>Fernand de Mély</editor>
+          <title xml:lang="fre">Les lapidaires de l'antiquité et du moyen age</title>
+          <imprint>
+            <pubPlace>Paris</pubPlace>
+            <publisher>Ernest Leroux</publisher>
+            <date>1898</date>
+          </imprint>
+          <biblScope unit="volume">2.1</biblScope>
+        </monogr>
+        <ref target="https://hdl.handle.net/2027/uc1.c3080492?urlappend=%3Bseq=215">HathiTrust</ref>
+      </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0751.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0751.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4c51472ddc58019c7f871d81a1a18b686d9e743905076092a84902299b7cfe9a, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+      <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+      <p>This pointer pattern extracts section.</p>
+      </cRefPattern>
+    </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 58d7cbb80e8ce970, chunks c81e405754767f22, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0751.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<head>INTERPRETATION CONCERNING ACTIVE STONES. OF HIPPOCRATES.</head>
+<p>The coral stone. When drunk with wine, it helps those bitten by reptiles. He who carries it in war remains unharmed; and it is a safeguard against every evil, danger, war, sea, and magicians. It melts the spleen, preserves medicines, and replenishes flesh, and he who carries it is beloved by all.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The agate stone. This, being very red, was most beneficial to those struck by scorpions, and by applying it, he helps those who are shivering. Some say that it was erotic; he who wears it as an amulet makes men and women desirable. It charms the heart and causes one not to fail in requests; and for every disease it is simply found useful.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The hematite stone. Wherever it is rubbed, it produces blood. This, having been dissolved with honey or milk, heals ophthalmic pains; being held in the hand or carried in courts of law, it effects victory, and makes the carrier graceful. And when drunk with water, it helps bites of venomous creatures.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Sapphire. To be of two kinds, to be floating, and from those where (f. 341 r.) it is dull toward the white; it is necessary that it be pure, and to be of bright green; and if you recognize that it is fine, it has the same virtue, and it heals all swellings; and to be for the blood-sufferer, that the man who has it carries it and takes away all the green; and to be good in all the illnesses of man.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Ruby. To be red like a pomegranate, and it shines in the dark and also like the sapphire, and it has the severity above all the stones; it is the best and rules over all the stones, just as Christ does all things.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Balas. It has green as if the seed of the pomegranate; not much red, nor much white; but to be pure and bright, and it appears as if the sapphire; and it has the same virtue for the dropsy, where there is excessive blood, and for pain, and it cheers much the face of the man who carries it.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Smelatron. To be a green stone and there to be no other green thing; and if one also examines the filing, the filings where they wish are well green, to be well fine; if it is also found to be rare, or graceful, it is worth more; and it has a certain virtue; wherever one carries it upon himself he brightens all his things; and if it is quick it has within it talent (f. 341 v.) and that day within it is good; and from evil foods; and if any child small or great carries it in his amulet he fears no demonic thing.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Topaz. To be a citrine stone in the color of alabaster, shining, and in appearance like the sapphire, and it has the same grace. To be good for men, wherever they wish to hold it; and if you wish to test it if it is fine in virtue, put it in a pot where it may boil, and if the water wishes to boil away, and so that where the stone is inside, the pot no longer boils, as the water when you stir and cast it.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Granaton. To be red and pure, and it has a shining color, and it is in the filing like the sapphire; and to be good because it makes a pure face for those who behold it. And wherever one begins to make a house and carries it upon himself he wishes to make a good house.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Diasethena. To be red and dark, in color like the sapphire; whoever carries it upon himself gives goodness to his body, and takes away all pains.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Diamantin. It has the color of iron, and it is pure and bright, and in the color of all pure things, the best is the diamantin, and if one puts it in a hearth and tests it with iron, it does not break. (f. 342 r.) If you wish to test it, put it upon the iron, if it be well fine, and it has the same grace. It is good for women who are pregnant; if she carries it, nothing is revealed and she is protected and among all people. Wherever one carries it into war, not even the horse falls; rather it becomes swifter; rather it breaks pieces more swiftly.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Turkezon is neither white nor green; it is in the color of a violet, and it is thick, and it does not shine, and it is not like the sapphire; with the filing it is good for all who ride horses; and they are not able to fall, nor does the horse become unsuitable. And the man who carries it fears nothing of suffering in water.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Patasta. It is in the color of the violet, which they call in Frankish "violet jota"; it is pure and shining like the sapphire; and it has such virtue; whoever carries it upon himself never becomes intoxicated.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>Kantzeotonē. It is a stone without flaw in many colors, and many configurations, and it is in the filing like the sapphire; and it has such virtue; and it grants riches, and increases good things, and gives great goodwill from all people; and he who carries it sees true dreams.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The kiotegatra. It is a white leaf toward green and it shines and it is in the filing like the sapphire; and it is good (f. 342 v.) for the pregnant woman, because by carrying it, the child is not born until its time comes, namely nine months.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The stone neuritēs, given by other names, accomplishes desire in a potion, and is used for divinations, and being placed on the bites of reptiles it is beneficial; it is similar to a green leek.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The chalcedony stone, when worn, makes the future manifest to the one carrying it, and it stops fevers, and it helps with bites.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The emerald stone, when carried, effects every grace and success; and if one being a slave carries it, he is set free; but if otherwise, he shall become an heir of many good things.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The hyacinth stone has an efficacy like that of the emerald, but even more so, it rescues the one carrying it from the surge of the sea and from sudden danger.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The spanios stone, when carried, brings many good things to the one wearing it.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The chalcedony stone, when worn, dominates all enemies. The one wearing it, placing it in some garment, gathers the matter that is lying upon it, and in a woman's presence he remains without danger.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The Babylonian stone, which is also called sardonyx, when worn, makes the wearer to be honored with great glories; but if it is applied to a wound, it heals it most quickly.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The topaz stone is similar to crystal; and when worn (f. 343 r.) it makes the wearer to have much love from all, and to be master of many good things, and he remains without danger from every evil. Being ground and drunk, it makes the mind sharp, and easy to learn and most rhetorical in words. And being drunk again, it makes those who are raging and those who rage sober and gentle.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The onyx stone is black on the outside, but white on the inside; and when worn, it effects good health and good offspring for the wearer and procures most illustrious prosperity, and it does not allow the one wearing it to be harmed in any affliction.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The perileukios stone, being drunk and worn, makes a distinguished life, and he exists as master of many affairs and possessions.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The Samian stone, being drunk, benefits the stomach, and it stops the flows of the eyes along with milk; and when held, one becomes quick to give birth.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The crystal stone, when bound around those suffering from kidney pain, heals them.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The galactites stone, which is also called anaktites and antheos. This, when worn, while speaking to enemies, they taking forgetfulness of the evils are restored as friends. Being rubbed and grated in a fold, it effects much milk, and likewise for women. Again, the one carrying it, kings are bashful (f. 343 v.) and judges and peoples, and simply he seems pleasant and extraordinary to all. It is also suitable for flows of the eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The eupetalos stone, which is also called dendrachates, being bound to the horns of oxen, at the time of the seed or even of the plowing, it effects fertility and fruitfulness for that land.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The elaphokeratites stone, which resembles a deer's horn; being rubbed and having been anointed with oil, it makes a bald man hairy. Being rubbed and drunk by both of two named persons, it makes love between them, and it preserves the loved one until old age.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The zambilampes stone, being drunk by a sterile woman, immediately makes her child-bearing, and being applied to a fruitless vine or tree, it effects fertility and fruitfulness.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The jasper stone, being sown in the fields along with the seed, effects much fruitfulness, and being burned as incense, it drives demons out of a human being, and it effects strength of the body.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The lychnites stone, being carried, saves the carrier from much danger.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The opsianos stone, being rubbed against the sight, preserves it excellently; it makes the eyes and the face beautiful, and being applied, it heals difficult ailments.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The chrysothrix stone, being worn (f. 344 r.), makes those wearing it graceful and dignified, and pleasant to all and worthy of honor.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The magnes stone, which is also called magnes; this has the power through the air to draw iron toward itself; for if someone secretly places it under the bed, if the woman is pure and a non-participant in impurity, she is turned to sleep and stretches out her hands toward the man and is entwined. If however she is possessed by impure and foreign desires, having lost sleep, she falls from the bed. But if two sisters wear this, it delivers them from all strife and contention, and instills concord. Being worn also against the chest with a ripened fruit of the peony, it is most advantageous for charming and persuading a people.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The siderites stone, being rubbed and being applied, heals bites of reptiles. Some say that he who wears it remains unharmed even if all reptiles and wild beasts move against him. They also say that being drunk, this makes the man prophetic; and being bound around, it makes a sterile woman child-bearing.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The ophites stone was an antidote for scorpions and snakes and produces sharpness of vision and stops headache and cleanses heaviness of hearing (f. 344 v.); and being drunk, it incites sexual desires; and being burned as incense, it drives away reptiles.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The corsites stone, being drunk with honey, cleanses the internals and benefits those suffering from dropsy and those who have been poisoned and bites of reptiles and dogs.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The agate stone. This, being smoked, drives away reptiles; being smelled, it benefits those subdued by the sacred disease. Being burned as incense, it benefits women who suffer from hemorrhage. Being drunk, it benefits discharges and saliva. Being applied as a poultice, it treats headache. Being drunk, it benefits against pain. Being dissolved with wine, it benefits against toothache. Similarly with wine against pain of the eyes. Being placed with wine against an abscess; being worn as an amulet and being drunk and being burned as incense, it benefits against chills. Reptiles and all sorts of plots[…] Being drunk by the woman during her purification, it effects conception; and being sprinkled upon fruitless trees and vines, it effects them. Being drunk with wine, it cleanses the internals from all filth and pain. 〈 Against 〉 all hemorrhage. Having burned the stone, shake it in oil, and apply it, and it will be healed. Some say that this is the coral stone.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0751.tlg005.kit-eng1">
+<p>The dendrites stone. This is as a tree-like (f. 345 r.) plant turned to stone, not growing on land, but in the floor of the sea, a stone red in color. It has a drying power and a moderately astringent one. Therefore, being drunk, it is suitable for those with blood-spitting and those with dysentery. Being carried, then, with some grass in a deer-skin, for the one carrying it, every gate will be opened to him; and he will loosen bonds and locks; wild beasts submit to him, and he will be pleasing and loved by all men, and whatever he wishes he will find, and his will shall be accomplished for him; for he who has securely closed the mouth of the tree-cutter brings the sewn botanical, and having approached, he loosens the locks; he who succeeds in this will do things that are not to be spoken of, as being of a most divine nature.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>16 works (development)</title>
+<author>Theophrastus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 196,804 source words in 777 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="196804"/><measure type="passages" quantity="777"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Theophrastus</author>
+<title xml:lang="lat">Theophrasti Eresii Opera, Quae Supersunt, Omnia.</title>
+<editor>
+<persName><name>Friedrich Wimmer</name></persName>
+</editor>
+<imprint>
+<pubPlace>Paris</pubPlace>
+<publisher>A.F. Didot</publisher>
+<date type="printing">1866</date>
+</imprint>
+<biblScope unit="volume" />
+</monogr>
+ <ref target="https://hdl.handle.net/2027/uiug.30112023840660?urlappend=%3Bseq=400">HathiTrust</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0093.tlg010x01.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0093.tlg010x01.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 78adabb6c176500e08d00ab72b8bf3347e823fa005d522554a7abad048b1fa05, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+ <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts chapter and section</p>
+</cRefPattern>
+ <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts chapter</p>
+ </cRefPattern>
+</refsDecl>
+
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 7640f2a8c0b278f4, chunks 25fc88f72305fa6d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div n="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:1">
+<p>Odors are entirely from a mixture, just as juices are; for everything unmixed is unordered, just as that which is without juice is, which is why the simple things are also unordered, such as water, air, fire. Earth however has odor most of all or alone, which is why it is most mixed. Of odors, some are as if formless and watery, just as in the case of juices, and others have certain forms. The forms seem indeed to follow those of the juices, yet they do not all have the same names, as we have mentioned previously, nor are they entirely so distinguished by forms as the juices are, but rather as by genera, since some are sweet-smelling and others are foul-smelling.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:1">
+<p>Concerning fragrance and foulness, the forms are no longer named, even though there are great differences among them between the sweet and the bitter, but odor is called pungent and strong and soft and sweet and heavy; some of these are common to those and to the foul-smelling. The general one, and as if in all things decaying, is putrescence. For everything rotting is foul-smelling, unless someone calls the sharpness of wine putrescence because of the similarity of the decay.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:1">
+<p>In all things there is the foulness of the putrid, both in plants and in animals and in the inanimate; and in all decaying things whose composition is not immediately from such matter, for some have also the odor of the matter, yet this does not follow in all cases. For many things from putrid things are not foul-smelling, as for instance the mushrooms growing from dung; but those growing and composed from rotting are foul-smelling. Sweet-smelling, therefore, to speak simply, are those that are cooked and delicate and least earthy; for the odor is in the breath; whereas the opposites are clearly foul-smelling. Many things, just as among the sweet, exhibit a certain bitterness, and among the fragrant, a heaviness in the odors.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:2">
+<p>Now each thing has its own odor, both animals and plants and those of the inanimate things that are odorous; but many things do not seem to us because we have, as it were, the weakest sense of this. For since among other things even those appearing completely odorless give some odor, such as the barley from Kedropolios to the oxen, which they do not eat because of the foul smell. And to us also the odors of those animals that seem odorous escape us. As for sweet-smelling things, therefore, nothing seems to be pleasing in itself, as it were, but only those things pertaining to nourishment and enjoyment. Some things seem to be pained by odors and by sweet smells, if what is said about vultures and beetles is true. This is evident as being through a nature in them that is opposite. And as for each thing, one must take account at once of the composition of each and the power of the odor to be perceived.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:2">
+<p>Now some of the sweet-smelling things are among the foods, such as those of the heights-growing trees and pears and apples; for these are pleasant without being offered, and more so, as it were. Nevertheless, if we are to distinguish simply, some are in themselves and some are by chance; those of the juices and of the food are by chance, while those such as the flowers are in themselves. And all sweet-smelling things, as was also previously examined, are pungent and harsh and slightly bitter. Some of the sweet-smelling things are also foul-smelling, such as the fig called Egyptian, being sweet, and if not everywhere but in some places. And the broom exhibits a certain foul smell upon chewing, while being sweet; but it makes the urine sweet-smelling.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:2">
+<p>Since however of the smells some are in plants and in the parts of these, such as threads, leaves, barks, fruits, resins, and others as we have explained are in animals and in the inanimate, it is evident that these each receive a concoction in their respective environments; and the sweet-smelling and foul-smelling follow according to their respective natures, and the concoction according to the respective heat. But in the inanimate, they are produced and are transformed by the simple powers, just as the juices.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>As for those which are produced according to art and invention, it is necessary to attempt to speak about these, just as also about the concoctions. In both, it is clear that our reference is always toward the better; for every art aims at this. There are therefore some smells among the unmixed with which they attempt to make preparations cooperate, just as with the well-flavored ones among the juices. However, if one is to speak simply, the majority are in mixture, and thus those [...] are to be taken as two in kind, wet and dry; but they are made in three ways, when either like is joined to like, or differing to differing—wet to wet, dry to dry, or wet to dry.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>For from these two are both the genesis of concoctions and of smells; for instance, those who put together aromatics and perfumes do so dry to dry; while those who mix ointments, or by pouring in wine, do so wet to wet. The third, which is also the most common, is as the perfumers do, dry to wet; for the composition of every ointment and unguent is this. It is necessary to know which things are well-mixed with which things and which things cooperate with which things in the making of one, just as with the juices. For there also those who mix and those who flavor seek this same thing. These therefore are the things in which and through which the arts produce their ends.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>Some things are mixed for the sake of the smell itself and toward this sensation, and others as if wishing to sweeten the taste, such as those who pour perfumes into wines or put in aromatics. For the sensations, being close, produce a certain enjoyment of one another, whence also they seek fragrances for the tastables themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>Someone might perhaps be perplexed as to why perfume and other fragrant things sweeten wines, but in the case of foods they do nothing but spoil everything, both raw and cooked. The cause is to be understood as this: it happens that from dry things their own juice is removed because of the strength, and at the same time its own nature, being harsh and bitter, appears; for everything fragrant is such, and it is more evident in those that have been crushed because of the pressing and cutting and also because of the passage of time.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>It does neither of these to wine; for the juice is strongest and more prone to not be dominated, and it does not spend time with anything in taste but only as much as it touches, so that the sweet is given to the sensation, but the bitter and harsh in taste does not appear but happens to be, as if the smell becomes a sweetener to the drink; for to the sweet, which lacks it most of all, and to the others as if one had been made from both through the mixing. For wine, as was also mentioned before, is apt to receive smells.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>It also has this characteristic: why some flowers and garlands, being weaker in smells, smell from afar, but the iris and the spikenard and other fragrant things among the dry are stronger from nearby; and some indeed when brought near, some others require also rubbing and dividing, and some also heating, such as myrrh and frankincense and everything that is incense.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:3">
+<p>The cause is that in the case of flowers, that which produces the smell is on the surface, as if being superficial and not having depth, whereas in the case of roots and all solid things it is in the depth, while the outer parts have been dried and thickened; therefore they release the exhalations from afar, while others need, for example, an opening of the pores, whence, being divided and cut, they are all more fragrant, while flowers are more foul-smelling when rubbed; for some reveal their own [scent] while others take on that of another. But frankincense and myrrh, having an even denser nature, require a gentle heating which, by warming them little by little, will produce the volatilization. For if someone cuts or rubs these, they will perceive a smell, but not equally pleasant nor fragrant. Of these, therefore, such are some of the causes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>As for perfumes, their composition and preparation are as it were for the storage of smells in their entirety; for this reason they are placed in oil; for this is the most long-lasting and at the same time most suitable for the use. Since by nature it is the least receptive of smell because of the density and the fattiness, and of these the fattest is as it were the almond oil; but the sesame oil and that from olives [are] most [so].</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>They use most of all that from the Egyptian and Syrian almond, for it is the least fatty; since they also use most of all that from olives, the raw-pressed of the first quality; for it seems to be the most slippery and the thinnest; and this new and not old; for that which is unused for over a year has become thicker and fattier. Such oil, therefore, is the most appropriate, for it is the most slippery. Some say also in the ointment that from bitter almonds; many are produced around Cilicia and they make ointment from them.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>And they say that it also is appropriate for the most precious of the ointments, just as that from the acorn and this also. And their shells, when cast into the oil, make it fragrant; since so also do those of the bitter ones.* But already, how is it not contradictory that they seek at once that which is least fragrant, just as the raw-pressed from the inferior ones, and at once to make it in these? For that of the almonds has a pungency; unless, perhaps, the oil when boiled becomes bad. These things, therefore, must be examined.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>And they use aromatics for everything, some by adding them to the oil and others by producing the scent from these. For everything is prepared to receive the scent more readily, just as wool is for dyeing. It is prepared with the weaker of the aromatics, since they later cast in from whichever source they wish to obtain the scent; for that which is cast in last always prevails, even if it be less; for example, if a mina of myrrh be cast into a bowl and later two drachmae of cinnamon be cast in, the two drachmae of cinnamon prevail.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>Someone might perhaps wonder this and also why aromatics cast in beforehand make the oil more receptive to scent; for that which receives must be scentless, and that which has been seized by another is not scentless, so that it ought to be less receptive. The cause of both or of all is the same. For being dry, the fat draws toward itself and takes up, which is why it also extracts the consistency; but having become thin and the fat having been removed, in which also the inherent scent is most present, it became more receptive to that which is applied because it does not oppose it.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>The scent from the aromatics is moreover weak, as if it has been consumed by the fat, and it is still held by this because it fills the pores. So that, according to reason, even if that which is added is less, it prevails over the scent of this; for it falls upon that which is weakest and more receptive. According to reason, there is also the long duration in each and the resilience toward heating and other such things. For the most receptive is, for example, that of the mastic and the longest lasting, and for the same cause; for that which receives the most becomes most like one thing and innate; for such a thing is always most enduring, why it is also most impassive when being heated.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:4">
+<p>Likewise also of the others, the sesame oil because of the fattiness; and when being heated it smells of sesame as if it were being dissolved. The natures and powers of the oils are therefore such.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>All aromatics almost, and fragrant ones except for the flowers, are dry and warm and astringent and pungent. And those having some bitterness, as we have mentioned before, such as iris, myrrh, frankincense, and to speak simply also the perfumes. The most common of the powers are the astringent and the warming, which indeed they also effect.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>They are all therefore digested when being heated, but some take the primary scents cold and unheated. And it is like how, as with the flowers, those that are cold-dyed and those that are heat-dyed have a similar condition regarding the scents. The digestion of all, both for the digestion and for the primary scents, occurs with the vessels placed in water and not by using the fire itself; this is because the heat must be mild, and there would be much loss if one used the flame, and moreover it would smell of burning.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>Those that receive the primary scents while being heated produce less residue than those that receive them cold, because those that are pre-heated, some smell sweet with wine and some with water; for it drinks up less; whereas those that are cold, being dry, produce more, just as with cut iris. For they say that when the jar takes a medimnos and two hemihekta of cut dry iris, it produces much residue, but if one heats it moderately, it leaves as much as two choes, and for most, less.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>The better iris-perfume is produced if the iris is dry and unheated; for the power is more intense than if it were heated and being heated. It also happens that it is more likely to be pressed out from those that have been pre-heated because it accepts less and draws into itself; and those who infuse do not leave the aromatics for a long time but remove them so that they do not drink up too much.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>To each of the myrrh-perfumes they add the appropriate aromatics, for example, into the cyprus-perfume they put cardamom and aspalathos, having pre-heated them for the sweet scent. Into the rose-perfume they put shoine, aspalathos, and calamus; the pre-heating is similarly done. And to the others always those that are fitting. Into the rose-perfume many also add salts, and this specifically apart from the others, which is why the most residue is produced; for two medimnoi are mixed into the jar.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:5">
+<p>As for the cyprus-perfume, the process is similar to that of the rose-perfume; except that if someone does not quickly remove and press it, a coming putrefaction destroys the perfumes because of the foul smell; for it produces putrefaction while remaining moist. The process of the apple-perfume is also similar; for after oil has been infused, they put the apples into cold [oil], then they remove them again before they turn black in all the infusions; for when they turn black, there is putrefaction because of the remaining moisture, just as with the cyprus-perfume.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:6">
+<p>All perfumes are composed, some from flowers, some from leaves, some from twigs, some from roots, some from woods, some from fruit, and some from resins. All are, so to speak, mixtures. From flowers, for example, the rose-perfume and the white-lily-perfume. And the souse-perfume; for this also is from lilies; furthermore the sio-symbrinon-perfume and the herpyllinon-perfume and the cyprus-perfume and along with these the crocus-perfume; the best of which is in Aegina and Cilicia. From leaves, for example, both the myrrh-perfume and the oinanthon-perfume; this grows in Cyprus, is mountainous and very fragrant; but from that in Greece it is not produced because of the lack of fragrance.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:6">
+<p>From roots, both the iris-perfume and the nard-perfume and the amaraki-perfume from costus; for they name the root as this. The Eretrian ointment is from cyperus. Cyperus is brought from the Cyclades. From wood is that called phoenix; for they put in the thing named the spathe after drying it. From fruits, both the apple-perfume and the myrtle-perfume and the laurel-perfume; the Egyptian one is from many things, both from cinnamon and from myrrh and from others.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:6">
+<p>Furthermore, from more than these is the megaleion; for from cinnamon […] and from the cut myrrh oil flows; for it is called stakte because of the dripping in small amounts. Some say that this alone is simple and uncompounded of the perfumes, while all others are compounded, though some from many things and some from fewer, and the iris-perfume from the fewest. Thus some speak, but others say that the process of the stakte is such: when they have cut and melted the myrrh in olive oil over a gentle fire, to pour on warm water; then the myrrh and the oil settle to the bottom like silt; and when this happens, to remove the water and to press out the sediment with instruments.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:6">
+<p>The megaleion is composed of burnt resin and mastica oil; and cinnamon, cinnamon-bark, and myrrh are mixed in. The greatest amount of business is concerning the megaleion and the aegyptium, for they are a mixture of the most things and are most luxurious. For the megaleion, the oil is also boiled for ten days and ten nights, then in this way the resin and the other things are thrown in; for it is more receptive having been boiled. The useful amarakinon is composed from the best perfumes without amarakon; the perfumers do not use this alone of the perfumes, nor for a single perfume, but the name is somewhat false.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:6">
+<p>They make some colorless and some colored. They color the amarakinon, the rhodion, and the megaleion, while of the luxurious ones they leave colorless the aegyptium, the melinon, and the kypros, and all the cheap ones; these are colorless because they wish the aegyptium and the kypros to be white, and for the melinon the color of apples, and for the cheap ones it is not profitable to add color. They color the red ones with anchousa, and the amarakinon with that which is called chroma; this is rhizion which they bring from Syria.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:7">
+<p>It seems that not only the scents but also the pungencies and the heats of some cooperate toward the flavors, which is why some, mixing such things into wines, produce a sting as it were. Myrrh is hot and biting along with astringency, and it also has bitterness. Cinnamon-bark has a certain moderate pungency along with heat. Costus is similar. Cassia exceeds these in heat and pungency and astringency. Iris is also hot and astringent, and being young it is excessively bitter and removes the color of those working with it. Cardamom is also biting along with heat. Of balsam, the juice and the fruit are more potent toward both these, but the wood is weaker.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:7">
+<p>Now the shoine is more biting than the calamus and hotter, but both are equally astringent. Of these, the cyperus is more astringent. The fragrant aspalathos also is astringent. Nard is biting along with heat. The maron and the color that is mixed into the amarakinon are warming. And the rhizome of the anchusa cooperates toward the color of the rhodion and of the iris.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:7">
+<p>Now, being young, some of the aromatics have powers immediately heavy and pungent, but as they age until their peak they become sweet, and then they dissolve again. For example, the iris reaches its peak for work three years after collection. The maron, two years. Myrrh remains for ten years having become better. Similarly to these is the duration of the peak of cinnamon and of costus and of cassia. Shoine and calamus decline quickly. Of the flowers, those that are immediately green have their powers as the rose does, but those that have been dried as the crocus and the melilot; for while green they are more moist.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:7">
+<p>Therefore, the natures and powers of the aromatics are to be observed from these things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:8">
+<p>It seems that the megaleion is anti-inflammatory for every wound; but the rhodion is best for the ears. These are not without reason. For the composition of the former is from burnt resin as was mentioned and cassia and cinnamon and myrrh, and all these are astringent and drying. The rhodion is good for the ears because its production is in salt-marshes; for it removes dryness and warms because of the salts; which is why salt-samphire is also good. But the matter of strangury requires a discussion; for they say that mao lista helps this as well. The cause might be that everything that is about to be discharged must first dissolve that which is to be discharged; this is what the salts do, and the fragrance provided the impulse.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:8">
+<p>Why then does the orris not make it fragrant, but does produce the impulse? Is it because it is astringent and brings together the pores so as to close and obstruct the passage? But it is also a loosener of the belly both because of the heat and because it constricts the pores leading to the bladder; for when these are closed, the flow is toward the belly. The whole thing is medicinal, both the orris and other perfumes. The cause of all this, to speak generally, lies in the powers mentioned, namely that they are astringent and warming; for such aromatics are medicinal. These things, therefore, are outside the art.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:9">
+<p>Mixing and blending is not a fixed thing regarding aromatics, so that from the same ingredients useful and similar results always occur, whereas other results happen because of the irregularity of the powers in the aromatics. The causes of the irregularity are many. One, as is the case with other fruits, is the condition of the year; for this makes the powers sometimes stronger and sometimes weaker. Another is in the collection, whether it precedes the peak or follows it; for this also differs not a little. A third is after the collection, how much time is required for the peak, as was examined; for here too there is the preceding and the following;</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:9">
+<p>now, the matter of the years is not within our power, except in knowing which ones have stronger and weaker powers; but the matters regarding the peaks of both the collection and after the collection are within our power, for the one who knows is very likely to succeed. The production and composition of perfumes, therefore, is from these things. Very long-lasting are the Egyptian, the orris, the amarakion, and the nard; but most of all the styrax, for it remains for any length of time. A certain perfume-seller said that there had remained with him Egyptian for eight years, and orris for twenty, and that it still remains being better than those at their peak. This, therefore, is the longevity in these things.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:9">
+<p>All the floral ones are weak. It happens for the floral ones to reach their peak as a whole after two months, and to change for the worse once a year has passed and the time in which the flower takes its peak has overtaken them. Proportionally to the weakness, they are also more easily evaporated and overall more breathable; but those from the roots and the others are more long-lasting; for the scent is greater and stronger and more substantial.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:9">
+<p>The perfumes are destroyed by warm weather and place, and by the sun if they be placed in it; therefore also the perfume-sellers seek houses that are upper-story and not facing the sun but rather most of all facing south; for the sun and the heat remove the scents and overall depart from the nature more so than the cold; but the cold and the frost, even if they make them less scented because of the contraction, yet do not remove the power completely. For the bad decay occurs, as with wines and other juices, by the removal of the proper heat.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:9">
+<p>Therefore also they pour them into leaden vessels and seek alabastra of such stone; for both lead and such stone are cold and dense; and most of all such is best for perfumes. Thus by both they preserve them, both by the cold and by the dense, so that the scent neither passes out nor overall admits anything. For also the breath destroys, as does that which comes from outside and is foreign; since spirits also destroy and consume the scents, as was stated, and likewise those that are not natural.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>Headache-inducing among the luxurious are the amarakion and the nardine and the megaleion, and among the inexpensive overall most of them, especially the daphnine. Very light are the rhodine and the cyprus, which also seem to suit men most of all, and in addition to these the lily; but for women the stakte and the megaleion and the Egyptian and the amarakion and the nardine; for because of the strength and the thickness they are not easily evaporated nor easily removed; for they seek longevity.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>Since some are weak and some are strong and stronger—those from the roots and the others previously mentioned—for this reason those that are floral are more fragrant when not rubbed, while those from the roots and the remaining ones are [more fragrant] when rubbed; for the former are breathed through and at the same time, being heated by the rubbing, they escape and are altered, whereas the latter, because of their strength, as if through some pores opened by the rubbing, the scent is made more apparent.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>This also happens with the roots themselves and generally with the solid ones, as was explained. But in the case of the flowers it is the opposite, so that each has followed its origin. Those from myrrh are most fragrant by both ways; for it mixes more readily and the heat of the rubbing is not an alien thing but a certain softness; for myrrh seeks a certain heating. Simply, everything that is highly scented—whether fragrant, or foul, or sharp, or whatever it happens to be—becomes more apparent when moved; for then, as if by activity, it mixes more with the air. Of the perfumes, the Egyptian and the stakte and if anything else is highly scented, they are sweeter when mixed with fragrant wine; for their heaviness is removed; since myrrh itself, for the purpose of evaporation, having been moistened in the sweet, as was explained previously.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>To those observing the powers, it would seem absurd what happens with the rhodine; for being the lightest and weakest, it obliterates the scents of others when they are smelled; therefore also the perfume-sellers rub this on those who hesitate and do not buy from them, so that they may not perceive those from others. The cause is that, being the finest and most pleasing to the sense because of its lightness, it penetrates most thoroughly and fills the pores, so that the sense, being seized and full, is unable to judge.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>For there are two, perhaps three, ways that prevent judgment. One is that which has now been mentioned; another is that from the strong ones, as if intoxicating the sense and making it heavy. A third is when the better one is perceived first; for it is not easy for the worse to enter afterward; for the sense does not accept it, just as it does not with those that are thick and generally those according to nourishment.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>The rose and the compound scent seem to overpower; for when the flower is in bloom, the compounds become rose-scented, and when they are opened, they emit this one alone and most of all. But it ceases quickly and ends because of the weakness and fineness by which it also emits more than the others; for being fine, the exhalation is thin and, having been gathered by the closure, it precedes the remaining ones and is distributed everywhere. Because of this same thing, this also vanishes quickly and is again overcome; for that which is fine and soft is weak.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>Some make this so also with wines, so that having been placed before, they obliterate the pleasure of others. Others make it so that they do not easily accept others, just as the Erythraean is, being some kind of salty and soft. As for the cause, one must try to derive it from similar things; but the rhodine has this as its own characteristic, as has been mentioned almost and a little before; for all other things or most of them cause headache, but this, as was said, is a solvent of heaviness and pain and that which comes from myrrhes.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>And the cause is clear through those things mentioned previously, since it prevails and penetrates everywhere. For all other things that cause headache are heavy because they are composed from such things, some from roots and some from herbs; but this is light both in scent and in heat, proportionate for digesting and opening the pores. For indeed the pains of the head are either from being dampened or from being affected by vapors, so that one must either secrete or digest or remove.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:10">
+<p>For heat is useful for all things, both for removal and even more for the purpose of thinning and opening the pores, to which the fact of being made in salt contributes; for salts indeed cut through and penetrate. The pleasant fragrance also creates a certain impulse toward movement. It also seems to be good for fatigues, being proportionate in heat and in lightness and in penetration toward the internal pores; and as some say, copper is not less so than this; for the scent is soft and pleasing to the skin, and that of this as well. And these things and those similar to these are as if they were specific.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>As for the rose, its mixtures, if they happen to be combined both in fragrances and in juices, have a certain utility: some removing heaviness and strength, some producing a certain fragrance, and some producing sweetness, just as also in the case of wines. For indeed that which is given in Thasos in the prytaneion, which seems quite marvelous in its pleasure, is seasoned; for they throw into the ceramic vessel stacte having roasted honey, so that the wine takes the fragrance from the former and the sweetness from the stacte.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>This happens also according to the mixtures of wines; for example, if someone mixes a harsh and fragrant one with a soft and scentless one, as the Heracleote and the Erythraean, the one providing softness and the other fragrance; for it happens that they simultaneously annihilate the bad qualities of one another by the softness of the other. Many other mixtures the experienced ones say and know. This also seems reasonable in the case of fragrances and in the case of colors if one takes the fitting mixtures. This, therefore, is specific to the rose.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>But the common problem regarding all is why it seems most pleasant from the wrist, which is why the perfume-sellers scent this part. The cause is to be taken from the opposite: that the heat exudes and alters; and the sensation is already quicker when the perfumes are mixed with the skin.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>It is questioned why those not accustomed to being scented are more offended than those who are continuously scented; for one might say that these are impressions and not truths because of not being accustomed. But if it seems true that the one, for instance, is mixed with more other fragrances by which it is dimmed, being mixed together and the skin as well, while the other, as if pure, receives the scent and reveals itself to the sensation by lasting longer. One might also take it the opposite way: that because of the unfamiliarity it is received less, and being mixed more slowly it offends for a longer time. And this is less likely and not openly admitted.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>And those that are strongest in scents, such as megaleion, aegyptium, and amarakinon, cling most to the skin and head and others, and remain for the longest time. But those that are weak and not very fragrant, having a hollow breath, make the exhalation and the disappearance rapid, as is the case with both the rhodineon and the kypros.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:11">
+<p>Some, even into the next day, smell no worse, provided that any heaviness has been breathed out. But some are more lasting overall, such as nardos and irineon, and most of all those that are strongest. And some in the baths and through washing somehow preserve the scent or do not become foul; but those that become foul make a greater stench of the sweats themselves, as if some putrefaction or decay were occurring. And let it be said thus far concerning both the making and the power of perfumes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:12">
+<p>But concerning the mixing of dry substances, from which the powders and compositions [come], it does not yet seek the mixing of certain specified things, but by however much more and more diversely one mixes, by that much the scent is more brilliant and sweeter, as is also the case with the available aromatics themselves; for mixing everything into the same [vessel] they use them. In these things they seek and hasten so that there may be not the scent of one but a certain common scent of all. Therefore, opening [the vessel] after some days, they always remove that which has exuded and mix the strong ones in smaller proportions, as [...] while others they do not mix at all, such as the erysiskeptron, about which it was just spoken.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:12">
+<p>They moisten them, putting them together with fragrant wine; it seems therefore to be useful for fragrances if even the perfumers use it. The compositions remain for a long time. The use of some of these is for the scent of garments, and that of the perfumes for the bedding so that it may come into contact with the skin; for this adheres more and more persistently, and they do this as if in place of that. Those previously put them in, moistening them with fragrant wine so that the scent might be removed, and some also raised them, mixing them with honey-wine and wine, and some with honey-wine itself. For all these two things cooperate toward fragrance. The compositions remain. It is evident from these things, which was also examined previously, that the dry things are more fragrant when mixed with one another in their scents.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:12">
+<p>Rationally, the medicinal oils are so because of the power of the aromatics; for the aromatics are such. The poultices and those things which some call emollients demonstrate what powers are shown, dispersing both swellings and protrusions and other things more extensively than those according to the body, superficially indeed but also those in depth; for if anyone applies a poultice to the hypochondria and the chest, they immediately give off fragrant scents along with the belchings.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:12">
+<p>Some also lead to urination, making them be expelled. Still greater than this is that if anyone applies a poultice from the head, it gives the scent into the urine from the aromatics. Since the iris, as was mentioned, also moves the belly. All these things it does, as has been said many times, because those things which are by nature harsh and slightly bitter are warming and facilitate the pores. For being cutting and warming and being able to be astringent and warm at the same time, it is able to lead out and expel and to alter and change the whole.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:13">
+<p>The scents of animals occur according to their own natures; for to each there is some scent proper to its constitution. These are pleasant and clean during the peaks and when they are in good condition, and even more pleasant when they are soft and young. But they are most abundant and most foul around the genitals and generally in bodies that are wasting away and sick; therefore goats and deer and hares and others smell most then.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:13">
+<p>It is marvelous and peculiar the sympathy of the goats when the time for the rut arrives. The cause is clearly that some power or moisture remains in the skin from which the rut arises while they are alive; therefore, when this is moved and warmed by the air, it is reasonable that the skins smell to the extent that it affects them. Therefore, as a first cause, the constitution is responsible; for then even those who do not rut smell, and the sterile, and the she-goats generally. The rut then contributes a great part, but the constitution becomes the cause in itself.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:13">
+<p>A similar sympathy occurs in some way also in other things; for wine seems to bloom together with the grape, and garlic and onions smell most pungently then when those in the earth sprout; except that the onion happens to sprout together with them. Generally, all rhizomes and tubers not dried up are moved according to the sprouting seasons; for the inherent power within them is moved. The most marvelous of such things is that which happens to the fat of the bear, since it rises together with the buds and fills the vessels.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1">
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>Why then does Democritus attribute the juices to taste, but not similarly the smells and the colors to the underlying senses? For it was necessary from the shapes. Or is this perhaps common to all? For all, some solely and some primarily, speak of these passions and differences, as in colors white and black, and in juices sweet and bitter, but not so in smells; for there is nothing except the fragrant and the foul-smelling. Nor in things touched; for the underlying things are immediately more numerous: hard, soft, rough, smooth.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>But rather in sounds, acute and grave. Furthermore, some are mixed and some are unmixed. Some juices are unmixed because they are not divided so as to become one from both, such as water, oil, phlegm, blood, generally everything that thickens or that separates, such as vinegar and milk. For that which is mixed by pressure and rubbing is another kind. In another way, those that are not well-mixed are so because of use or even while corrupting one another, such as the sea and the brackish and bitter waters [do to] wines and drinks if someone does not immediately use them.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>As for smells, those that are thus unmixed are more numerous, and so that generally the foul-smelling [combine] with the foul-smelling. As for whether it is better to find a result from both, if it is not impossible, all [tend] as it were toward everything fragrant in such a power. But where in some cases it perhaps makes it worse, in others it makes it better, as is the case with perfumes; for some remove the unmixed and harsh [qualities], and some soften and as it were dilute the smells. In dry things, all are mixed with all.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>For the mixtures are better by as much as they are of more [ingredients]. And the mixing of wine, and certain ointments and incense, also make them more fragrant, just as is the case with myrrh. And it seems that ointment sweetens wines, which is why some in the art of winemaking mix them and others drink them thus poured in. It is not unreasonable that, being close to one another and in the same substrates, the senses have a certain communion; for as for everything, no substance is without smell nor any smell without substance; this is because none [exists] from that which does not have substance.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>It also happens that smells change together with the substances, as is the case both with wine and with certain fruits; and in some cases even in the bloom first, as with the grape-clusters; but that of ointments only at the peak and as it were at decay. In the seasonal times, all are shifted, as it were, and most especially the weakest ones, while those of flowers [change] according to the time when the flower blooms.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>They make compositions from the aromatics; having crushed many and mixed them into one, they close them in a casket, then opening after some days, they remove that which seems to smell most strongly, and again and again leaving time so that nothing may smell out. The garments placed in these take on a marvelous smell. The ointment of the Egyptian balsam itself does not breathe out very much, but when mixed it makes the others better, most especially the iris […]</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>In the Red Sea, within the stones that are broken, there appear to be embedded small fish and shrimp and other small animals called […]</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg0093.tlg010x01.kit-eng1:14">
+<p>It is said at Athens that into these a hollow bronze [vessel] is thrown, and similarly iron, both red and white. There is to be some reason regarding the more bitter one; they are thrown together not for the sake of size but because of the bitterness […]</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

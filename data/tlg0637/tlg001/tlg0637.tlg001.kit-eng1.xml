@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Socraticorum Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0637.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 7,699 source words in 42 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="7699"/><measure type="passages" quantity="42"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/616/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0637.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0637.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 8ef7733c69c06d2f3d77c856297528f168864d73b0e4d8fc60c7a16dc8f9a3e3, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 329c803c04f92820, chunks 55859ebde98a250a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0637.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:8">
+<head>η′. Antisthenes to Aristippus.</head>
+<p>This is not philosophizing, to be among men at the courts of tyrants and to attend Sicilian tables, but rather to be content in the self-sufficiency of one's own. But you think this to be the ambition of a serious man, to be able to acquire much money and to have the most powerful friends; for neither is money necessary, nor, if it were necessary, is it beautiful when procured in such a way; nor would the many, being ignorant, become friends, and these tyrants. Therefore I would advise you to depart from Syracuse and Sicily. But if, as some say, you admire pleasure and hold fast to those things which do not befit prudent men, go to Anticyra and a large dose of hellebore administered will benefit you; for this is better than the wine at Dionysius's. For that produces much madness, while this puts it to an end. Therefore, by as much as health and prudence differ from disease and folly, so much would you also differ from what you are now. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:9">
+<head>θ′. Aristippus to Antisthenes.</head>
+<p>We are wretched, O Antisthenes, not moderately. For how do we not expect to be wretched, being with a tyrant and eating and drinking luxuriously every day and being anointed with some of the most fragrant myrrhs and wearing soft garments from Tarentum? And no one will rescue me from the cruelty of Dionysius, who holds me not as some unknown stranger, but also as a caretaker of the discourses of the Socratic school, as I said, while feeding and anointing and clothing me, and neither fears the justice of the gods, nor respects any man who treats me in such a way. Now again the evil has gone toward the worse, since he has given three Sicilian women of exquisite beauty and very many silver coins.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:9">
+<p>And when this man will cease doing such things, I do not know. You do well therefore in grieving over the wretchedness of others, and I, for my part, delight in your happiness, so that I may seem to you to be doing the same things and returning the favors. Farewell. Put aside both the dried figs so that you may have them for the winter, and the barley cakes which you have from Crete (for these seem to be better for use), and from the Enneakroune bathe and drink and keep the same cloak dirty in summer and winter, as is fitting for one who is free and living democratically in Athens.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:9">
+<p>For I, from the time that I came to a city and island ruled by a tyrant, knew that I would be wretched suffering these things, just as you write to me. Now, however, the Syracusans and the visiting Akragantines and Geloans and the other Sicilians look upon me with pity. And as for the madnesses by which I was maddened having come into these things, involuntarily committing absurdities, I endure them as a penalty upon myself, which I deserve, not to let these evils escape me, since I, having become so many years old and seeming to be prudent, was not willing to hunger and shiver and be held in low esteem, nor to nourish a great beard.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:9">
+<p>And I will send to you of the warm clothes both in great quantity and of a white color, so that you may have them after having demonstrated Heracles to the young men, in order to wear underneath; for it does not seem shameful to you to speak or write concerning such things. For if anyone speaks concerning warm clothes to Dionysius, I think it is shameful because of the laws of the tyrants. As for the remaining things, go to Simon the skin-cutter conversing, of whom there is no one greater in wisdom nor could there be. For as for me, I am forbidden to approach the craftsmen, since I am under the authority of others.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:10">
+<head>15. Aiskhines to Aristippos.</head>
+<p>I have indeed written also to Platon, urging that you may act so that the Locrian young men be saved, and in sending the same things to you I do not think I err; for you will do it as a favor. And you know my friendship toward them, and that Dionysios has been deceived, as he holds the opinion that they are acting unjustly. Already try to do this more quickly. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:11">
+<head>11. Aristippos to Aiskhines.</head>
+<p>The young men about whom you write to me, the Locrians, will be released from their guards, and they will not have died nor lost any of their possessions, although they had come near to dying. But do not say these things to Antisthenes, if I have saved the friends; for it does not please him to make use of tyrants as friends, but rather to seek out the flour-sellers and the retailers, who justly sell the flour and the wine in Athens and rent out the thick outer garments when the north winds are blowing, and to attend to Simon. For this is not a thing of value.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:12">
+<head>12. Simon to Aristippos.</head>
+<p>I hear that you mock us for our wisdom in a low voice. I, however, admit that I am a leather-cutter and that I do such things, and I am ready, if it is necessary, to cut leather again for the admonition of foolish men who thus, with much luxury, think that they live according to the will of Socrates. But the corrector of your foolish children will be Antisthenes; for you write to him while mocking our discussions. But as for these things, O divine mind, let them be a joke to you concerning me. Remember, however, hunger and thirst; for these things are able to be great for those who pursue temperance.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="13" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:13">
+<head>13. Aristippus to Simon.</head>
+<p>It is not I who mock you, but Phaedo, saying that you have become superior and wiser than Prodicus of Keos, who said that he himself had refuted you concerning the encomium that was made by him for Heracles. I indeed marvel at you and praise you, if, being a leather-worker, having been filled with wisdom, you long ago persuaded the young men and most nobly sat beside you in the most beautiful manner, such as Alcibiades of Cleinias and Phaedo of Myrinous and Euthydamus of Glaucon and, of those attending to public affairs, Epikrateas of Sakesphoros and Eurypolemon and others, as if even Pericles of Xanthippus had not been in generalships and the war then, for I think that even he was beside you. And now we know what kind of man you are; for Antisthenes attends beside you. You are also able to philosophize in Syracuse; for straps and skins are precious.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:13">
+<p>And you do not know how I, using sandals, make a certain marvelous use of your art for each one, while Antisthenes is barefoot; for what else does he do but bring you idleness and lack of payment, persuading the young men and all Athenians to go barefoot? Behold therefore how great a friend I am to you, the one who saves you and accepts pleasure. But you, while admitting that it is reasonable to question Prodicus, did not recognize the inconsistency in yourself; for in such a way you would have marveled at me, but you laughed at those having deep chin-straps and leather-thongs because of their arrogance, who, being dirty and wasting away and having nails long like beasts, had placed them around and opposite you as if presenting your arts.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="14" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<head>14. Aeschines to Xenophon.</head>
+<p>Already those around Gryllus have sent your boy, the Getae, to you reporting all things concerning Socrates, which happened both in the trial and in his death. Fortune, however, ought to have made some hindrance here, so that you should not happen to be in Athens, but should be around Lacedaemon. How then, O Xenophon, should I write the baseness of the tanner Anytus, and the boldness and the audacity of Meletus toward them? For these two most base men remained wickedly until the end of the affairs; and while we thought they would lay aside their arts having been ashamed, they rather proceeded to bring evils upon us.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>And if Meletus had nothing of his own in the court **, he was a wretched man. For the root of the indictment was Anytus, because of which Socrates said himself among the young men that the things concerning hides are unspeakable, whenever he would converse and arrange that those having knowledge should approach these matters to which they belong. Thus we hear of Damon and Konnon of Metrobius, having learned medical and musical arts, as those promising to do anything * *. For he did not know, I think, that not having worked them, when his sons having listened to Socrates * * until now neither does the step feed him * * he has not dared * * and indeed he has devoted himself to another art * * and even often he is hidden away putting on the cap of Hades or the ring of Gyges and is sued by those in the city; for he lives from tanning.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>Now the name, as I said, was Meletus, his pupil and servant at the same time; for this man, as in a tragedy he played the part of Menoikes the philosopher, since he was indignant that the city was being wronged by these very people. And the wretched speech would have you be here, and you would have laughed at the misfortunes. It was that of Polykratos the speech-writer, whom he, as children of a teacher saying the lessons, whenever he ascended to accuse, was both fearing and turning away and forgetting, and others were throwing in for him, just as also for Kallippides the actor, and having rubbed himself and the composition badly and poorly both above and below, he descended.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>Socrates, however, was thought then to be more in a state of mind than a contest that he should struggle so much, and, for you know what kind of man he was, having smiled with a blunt and mixed laughter, he said those things which your sons, having written them, sent to you; while the jurors then, although being dominated by the entire workshop standing outside, were saying that he should be fined, but he very boldly says, "I am fined from the meals in the prytaneion for this lawsuit." And they became more arrogant then; for even while he was defending himself they were making a plea that he might not escape. And Socrates did escape. Now however he thought it necessary to bring neither flattery nor supplication to them, but to speak the truth and the right; for he thought that if he were convicted defending himself in this way, he would not be wronging those who had voted against him.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>But if indeed, having acted and spoken things unworthy of himself and of philosophy, he should be released, he said he would live the life of a slave; and furthermore he said that old age was lying in wait for him and that living thereafter would not be better for him, but worse. And even if he should be released, he would be able neither to see nor to hear any more in a better way, so that according to God it seemed to him that death was already present; and having been condemned he would go out laughing, and he would enjoy the time in the prison conversing with us more than when Meletus had not yet written against him, nor had he fallen into the prison. And he was saying that the dwelling where he was, and the chains, were compelling him to philosophize; "for you know that I have always" he said "been walking about in the marketplace toward some people."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>And such things and so many things and in such a way he was conversing with us, so that we were often forgetting that he had fallen into prison, and we would break in with words and voices such as these, which would not be spoken in misfortunes; then remembering, each of those present would reproach one another for the forgetfulness, while he who was standing beside us would examine the passion occurring to us and say that we do not care if he should die shortly, since we laugh so. And taking hold of Criton again, "O fool" he said, "now Olympia and every festival shall die, since we are about to depart for a place better than this, having been put to death as toward the truth."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>He conversed with other words, many and beautiful, with Cebes and Simmias the two Thebans, that the soul might be immortal and that those who have cared for wisdom go to the place of the gods and suffer nothing terrible in the so-called death, so that it is not possible for us to weep for Socrates because he is about to die but to envy him, and for us ourselves to weep because we live deprived of so much good by the truth. For he was saying that this matter is a departure, and he urged Euenon the poet through us, if he knows well, to come more quickly to him, since he is a philosopher because of poetry.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>For he said that the philosopher does nothing else than die, since he despises the demands of the body, not being enslaved to the pleasures of the body, and that this is nothing other than a separation of the soul from the body, and that death is nothing other than again a separation of the soul from the body. To this, indeed, some became very persuaded; for he deceived us with these words, I think, so that we might not weep as if he were to be in a bad state, although the words were almost somewhat true. Then indeed he died having completed thirty days because of the ship being sent to Delos annually; for it had not arrived for many days and there was not to be any dying in public, as you know; for they were sacred.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>Of the friends, we were present with him as he was dying: I and Terpsion and Apollodorus and Phaedo and Antisthenes and Hermogenes and Ctesippus, but Plato and Clelombrotus and Aristippus were late; for Plato fell ill, and the other two were around Aegina. When he had drunk the poison, he sent us to sacrifice a cock to Asclepius; for he owed him something according to a vow, when he had fallen ill having arrived from the battle at Delos. Having wept therefore with some amazement, carrying him out we buried him, as then the time allowed and he himself wished;</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:14">
+<p>for he did not send us any provision to make for the body, for it was dishonored and no longer useful the soul having abandoned it. Nevertheless, we, as far as possible, both overcame the misfortune and listened to the words and, as was possible, we beautified him having washed him and clothing him in the triboniae and having buried him appropriately we departed. These were the things concerning Socrates and us, O Xenophon. And for you the military service was a great obstacle, since you would have been with us attending to Socrates both living and dying.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="15" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:15">
+<head>15. Xenophon to the companions of Socrates.</head>
+<p>And those around Gryllus were doing for my son what it was reasonable for them to do, and you also are doing well having written to us the things concerning Socrates. It is certainly necessary however that we become good men and praise him for how he lived prudently and justly and piously, but blame and censure fortune and those who stood against him, who will not long avoid justice. And Lacedaemonians are making a terrible thing of it (for the passion has already reached even here) and they disparage our people, saying that they are again acting foolishly, since they were persuaded to kill the wisest and most prudent man, as was witnessed by the Pythia.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:15">
+<p>If the companions of Socrates should have need of what we sent, let it be signaled to me; for we will provide help, since this is noble and necessary. You do well having Ascines among you, so as to write to me; it seems however that it is necessary for us to compose in writing whatever the man said and did, and this would become the best apology for him both for the present and for the future, not of us contending in a court, but of the virtue of the man being set forth for all time. And I indeed say that it would be to wrong the common fellowship and, as he used to say, the truth, if we did not strive to write.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:15">
+<p>Now there has already fallen into my hands such a composition of Plato, where the name of Socrates was and a not-bad discourse toward certain people. I think therefore that I read it about Megara, as some of the Megarians of that sort say. We however say, not that we have not heard such things, but that we are not able to remember such things; for we are not poets, as he himself was, even if he utterly denies poetry. For he says that, being pampered among the beautiful, there is no poem of his, while Socrates was young and beautiful. Be strong for me, as the most harmonious of men.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="16" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:16">
+<head>155. Aristippus.</head>
+<p>The things concerning the end of Socrates we learned, both I and Cleombrotus, and that he did not even endure to remain under the eleven to escape, saying that he does not intend to escape now, unless he had been saved previously according to the laws; for thus would his fatherland be betrayed by him as much as he would be betrayed by himself. To me, however, it seemed that he who had fallen unjustly ought to be saved in whatever way. I think, however, that all the things being done to him are both evil and foolish, yet just, so that these things again are not to be blamed for having happened immoderately. You sent to me how you all withdrew from Athens, the lovers and philosophers of Socrates, fearing lest something of the same might come upon you, and you do not act frivolously. And we therefore, as it happens, remain in Aegina for the present, and afterwards we shall arrive at your place, and if we have anything better to do, we shall do it.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="17" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:17">
+<head>17.</head>
+<p>Knowing how you were disposed toward Socrates while he was living and toward us his friends, and that as is likely you both wondered and were dismayed that he—who had contended against you and Prodicus the Ceian and Protagoras the Abderite concerning virtue, how it might be and in what way it might be and that all ought to let go of it—was stripped of his reputation by the eleven as the most wicked and most ignorant of the beautiful and the just toward both gods and men, I have written to you, having learned that you were at home in Chios, concerning subsequent things, so that you might be quieted.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:17">
+<p>For the Athenians, having already at some point awakened, summoned Anytus and Meletus as evildoers and put them to death because they had become the cause of so much evil to the city. And these pretexts were found against them; for the Athenians, being indignant, went around after his death demanding an account from everyone for the things that had happened, that it was not necessary for him, not committing injustice, to be accused, let alone to be put to death. For what if he had sworn by the plane tree or the dog? And what if he had asked all men privately and publicly that they knew neither the just nor the beautiful? Furthermore, all the young men in the city were turning toward intemperance and disorder; for they were always ashamed as much as possible before him.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:17">
+<p>And the passion of the Lacedaemonian youth moved them most of all. For a certain person had come to become related to Socrates through love, not having known Socrates beforehand, but having heard about him. And as he was already rejoicing at his arrival near the gates of the city, it was announced to him that Socrates, toward whom he had come, had died; he no longer entered the gate, but having inquired where the tomb was, having approached, he conversed with the stele and wept, and since night overtook him, having slept upon the tomb, at early dawn having kissed the dust lying upon it, and having embraced it much with all affection, he departed going away to Megara.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:17">
+<p>The Athenians felt therefore also this, and that they were likely to be maligned by the Lacedaemonians on the most terrible grounds, if the sons of those [Lacedaemonians] make those among themselves wise through love, while they themselves put them to death, and some travel so great a distance to see Socrates, while they [the Athenians] do not endure to keep him safe while having him among themselves. Being distressed, therefore, they did not only devour the two wicked men by that [person], so that the city has been slandered because she herself does nothing about these things, and the responsible ones have died. Having been distinguished as a kind of common disgrace of the Greeks, and more so of all men, they shamed us, and they shamed also the others having suffered these things. Therefore we shall again journey to Athens, having been dishonored undeservedly as before.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="18" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:18">
+<head>18. Xenophon to the companions of Socrates.</head>
+<p>While conducting the annual festival to Artemis, who was established by us near Laconia, we sent a messenger to you so that you might come; it would be well indeed if all, but if not possible, that you might send some of you having agreed together; for this is a favor shown to us. Aristippus was here, and Phaedo even earlier, and they were delighted by the place and by the other creation of the buildings and of the plants, which I myself planted with my own hands. For the place also has game, so that it is possible for us also to hunt so that we may lead festivals with courage, which is also pleasing to the goddess, and show gratitude to her because she saved me from the barbarian king and subsequently from evils almost greater concerning the Pontus and Thrace, when indeed we seemed already to have been saved from so great a warlike land.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:18">
+<p>But if you do not go, it was necessary for us to write to you. I am making some memoirs of Socrates. When therefore it seems to me that they are entirely well, I shall send them also to you; for it seemed to Aristippus and to Phaedo that they were fitting. Greet Simon the leather-cutter and praise him, because he continues attending to the discourses of Socrates and makes neither poverty nor his craft a pretext for not philosophizing, as some of the others do, not wishing to examine and to marvel at discourses and the things in discourses.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="19" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:19">
+<head>19. Of the same.</head>
+<p>He has come, most wonderful one, to us; for he has made for us a sanctuary of Artemis very beautiful, and the place is surrounded by greenery and it is permitted to be sacred. And the things that exist will suffice for us; for as Socrates used to say, "if these things do not suffice for us, we shall suffice for them." And I wrote also to Gryllus the son and the companion, that if you should have need of anything, he should provide it for you. To Gryllus I wrote, since from youth you were still sending a gift to him and you said that you loved him. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="20" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:20">
+<head>κ′.</head>
+<p>Your endurance I knew long ago and I marvel at it greatly, because you persevere always being above wealth and glory, and from which things a kind of image of Socrates wanders about in Athens. We ourselves also are caring for young men in Thebes, handing over to them the discourses we heard from Socrates. This is pleasing both to us and to those who are with us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="21" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:21">
+<head>21. Xenophon to Xanthippe.</head>
+<p>I gave to Eufron the Megarian six choenikes of barley and eight drachmae and a new outer garment, that he might pass the winter for you. Therefore receive these things and be well-disposed toward Euclides and Terpsion, who are very fair and good men, and toward you and Socrates. And whenever the children should wish to go to us, do not hinder them; for it is not far to go to Megara. But of your many tears, O good woman, it is enough; for they will profit nothing, and almost certainly they will even harm. For remember what Socrates used to say, and try to follow his habits and his words, since while being grieved over every thing you will wrong yourself and most of all the children.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:21">
+<p>For these are as it were the seedlings of Socrates, whom we must not only nourish, but we ourselves must also try to remain for them. For if you or I or anyone else, who cares for the children of the departed Socrates, should die, these will be wronged having become deserted of the one who would help and nourish them admittedly. Therefore I try to live for them. And this would not happen in any other way, unless you provide for yourself the things for living. But grief seems to be opposite to life, since those who live are harmed by it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:21">
+<p>Apollodorus the soft, when called upon, and Dion praise you, because you receive nothing from anyone, although you say that you are wealthy. And you do well; for to the extent that I and the other friends are able to help you, you will lack nothing. Therefore be courageous, O Xanthippe, and do not cast away any of the beautiful things of Socrates, knowing that this man became something great for us, and consider how he lived and how he died. For I think that even his death has become great and beautiful, if indeed anyone, as it is necessary to observe, should observe. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="22" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:22">
+<head>22. Xenophon to Cebes and Simmias.</head>
+<p>There was a saying that nothing is wealthier than a poor man. For I fear, as I see, that having much I may acquire much through you friends, who take care of us. And you would do well if, whenever I write to you concerning it, you send to me. As for the writings, I have not yet possessed anything of such a kind that I might dare to show them to others apart from myself, as they are present with you inside the house where Euclides was lying, and you were conversing pleasantly. But you know well, O friends, that it is not possible to recover a writing once it has come into the hands of the many.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:22">
+<p>For Plato is able to produce something great even while absent from the discourses, whence he is already wondered at throughout Italy and throughout all Sicily; we, however, I think, barely persuade ourselves that these things are worthy of any diligence. And it is not that I care whether I fail concerning the reputation regarding wisdom, but concerning Socrates it must be cared for that his virtue not be endangered in me by one who has spoken badly in the memoirs. For I think it differs not at all to blaspheme someone or to seem not worthy to write of the virtue of the person about whom one writes. The need, therefore, is this which now holds us, O Cebes and Simmias, unless something else seems to you again concerning these things. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="23" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:23">
+<head>23. Aeschines to Phaedo.</head>
+<p>When I arrived in Syracuse, I immediately met Aristippus in the marketplace; and he, having taken my right hand, without any delay or prior intention led me in to Dionysius, and said to him, "O Dionysius, if someone were to arrive at your side in order to make you foolish, would this man not be working evils for you?" Immediately Dionysius agreed. "What then," said Aristippus, "would you do to this man?" "The worst things indeed," he said. "And what if someone," he said, "were to arrive to make you wise, would this man not be working goods for you?" After Dionysius had again agreed, he said, "And indeed this Aeschines, an acquaintance of Socrates, has come to make you wise, so that he would also be working goods for you; and if you do justice to these things, which you have agreed with me in the discourse, you will do well by Aeschines."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:23">
+<p>I, having perceived this, said, "O Dionysius, this Aristippus does something companionly and marvelous in his understanding of me; but for us, wisdom is not to such an extent, but rather as much as not to wrong anyone in companionship." Being moved by what was said, Dionysius said that he would praise Aristippus [of the things said] and do well by me, as he had agreed in the discourse toward Aristippus. This man, therefore, heard from us about Alcibiades and, having been silenced, as it seemed, he urged that if there are any others of the dialogues, we should send them back. We promise these things, therefore, O man both beloved and companion, and we shall arrive by fast means. And while I was reading, Plato was present (I have almost erred in writing to you), and it seemed to him to converse privately about me because of Aristippus.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:23">
+<p>For he said to me, as he had been released from Dionysius, “O Aescinnes, while this man is present” (he was speaking of Aristippus) “I certainly do not wish to speak of anything easily; Dionysius, however, will testify to me what things I said about you.” And Dionysius on the following day in the garden testified much to Plato as to what he had spoken about me. But he urged them to cease the childishness toward one another (for it is necessary to call it childishness), both Aristippus and Plato, because of the opinion of the many; for we could not be more laughable doing other things than by displaying such things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="24" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:24">
+<head>Plato.</head>
+<p>I did not yet have any of those things to send to Syracuse, which you said Archytas had requested to receive from you, but we shall send them to you more quickly and not after a long time. As for me, I do not know what sort of thing philosophy has ever become, whether it is trivial or beautiful, since I now hate to be understood by the many. I think, therefore, that I am rightly opposed, while those who labor in some private matter and those who attend to public affairs are ignorant according to every form of folly. But if I suffer this irrationally, know at least this, that it would be difficult for me to live thus, and otherwise it is not possible for me to find peace of soul.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:24">
+<p>For this reason I have departed from the city like a fencer of beasts; however, I spend my time not far from the Iphistiads. And from these places I learned that Timon was therefore not a misanthrope, but since he did not find human beings, he was unable not to love beasts, whence he lived alone and by himself. But I risk perhaps not even reasoning correctly in that way. You, however, receive this however you wish; for as for me, the matters of my opinion are thus: to be away from the city both for now and for all other time, whatever time the god may grant us to live.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="25" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:25">
+<head>25. From the same.</head>
+<p>Crinis, to whom I have given the letter, has indeed long been a friend to you also; and since the beginning of the acquaintance came about through us, I think it is well if now, as making another beginning of a connection, I should urge you toward the care of him. For he happens to be wishing to serve in the army and to do something according to his worth. And the discourse after these things is almost short; for neither are you ignorant of how we stand toward Paramon and Crinis, nor that the youth is prudent and moderate and, as it were, reliable for every conversation and need. For they say it is a strange thing to infer future things from those that have happened, and especially from one's own nature and choice. And all agree in praising this man. Since he is therefore both such a person and our and your friend, I try to make the appropriate effort concerning him; for such people are worthy of favor.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="26" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:26">
+<head>25. From the same.</head>
+<p>Since Athenodorus frequently reports your preference, I thought it right, having written to you, to greet you and to address you, both because of the acquaintance with me of which you seem to be mindful, and because regarding Dionysios you remain similar in your good-will. For I consider no judgment of character to be more accurate than the stability in friendship, which I perceive you to be practicing even beyond your age. Therefore, as both because of these things and because of your other mildness, which I hear of much more now than before, you may try, upon my departure, to remain such for the remaining time, considering the praise from those who live well to be the most free benefit of such a disposition.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="27" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:27">
+<head>27. Phaedros to Plato.</head>
+<p>You write to me, not wishing to grieve me, concealing that you are about to depart further away, and I myself begin to long for you, by Zeus the Olympian. But by Zeus, and by the friend and companion, O Plato, and by Socrates, whether he be in a pious place upon the earth or among the stars (which indeed I greatly believe), do not overlook us having remained uneducated toward becoming perfect, but that whatever progress we have made toward that divine man, you, having saved this, may lead it to an end.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:27">
+<p>For to me nothing is sweeter than philosophy and the discourses in philosophy; for from the time I was still a young child I was initiated into Socratic pursuits, as one might say, in every fitting and sacred place, this in the Academy, and that in the Lyceum and at the Ilissos, standing under the divine plane tree at noon, so that Lysias the son of Kephalos might correct the things concerning eros. Therefore, leading and being led around in such places, I caught a glimpse of the virtue from you and was envious of Alcibiades the son of Cleinias and certain others of the young men, who more desired that I should be worthy of precedence among you the wise, and they never gave me precedence, having instead placed philosophy before me, for which I thirsted entirely.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="28" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:28">
+<head>81. To Plato.</head>
+<p>The good men who have arrived from Egypt reported to us that, having visited all of Egypt, you are now spending time regarding the so-called Saite law, inquiring of the wise men there what seems to them concerning the universe, how it came to be and for what reason it now has all motion in part and as a whole. They say, however, that it is difficult for them to converse with the Greeks, using whatever hardship they may be employing, except for as much as those around Heliopolis shared the discourses concerning nature and geometry and number with Pythagoras. And I think that by this they were amazed, as some relate (for they remembered the myths concerning Pythagoras when they were narrating the things concerning Egypt to us, both Timaeus and Theodorus the Cyrenaic), or perhaps they came to be familiar with them in another way.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:28">
+<p>If indeed you also are now [well], and all the houses in Athens are according to god. And send word to us again yourself as to how your body fares, as we know the things of the soul to be healthy at all times both through prudence and virtue. And if you should lack for anything of yours, write to us; for our things, O Plato, I tell you, are entirely at your disposal, just as they were for Socrates. And signal to us concerning the local sights and the great works concerning these things, the cuttings of stones raised to an incredible size and their carvings shaped like men and like other animals by an ancient art and not in the Greek manner, and what again among the other manifold artifacts displays its own nature and an unthought-of exercise of the ingenuity in those things that have been made.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:28">
+<p>If you yourself should be able, behold the size of the pyramids and Memphis, and become a direct hearer of the sacred discourse and the sight of the general flood of the Nile, and those things while passing through Egypt and the staying of the flood at one time and its flow back again at the other; for I believe all these things to be spoken as unbelievable, which among the many are so great and worthy of beholding.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="29" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:29">
+<head>104. Aristippus to *.</head>
+<p>I have received letters sent to me from you by a messenger, in which you requested that I should come as quickly as possible to Cyrene, saying that it is not well for you to meet either with the overseers, nor is it sufficient to manage the husband, who possesses modesty and is accustomed to living far from political disturbances. I, however, attempting to be permitted by Dionysius to sail to you, was hindered by the one who was required to remain in Lipari; and indeed, those around Sonicus are offering me the best things, honoring me genuinely and as if one were sufficient to live with a friendly disposition.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:29">
+<p>Regarding those things which you judged as to what value I should assign to those who have been freed by me, who also were saying that they would not depart from Aristippus until they have the power to please both him and you, therefore believe them in all things; for it will remain for them, from my way of life, not to be evil. I suggest to you how to manage regarding the rulers, so that this advice of mine is advantageous. This was not to reach for the greater; for most easily you would thus conduct the affairs of life, being always cautious of the greater. For indeed those people would not wrong you so much as to make you needy. For two gardens remain for you, being sufficient and for a luxurious life, and the property in Berenice, left alone for the best pastime, will not be lacking.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:29">
+<p>I do not exhort you to despise the small things, but rather not to be disturbed by small things, where nor regarding great things is anger good. But if, after I have been dissolved by nature, you seek to do my will, as that you should go to Athens having most excellently educated Aristippus, taking care of Xanthippe and Myrto above all, who often grieved me, to lead you to the mysteries. Having thus a pleasant life with these, leave to the overseers in Cyrene whatever they may wish to wrong (for they will not wrong you to the point of natural end), and try to live with Xanthippe and Myrto, as it was dear to me with Socrates, directing yourself more toward your own person through the friendship of those; for there the serious is not local.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:29">
+<p>But if Lamprocles, the one of Socrates, who spoke to me in Megara, should come more quickly to Cyrene, you will do best by sharing life with him and valuing nothing more different than the child. If however you no longer wish to rear a female child because of often being distressed over the rearing of children, the little daughter of Euboea * *, whom indeed you led freely, wishing to be gracious to me on account of the name of my mother; for I myself often addressed her as Mican, but above all I charge you to take care of little Aristippus, so that he may be worthy of us and of philosophy; for I leave to him this truly inheritance; for as for other things of life and the rulers in Cyrene, he has enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:29">
+<p>Regarding philosophy however you have written nothing to me, because someone has taken this away from you. Therefore, O good woman, rejoice greatly in being rich with the wealth that lies with you, and make this son a possessor of it, whom I indeed wished already for myself to be my son; but since I depart not having been filled by him, I have trusted you also, because you will follow the same course which is customary for good women. Be strong and do not be indignant regarding us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="30" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<head>λ′. To Philip.</head>
+<p>Antipater, who carries the letter, is of the lineage of Magnesia, and he has long been writing to Athens concerning Greek affairs, and he says that he is being wronged by someone in Magnesia. Therefore, hear his case and help as you are able most eagerly. You would rightly help him for many reasons, and because, after having read in a symposium among us the speech sent to you by Isocrates, he then praised the premise, but he criticized the fact of omitting your benefits that occurred toward Greece. I shall attempt to mention a few of them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>For Isocrates has neither made manifest the benefits that occurred toward Greece by you and your ancestors, nor has he resolved the slanders that have happened against you by some, nor has Plato refrained in the speeches sent to you. However, it was necessary first that he not overlook the existing intimacy toward our city, but rather make it manifest also to those born from you; for Heracles, while it was an old law for us to initiate no foreigner, wishing to be initiated became the adopted son of Pylios.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>This being so, it was for Isocrates to speak these words as if to a citizen, since your lineage is from Heracles, and after these things to proclaim the benefits that occurred toward Greece by Alexander your ancestor and the others. Now however, he has kept silent as if regarding secret misfortunes; for when Xerxes sent ambassadors to Greece to ask for earth and water, Alexander killed the ambassadors, and later, while the barbarians were warring, the Greeks met at our Heracleion, and after Alexander had denounced the betrayal of Aleuos and the Thessalians to the Greeks, having been chained, the Greeks were saved through Alexander.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>However, it is necessary not only to remember Herodotus and Damastus regarding these benefits, but also to make the listeners well-disposed by demonstrating, through the praise of the ancestors, that which is evident in the arts. It was also appropriate to declare the battle of Plataea which occurred under Mardonius and the subsequent so many benefits of your ancestors; for in this way the speech written about you would have succeeded more in gaining the goodwill of the Greeks than by one who said nothing good about your kingship. And it was possible to have discussed the old things of the age of Isocrates, and that which, as he himself says, flourishes when the intellect is in bloom. But indeed it was also possible to resolve the slanders which were occurring mostly by the Olynthians.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>For who would consider you so simple as to bring a war against the Olynthians while Illyrians and Thracians are warring, and furthermore Athenians and Lacedaemonians and other Greeks and barbarians? But regarding these things it is not necessary to dwell in a letter to you, and those things which are not obstacles to be spoken to those who happen upon them, have been kept silent from all for a long time; yet it is advantageous for you to learn them, this it seems to me to state and to be worthy of these things, that a just gratitude be given to Antipater from you by way of good news. For regarding the territory becoming the Olynthians', how it is the ancient possession of the Heraclids but not of the Chalcidians, the one who carries the letter has spoken trustworthy accounts alone and first.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>For he says that in the same manner Neleus in Messene and Syleus around the Amphipolitic place were destroyed, being insolent toward Heracles, and that Messene was given to Nestor to guard as a deposit, for the sake of Neleus, and the Phyllid country to Dicaeus, the brother of Neleus; and that later, after many generations, Cresphontes obtained Messene, while the Amphipolitic land, being of the Heraclids, was taken by Athenians and Chalcidians. And likewise that evildoers and lawbreakers were overthrown by Heracles, namely Hippocoontes in Sparta and Alcyoneus in Pallenē; and that Sparta was deposited with Tyndareus, and Potidaea and the other Pallenē with Sithon, the son of Poseidon; and that the Laconian land was received by the sons of Aristodemus during the descents of the Heraclids, while Pallenē was seized by Eretrians and Corinthians and the Achaeans from Troy, it being of the Heraclids.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>And in the same manner he reports concerning the Toronaean land that Heracles destroyed the Protides tyrants, Tmolo and Telegonus, and concerning Ambracia that, having killed Kleidēs and the sons of Kleidēs, he would command Aristomachus, the son of Sithon, to keep the Toronaean land, which the Chalcidians colonized while it was yours, and that he would deliver the Ambracian country into the hands of Ladike and Charattē, requiring that the deposits be returned to those descending from him. But indeed all Macedonians know also the subterranean possessions of Alexander in the country of the Edonians.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>And these things are not a pretext of Isocrates, nor a noise of names, but accounts capable of benefiting your rule. Since however it is clear that you are also zealous concerning the Amphictyonic matters, I wished to tell you a story from Antipater, in what manner first the Amphictyones were established and how, being Amphictyones, the Phlegyae were overthrown by Apollo, the Dryopes by Heracles, and the Crisaeans by the Amphictyones. For all these, having become Amphictyones, were deprived of their votes, while others, having received these votes, participated in the administration of the Amphictyones, some of whom, he says, you have imitated and have received as a prize for the expedition to Delphi for the Pythians the two Phocian votes from the Amphictyones.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>Of these, he who claims to teach the old things as new and the new things as old says now that he has recounted neither the ancient affairs nor those which were recently contested by you, nor those which happened in the intervening times. Indeed, he seems not to have heard some, not to know others, and to have been left wanting of the rest. Furthermore, while calling you to just actions, the sophist has demonstrated as an example, praising the flight and return of Alcibiades, but he omitted the greater and more beautiful deeds performed for your fatherland.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>For Alcibiades, having fled on account of impiety and having done the most harm to his own fatherland, returned to it. Amyntas however, having been defeated in a sedition over the kingship and having withdrawn for a short time, after these things ruled Macedonia again; since while one, fleeing again, ended his life shamefully, your father grew old while ruling. He has also brought upon you the monarchy of Dionysius, as it was fitting for you to imitate the most impious but not the most diligent, and to become an emulator of the worst but not of the most just. And he says that in the arts it is fitting to bring examples that are domestic and familiar, but being deficient in the art, he uses examples that are foreign and the most shameful and those which are as most opposite as possible to the argument.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>Indeed, he says that the most laughable of all things is to defend gracefully such writings against the pupils who approach him and criticize them; and those who were defeated by the power of rhetoric and despite this had nothing to say, praised the discourse in such a way that they have given the first place among discourses to this discourse. You would learn in a short time the history and the education of Isocrates, from which he makes the Cyrenaeans, being of Battus, colonists of the Lacedaemonians, and he demonstrated the Pontic pupil as the successor of his own wisdom, of whom you, having seen many sophists, have not seen one more abominable.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>I hear also that Theopompus is with you, being very cold, and that he blasphemes concerning Plato, and these things as if Plato had not constructed the beginning of the beginning upon Perdiccas and carried it through to the end with difficulty, lest anything among you should become unruly or not brotherly. Therefore, so that Theopompus may cease while being rough, order Antipater to read aloud to him the deeds of the Greeks, and Theopompus will know that he is justly being erased by all, but unjustly benefiting from the sponsorship from you.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>Similarly also Isocrates, since while being young he wrote shameful letters to the people with Timotheus according to your letters, and now while being an elder as if willingly or envying he has bypassed most of the goods that belong to you, has sent a discourse to you, which first he wrote to Agesilaus, and having slightly rearranged it later he sold it to Dionysius the tyrant of Sicily, and the third, having removed some things and added others, he reminded Alexander the Thessalian, and the last one now he has glibly hurled at you. I would wish to be able to recall from the book the pretexts sent by him in the discourse to you.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:30">
+<p>For he says that at Amphipolis he hindered the peace that had occurred, having written a discourse on behalf of the immortality of Heracles, and later he will tell you of it, and on behalf of some others, admitting that because of age he writes more softly, he deserves to find forgiveness, and not to marvel if perhaps the Pontic, reading, seems to make the discourse more foolish and more worthless, but he says that you know the Persian as to how you will out-general him. But as for the remaining observations, the book fails me in writing them, for the king of Egypt, having taken such a scarcity of books from us, has made them. Fare you well and, having taken care of Antipater quickly, send him to us.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="31" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:31">
+<head>140. To Philip.</head>
+<p>As for Perdiccas, it seems to me that he has been shown to be preoccupied with much, acting according to Hesiod in desiring to possess half of everything, believing that one might acquire many things including money through chance, * * * * to be among the best. For you, it is proper to act as a brother toward those serving under him, so that you may seem to have the character of a brother of one who has thought such things concerning you. And consider that all are paying attention to you and watching what kind of person you will be toward your brother, and that the best, wishing to compete, desire to equal you in the forbearance of the brother and to surpass you, while the worthless, envying, would gladly see something failing happening concerning you.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:31">
+<p>Those whom you must consider enemies, you must compete against along with the best, as if you were one of these. For it seems to me that one should be eager not only toward the works of the brother, which he has done for the common good, but also toward the benefits, so that those from you toward him may not be less. Above all, you must make every effort to be both prudent and obedient to the brother, while he is toward you as he is now. Fare you well.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="32" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:32">
+<head>32.</head>
+<p>I considered it appropriate for me not to leave out anything of the things that are well, both because of the command of Plato and because of the friendship existing between me and you. And I thought it necessary to write to you, how I happen to be struggling with my little body and why I think that, having arrived at the academy, you should continue the walk. These things, as they are just and well, I shall attempt to tell you. Plato, as you also know, did not conduct the spending of time in the academy for a chance honor, thinking that it would be something both toward a correct reputation and toward his own life and the later memory among men.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:32">
+<p>And these things being thus, because he happened to be considering you as of greater importance, he bore witness at the end of his life; for he cautioned all of us who are close that if you should suffer anything, you would be inclined toward yourself, thinking that you would not be released from the surroundings of the academy. Therefore it seems most clearly to me that it is fitting for you to honor Plato both living and dead; for one must indeed show care toward the graceful of gods and parents and benefactors. And the companionship of Plato toward those who were with him would be found to be most intimate to the things spoken; for he cared for some as having begotten them, and for others as a benefactor, and toward all in common he had the order of a god.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:32">
+<p>I advise, considering it to be beautiful and just to render gratitude to Plato, that you render the greatest of all and especially that which is fitting to him, and you would render it if, having arrived at the academy, you had walked around * * * *. For true wisdom would rightly say stability and faith. It is fitting that we differ much from men in these things, but you seem to be less careful than is fitting.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="33" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:33">
+<head>133.</head>
+<p>It seemed right to me to write a letter to you concerning the things that have happened to me according to the little body; for the powers of all the parts have not failed moderately, so that I am no longer able to be active in anything. By some chance, however, the tongue and the things around the head have remained, perhaps both because of being separate and because of being most divine. Long ago, therefore, I wished that you were present, and you will do well even now coming; for you will also stand over those around me in a manner, as I well know, and you will care for those in the walk appropriately.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="34" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:34">
+<head>34.</head>
+<p>I think that my eagerness has been evident throughout all the time and that I had much concern for you not for any other reason so much as for the ambition toward the good; for I consider it just that those who are equitable toward the truth and do such things happen to have the appropriate reputation. As for the fact that the most critical parts of the body failing, the head and the things in it are well; and as for the rest, the appropriate care is being taken with the physicians, and I myself am observing what is useful. For it would seem that to move about with courage and strength and speed would be graceful.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:34">
+<p>I, however, as you also know, having admired Plato, sought through him both your city and the study in the academy, and I remained all the time blameless in myself, as far as I was able, having preserved his character. Since then, according to the things that happened, he was separated from the companionship among us in the same place, and we completed the things thought necessary, honoring him both commonly and privately, we are separating according to the choices which each of us approved.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:34">
+<p>I, therefore, always and by nature entirely belonged to quiet and leisure, and I sought to become, as far as possible, unaccountable to men. For I philosophized so that I might become different from myself, as was possible, and from other men. It is necessary, therefore, for it to become evident that I am such as I say, in other ways and especially since, to speak with God, it is easy. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="35" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:35">
+<head>35.</head>
+<p>It seemed to me to write letters, one being more dignified, and the other in the manner of those accustomed to be spoken among the household; for I also considered that it seems sometimes to happen that there are inopportune times for receiving the things sent. For at one time it happens that one of us is diligent, and there is when he is devoted to a child and is in a more cheerful mood, simply enjoying himself in conducting frank speech. First, therefore, I rejoice that the Syracusans have ceased calling the pig a rush and the ox a garotan and the javelins ballantia, and the month fruit-bearing, because fruit is produced in it, and to record the wise things sent to Delphi, upon which Apollo seems to have been disposed not as a father having heard them and having seen the carriage running automatically in the hippodrome, but it seems to me that he wished to stop such spectacles arriving to him. Therefore, it is perhaps correct to consider those who have become beautiful as being loved by the gods. I do not yet remind you of the letter which you wrote to me, that I might be the cause of the care for this undertaking and that it should not be neglected, and you said that one does well, even if he himself should endure poverty and business. If, therefore, some other person having immediately remembered letters were sending them to you now, commanding you to remember those, I, however, having kept the proper time, will write then. I would have valued it very highly to observe from a machine whether you continue to have that appearance or have become for us both dignified and self-willed, since the children in the streets and Polyxenos sitting in the ferry-crossings and the shepherds in the mountains speak about you. Is this the youthful thing and ungoverned? Surely not. But now you will show how also the most excellent of the Danaans endured having suffered injustice, from where indeed all beautiful things arise. And you will adorn the academy, so that its fame may be as much as the dawn displays. As for me, hands and feet will grow to me more than to Geryon; for you will send away the Philistine and in whatever other way it is possible you will increase my power.</p>
+<p>And send me a messenger, having inquired from Moiridos and Echekrates about the women who are with Dionysios; for I consider them to be very dishonorable, since they share a bed with a sprout of Phoebus. And send word also if it is necessary to take care of those here, whether privately toward the city or even if having prepared himself from elsewhere, as those who sent you together are ready. And know that I believe many will appear to be ready to help in taking care of the possessions, if it seems to you that the things on our part are being managed according to what is proper. And the things on our part are as they were when you were visiting. Farewell.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="36" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:36">
+<head>56.</head>
+<p>I wish to speak frankly with you in the presence of a boy, since you also have previously approached me in this manner. I say to you, indeed, to fare well, if indeed this is better than to say farewell, which it is not. But as for being pleased, O Lastheneia, and as Speusippos uses [the term], admitting that he is the cause of the fleet to Sicily, and having more hands and feet than Geryon, and rather than Briareus, if the physician Philistion has arrived to you. And the other things, as many as concern Garotas, about whom you, being foolishly as if wise, were deceived as I was when I bought him; for I think that nothing has escaped you dwelling in the heart of Greece. I sympathize with the Athenians, if it will not be necessary for them to call the sophist wise, nor to honor those who are enemies to the gods and friends to the dead, nor to marvel at the deceits concerning the good, nor to behold the carriage on which you depart. And if you do not depart, so that you may not knock at the doors of the neighbors, nor demonstrate the wisdom of the satyrs, which you once promised me while drinking together in Italy, nor that all things are trees, but another is a fig tree and a myrtle and a laurel, upon which the triathletes take great pride. For already I am possessed and I oversee that the divine has acted as a just evil. Command Polyxenos and the companions and the girls and the herdsmen to write to me the associations among you; for I think them very dishonorable since they share a sprout of a man of Cecrops, to whom you did not give as a fatherly gift, but so that the priestesses might not be needed, you became completely devastated, and of diseases […], so that you may hold back the household letters writing them cleverly for the sake of the contemptible little silver for which you also, flattering Hermia, dare to serve. And concerning the proverbs and the parables with which you delight, I wish to say something of this sort. For certain Ionians, having arrived in Lacedaemon, are said to have behaved indecently in some things not according to the laws, and the ephors and elders to have been terribly flattered and to have discovered them. Therefore they were very afraid of the salt-gatherers when they were going to the marketplace, and the Lacedaemonians to proclaim something like this: "the ephors are requested here, and we were still worse than the physicians, and up to these they know what equal value we have." If you are prudent in other things, I also will be prudent with you.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="37" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0637.tlg001.kit-eng1:37">
+<head>67.</head>
+<p>These are the things which Adrastus received from Cleinia. As it seems to me, these things are not worthy, if indeed we are to be praised, to be cast away having been preserved for so long in this manner for our sake. Nor do I yield to the braggart, but it seems to me that in a necessary case, having happened upon a young man who has been overlooked in a cautious manner, it is right to weave an evil against the one who overlooked him, who through power indeed is a philosopher, but neither by passion nor by character. And whoever we say is excessively full of both instrumental and dream-like things which have perished entirely, let him be more realistic than this and let him become the master of them. But whoever is carried toward all things having been adorned as a subordinate of one of such people, let him be more mindful of the divine. And you are my companion according to philosophy, as there is no need to say anything else, that I greet you. But fare well.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

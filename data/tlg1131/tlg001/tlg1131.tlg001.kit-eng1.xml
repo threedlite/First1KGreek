@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Ad Avircium Marcellum contra Cataphrygas (development)</title>
+<author>Anonymus Ad Avircium Marcellum contra Cataphrygas</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1131.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,202 source words in 5 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1202"/><measure type="passages" quantity="5"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                         <monogr>
+                              <author xml:lang="lat">Anonymus Ad Aviricium Marcellum Contra Cataphrygas</author>
+                              <title xml:lang="lat">Reliquiae Sacrae</title>
+                              <editor>Martin Joseph Routh</editor>
+                              <imprint>
+                                   <pubPlace>Oxford</pubPlace>
+                                   <publisher>Oxford University Press</publisher>
+                                   <date>1846</date>
+                              </imprint>
+                              <biblScope unit="volume">2</biblScope>
+                         </monogr>
+                         <ref target="https://archive.org/details/reliquiaesacraes02rout/page/183/mode/1up?view=theater">Internet Archive</ref>
+                    </biblStruct>
+               
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1131.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1131.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c162898d1752bb457ce6350a09e0e6491d7d47f5d9e5a0de1b6c60344722398d, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                    <cRefPattern matchPattern="(\w+).(\w+)" n="paragraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                         <p>This pointer pattern extracts section and paragraph.</p></cRefPattern>
+                    <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts section.</p></cRefPattern>
+               </refsDecl>
+          
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units b11d840c31586e3c, chunks 539309e8681ffd4e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1131.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:1">
+<p>For a very great and most sufficient amount of time, beloved Avircius Marcellus, having been urged by you to compose some discourse against the heresy of those things said according to Miltiades, I have remained somewhat hesitant until now; not from a lack of ability to refute the falsehood or to bear witness to the truth, but fearing and being cautious lest I should seem to some to be adding to or rearranging the word of the new covenant of the gospel, to which it is not possible either to add or to take away, for one who has chosen to live according to the gospel itself. But having recently arrived in Ancyra of Galatia, and finding the church of that place spread with this new prophecy—as they themselves say—but much more, as it will be shown, with a false prophecy, as far as possible, the Lord permitting, we conversed for many days in the church concerning both these things and those things put forward by them at each turn; so that the church might be gladdened and strengthened toward the truth, and those opposed to the present [matter] be repelled, and the adversaries be grieved. Therefore, deeming it fitting for the presbyters of that place, that we should leave some memorandum of the things said against those who set themselves in opposition to the word of truth, while our fellow-presbyter Zoticus the Otrenus was present, we did not do this; but we promised, having written here, to send it to them with haste, the Lord granting.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:1">
+<p>Now the opposition of them and the recent heresy of the schism against the church had such a cause: it is said that there is a village in Mysia according to Phrygia, called by the name Ardabaun; there they say that a certain one of the new converts, first, by the name Montanus, according to Gratus the proconsul of Asia, having given a way to himself through an immoderate desire of the soul for primacy, was carried by a spirit and suddenly, in some possession and in a state of ecstasy, became possessed by enthusiasm; and began to speak and to speak in strange tongues, ostensibly prophesying contrary to the custom of the church according to tradition and according to succession from above. And those who, at that time, having become listeners to the utterances of the bastard, some, as if toward one being worked upon and demonized and existing in a spirit of error, and disturbing the crowds, being grieved, rebuked him, and hindered him from speaking; remembering the instruction and the threat of the Lord, toward the vigilant guarding against the presence of false prophets. But others, as if being lifted up by the holy spirit and a prophetic charisma; and not least rejoicing; and forgetting the instruction of the Lord; they were welcoming the harmful and hypocritical and people-deceiving spirit; being charmed and deceived by it, so as to no longer be hindered (for. hindered from speaking, and) to keep silent. And by some art, or rather by such a method of bad art, the devil, having devised the destruction of those who were listening, and being honored by them beyond what was fitting, awakened and further inflamed their mind which had fallen asleep from the faith according to truth; as he also awakened two other women, and filled them with the bastard spirit; as they also began to speak boldly and untimely and in a foreign manner similarly to the aforementioned. And while some were rejoicing and boasting over him, the spirit blessing, and puffing itself up through the magnitude of the promises; yet it was also in a way that he was conjecturally and convincingly condemning them on the contrary, so that it might seem to be refuting. These Phrygians who were deceived were few; but the unrestrained spirit was teaching to blaspheme the general and whole church under heaven, because the false-prophetic spirit took neither honor nor a way into it. For since the believers in Asia had often and in many places of Asia gathered for this purpose, and having examined the recent words and having shunned them as profane and having rejected the heresy, they were thus cast out from the church, and they departed from the communion.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:2">
+<p>Since, therefore, they also called us false-prophets because we did not accept their immoderate-speaking prophets—for they say that these are the ones whom the Lord promised to send to the people—let them answer us before God: is there anyone, O most excellent ones, among those who began to speak from Montanus and the women, who was persecuted by Jews or killed by lawless men? No one. Nor indeed was any of them seized for the sake of the Name and crucified? Certainly not; nor indeed was any of the women ever scourged or stoned in the synagogues of the Jews? In no way, not at all. But Montanus and Maximilla are said to have ended with another death. For it is a report that these two, having been incited by a foolish-minded spirit, hanged themselves—not together, but according to the time of each one's end, there is much rumor—and thus to have ended and to have destroyed their lives, as the penalty of Judas the betrayer. Just as also concerning that wonderful first one of the prophecy spoken among them, a certain steward Theodotus, much report chooses him, as having been once lifted up and taken up into the heavens, and having stepped out of himself and entrusted himself to the spirit of deceit; and having been cast down, to have ended badly. Thus they say this happened. But you know, O blessed one, that we do not presume to know such things without having seen them. For perhaps thus, or perhaps not thus, Montanus and Theodotus and the aforementioned woman ended.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:2">
+<p>And let him not say in the same discourse according to Asterion, Urban, "the spirit through Maximilla, I am persecuted as a wolf from sheep; I am not a wolf; I am a word and a spirit and a power." But let him clearly show and prove the power that is in the spirit; and let those then present be compelled to confess through the spirit—so that they might test and converse with the speaking spirit—men of proven character and bishops, Zoticus from the village of Comana, and Julian from Apamea. Those whose mouths the people around Themisone had gagged, they did not allow the false and people-deceiving spirit to be refuted by them. In this same work, however, having again said other things for the refutation of the false prophecies of Maximilla, he indicates together the time during which he wrote these things, and he remembers her predictions, through which she had foretold that there would be wars and instabilities; and he censures the falsehood of these, saying thus.</p>
+<p>"And how has this falsehood not already become manifest? For more than seventeen years have passed until this day since the woman died; and there has been neither a partial nor a general war in the world; but rather for Christians, peace has continued by the mercy of God."</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:3">
+<p>When therefore, having been refuted in all the things spoken, they are at a loss, they attempt to take refuge in witnesses; saying that they have many witnesses, and that this is a reliable proof of the power of the so-called prophetic spirit among them. But this, it seems, is in every way rather not true. For some of the other heresies have as many witnesses as possible; and surely not because of this will we assent, nor will we confess that they possess the truth. And first of all, those from the heresy of Marcion, called Marcionites, say that they have as many witnesses of Christ as possible; but they do not confess Christ himself according to the truth. And shortly after this he brings forward, saying:</p>
+<p>Whence it happens also that those who, having been called by the church to the witness of faith according to truth, happen to encounter some of the so-called witnesses from the heresy of the Phrygians, and differ from them, and having not communed with them are perfected, because they do not wish to assent to the spirit through Montanus and the women. And that this is true is evident, for in our own times it happened in Apamea by the Maeander, among those who witnessed concerning Gaion and Alexander from Eumeneia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:3">
+<p>Having found these (certain words) in some writing of theirs inserted into the writing of the brother Miltiades, in which he demonstrates that a prophet must not speak in ecstasy, I have excised them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg1131.tlg001.kit-eng1:3">
+<p>But he who is a false prophet is in ecstasy; to whom follow license and fearlessness; beginning indeed from voluntary ignorance, and turning toward an involuntary madness of the soul, as has been mentioned before. And this manner, they will be able to show neither in any prophet carried by the spirit according to the old [testament], nor according to the new; neither Agabus, nor Judas, nor Silas, nor the daughters of Philip, nor Ammiana in Philadelphia, nor Kodraton; nor indeed will they boast of any others belonging to them. Again after a short while, he says these things:</p>
+<p>For if, as they say, after Kodraton and Ammiana in Philadelphia, the women around Montanus received the prophetic gift, let those from Montanus and the women show which among them received it; for the apostle deems it necessary that the prophetic gift be in the whole church until the perfect presence; but they would not be able to show it, for it is already the eighteenth year since the death of Maximilla.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

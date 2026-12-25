@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Declamationes (development)</title>
+<author>Marcus Antonius Polemon</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1617.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 6,165 source words in 23 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="6165"/><measure type="passages" quantity="23"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Polemonis Declamationes quae exstant duae.</title>
+            <editor>Hugo Hinck</editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://archive.org/details/declamationesqua00poleuoft/page/n17/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1617.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1617.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b873320f8a80881320283607881a87aaaa5c6f0cfff2704de13302f9c35f7805, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                    <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                            <p>This pointer pattern extracts chapter and section.</p>
+                    </cRefPattern>
+                    <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                            <p>This pointer pattern extracts chapter.</p>
+                    </cRefPattern>
+            </refsDecl>
+      
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3709876455aef17e, chunks f821f4835d36c1f7, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1617.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<head>POLEMON THE SOPHIST</head>
+<head>concerning Cynageirus and Callimachus</head>
+<head>Since the law in Athens states that the father of the one who died most excellently in war shall deliver the funeral oration, the father of Callimachus and the father of Cynageirus shall litigate.</head>
+<head>THE FATHER OF CYNAGEIRUS</head>
+<p>Since it is necessary that other things also be appropriate to those who are lying there for the one delivering the speech concerning them, I say that this pertains most of all to me, being the father of Cynageirus and having contributed to the city from my own nature the most worthy of mention of all those who ventured at Marathon, a man who fought against the barbarians in part.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>It is therefore reasonable that something also [be said] of Callimachus, who is second in virtue […]; but I am more justified in saying this much at his grave by as much as Cynageirus is worthy of more honor than Callimachus, a (good) soldier of a good dead man, and by how much virtue is superior to appearance in the whole.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But I make this effort not for the sake of praises of my own child—for whoever may deliver the speech, the greatest part will be established concerning Cynageirus—but for the sake of the common reputation of those lying at this grave, for whom it is honorable that the father of Cynageirus should speak the speech concerning them. For in this way all hands will be equal in honor to the right hand of Cynageirus; but if not, the things of the children are endangered by your ambitions.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>See, therefore, by how much more justified Cynageirus is to prevail, since he died even while prevailing. Thus, the things done for our children are contested by the virtue of the other child, and the things said will be more evident as being superior.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Callimachus, as polemarch, was led to Marathon by the necessity of office and not wishing to defend against the landing of the barbarians; but Cynageirus, by virtue and boldness, voluntarily, since even being young he was a courier, almost before his age, participated in the departure, desiring the love of glory and great deeds.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And in the battle all became good men, both those of the soldiers who fell and those who survived; but most wonderful of all they appeared, both the son and the father of this one.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But the son of this one, having been exposed to the missiles of the opponents, was held fast as he was surrounded by the arrows and projectiles themselves; and for this reason he remained in the form of standing, and he seemed to be standing, unable to fall; and this alone is the brilliant thing about Callimachus, a form of a living man in a dead body.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But my Cynageirus, having leaped over the phalanx and having run out boldly, went forth toward the line where indeed the greatest part of the army was and the most fighting, and fighting almost naked, he stepped into the sea and was the first of men. He fought a naval battle from the land.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Consequently, he frightened many a ship, and having cast a great hand upon the gunwale of one Phoenician ship, he held it, not permitting the king's sailor to flee.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Consequently, for a long time the ship was held, being gripped by the right hand of Cynageirus as if by a bond; and when this had been cut off, he threw the other upon it, and there occurred a strong battle over each of the limbs of Cynageirus; and when this also had been cut off, the remainder of Cynageirus was a trophy.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>He himself, indeed, was criticized as being small in nature and lacked hands because of it, but the right hand still held the stern, and the barbarians were fleeing to the utmost; and Cynageirus let go his soul more quickly than the right hand let go the ship. There also a wonderful thing happened: Cynageirus fighting a naval battle without hands, and the hand pursuing without Cynageirus; and one dead man lay having fulfilled both elements of himself with his limbs, divided between land and sea.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>These things make the victory mine; for these reasons the argument belonged more justly to me; for it is necessary that by me, and while I am speaking, the tomb which I adorned with my great dead man be well honored.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But he says that the father of the polemarch is not like this, but one of those who followed me. Is it not so that the one has been sufficiently honored and has the name of the office as a legend, while to me a legend of honor is owed?</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>The polemarch, therefore, becomes such by lot and by chance; consequently, the polemarchship is not a proof of virtue nor of merit. We, however, are now seeking honor from deeds, not from names, so that the dignity of the polemarchship contributes nothing to the judges of the present contest. Indeed, another may have served as polemarch having won the lot, but the greatest of deeds are brought by virtue and courage alone.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Moreover, it has been made clear by the law that the funeral monuments are not to be placed by the relatives of the polemarchs; for if it were fitting, this would have been granted long ago. I say, however, that the one who speaks is more preferable than all, even if he is neither a polemarch nor the son of a polemarch; for indeed it is better and more just [to be necessary to speak] to speak whoever possesses the most excellent quality.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>While these things are being distinguished, Miltiades ought to have contested the argument; for he is a general, who is even greater than the polemarch, and the father of the general (his) having handed over the greatest command of the war [which is further away]. Now, however, he himself has sufficiently shown us that one must proceed to the argument not from office but from virtue.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Let us therefore be judged on these grounds, since you see also the other polemarchs and their fathers leading a quiet life.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Was it not so that for your child some necessity […] or virtue was the guide? For the polemarchship would have placed him in the lead even among the first. My son, however, not respecting office, nor being made fortunate by leadership, nor following a name, but using his own power of virtue and pure eagerness, appeared such as he did.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But while the law placed Callimachus, the spirit placed Cynageirus; and for the one *the color* was not likely to escape notice having become wretched, while for the other it was possible to fight invisibly and in a moderate manner.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Callimachus, indeed, being older, so that he possessed both more strength and experience, and intending to neglect a shorter span of life, had many things as allies; it is nothing wonderful if he dared to risk himself. Cynageirus, however, since he was of a smaller portion, out of a greater magnanimity than the greater span of life, did not even let the boundless and distant nature of youth cast any great abundance against the boldness of this.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Furthermore, Callimachus died in the first or middle parts of the battle, not resisting the greater tasks and labors, but Cynageirus lasted until the flight of the enemy, so that the one was tested only in a part of the battle, while the other fought the whole war through to the end.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>The one stood fast in all things in the midst of the danger, and remained there still; but Cynageirus reached into the Asian sea itself. The battle required those who pursue, not those who stand fast; for to pursue the enemy and to turn them back is by virtue and strength and spirit and boldness and calculation, whereas standing fast often happens by mere shock and fear. And therefore Callimachus died first, and Cynageirus second; for he fought in the vanguard in every way, even while Callimachus was dead.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And Callimachus was distinguished by what he suffered; for the multitude of arrows that had entered him set him up. Cynageirus, however, is wondered at for what he did, sending his hands upon the barbarians as if they were messengers and striving with the right hand toward the Phoenician coast; by how much doing is more noble than suffering and more glorious to one's own people, by that much also is Cynageirus more wonderful than Callimachus and by that much more preferred than he.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And the good choice toward beautiful things is more private and more just. Cynageirus himself, wishing it, made use of the boldness about his hands, but upon Callimachus the standing fast fell by chance from the misfortune of the arrows; for he did not bring himself forward out of eagerness and summon the wounds as Cynageirus stretched out his hands to the ship.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Furthermore, the wonderful thing concerning the one is insensate; for in having attained glory after death there is no grace; for virtue is not lifeless. But Cynageirus, knowing and understanding, while enduring sharp pains of the hand being severed for the sake of the whole camp, by boldness was first performing the beautiful thing in the face of the terrible, so that from both he is justly owed wonder for what he suffered, and praise for what he has done.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>If however it is necessary to speak the truth without hesitating at anything, the standing fast of Callimachus, while seeming paradoxical, is nothing; for it is entirely impossible for a dead man to do anything at all; but the virtue of Cynageirus is the most excellent, having been dared while living. The dignified appearance of Callimachus alone was idle; the works of Cynageirus are wonderful along with the most beautiful appearances.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Do not compare a dead soldier to one who is alive, nor the one struck down by the one who strikes, nor an empty appearance to a bold work. He who praises Callimachus praises the arrows of the barbarians; for these, having been driven into the ground and having fallen around the body, held fast and kept the dead man upright, who was unwilling, bound by the very appearance of the missiles. What, when the arrows are held together in one another, is there that is wonderful about a standing fast upon so many supports?</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But upon what appearances of either friends or enemies did Cynageirus stretch out his own hands, having fought? Do you call Callimachus a wonderful and honorable soldier who demonstrated virtue while being dead? We have fought on land and sea, but you on land alone; and you fought back only against the barbarians, but we, making them flee, do not depart from them.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>If indeed all had become similar to Callimachus, they would have seized our entire camp and, having rushed back toward Athens, the barbarians would have held the acropolis itself; but if someone else had imitated Cynageirus, those with the king would have given still greater proofs, having been exhausted upon the shore, and in the end the barbarians would have had land-shipwrecks, and we, having bound all the captives, would have held the ships.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And besides these things, what enemies would he have frightened who was hiding under the many arrows, or what friends would he have benefited? For they were saying this very thing about the corpse of Callimachus, as if it were some one of the Assyrian ramparts and thinking themselves great: "We have not only pierced the Naxians and not only the Eretrians, but also Callimachus with the darts." Each of our soldiers was more cowardly, always falling upon a dead man who was visible and not wishing to remain hidden, but rather as if they were scouts who had stood up for our alarm under the Medes.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But you, O child, encouraged the soldiers by showing yourself, as if each of the Athenians were more warlike than an entire barbarian ship, and you wielded your hands so easily as if they were other darts, and having pushed back the Medes and the Phoenicians, you struck the opposing side, showing to their ships the Attic right hands and demonstrating that only the Athenians among men have immortal hands. Callimachus, if nothing else, was covered by the barbarians; but the Phoenicians fear your hand even while it is lying still.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O father of Callimachus, your son was one and has fought one battle with his whole body; but mine has conquered in parts; this man first and alone showed the excellence of the hand. You are the father of one soldier; but I received the many Cynageirus from Marathon in halves; for on one side was the right hand, and on the other the other hand; and the remaining Cynageirus was complete.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O great wonder. You praise the one who stands, the unbending, the dead, the one who differs in nothing from a pillar; but I praise the infantryman, the naval fighter, the one everywhere, the one who is great despite being small, the one instead of many.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O hands of Marathon, dearest hands and those nurtured by these my hands; O saviors of all Greece; O foremost warriors of the Athenians; O those superior to all the soldiers; O glory of Marathon.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O wretched right hand, which the earth took away from the Greeks; O right hand more violent than spirits; for you held back a ship sailing away; O hand superior to the barbarian spear; for you set in motion that which was being rowed; O right hand more dripping and longer than arrows, because of which he who came from Arcadia did not run in vain, and Demeter and Kore did not come to the battle without cause; O sight worthy of the gods. O nourisher of the present Athena; O equal in honor to the labors of Heracles and Theseus; for they dragged bulls and lions, but you dragged the fleet of Asia.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>This was the spear of Athena, the right hand of Cynageirus, these were the torches of the gods, hands bearing a liberating light. Now for the first time men saw a naval battle on land, now for the first time the fight of a man and a ship, now for the first time a right hand as a prow, now at once a hand being relinquished and a ship being held; for the hand was not being cut off from the body but was being distanced. And the polemarch remembered the first penalty, not feeling the pain of the wound.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O right hand worthy of its own soul, you held back the ship just as Callimachus held back the arrows, having avenged a kinsman who was dead. O new invention of the body. O child, O great wonder, you were the first to show a ship remaining immovable under hands as if they were anchors.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Such things they say you were shouting, O child, while holding the ship: "I demand Naxos back which was snatched away, I demand the islands in the Aegean. Give them back and do not flee." O child who willed yourself to be greater than nature; O you who made the limbs of the body more bold; O you who devised to lead a ship, captured by the Athenians, through the plains and the mountains.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O one having imitated the offering of a terrible battle. If we had such hands as yours, we would not have gone out into the Aegean, nor […] did the citizens, and the friends with lamentations, receive your hands, O child, which fell slowly, and all crowned the remaining body as if it were a trophy.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And you, O child, as if fearing nothing, shouted against the enemies, "Why do you flee, O wretched ones? Stand and give back the cities which you plundered." They themselves, however, were screaming as they fled: "O the audacity, O the raging right hand, O the great plunder; soon the right hand will turn the ship back toward the mainland."</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And Datis, having rushed forward from above to cut off the head of the trophy-bearer and having remained unsuccessful because of lack, every man is roused toward the hand, and each one, having strained ten thousand times and having achieved nothing, shouted: "Upon what sort of us, O gods, do you fall, right hands? What do you intend, bronze-hearted men? Or let someone among us cut off the hand more quickly and release us, or already a ship rushing across the sea and cavalry phalanxes across the land are bringing us captured to Athens." Now other missiles did not touch this one, but someone with a large axe was hacking it as if it were an oak or a pine. He, however, gave no thought to it being removed, as if giving a foreign hand, around which the whole camp, some part fell upon it, and some fought, and we distributed the wounds to the ranks.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>You were indeed worthy, O Kynaigeiros, of the many-handed Briareos, so that you held all Asia for me; and now you have sufficed for as great a part as Naxos carried, as Eretria did; those who brought to the king a report not ignoble, saying: "King, we sailed against adamantine men who do not care when their hands are cut, while ships were arriving in full force against right hands; and now we have barely escaped from Kynaigeiros."</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>O child, your hands are mourned by the inhabitants of the quarries, but your excellences are learned by the Lacedaemonians. To these also Olyzēlos followed without having seen. You anticipated the Athenians, O child, and you made the sea home for us; you established friendship with the element on behalf of the fatherland; you gave the right hand to the sea on our behalf. In time, those fighting naval battles will imitate your forms and there will be hands of iron *for assaults upon ships,* O child, having the images of your battle.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>And although I have much to say in praise of your virtue, I preserve the finest things according to common law. Do you have such a reason to speak grandly, O father of Kallimachos? What such a position did the hands of Kynaigeiros, already falling, establish for Greece? For against you, who are dead, were barbarian missiles, but for all of Greece our hands were the fortifications.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Depart, give way; I shall say something also concerning your child. I shall speak a fine account, because he was a soldier of such a kind for the polemarch of Kynaigeiros. But you, being a father, do not attempt a funeral oration for one who is dead and does not wish to be buried.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>The time for your funeral orations has already long since passed; for long, long ago Kallimachos was buried by the missiles. I, O men of the judges, am more suited to the speech at the monument; for I am both his father and the most renowned of the great men; and I possess a tongue such as he had a right hand.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>Permit me to perform a funeral tragedy and to lead a victory chorus; do not be envious of a Marathonian drama.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:1">
+<p>But, O son of Aeschylus, you compose the speech for me and adorn the battles of Marathon for your father. Do not dishonor me; I stretch forth hands similar to those of yours lying on your behalf. I am held by the speech, I am seized by the tomb. I do not depart from the mass grave, being a father of Kynaigeiros. I place my hands upon the monument; and let him who wishes cut these off.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>I praise the law of the city which adorns the tomb of good men also with a speech. For speeches spoken well are an honor for deeds well done; but for me, while the virtue of the child is beneficial to me having become longer than his life, because of the preference of Callimachus for him, if the courage of children is judged by the honors of the fathers, I shall show the argument.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>For being the father of Callimachus, I am more fitting than any other to stand upon the common platform. Now Callimachus, while living, was a leader while Kynaigeiros was living [polemarch]; but if [also] having died he should be surpassed, both his office and his virtue will be insulted, he having become the cause of all your victory, and providing the greatest of the wonders in Marathon, a man having fought even without a soul and a dead man superior to death.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>I was very persuaded that he should fall and share in the tomb; for he was not willing to depart from the rank nor to be inferior to the ambitions of others, not deeming it fitting to admit that he had died having been forced over the whole of Asia.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Now Kynaigeiros was indeed good and the child of a good father, yet not superior to good men; but he is surpassed by Callimachus by as much as those lying down are by those standing, and a dead man is not the full possessor of good courage.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>As it happened in every respect, and examine this. The fleet of Darius was descending upon Marathon after the plunderings from the islands of the Aegean, and it was necessary to help Attica not awaiting the irony of the Lacedaemonians — for the danger was acute — and it seemed to the general Miltiades to run with the greatest speed.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>There my son led the whole force, being polemarch both according to the law and by his own zeal, so that having the most fervent spirit he might provide great and wonderful deeds in the battle;</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>but Kynaigeiros, being one among the many, was content. And having mixed with the barbarians, while no one was faulted, in the deeds Callimachus showed to them that he was polemarch.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>For having exhorted himself to spend both body and soul for the sake of common liberty, and having arrayed himself against all the power of the king as one being a worthy opponent, he stood willingly against the fleet of Darius, challenging Asia; and all that was pouring out from the ships he himself received with a strength of men that was superior, and with an irrational boldness, and with every zeal, and he was entangled with all at the very mouth of the war and against the most prime assault of the barbarians, and he was sufficient for all, "neither being struck in his sight by the shout of the mixed multitude nor" allowing the barbarian arrogance in any way to be fearsome by means of virtue.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And having wrought much slaughter and fear upon the enemies, he brought them to a state of both anger and necessity because of this, so that leaving all other things, they all pressed upon the places of the battle toward Callimachus, and they all aimed for Callimachus, and this was the eagerness of all, to strike down Callimachus; for they were saying that while he was present in this, Athens was safe.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>There he received indeed many arrows and spears and swords and all kinds of missiles, but he endured all their attacks as if he were a tower of adamant or an unbreakable wall or an opposing rock or a god fighting against men, until he exhausted all the arrows of Asia and made the great power of the king weary.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Thus for a long time the soul, striving against nature, persisted in the body and forced itself toward the immortality that is impossible for men; but since Callimachus was a man and was mortal and was forced to depart from the body by the multitude of wounds, he died indeed, but he did not fall; rather the departing soul commanded it to remain firmly in the body and to persevere and to fight the fight possible against the lifeless. And it was persuaded and remained firmly as if rooted [and] through the war the soul, desiring such a thing, established it thus, and for a long time it deceived the barbarians; for no one thought that the man standing had died.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O fearsome and dead Callimachus; O soldier of fate who endured longer; O virtue longer than the soul, O more faithful than the spirit; O body equal to many souls; O upright mind; O living body; O victory-bearing monument adorned with arms and missiles; O first trophy of Marathon. O you who preserved liberty upright for the Athenians, O you who established Greece within yourself, you did not allow Athens to fall.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Since however the barbarians, some having labored, some having been disarmed, and some having been frightened, having turned fled toward the ships, and the sea looked back as impassable to them because Callimachus had made the land so, there was indeed much leisure for the leaders, but one of those following upon the shore happened to be Cynaegirus, and as he was grasping the stern-piece of someone, his hand was cut off easily as if a child's; and the hand fell by the stern, and he himself by the hand; and the wound of the hand signaled the weakness of soul and body.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And you, O child, were still standing and, as Datis was sailing away, as if bravely watching these things, the flight of the barbarians and Marathon becoming clear of the enemies, so that you might not fall in the presence of any foreign witness.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>These things bring me up to the tomb, these things hand over to me the funeral oration; mine is the summary of the tomb. Indeed I moved the mound and called for him to lie with the soldiers; but he who enters into the tomb, it is judged right for you that the father of that man be spoken of upon the common monument as worthy of this honor also.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>For it is just that he whose leadership was according to the war while living, should also while dead have the first honors upon the tomb. We led, we shall lead; we arm, we shall be praised; with us were the passwords, with us let there be also the encomiums.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Do not grieve Callimachus who has departed, nor despise him who has stood up, nor dismiss the polemarch who has conquered, nor let him appear more dishonored than a first or second among those who have conquered among you. For it is not necessary for the polemarchy to glory only in names and forms and attire, but also for the offices to increase by the honors of deeds.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Thus, therefore, consider this. If our children, having come around the battle, should dispute the present order, who would be judged first? The private citizen or the polemarch? Who praised those who fell? Was it not the one who armed them? Was it not the one who ordered them? Was it not the one who provided such men? To me it seems so. And you, what say you? Surely, even if the polemarch should provide only equal virtue to the private citizen, would you not give the greater part of the honor to the leadership? By Zeus.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Therefore, that preference which Callimachus had, if both survived, it is just that he should bear it even while dead; for from those things by which he was superior to Cynageirus while both were living, these things he also now possesses, and it seems that he has been preferred because I, the father, have preferred him over the other fathers. But if not even such things *shall be with the one* who has died in war, what will he find? Will there be some precedence for him who follows? He was placed first [of the names] being written on the stelae [because he was older than these] from his own lineage, and for this reason it is necessary to hear the speech customary to us concerning those being buried.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>You, indeed, honored the general Miltiades by crowning him with a divine wreath. Justly, therefore, some honor was given to the general, and let there be a reward for the polemarch. For when his father, speaking, brings up Callimachus in the speech, then give him a voice upon […] this, for the confidence of salvation only in form.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>For if the general Miltiades disputes the speech, I have yielded as to a greater office; for it is likely that the departing magistrate should have a lesser or prior reward […] the lack of fate for the one mentioned with the greater honor; and having departed from this experience, who is prior to Callimachus?</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Euphorion, do not dissolve the Marathonian order; "nor does the law of the public burial give the word to the polemarch first." For if he happened to be present, this is the one who makes the arrangement [of them] and calls for the speech and takes care of the tomb in every respect.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Indeed from that which is through the works […] there must be a great comparison for Cynaegirus toward Callimachus; for the one led all to Marathon by signal, while the other received [the signal]; the one was commanding, while the other was obeying; and those who are obeying and being commanded do these things, the causes of which are those who persuaded and commanded, just as for students of education the teachers are, and certainly for choruses the chorus-masters, and for sailors of a fair voyage the helmsmen [for soldiers of virtue the polemarchs and generals], so that of those things which Cynaegirus dared, Callimachus is the teacher of these. For he, being commanded, shouted "spare neither hands nor eyes nor whole bodies." And of those things in which Callimachus was distinguished, [nothing] can the reference be made either to Cynaegirus or to another, but only to him who performed them.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And while Cynaegirus being younger dared these things, Callimachus was older, so that the one was bold by the heat of his age, while the other, being a good man and firm in judgment of virtue and being lesser in the strength of the body according to age, surpassed by virtue alone.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Callimachus, therefore, at the height of the terrors drew up in line against the barbarians and, like a sea overflowing *from Helidos* flowing into Attica from Asia, he pushed them back, in which was all the danger and the opportunity for virtue;</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Cynaegirus, however, while those were already fleeing and frightened, having been trapped by Callimachus, having been chased, having run into the sea, being in the ships, was loosening the moorings of one ship (he had) a stern. It is possible, on the one hand, to undergo the prizes of the greatest wars by extreme good fortune and some extraordinary virtue, but on the other, already to pursue the fleeing one in everything and by chance and to come upon those who are trapped.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>For in this way indeed even women attack men and dogs grow bold against lions. For when the terrifying nature of the enemies has departed, then it is easy for anyone to venture, and the ambition of those who capture becomes provided not from an inherent virtue but from the misfortune of the enemy; but the contest of virtue is judged by an opponent equal in power, and not by the unstable weight of chance. Therefore, those things which Callimachus achieved happened in the difficult of doing and the terrifying of suffering, whereas those things which Cynaegirus wished for were a power of doing and a freedom from suffering, since the enemies had already admitted the worse and were providing themselves the necessary salvation by flight.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>In general, Callimachus prepared the things for Cynaegirus; for because the battle of Callimachus had happened previously, the barbarians, having been struck with panic and showing their backs, provided an easy pursuit for those attacking again. But the things of Cynaegirus, having been done second and last, demand a distinction from the brilliant things of Callimachus so as to provide this argument to the other.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Power is a matter of work, not of display; and the most excellent work of such a cause is that which is oldest [power]; for if works had not happened previously, there would not be a display. The beginning was not an untimely thing for these things and the cause of those things well-constructed upon them, just as the foundations of buildings and the keels of ships and all things that first have a strong beginning.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>That which the victory at Marathon empowered toward all things that would happen again against the barbarians, this also the ventures of Callimachus did for Cynaegirus; for through him the rest breathed and, having seen the barbarians fleeing, they were emboldened; for seeing him, anyone cares for both feet and hands, surpassing the whole and all of the body.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Furthermore, Cynaegirus fought from the land toward a ship, from that which is secure and spacious toward that which is in a precarious and narrow place, whereas Callimachus fought against barbarians equal to him in position, already masters of the land, those who had disembarked from the ships and had enslaved the Aegean and were bringing a terrible panic from the plunder of the gathered Greeks;</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>and Cynaegirus perhaps both out of zeal toward Callimachus and love of honor, but Callimachus not provoked by anything else nor striving for honor toward another, but with spontaneous eagerness. And Callimachus was an example of virtue, while Cynaegirus was an imitation of Callimachus; the one [used] only the hand, while the other [used] all the parts of the body; for he fought with everything and against all the greater things of war. And the one attempted it against a single ship of those being brought back, while the other arrayed himself against all the nations of the king together.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>The one made the assault entirely foolish; for the hope of his boldness was impossible for him. For how did he seize a ship by hand? Who could be so great in the right hand that, if indeed he realized he would not be able to hold it fast, but rather expected to force a trireme with fingers? The venture was stony. But if he saw that the attempt was impossible, yet that boldness prevails among the helpless, the pretense was boastful. And the display of the desperate situation was neither secure nor necessary, and the reflection was vain, because virtue is neither boastful nor foolish, just as all labors concerning impossible desires are blind.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>One must see nothing prior, neither art applying itself to works nor virtue being worked out in words, as the end of the attempt if it were still possible and attainable for a man of nature and power and experience. But the whole ship, full of crew and composed of so much equipment, how was it seizable, how was it draggable by such a volume of hope and by the onset of the venture?</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>*not the impasse of desire and the vanity of the onset of some mad appearance, foolish and boundless* or of a man not wishing to seize a ship but to release it. Therefore, one must no longer consider this the boldness of virtue, but rather the useless audacity of madness.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And if someone, thinking well for him, had said: “Why do you act so foolishly, Kynaigeiros, and why do you attempt to seize a ship with a human right hand? Your venture does not possess nature. Who of the sea-faring Glaucus, who of Triton did this? Only is one able to bring a small ship as a portion or to struggle against the winds with the right hand of [oseidonos]; who is one man equal to such a crew? The sailing ship will sweep you away; you will be caught hanging from the stern, having become a captive of the prow.”</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Many battles have occurred upon ships; Homer narrated such a thing as well; nor did anyone drag those, but he threw in fire, he carried torches. This alone is the seizure that holds a ship. But your son, O Euphorion, was a bold small portion and he despised the body, but he did not trust how to fight prudently; he lost his right hand for nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Because of these things Callimachus succeeded in all that he wished, and he disarmed many, and he frightened everyone, and he guarded the position even having died; but your son reaped the invention in this way.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And Callimachus was not killed by one man, but it became a common work of Asia; all spears came upon this man and were eager to strike Callimachus, and all javelins, and all quivers of arrows were emptied, and all missiles stood around this man testifying to the partnership and all contending around the dead; but they cut off this hand of Kynaigeiros as if it were wood.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Callimachus's boldness and battle therefore desired this, to defeat the army of the king and for Attica to be impassable to them; but Kynaigeiros also raised the barbarians fleeing from us and blocked the enemies in the land and performed second beginnings of battles. What else would a king present have done? He would have shouted to those fleeing and would have mastered the Phoenician ships. […] “Leave it, leave it, Kynaigeiros, do not seize it. They will remain if you seize them, they will find other landings again.”</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>“Do not seize a ship driven by a wind, nor hold a trireme *having slipped away* from Athens. Demeter and Kore let it go; let it flee. Theseus is present, Heracles is present; but they do not detain the ship because it is not advantageous. I possess spirits more closely related than you who are able to restrain; but these send the war out of Attica because of the goodwill toward us, but you, O Kynaigeiros, are making Marathon a Median naval station. O Kynaigeiros, the king will win the naval battle; the grace of the land battle will be for Kynaigeiros alone. By making his flight impossible, you are working for him a necessary victory.”</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>But for he did not harm us [with the hand] as (with) the intellect—for the truth shall be told—but he was behaving otherwise, and seeing Callimachus dead and being well-approved, he desired to destroy the boasting right hand with another appearance so that it might become one of the Marathonian stories; we however, neither willingly nor unwillingly, were harming nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>If indeed all had become like Callimachus on that day, no one of the barbarians would have remained and we would have captured all their ships empty; but if they had seen the traps of Kynaigeiros, all the barbarians, fearing, would have fought against the defeat. Kynaigeiros therefore became neither a confidence to friends nor a dread to enemies, who, having done nothing but having his hand cut off, fell immediately as if not having another, but with his soul lying in the right hand; but seeing my son remaining in the line, all the friends were ashamed, and the barbarians, having feared, withdrew. And the whole thing: one fell, the other did not.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Having considered the soldiers to be contestants, whom shall we crown, the upright or the lying, the one standing or the one cast down? You will not cease comparing a man's hand and a wound, one against ten thousand, and the one who abandoned the line against the long-lived dead man, and the one wearing a helmet against the one who until now is whole; the one let go the ship, the other held onto the shield.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Speak now and play the tragedian often; for you are the father of Aeschylus and you made the hand a mountain. "Fight from the land"; Datis fought against from the sea. "Hold back the ship"; that is the work of a rope; an anchor does this better. The one took hold, the other cut off. "Hold back those sailing"; and yet they sailed out.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Men of Athens, having gone around the camp you will find some without hands, others without feet, some with ears cut off, and others with heads severed from the rest of their bodies; you will see many dead men similar to Cynageirus, but none to Callimachus. For who is a dead man equal to you? For who is such a faithful soldier in battle?</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Now I have admired you more, O child Callimachus, than Cynageirus falling under a single blow, O you having received many such wounds and not having been moved. No one asking will depart having distinguished that the bodies of the remaining men are not unyielding to a Median sword, nor to a fierce cleaver, nor to a Babylonian spear, nor to a Phoenician axe. O only one of those who died not falling, and only one not believed to be living, you stood testifying to the victory by your form, and even with the soul having departed you were like one fighting.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O of the great marvel; now for the first time a dead man appeared immortal. O child, then the omen of your beauty and of the battle was your name. Now many recall Cynageirus, for whom also the event happened to be an obscure name to the one wishing to investigate.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Yours became a side-matter to the barbarians, but my son through virtue became a possession and prevailed over the whole of the battle and has become the cause of the honor now being completed. For while the other polemarchs were placing cowardice before the multitude, the vote of this man having been added made the whole combination and ratified how one must fight back and dare, so that he might be considered the cause of the achievement above all, both alone and most of all.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And this is for him against all, and against Cynageirus and most of all. For by this one thing we shall overcome you in a question, even unopposed. Cynageirus was a marvelous and bold man; was it not until the end of life? Was it not until the soul? But he conceded death and was defeated by the common law of nature. But the virtue of Kallimachos is undefined and alone more than nature and surpasses even the soul. You would find many good soldiers [Macedonians], but Kallimachos alone incomparable, he who having fought [alone] in life, did not even tire in death, but became a good man even after life and passed the common boundaries of nature and virtue. O Kallimachos and Kallinikos, uninjured and most versatile, how could anyone praise you according to your worth? For you are not worthy of Aeschylus and such poets and orators, but of some tragedy [or tragic voice] of Homer. O common sentinel of Asia; O you who plundered the army of the king by death and caught the arrows, the greatest spoils of the barbarians; O solemn offering of war;</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O beautiful statue of Ares; O polemarch, terrible image of the polemarch god, enveloped by the missiles of Asia; O you alone wearing the attire of war; O free form, O Marathonian form; O you who did not bend Greece; O you more than nature; O you who have fought two great battles against Darius and death; O common achievement of both the living and the dead; O you who did not leave virtue during life;</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O spirit greater than life; O dead man more warlike than the living. Thus a dead man possessed a most excellent soul, and a second and greatest one fighting and contending through his own power. O you who first showed us the battle of a dead man among humans; O you who dragged those running toward life into a contest by death. For Kallimachos did all other things, but while dying in war as a soldier defending his fatherland, he set up his body immortal along with his form; for he remained as he had conceded to poverty.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O great station; O you who are one soul with the earth; O you who are cast as roots from virtue; O Marathonian plant. O city more stable and island more brilliant; for Eretria, having been snatched by the barbarians, sails, and Naxos, being self-manned, was placed in the ships, but Kallimachos is motionless, more stationary than the mountains and more stable than the cliffs. And the earth was shaken many times and men saw entire islands being carried away, but this one dead man so great a war did not shake.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O wall of the virtue of Attica; O greatest and most divine of the Marathonian wonders; O most distinguished of the phantoms there. A graceful dead man stood in the first station, a dead man distrusting death, being ashamed to fall, and he became living while being dead. O you who see and imitate the way of the soul.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>I believe that then the soul also fought along from the invisible and guaranteed its presence by sustaining the body. O you who are adorned with a great phantom. The one of short life saw this; that wonder was Kallimachos. For he was indeed formidable to the enemies even while still living and insatiable for battle, standing and shouting: "Barbarian slaves of Darius, not Scythians [desire] these things, nor the river (Istros), nor a wandering crowd, nor carriages *longing*, but Attica [and those hoping]; in this I have stood and I wait for who is first to be destroyed. And being struck many times and shot with arrows as if being crowned with some flowers I say: shoot and do not spare. Why do you not shoot? I beg for arrows, since the body makes room having a healthy place. Why did you surround the wretched Naxians, why the wretched Eretrians? Around me, around me cast the net of war. Who is Datis, who is Artaphernes? Behold, O all, I am ready. Let him sacrifice to me, if he can; let the king ensnare me, if it is permitted."</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>But when every man had fixed all the arrows upon him, he rejoiced saying to himself: "we have stripped Asia" and he gave orders to the fellow-soldiers: "strike down cutting them and do not spare, for they no longer have arrows. I have made them naked for you."</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>But all the barbarians were attempting, and everyone was throwing, yet no one was able to move or to cast down the man who stood fixed, those who had once cast down great ramparts, those who had forced their way across the Bosporus being very flowing and the Scythian sea; but everyone was throwing and everyone was being slain and was falling upon Callimachus *as if upon a stone previously placed toward the sea*, having braced his own body, at the last he spoke this word to himself: "Stand, Callimachus, motionless."</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>And they, as if having struck against a strong wall, did not advance any further; for he was hidden under the enclosure of the arrows. There indeed many, tiring from the missiles of Callimachus, perished and many fell beside him while he stood;</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>and Datis, seeing this, was raging at the dead man and was urging the barbarians: "Will you not lean him over, will you not remove the contentious dead man? O man, O divine one, to fall with such shame? Do you still remain? Do you still fight? How many more souls do you have? Alas, a dead Athenian overcomes us. Men, do not throw any longer; dying, the Athenians become more warlike. O master Darius, who deceived you? You sent us, immortal men, to fall not knowing. The arts which seem to be of the Persians and Medes and Magi are useless; for the dead of the Athenians fight beside them and the right side of the dead became the part of the battle fighting."</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>But the king, seeing him upright and enveloped in many weapons, shouted: "Let us flee, let us sail; for already the Athenians have raised a trophy." Such things, child, you provided as decrees to the barbarians.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>O venerable monster of war; O sight worthy of the allied gods. To you indeed whoever he was helped, and to you Hera concurred and defended other things being armed. Beside you indeed Heracles stood, and Theseus stood, honoring you; you indeed must also be preferred among those lying at Marathon and it is fitting for your father to speak a word concerning you and your soldiers.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Therefore, Euphorion, having gone to your own dead man, the one on the ground, the one in a crowd of dead and trodden upon, bury him; and bury the hand which [someone cut off with an axe the right hand of Cynageirus] some woman cut with a weapon, not being his own, but that of the other. For being a decorative piece of the ship's prow, she cut it off and held the tongue of the threatening oars as being more uncontrollable than the other parts. For the *other right hands of the soldiers* remained before the sacred gates, being held by spears in the form of the grip;</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>but that of the stern was struck off, not even grasping the wood of a Sidonian. And you, O child, let the ancient glory of your first lineage be established; for we are autochthones as truly [three ancient children], just so the mother bore Callimachus [and that of Heracles], a progeny so brilliant and so zealous for the fatherland as for it to have been for you to put forth your soul in a marvelous way.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg1617.tlg001.kit-eng1:2">
+<p>Mine, indeed, O Euphorion, let it be to adorn the child first for the funeral rites and to perform the victory tragedy. But you mourn yours later, with the consent of the judges. They agree, and those who have been born in experience are genuine sharers of life and exchange more than the others, the initiated than the profane.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

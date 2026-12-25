@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Vitae Pindari et varia de Pindaro</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4170.tlg001b.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,462 source words in 8 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1462"/><measure type="passages" quantity="8"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <author>Scholia in Pindarum</author>
+                            <title xml:lang="lat">Scholia in Olympionicas</title>
+                            <editor>A. B. Drachmann</editor>
+                            <imprint>
+                                <pubPlace>Leipzig</pubPlace>
+                                <publisher>Teubner</publisher>
+                                <date>1903</date>
+                            </imprint>
+                        </monogr>
+                        <series><title level="s" xml:lang="lat">Scholia Vetera in Pindari Carmina</title>
+                            <biblScope n="volume">1</biblScope></series>                        
+                        <ref target="https://archive.org/details/scholiaveterainp01drac/page/4/mode/2up">Internet
+                            Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4170.tlg001b.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4170.tlg001b.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 e1ceb1dc3471e51730cac58cf366c5c2e868c2b41e405e30ceed744f1b3546ca, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0770553a38ea7d6f, chunks aa83e72fecf29ec8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4170.tlg001b.kit-eng1">
+<div n="urn:cts:greekLit:tlg4170.tlg001b.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg4170.tlg001b.kit-eng1">
+<head>The lineage of Pindar.</head>
+<p>Pindar was of Theban lineage, the son of Daiphantus according to those who are more truthful; others say of Scopelinus; and others say that he is the same Scopelinus' son. Others say of Pagondas and Myrtou, from the village of Cynocephalae. And Myrtou was married to Scopelinus the aulete, who, while teaching the art of the aulos to Pindar, when he saw him to be of greater disposition, handed him over to Lasus the Hermion melopoeia, with whom he was educated in lyric poetry. He existed during the times of Aeschylus, and he was born, and he died when the Persian affairs were flourishing. He had two daughters, Eumetis and Protomache. He dwelt in Thebes, having his house near the sanctuary of the mother of the gods. He honored the goddess greatly, being most pious, and Pan, and Apollo, to whom he also wrote the most. He was younger than Simonides, and older than Bacchylides. During the descent of Xerxes he flourished in age. He was honored greatly by all the Greeks because of being loved by Apollo in such a way that he even received a portion from those things offered to the god, and the priest cried out in the sacrifices: "Pindar for the dinner of the god." There is a story that he once found Pan singing about Pelops; and there is a story that once the Lacedaemonians, having burned the Boeotians, spared Thebes only his house, having seen this line inscribed: "Do not burn the roof of Pindar the muse-maker." Which they say Alexander also did after these things; for he, having burned Thebes, spared only that one. While the Athenians were lying in enmity toward the Thebans, because he said in his poems: "O fair and great-city Athens," the Thebans harmed him with money, which the Athenians paid on his behalf. There are written by him seventeen books, of which the so-called Perioidos says these four: Olympionics, Pythionics, Isthmionics, Nemeonics. | [And the Olympic games are a contest for Zeus, the Pythian a contest for Apollo, the Nemean a contest and likewise for Zeus, and the Isthmian a contest for Poseidon.</p>
+<p>and the prizes of these are olive, laurel, celery both dry and green.] | but concerning the other things and those which were added to these we shall speak later; now however it is necessary to speak concerning the establishment of the Olympionics. Some indeed refer this to the times concerning Oinomaus and Pelops; others say that since the establishment was so shameful they would not have preserved it; others attribute it to Heracles, as also Pindar (O. 10) does, adorning the contest with more illustrious things. For since he had cleansed the dung of Augeas and did not obtain those things which had been promised, having gathered an army he kills the Augean and stands before Elis, and having acquired much spoil he establishes a contest for those who fought with him; whence also is the custom to remain. But this establishment also did not remain, since there was a reminder of the difficulty that befell them. But a certain Iphitos and Eurylochus, having fought the Cirraeans (and these were those holding the coast of Phocis as plunderers) and having gathered much spoil, Iphitos contributed the Olympic games, and the other the Pythian; and it happened that this establishment remained.</p>
+<p>Pindar died having become sixty-six years old during the archonship of Abion in the eighty-sixth Olympiad. He heard Simonides.</p>
+<p>And the epinikion whose beginning is: "Best indeed is water," is placed first by Aristophanes who arranged the Pindaric works because it contains a panegyric of the contest and the things concerning Pelops, who first competed in Elis. It was written to Hieron king of the Syracusans; and Syracuse is a city of Sicily; who also became the founder of the city Aetna, naming it thus from its mountain. Having sent horses to Olympia, this man won in the chariot race.</p>
+<p>The meter of this is triadic; a triadic is a poem in which there is a strophe, an antistrophe, an epode.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

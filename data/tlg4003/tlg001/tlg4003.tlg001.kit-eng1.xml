@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Marcianus, of Heraclea</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4003.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 14,352 source words in 79 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="14352"/><measure type="passages" quantity="79"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+
+<title xml:lang="lat">Geographi Graeci Minores</title>
+<editor>
+<persName>
+<name>Karl Müller</name>
+</persName>
+</editor>
+<author ref="urn:cts:greekLit:tlg4003">Marcianus of
+Heraclea</author>
+<imprint>
+<publisher>Ambroise-Firmin Didot</publisher>
+<pubPlace>Paris</pubPlace>
+<date>1855</date>
+</imprint>
+
+<biblScope unit="volume">1</biblScope>
+
+</monogr>
+<ref target="https://archive.org/details/geographigraeci00philgoog">The Internet Archive</ref>
+</biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4003.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4003.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 857528f4a3a9a16be54ee0d83a0e800290d3fdafaf1113b1538ba48de580a478, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+<cRefPattern n="paragraph" matchPattern="(.+).(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts paragraphs, including numbered fragments</p>
+</cRefPattern> 
+<cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts sections, including fragment sections</p>
+</cRefPattern> 
+<cRefPattern n="book" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts books</p>
+
+</cRefPattern>
+
+</refsDecl>
+
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4b0772588c4617c0, chunks 490c6e82323ed630, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg4003.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1">
+<head>PERIPLUS OF THE OUTER SEA, EASTERN AND WESTERN, AND OF THE GREATEST ISLANDS THEREIN, BY MARCIANUS OF HERACLEA IN THE PONTUS. THE FORMER OF TWO.</head>
+<head>ARGUMENT. These things are contained in the first periplus of Marcianus concerning the eastern and southern ocean.</head>
+<p>Preface.</p>
+<p>Periploi of the right-hand parts of both the Arabian Gulf and the Red Sea and the Indian Sea.</p>
+<p>Periploi of the left-hand parts of both the Arabian Gulf and the Red Sea and the Indian Sea.</p>
+<p>And the matters by section are thus:</p>
+<p>Periploi of the Arabian Gulf and of the left-hand parts along Happy Arabia.</p>
+<p>Periplus of Susiana.</p>
+<p>Periplus of Persis.</p>
+<p>Periplus of Carmania.</p>
+<p>Periplus of Gedrosia.</p>
+<p>Periplus of India within the Ganges river and of the gulfs and islands therein.</p>
+<p>Periplus of the island of Takrobane.</p>
+<p>Periplus of the Gangetic Gulf.</p>
+<p>Periplus of India outside the Ganges river and of the gulfs therein.</p>
+<p>Periplus of the Sinae and of the gulfs among them.</p>
+<p>Periplus of the Three-Forked Gulf.</p>
+<p>Periplus of the Gulf of the Sinae.</p>
+<p>Summary of all the aforementioned distances.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<head>PREFACE.</head>
+<p>Regarding the sea lying within the Pillars of Heracles, which the ocean encircling the earth terminates toward the west, Artemidorus the Ephesian geographer, making the entrance according to the so-called Heraclean crossing, composed the periplus in the eleven books of geography as far as was most possible; we, however, having left out the odd omissions of the mentioned man from these books, and further having omitted the barbarian Ethiopian cities, have made the periplus in a summary most clearly with an accurate addition of the things discovered, so that nothing may be lacking for the most perfect clarity for those studying this part of geography. As for the oceans on both sides, both the eastern and the western (the sight of which, as far as is possible for humans, the diligence and love of learning of the many has made clear), we have undertaken to record the periplus in two books from the geography of the most divine and most wise Ptolemy and from the measurement of stadia by Protagoras, which he added to the books pertaining to geography, and still from many other ancient men, the eastern and southern ocean in the first book, and the western and the northern in the second, together with the greatest islands lying within them, that called Taprobane, that previously called Palaisimoundu, and both Prettanic islands; it is agreed that the first of these lies according to the middle of the Indian sea, and the other two in the northern ocean.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Having seen also others of the ancients having applied themselves to such a problem, some having made their accounts partial, and others having touched upon more places; I applied much care, lest I appear second to any of these, hoping that the accuracy of the things to be said would be a clear mark of my own diligence concerning this. For this reason, I thought it necessary to set forth for those who will encounter it the cause of the disagreement occurring concerning the measurement of stadia; for the precision of such a problem consists not only in the positions of the places, and cities, and islands, and harbors, but before all things in the stadia and the measurements of the distances, and I believe that saying a consistent account will be an appearance of truth to those wishing to examine according to nature the measurement in the periplus of the sea, although none of those who applied themselves to these things has marked this, but rather have reported the number of stadia as if the sea had been measured with a rope. I say indeed that it is not easy in all parts of the sea to find the number of stadia to the most accurate; but if a coast happens to be straight, having neither concavities nor protrusions, the measurement of the voyage taking place along it is as a rule easy, but the periplus of the gulfs and the capes or peninsulas it is not possible to set forth accurately. For they do not undertake the voyage upon the sea as they make the journey upon the land through the highways according to agreed places. Let there be assumed for the sake of argument a gulf along the shore itself existing in a description of 100 stadia; if indeed someone sails around this close to and along the coast itself, he will find fewer stadia than the one walking along the shore itself, and he will not deviate much from the truth; but if someone were to sail around the same gulf further inward, he will find fewer stadia than the one who sailed along the shore, and he would find this as many times as he turns the circle of the periplus into a shorter one.</p>
+<p>For just as if someone, concerning the circumferences, were to describe another circumference inside after the outer line having the same ends, and again another and after that one another, the second circumference would be seen to be smaller than the former, and again the third than the second, similarly also the fourth than the third, and if someone were to do this continuously, they would be shown to become thus successively; so also concerning the gulfs, as it is in some description of circumferences, it is possible for those sailing around to make the voyage both through more stadia and through fewer. This moreover would be made clear from the cross-sailings. For if someone does not wish to sail around the gulf, but to sail across in a straight line, the cross-sailing would be seen as the shortest, so that it rightly rests upon the opinion of those sailing around to determine the number of stadia in the gulfs and the capes. Because of this indeed it happens for some to measure in one way, and others in another. It is therefore worthy of pardon the error being defined concerning the number of stadia, unless perhaps this happens by much, since moreover for all, as for the most part the ancients who have written periploi, one would not find the number of stadia agreeing on all the seas. To speak the causes of such a disagreement would be long. Thus then these things being so, of nations and of cities both coastal and inland […]</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>[…] it extends to the west from the sea called the Atlantic, having its inlet, and it goes inward into the land for a great distance, as toward the east as far as the Issic Gulf, which is in the Cilician nation. Now its entrance is narrowest at the so-called Pillars of Heracles or the Heraclean strait, being eighty stadia, and this is the mouth of this gulf or of the sea; for from another side no one would sail out from the inner sea into the ocean except through the aforementioned Heraclean strait. And this sea of ours extends even as far as Egypt, which lies to the south, as if the sea we call the Egyptian sea were opposite to the Arabian Gulf, and the land between the Arabian Gulf and the sea of ours in this part were a great isthmus. Now we have made clear the periplus of this sea through the summary of the eleven books of Artemidorus the geographer, as has been mentioned before; but having considered it a domestic labor to write the periplus of the outer seas or oceans, the eastern and the western, we have set ourselves the task.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Eratosthenes the Cyrenaean says that the greatest circumference of the whole known earth is 252,000 stadia. Thus also Dionysius, the pupil of Diogenes, has measured it. But Ptolemy the most divine, who is older in experience and true education, but younger in time than Eratosthenes, demonstrated the earth to be 180,000 stadia, and he established that the width of the earth is 180 meridional degrees, and the length 270. Within this measure the inhabited world is contained, being divided into three sections of continents, namely Asia and Libya and Europe, as is known to all. Now Europe is demarcated from Libya by the mouth of the ocean at Gades, which they call the Heraclean strait, through which we have mentioned before that the ocean makes its inflow into our sea; and again the Tanais river, which similarly demarcates the part of Europe from Asia according to the north, flowing into the Maeotis lake, which exits into the Pontus called the Euxine. Libya, together with Asia, is demarcated from Europe by the aforementioned Heraclean strait, and from Asia by the called Canobic mouth of the Nile; and Asia is demarcated toward Europe by the aforementioned Tanais river, and toward Libya by the distant Canobic mouth of the Nile, as we have mentioned before. The sea therefore that is around us and connected to the western ocean through the Heraclean strait, encircles the three continents in this manner.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Of Europe, with the gulfs located along it being sailed around in the sea that is around us, the coastal region has its beginning from the Tanais river and ends at the Heraclean strait and the island of Gadir; and the entire sailing-around of it is 69,000 stadia. Of Libya, from the city of Tingis until the Canobic mouth of the Nile, the sailing-along is 107,000 stadia. Of Asia together with Egypt, from the Canobic mouth of the Nile until the Tanais river, the sailing-along is 145,000 stadia. The entire coastal region therefore of the sea that is around us, both that of Europe and of Libya and of Asia, is 321,000 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>And first of the continents because of size is Asia, second is Libya, and third is Europe. Of the three seas, by size the first happens to be that according to the Indian ocean; second is that around us between Libya and Europe, beginning from Gadir or the Heraclean strait, and extending until Asia; third is the Hyrcanian. The size of the inhabited world, that from east to west, has been measured as 750,000 stadia; this is from the outlets of the Ganges river, the easternmost river among the Indians, to the westernmost cape of the whole inhabited world, which is called the Sacred Cape, and is of the Lusitanian nation of Iberia. This happens to be further west than Gadir or the Heraclean columns by as many as 3,000 stadia. And of the width, the straight line, where it happens to be widest, has been measured as 439,000; this is from south toward the north, such as from the Ethiopian sea until the island of Thule.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Of the greatest gulfs, first is the Gangetic, second is the Persian, third is that called Great, fourth is the Arabian, fifth is the Ethiopian, sixth is that of the Pontus, seventh is that of the Aegean sea, eighth is that of the Maeotian lake, ninth is the Adriatic or rather Ionian gulf, and tenth is that of the Propontis.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Of the greatest islands or peninsulas, and of the first rank, first is the island Taprobane, called formerly Palaesimoundu, but now Salike; second of the Prettanic is Albion, third is the Golden peninsula, fourth of the Prettanic is Iuernia, fifth is the Peloponnese, sixth is Sicily, seventh is Sardinia, eighth is Cyprus, ninth is Crete, tenth is Cyprus. And these things to this extent; but we shall pass over to the matters at hand.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>We shall begin the periplus, as we have mentioned, from the Arabian gulf and its innermost part, called Ailanitus, where there is, as has been mentioned, the narrowest part of the mainland, and it prevents the sea that is toward us from joining the Arabian innermost part. This innermost part happens to be neighboring both Egypt and Arabia called Petraea, which joins the so-called Judea, of which the nation Palestine is toward the sea that lies toward us. For there are 660 stadia from Gaza, the city in Palestine, to the innermost part of the Arabian gulf, (and) the aforementioned Ailan, with the journey being on foot toward the south.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.1">
+<p>Of the left parts of Asia, that is to say, both of Arabia Felix and of the Erythraean Sea and after that of the Persian Gulf and of the whole Indian ocean as far as the nation of the Sinae and the limit of the known earth, we shall make the most precise periplus and the measurement of stadia. Of the right parts of Libya as far as the cape called Prasum and the island of Menouthias, we shall declare the names of the cities and of the coastal towns, and indeed we shall mark the designations of the seas and of the gulfs and of the capes, and of the islands; but for the distances we shall add the number of stadia in a lengthy manner. For of these right parts there is a course which we have made clear regarding the measurement, because of the one position of both the land and the sea, which it has toward the opposite countries of Asia, that is to say, of the Arabs and of the Indians and of the other nations; and of the left parts, following the aforementioned promise, we have made the periplus with diligence.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.2">
+<head>PERIPLUSES OF THE RIGHT PARTS OF BOTH THE ARABIAN GULF AND THE ERYTHRAEAN SEA AND THE INDIAN OCEAN.</head>
+<p>The position and description of the right parts of Libya has this manner (for it is necessary, before those in detail, to declare the general designations and the position of the places); for one sailing the Arabian gulf as toward the south, moderately turning toward the east, and having the mainland on the right, first is Egypt, in some part neighboring the gulf (and in this dwell Arab-Egyptians who are fish-eaters); and after this is Troglodytica extending for the most part; for it lies both along the Arabian gulf itself and along the Erythraean sea; and after the mouth of the Arabian gulf is next the Erythraean sea. One sailing around this, therefore, and likewise having the land on the right, is met by the Avalite gulf, which happens to be in the right parts of the Erythraean sea, and in this dwell both the aforementioned Troglodytes and the Avalites and additionally the Mossyloi nations.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.2">
+<p>Having sailed out of the gulf and the Erythraean sea, which after the gulf narrows somewhat according to the cape, one is met by the Indian ocean, opened up for a great extent, and in length it reaches toward the east and the risings of the sun as far as the nation of the Sinae, which happens to lie at the end of the inhabited world according to the unknown land toward the easts, and in width it extends for the most part toward the south, until the other unknown land existing toward the south, along which also the sea called Prasodes extends along all the southern unknown land until the east, being part of the Indian ocean, but receiving this designation because of the color.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.2">
+<p>After having turned from the Erythraean sea toward the south and likewise having the land on the right, there happen to lie both the mountain Elephas and the Aromatofore country; after which the nation called Barbarikon and the sea called Barbarikon are encountered, in which there are both more gulfs and the routes of that which is called Azania. And first among the notable gulfs in it is that which is called Apokopa, having next a small shore and a large one, after which is another large gulf as far as the Rapton cape. After these are the so-called Bracheia sea and the greatest gulf around it, which Anthropophagoi barbarians inhabit. At the end of the gulf lies the greatest cape, which is called Prason cape, and the island Menouthias happening to be not far from the cape.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.2">
+<p>And the whole position and description of the right parts of both the Arabian gulf and the Erythraean sea and furthermore of the Indian ocean deviating toward the south has this manner; but the things according to part are thus; he leaves out the things according to part.</p>
+<p>EXCERPTS.</p>
+<p>Astarte, an island in Ethiopia. Marcianus in the first Periplus: "From here begins Ethiopia which is above Egypt; and from the Bazios cape the Prionoton mountain is encountered; and along this is the island Astarte;</p>
+<p>Aspis, a city of Libya, as Philo; it is also a cape of Ethiopia that is according to Egypt, as Marcianus in the first Periodos.</p>
+<p>Gypshis, an island of Ethiopia, as Marcianus in Periplon 1.</p>
+<p>Mosylon, a cape and trading station of Ethiopia. Marcianus in the first Periodou.</p>
+<p>Aroma, a city of Ethiopians, as Marcianus.</p>
+<p>Myrike, an island in the Erythraean sea. Marcianus in the Periplus of it.</p>
+<p>Apokopa, in no way, a gulf in the Barbarikon recess. Marcianus in the Periplus.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.3">
+<head>PERIPLUS OF THE LEFT PARTS OF BOTH THE ARABIAN GULF AND THE ERYTHRAEAN SEA AND OF THE WHOLE INDIAN OCEAN.</head>
+<p>As for the left parts of Asia, the position of the mainland and of the seas is laid out somewhat in this manner. For it is necessary also there, before the names of the particular parts, to declare the general designations, and to mark the position of the places. Therefore, one sailing the Arabian gulf and having the mainland on the left, first encounters that which is called Happy Arabia, extending along the whole Arabian gulf as far as the previously mentioned Arabian strait. After the narrows of the Arabian gulf, the Erythraean sea is encountered, which, while sailing around it and having the mainland on the left, encounters the already mentioned nation of the Arabs dwelling along this entire mainland. In this part of the sea, the nation of the Homerites also happens to possess land belonging to the Arabs, extending as far as the beginning of the Indian ocean. After the Erythraean sea, next is the Indian ocean. Therefore, while sailing around the left parts of this also, which are opened up toward the land of the Arabs as far as the mouth of the Persian gulf, one encounters both the mountain Syagros and the Sahalite gulf, being the greatest and extending as far as the mouth of the Persian gulf. Having sailed into the Persian gulf and sailing around it, having the mainland on the left as far as the outlets of the Tigris river [...], within the Persian gulf itself one encounters the Susian nation, and not only that, but Persia also happens to be situated after Susiana, after which is the greater part of Carmania as far as the narrows of the same Persian gulf. The Persian gulf lies opposite the Caspian sea, which is also called Hyrcanian, and having narrowed the land between them, it makes a great isthmus of Asia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.3">
+<p>Having sailed out of the gulf and making the voyage toward the east, having similarly the mainland on the left, one meets again the Indian sea, by which the remaining nation of Carmania dwells. And after this happens to be the nation of Gedrosia, and next after these is India lying within the Ganges river, of which, opposite the middle of the mainland, there lies a greatest island called Taprobane. After this is the other India, that which is outside the Ganges river, which happens to be the boundary of both Indian lands. In the India outside the Ganges is the peninsula called Golden, with which is the so-called Great Gulf; in the middle of which are the boundaries of the India outside the Ganges and of the Sinae. There next is the nation of the Sinae, and their metropolis, which is called Thinae, happens to be the boundary of the known land and the unknown.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.3">
+<p>And the whole position of the places and the description of the left parts of Asia, of both the Arabian gulf and the Red Sea and furthermore of the Persian gulf and of the whole Indian sea, has this manner; but the things according to part are thus.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="17a" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.4">
+<head>PERIPLUS OF THE ARABIAN GULF AND THE PARTS OF HAPPY ARABIA.</head>
+<p>17a. Happy Arabia is bounded on the north by the sides of both Stony Arabia and further Desert Arabia and by the southern part of the Persian Gulf as far as the mouths of the Tigris river, on the east by part of the Persian Gulf and part of the Indian sea, on the south by the Red Sea, and on the west by the Arabian Gulf. It has a position somewhat such. It projects toward the south into the Red Sea and the Indian ocean at a narrow point, and as a greatest peninsula being attached by a widest isthmus it is surrounded by the sea. From both sides of this isthmus two gulfs have been cast, and of these, the one from the parts toward the west is called the Arabian Gulf, as previously mentioned, and the one toward the east is named the Persian Gulf; and all that which is between from the Arabian innermost part until the previously mentioned Persian Gulf, in which part the Tigris river makes its mouths, is sailed around, happening to be peninsula-shaped, as has been previously mentioned. It has very many and very great nations within it, of which those adjacent to the sea will be made known according to the periplus. The areas around the neck of Happy Arabia, after Stony and Desert Arabia, are occupied by those called Saracens, having indeed more names, but occupying much desert land. Thus these are neighbors to Stony Arabia and to Desert Arabia and to Palestine and to Persis and consecutively to the previously mentioned Happy Arabia. It leaves out the parts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.4">
+<p>EXCERPTS.</p>
+<p>Onne, a trading station of Happy Arabia. Marcianus in the Periplus. Sidēnoi, a nation lying by the Red Sea, as Marcianus in the Periplus.</p>
+<p>Zadramē, royal city of the Kinadokolpitai. And they are a nation of Happy Arabia. Marcianus in the Periplus of it: "of the Zadramitai (and) Kinadokolpitai." The ethnic name is Zadramaios.</p>
+<p>Kassanitai, a nation on the coast of the Red Sea. Marcianus in the Periplus of it: "From here he receives the nation of the Kassanitai."</p>
+<p>Minnaians, a nation on the coast of the Red Sea. Marcianus in the Periplus of it.</p>
+<p>Homēritai, a nation of Ethiopians. Marcianus in the Periplus 1.</p>
+<p>Hadramitai, a nation around the Indian Gulf, dwelling by the Prion river, as Marcianus says in his Periplus.</p>
+<p>Askitai, a nation dwelling by the Iodic and sailing toward the askon, as Marcianus in his Periplus: "A nation dwells by it and is called the Sachalitai; still indeed another nation, the Askitai, sails toward the askon." There is therefore an Askites by the askon, as there is an astites by the aston, a mesites by the mesos.</p>
+<p>Istriana, a city by the Persian Sea, as Marcianus in the Periplus of it.</p>
+<p>Maliada, a Persian city. Marcianus in the Periplus of the Persian Gulf.</p>
+<p>Adaroupolis, a Persian city, as Marcianus in the Periplus of the Persian Gulf.</p>
+<p>Koromane, a city toward the Persian Gulf. Marcianus in his Periplus.</p>
+<p>Mesanites Gulf. Marcianus in the Periplus of the Persian Sea.</p>
+<p>Ladisakites (?) Gulf in the Persian Sea. Marcianus in the Periplus of it.</p>
+<p>Ctesiphon, a city of Assyria. Marcianus in the Periplus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.4">
+<p>Now the length of Happy Arabia is 1,199 stadia, and the width is 8,000 stadia. It has, it is said, either 15 satrapies, or 263 distinguished cities and villages, 15 distinguished mountains, 4 distinguished rivers, 6 distinguished harbors, 5 distinguished gulfs, two great shores, and 35 distinguished islands mentioned in the second periplus. All from the Asabōn promontory to the Mesanites Gulf which happens to be by Happy Arabia are 1,200 stadia. And all together from the Ailanites depth which is in the Arabian Gulf to the Mesanites Gulf and to the end of the Persian Gulf toward the Desert and further the mouths of the Tigris river, of the whole periplus of the coast of the land of the Happy Arabs, are 3,700 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.5">
+<head>PERIPLUS OF SUSIANA.</head>
+<p>Susiana lies in the Persian Gulf; it is bounded on the north by Assyria, on the west by the aforementioned Babylonia along the part of the Tigris river as far as the sea, on the east by Persis, and on the south by the Persian Gulf from the mouths of the Tigris river to the mouths of the Oroatios river into the Persian Gulf. And the whole description of the country is such; the coastal voyage by part is thus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.5">
+<p>From the eastern mouth of the Tigris river to Charax of Pasinus 80 stadia. In this part there lies an island called Apphana; some attribute this to the periplus of Happy Arabia, counting it among the 35 islands. And from Charax of Pasinus to the mouths of the Mogaios river 700 stadia. And from the Mogaios river to the gulf called Pelodes 20 stadia. The Elymaeans, being of the country of Susiana, inhabit this gulf and the places around it. In this gulf there lies an island, called Taxiana. And from the gulf further to the mouths of the Eulaios river [unknown] stadia. Along this river in the inland region there lies a city, the metropolis of Susiana, Susa. And from the Eulaios river to sandy Tenagos 110 stadia. And from sandy Tenagos to the mouths of the Oroatios river 640 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.5">
+<p>Now the length of Susiana is 95 stadia, and the width is 2140 stadia. It has either 6 nations or satrapies, 27 distinguished cities and villages, 4 distinguished rivers, the Pelodes gulf, sandy Tenagos, the pillars of Heracles. All from the mouth of the Tigris river to the mouths of the Oroatios river of the coastal voyage of the country of Susiana are 1570 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.6">
+<head>COASTAL VOYAGE OF PERSIS.</head>
+<p>Persis itself lies by the Persian Gulf, and it is bounded on the north by Media, on the west by the aforementioned Susiana, on the east by Carmania, and on the south by the Persian Gulf, beginning from the Oroatios river, until the mouths of the Bagrada river. And such is the description of the whole of the country; but the coastal voyage by part has this manner.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.6">
+<p>From the mouths of the Oroatios river to extreme Taoke, so it is called, 500 stadia. And from extreme Taoke to the mouths of the Rogomanios river 700 stadia. In the coastal voyage there lies an island called Sophtha. And from the Rogomanios river to the Peninsula 500 stadia. Here lies an island called Alexander. And from the Peninsula to the mouths of the Brisoana river 690 stadia. And from the Brisoana river to Ausinza 80 stadia. And from Ausinza to the mouths of the Bagrada river 170 stadia. Here we have finished the boundaries of Persis.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.6">
+<p>Now the length of Persis is 4,000 stadia, and the width 850. It has nations or satrapies, 10, and distinguished cities and villages 32, distinguished rivers 3, one distinguished cape, one distinguished peninsula, two distinguished islands. All from the Oroatios until the mouths of the Bagrada river of the coastal voyage of the country of the Persians are 2,570 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.7">
+<head>PERIPLUS OF CARMANIA.</head>
+<p>Carmania lies in part along the Persian Gulf, and in part beside the Indian sea which is beyond the Persian Gulf. It is bounded on the one hand to the north by the Carmanian desert, and on the other hand to the west by the previously mentioned Persis and the previously mentioned Bagrada river and further by the remaining part of the Persian Gulf, (because it extends toward the west) called the Carmanian; and to the east by the nation of Gedrosia beside the Parsic mountains; and to the south after the narrows of the Persian Gulf by the Iodic sea. And the description of the whole country is such; but the periplus by part is thus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.7">
+<p>From the mouths of the mentioned Bagrada river to the Dara river is 14,000 stadia. There dwell Camel-herders, being of the country of Carmania. From the Dara river to the mouths of the Kathrapos river is 500 stadia. From the Kathrapos river to the mouths of the Korios river is 900 stadia. Along these places there lies an island called Agedana, in which much ochre is produced. From the Korios river to the mouths of the Achidana river is 120 stadia. From the Achidana river to the mouths of the Andanios river is 500 stadia. Beside these places lies the island of Oorachtha. From the Andanios river to the mouths of the Saganou river is 120 stadia. From the mouths of the Saganou river to the city of Armuza is 200 stadia. From Armouza to the cape called Armozon is 800 stadia. From the Armozon cape to the Karpella cape is 940 stadia. Here lies the previously mentioned round mountain of Semiramis, which we said is opposite according to Eudaimon Arabia the Asabon mountain and cape, which both mountains and capes make the narrows of the Persian Gulf. The total from the Bagrada river until the round mountain and the Karpella cape of the periplus of Carmania that happens to be along the Persian Gulf is 16,000 stadia. And the total of the whole periplus of the entire Persian Gulf from the Asabon mountain and the Asabon cape until the round mountain of Semiramis and the Karpella cape is 26,966 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.7">
+<p>After the Karpella cape, the Indian sea extending toward the east is encountered: to which the remaining part of Carmania belongs as far as the land of the Musarnai. Therefore, after the Karpella cape, a very large gulf called Paragon is encountered, extending as far as the promontory called Alambater, and the island called Zibe. The parts are thus: From the Karpella cape to the city of Kanthatin is 1 stadium. Here dwell those called Pasargadae, being of the race of the Carmanians. And from the city of Kanthatin to the city of Agrisa is 160 stadia. And from the city of Agrisa to the emporium of Ommana of the distinguished ones is 120 stadia. And from Ommana to Rogana is 139 stadia. And from Rogana to the mouths of the Salarou river is 139 stadia. And from the Salarou river to Pasida is 60 stadia. And from Pasida to the city of Samydake is 60 stadia. Here dwell the Chelono-phagoi, they also happening to be of Carmania. And from the city of Sammydake to the mouths of the Samyddakou river is 50 stadia. And from the Samyddakou river to the city of Tesa is 120 stadia. And from the city of Tesa to the mouths of the Hydriakou river is 60 stadia. And from the mouths of the Hydriakou river to the Pagia cape is 120 stadia. And from the Pagia cape to the harbor of Kyiza is 160 stadia. And from the harbor of Kyiza to the Alambater promontory is 120 stadia. In these parts lies a sea-island called Pola. And there lies near the Alambater promontory an island called Zibe. Here ends the gulf called Paragon which we have mentioned previously. The total periplus of it from the Karpella cape to the Alambater promontory is 850 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.7">
+<p>And from the Alambater promontory to Derenobilla is 160 stadia. Here lies near an island called Carmina. And from Derenobilla to the harbor of Kophantas is 160 stadia. And from the harbor of Kophantas to the mouths of the Zorambou river is 60 stadia. And from the Zorambou river to Badara is 160 stadia. And from Badara to the city of Musarna is 300 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.7">
+<p>But of Carmania, the length is 700 stadia, and the width is 600. It has either 10 nations or satrapies, and 23 distinguished cities and villages, 3 distinguished mountains, 10 distinguished rivers, 3 distinguished promontories, 5 distinguished harbors. The total of the periplus of Carmania which is by the Indian sea from the Karpella promontory until the city of Musarna is 500 stadia. And the total of the periplus of the entire coast of the Carmanians from the Bagrada river orbit until the city of Musarna is 800 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="31" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.8">
+<head>GEDROSIAN PERIPLUS.</head>
+<p>Gedrosia is bounded on the north by Drangiana and Arachosia, on the west by the previously mentioned Carmania as far as the sea, on the east by the part of India that is beside the Indus river as far as the border with the aforementioned Arachosia, and on the south by the Indian sea. And the entire circuit is such, but the details regarding the parts are thus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="32" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.8">
+<p>From the city of Musarna to the mouths of the Artabios river is 401 stadia. Having sailed up the river, a city called Arbis lies on the right along the ascent; and still further above, likewise on the right of the river, is the city Parsis, the metropolis of Gedrosia. From the Artabios river to the city of Rhapraua is 540 stadia. From the city of Rhapraua to the harbor of the Women is 80 stadia. There lie the villages of the Arabites. From the harbor of the Women to Koiamba is 20 stadia. From Koiamba to Rhizana is 100 stadia. From here begins the Patala region, most of which the Indus river has encircled with its mouths; and it has happened that the metropolis called Patala, as well as many other cities, lies like an island after the third mouth of the Indus river.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="33" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.8">
+<p>Now the length of Gedrosia is 611 stadia, and the width is 549 stadia. It has either 8 nations or satrapies, 12 distinguished cities and villages, 1 greatest mountain, 1 great river, 1 distinguished harbor, 9 distinguished islands. The total from the city of Musarna to Rhizana along the coast of the Gedrosians is 1340 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="34" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.9">
+<head>THE DESCRIPTION OF THE INDIAN LAND WITHIN THE GANGES RIVER, AND OF THE COASTS AND ISLANDS WITHIN IT.</head>
+<p>The Indian land within the Ganges river is bounded on the north by the Imaus mountain beside the Sogdians and Sakae who lie above it, and from the west toward the aforementioned Gedrosian sea, and along the interior by Arachosia and further up by the Paropanisadae, and from the east by the Ganges river, and from the south by the Indian sea. And the whole circuit is such; but the matters according to the parts are thus: [He omits the parts]. The entire sailing from the harbor of Naustathmos until the cape of Kory of the part of the aforementioned Indian land within the Ganges is 2540 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="35" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.10">
+<head>CIRCUIT OF THE ISLAND OF TAPROBANE.</head>
+<p>Opposite the cape of Iodike called Kory lies the cape of the island of Taprobane called Northern. And the island of Taprobane was formerly called Palaisimoundou, but now Salike. This cape of the island opposite Kory, which we said is called the Northern extremity, is distant from the eastern horizon 26,540 stadia, and from the western horizon 6,166 stadia, and from the south and the equator as toward the north 6,800 stadia. It omits the parts</p>
+<p>EXCERPT.</p>
+<p>Margana, a city of Indike. Marcianus in Periplus. There is also Marganai in the plural.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="36" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.10">
+<p>After the Northern cape, therefore, the whole description and the circuit of the island of Taprobane has this manner: across the diameter in length 2,590 stadia, and in width 740 stadia. It has either 13 nations or satrapies, 22 distinguished cities and emporia, 2 distinguished mountains, 5 distinguished rivers, 8 distinguished capes, 4 distinguished harbors, 2 large gulfs, 1 large coast. The total of the circuit of the island of Taprobane is 26,185 stadia. And concerning the island of Taprobane let so much be said. Again we shall return to the sailing along the Indike within the Ganges. It omits the parts</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="37" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.11">
+<head>OF THE CIRCUIT OF THE GANGETIC GULF.</head>
+<p>From this Starting-point, the gulf called Gangetic, being exceedingly great, receives it, at the innermost part of which the Ganges river flows out, making its outlet with five mouths, which we have said is the boundary of the Indike within the Ganges and that without.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="38" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.11">
+<p>Now the length of the Indike within the Ganges river, where it happens to be longest, from the fifth mouth of the Ganges river called Antibole until the harbor of Naustathmos, which is in the Kanthi gulf, is 1,400 stadia; and the width, from the cape of that called the Starting-point until the sources of the Ganges river, is 120 stadia. It has either 40 nations or satrapies, and 200 distinguished cities and villages and emporia, 6 distinguished mountains, 23 distinguished rivers, 2 distinguished capes, 1 distinguished harbor, 5 distinguished gulfs, 12 distinguished mouths of rivers, 1 distinguished starting-point, 10 distinguished confluences of rivers, 9 distinguished islands.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="39" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.11">
+<p>The total from the Starting-point until the fifth mouth of the Ganges river called Antibole, of the circuit of the part of the Gangetic gulf, is 860 stadia. And the total from the harbor of Naustathmos until the fifth mouth of the Ganges river, which is called Antibole, of the whole circuit of the Indike within the Ganges river, is 3,505 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="40" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.12">
+<head>CIRCUIT OF THE GULFS IN THE INDIA OUTSIDE THE GANGES RIVER.</head>
+<p>The India outside the Ganges river is bounded on the north by the regions of Scythia and Serica, and on the west by the Ganges river itself, and on the east by the Sinae up to the so-called Great Gulf and by the gulf itself, and on the south by both the Indian ocean and a part of the Prasodous sea, which, beginning from the island of Menouthiadas, extends along a parallel line as far as the regions opposite the Great Gulf, as we have mentioned previously. It leaves out the parts along the way.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="41" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.12">
+<p>Now the length of the India outside the Ganges river, where it happens to be longest, is 1,139 stadia; and the width, where it is widest, is 1,09 stadia. It has either 70 nations or satrapies, and 67 distinguished cities and villages and emporia, 18 distinguished mountains, 5 distinguished capes, 3 distinguished harbors, 1 greatest gulf, 30 distinguished islands.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="42" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.12">
+<p>The total from the Great Cape until the boundary toward the Sinae of the circuit of the part of the Great Gulf which happens to be beside the India outside the Ganges is 1,289 stadia. And the total from the fifth mouth of the Ganges river, it is called Antibole, until the boundaries of the nation toward the Sinae of the whole circuit of the coast of the India outside the Ganges is 4,579 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="43" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.13">
+<head>DESCRIPTION OF THE SINAE AND THE KOAPOI AMONG THEM.</head>
+<p>The nation of the Sinae is bounded on the north by a part of Serica, and on the west by the boundary in the Great Gulf of the Iodicai outside the Ganges river as has been mentioned before, and on the east by unknown land, and on the south by both the southern sea and unknown southern land. And the whole description has this manner; but the things according to part are thus: The parts are omitted.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="44" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.13">
+<p>From here begin to dwell, until the unknown southern land, the Ichthyophagoi Sinae. For it is necessary to suppose two unknown lands, both that which extends toward the east, where we have said the Sinae dwell, and that which is toward the south, which extends along the whole Indian sea, or the one called Prasode, being a part of the Indian sea, so that the unknown lands connect each other like a certain angle, as well the land of the Seres and their metropolis. But the areas further east than these are unknown land, a lake having marshes, in which great reeds grow, and so continuous that crossings are made by holding onto them.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="45" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.14">
+<head>CIRCUMNAVIGATION OF THE THERIWLUS GULF.</head>
+<p>Sailing therefore beyond the Great Gulf and the eastern Southern cape, having both the land of the Sinae and the east as if toward the south and to the left, one meets a gulf called Theriodes, extending as far as the promontory called the Cape of the Satyrs. The whole of the circumnavigation of the Theriodes Gulf from the Southern cape to the promontory of the Satyrs is 487 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="46" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.15">
+<head>CIRCUMNAVIGATION OF THE GULF OF THE SINAE.</head>
+<p>From the cape of the Satyrs there opens a greatest gulf, called the Gulf of the Sinae. And this extends as far as the southern unknown land, to which the eastern unknown land is joined, where we have said the Sinae dwell. From the promontory therefore of the Satyrs to the mouths of the Cottiaris river, which flows into the Gulf of the Sinae, it is 1,200 stadia. From the Cottiaris river there opens Cattigara, being both a harbor of the Sinae and a boundary of the known and inhabited land of the parts toward the south. The number of the stadia of this circumnavigation is not easy to record. And it will be fortunate for no one else to clearly declare the circumnavigation following the Sinae harbor, unless some divine knower, nor will the land toward the south passing by the unknown become clear to men, nor the unknown land toward the east after the Sinae.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="47" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.15">
+<p>And of the Sinae the length is the greatest, 3,000 stadia; and the width is the greatest, 6,200 stadia. It has either 5 satrapies, or 7 distinguished cities and villages, 1 distinguished mountain, 4 distinguished rivers, 2 distinguished gulfs (both the Theriodes and that of the Sinae), 2 distinguished capes. Together there are 85 cities and villages of the eastern land.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="48" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.15">
+<p>The total from the harbor of the Sinae in the Great Gulf, which is toward the India outside the Ganges river, to the mouths of the Cottiaris river, of the whole circumnavigation of the Sinae coast, is 12,800 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1">
+<div type="textpart" subtype="paragraph" n="50" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.16">
+<head>SUMMARY OF ALL THE AFOREMENTIONED DISTANCES.</head>
+<p>And the whole circumnavigation and description of the coastal land of the part of Asia, both of the Arabian Gulf and of the Erythraean Sea and further of the Persian Gulf and of the Indian Ocean, has happened to have this manner; but the total distance, with all the gulfs being circumnavigated from the innermost part of Ailanitus until the mouths of the Cottiaris river which is found in the Gulf of the Sinae, is 15,395 stadia. And the parts of the coast of the left portions have this manner.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="51" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.16">
+<p>From the innermost part of Ailanitus, where we made the beginning of the circumnavigation of the left portions of Asia, until the straits of the Arabian Gulf, 1,400 stadia. And from the straits of the Arabian Gulf, the circumnavigation of both the Erythraean Sea and a part of the Indian Ocean, 2,179 stadia. And from the mouth of the Persian Gulf until the same mouth again, the circumnavigation of the whole Persian Gulf, 1,689 stadia. And from the Persian Gulf until the borders of the coast of the Carmanians, 759 stadia. And from the aforementioned borders of Carmania until Rizana, a city of the coast of the Gedrosians, 349 stadia. And from the previously mentioned borders of Gedrosia and still the first and westernmost mouth of the Indus river called Sagapa, until the fifth mouth of the Ganges river, which is called Antibole, of the Indian coast within the Ganges river, 3,566 stadia. And from the fifth mouth of the Ganges river, which is called Antibole, until the borders toward the Sinae, which happen to be in the middle of that which is called the Great Gulf, of the Indian coast outside the Ganges river, 4,729 stadia. And from the border of the Sinae in the Great Gulf to the outlets of the Cottiaris river, of the coast of the Sinae, 1,289 stadia. All these are summed up for the aforementioned circumnavigation of all the left portions of Asia from the Ailanitus innermost part until the nation of the Sinae and the outlets of the Cottiaris river, 5,372 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="52" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:1.16">
+<p>Finally then, we shall here make an end of the first book, having written the circumnavigation of the whole Arabian Gulf, of the whole Erythraean Sea, and not only that but also of the Indian Ocean, both of the right portions and still also of the left, as much as has become possible by the care and eagerness for learning of men, until the unknown land on both sides of the continents, both the eastern and the southern. And we shall begin the circumnavigation according to the western ocean; for we promised at the beginning of the book to do this.</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="book" n="2" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1">
+<head>SECOND BOOK.</head>
+<head>These things are contained in the periplus of Marcianus concerning the eastern and western ocean.</head>
+<p>Preface.</p>
+<p>Periploi of the parts of Iberia, also called Hispania, which are by the western and northern ocean. And these according to part are thus.</p>
+<p>Periploi of the parts from Calpe until the regions of Lusitania.</p>
+<p>Periplus of Lusitania.</p>
+<p>Periplus of Tarraconensis.</p>
+<p>Periplus of that which is called Celto-Galatia. And these according to part are thus.</p>
+<p>Periplus of Aquitania.</p>
+<p>Periplus of Auvergne.</p>
+<p>Periplus of Belgica together with Germany, both the upper and the lower.</p>
+<p>Periplus of Great Germany.</p>
+<p>Periplus of Sarmatia which is in Europe.</p>
+<p>Concerning the Britannic islands.</p>
+<p>Periplus of the island of Ivernia, which is Britannic.</p>
+<p>Periplus of the island of Albion, which is Britannic.</p>
+<p>Periploi of the parts according to Libya which are by the western and southern ocean until Ethiopia. And these according to part are thus.</p>
+<p>Periplus of Tingitanian Mauritania.</p>
+<p>Periplus of inner Libya.</p>
+<p>Concerning the distances from Rome to the unmarked cities of the inhabited world.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.1">
+<head>PREFACE.</head>
+<p>The second book will contain the entire periplus from the Heracleian strait, that which is along the western and northern ocean as far as the northernmost parts, and even further of the southern parts, until the unknown land of both continents. This will be of the right-hand parts along Iberia, which is also called Hispania, of the places of it lying along the ocean, and further along Aquitania and Lugdunensis and Belgic Germany and Great Germany as far as Sarmatia in Europe, after which the land unknown to the north begins; and along with these, also of the two islands lying in the northern ocean, which commonly they call Prettanic, while it is said that one of them is Ivernia and the other Albion, and of the left-hand parts along Libya and the western and southern ocean, and of the places adjacent to these as far as the so-called Ethiopian Hypodromos, where it is agreed that the ocean extending toward the south has its end, with the unknown land remaining thereafter.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.1">
+<p>For of the whole sea within the Heracleian pillars, as we have already mentioned, we have made (as we think) an accurate periplus in the summaries of the eleven books of Artemidorus the Ephesian geographer, whom we consider to be the most diligent in making the periplus of the sea according to us; but of the outer sea, which is called ocean by most, although the aforementioned Artemidorus mentioned some parts of it moderately, nevertheless we have chosen the most accurate periplus of this from the geography of the most divine Ptolemy and added that of Protagoras and other ancient men; and of the Arabian gulf and the Red Sea of both continents and further of the whole Indian sea as far as the eastern and unknown land, with the appropriate sequence in the first book, we have passed through; now we shall proceed to the things concerning the western ocean.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.1">
+<p>We shall therefore make the beginning of the periplus of the outer sea from the Heraclean strait. This strait demarcates the continents on either side, both Iberia, which they also call Spain, being a part of Europe, and Libya lying opposite to it. For when one sails out of the Heraclean strait and approaches the ocean, on the right of Spain is the Baetica nation, and on the left are those called the Mauritanians of Libya. And the space between these according to the inner sea is called the Iberian sea (lying in the midst of the mentioned nations). Having sailed through the Heraclean strait and the temple of Hera (which lies on the right according to the sailing out of the strait), the ocean receives, having opened wide on either side the continents, both Iberia and Libya, and furthermore extends toward the west into an infinite and unknown magnitude.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.1">
+<p>The first island happens to be lying on the right, the Gadiria, where it is agreed that the Heraclean pillars are. For some say that the pillars are at Calpe the mountain, which lies in the interior of the Heraclean straits; others say at Gadiria the island, as also Artemidorus the geographer; and nothing prevents the making of the periplus of Iberia from Calpe the mountain, which most wish to be a pillar of Hercules. And Calpe is of the province called Baetica, and the Anas river is the end of this nation and its boundary, making its outlets according to the western ocean, after which the following nations of Spain happen to lie according to the outer sea and the ocean. The periplus shall therefore have its beginning from Calpe in Iberia and from this part of the Baetica province.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.1">
+<p>But there, many of those who have sailed around these parts have differed concerning the number of stadia; indeed, we have examined the causes of such error in the former book. Nevertheless, for the sake of greater precision, we have thought it best to double the task by writing down the total number of stadia, adding both that which is not less and that which is not more according to the line stretching beneath, so that the space between the numbers of both may lie as a kind of boundary of the truth for those who seek precision. For Protagoras, having clearly done this in his geography, seems to have escaped the error concerning the stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.2">
+<head>PERIPLUSES OF IBERIA AND SPAIN OF THE PARTS ALONG ITS OCEAN.</head>
+<p>Iberia, which is also called Spain, begins indeed from the Pyrenean mountains, and extends furthest, being enclosed by both of the seas, both the northern and western ocean and the sea that is toward us. And the Pyrene mountain, having begun from the sea that is toward us, extends until the northern ocean. And one end of the mountain lies toward our sea, and the other end of it has been cast toward the north and the northern ocean. And it separates and divides Iberia from the adjacent Celtogallia, as Iberia seems to be the greatest peninsula attached by the neck to the Pyrene. And the mountain is somewhat curved as toward Spain.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.2">
+<p>Formerly, therefore, Iberia was divided by the Romans into two provinces, but now into three, into Baetica Spain and into Lusitania Spain and Tarraconensis Spain. Of Baetica, the most part lies before the sea that is toward us within the pillars of Heracles, and a certain part along the western ocean. Of the remaining nations, two: Lusitania happens to be lying entirely along the western ocean, and Tarraconensis borders for the greater part the northern ocean, and for a certain part also the sea that is toward us, having extended the seas on both sides from the south until the Pyrenean mountains. We shall write therefore the periplus of the parts of Iberia along the ocean; for we have decided to do this.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.3">
+<head>PERIPLUS OF BAETICA OF THE PARTS FROM THE CALPE UNTIL THE MOUNTAINS OF LUSITANIA.</head>
+<p>Baetica Spain is bounded on the north and west by Lusitania and a part of the Tarraconensis province, and on the east by the so-called Balearic sea (and this is connected to the Iberian sea), and on the south, according to the outer sea and the strait of Heracles, by the western ocean, and according to the inner sea, by the Iberian sea. And the whole description is such, but the periplus by part has this manner.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.3">
+<p>From Calpe of the mountain and the pillar, which is at the beginning of the inner sea, sailing toward the strait and the ocean, having the mainland of Iberia on the right, to Carteia it is 150 stadia. There dwells the nation of the Bastulones, who are called Phoenicians. From Carteia to Barbesola it is 200 stadia. From Barbesola to Transducta it is no more than 60 stadia, and no less according to a receding line than 255 stadia. From Transducta to Menralia it is no more than 315 stadia, no less than 283 stadia. From Meoralia to the city of Belona it is no more than 250 stadia, no less than 200 stadia. From here begins the nation of the Turdulones. From the city of Belona to the mouths of the Belona river it is no more than 204 stadia, no less than 150 stadia. From the mouths of the Belona river to the promontory, in which are the strait and the temple of Hera, it is 60 stadia, 290 stadia. (From here the stadia alone will be placed, and the former number will denote the most, and the following the least, so as not to write for each one the more and the less.) From the promontory in which are the strait and the temple of Hera, sailing the ocean as toward the north, and likewise having the mainland on the right and the western ocean on the left, one reaches the harbor of Menestheus. To it there are 960 stadia, 860 stadia. Near these places lies an island in the outer sea, the Gadeira, in which is also a city of the same name, Gadeira. And from the promontory where the strait is, to the island of the Gadeira it is 700 stadia, 640 stadia. From the harbor of Menestheus to the embankment according to Astan it is 710 stadia. From here begin to dwell the Turdetani. From the embankment according to Astan to the more easterly mouth of the Baetis river it is 450 stadia, 960 stadia; and from the mouths of the Baetis river to the sources of the same river it is 379 stadia, 280 stadia. From the more easterly mouth of the Baetis river to Onoba Aisturia it is 170 stadia, 300 stadia. From Onoba Aisturia to the mouths of the Ana river it is 710 stadia, 290 stadia. From the mouths of the Ana river to the sources of the same river it is 255 stadia, 1490 stadia. Here ends the part of Baetica Spain that lies beside the seas on either side, those occurring around the Heraclean strait, both the one toward us and the outer one, that is, the ocean.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.3">
+<p>Now the length of all Baetica, beginning on the one hand from the mouths of the Ana river and ending on the other hand at the sources of the same Ana river, is as it were in length according to the greater line 929 stadia. The width of Baetica begins on the one hand from the sources of the same river and descends toward the south as to the previously mentioned temple of Hera, either the city of Belona or Portus Magnus, as it were in width the distance according to the greater line 1149 stadia. Now the boundary of the interior of Baetica is 629 stadia, 579 stadia. It has 5 nations, 80 distinguished cities, 3 distinguished mountains, 5 distinguished rivers, 2 distinguished capes, 1 distinguished harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.3">
+<p>All the stadia of the circuit of all Baetica are summed up as not more than 4,000, not less than [...] stadia; and of the part of Baetica, of which we have also made the circuit, from Calpe of the mountain and column until the mouths of the Ana river of its coast along the ocean, stadia not more than 2,000, not less than 1,000 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.4">
+<head>CIRCUIT OF LUSITANIA.</head>
+<p>Lusitania of the Spaniards is bounded on the north by Tarraconensis Spain along the western part of the Dorius river, and from the east by the same Tarraconensis, and from the west by the western ocean, and from the south by the aforementioned Baetica, which we said is adjacent both to the western ocean and to the sea that is toward us. And the whole description has this manner; but the things according to part are thus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.4">
+<p>From the mouths of the aforementioned Ana river to Balsa are 180 stadia, [...] stadia, and in these parts the Turdetani dwell. From Balsa to Ossonoba are 140 stadia, 70 stadia. From Ossonoba to the Sacred promontory are 160 stadia, 60 stadia; this (the promontory) projects far into the ocean, and it is among the most distinguished. From the Sacred promontory to the mouths of the Calipodus river are 270 stadia, ??100 stadia. From the mouths of the Calipodus river to Salakra are 64 stadia, 65 stadia. From Salakra to Kaitobrix are 105 stadia, 40 stadia. From Kaitobrix to the Barbarian cape are 112 stadia, 111 stadia. From the Barbarian cape to Olisipona are 180 stadia, 69 stadia. From Olisipona to the mouths of the Tagus river are 245 stadia, [...] stadia. And to the sources of the same river are [...] stadia. From the mouths of the Tagus river to Mount Selene, a cape, there are 240 stadia, 250 stadia. There lies an island called Danobris; and to it from the promontory of Selene are 940 stadia, 120 stadia. From the Sacred promontory to it are 681 stadia, 372 stadia. From Mount Selene to the mouths of the Monda river are 240 stadia, 250 stadia. From the Monda river to the mouths of the Ouakku river are 180 stadia, 722 stadia. From the Ouakku river are received the mouths of the Dorius river, according to which it has been established that Lusitania Spain has its end. From the mouths of the Dorius river to the sources of the same river are 170 stadia. From the mouths of the Ouakku to the mouths of the Dorius river are [...] stadia, [...] stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.4">
+<p>Now the length of Lusitania, beginning indeed from the western side and the Sacred promontory, and extending toward the sources of the Dorius river, is, as it were via the greatest line of length, 354 stadia. The width of Lusitania begins indeed from the sea on the northern side according to the mouths of the Ouakku river, and ends as it were toward the south in the city of Balsa, as it were also of the width according to the greater line 807 stadia. Now the inland boundary of Lusitania is in total 20 stadia, 4 stadia. It has 4 nations, 16 prominent cities, 5 prominent forests, 6 prominent rivers, 2 prominent promontories.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.4">
+<p>For those sailing from the mouths of the Ana river until the mouths of the Dorius river, of the circumnavigation of the coast of Lusitania that is toward the ocean, it is not more than 620 stadia, not less than 367 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.5">
+<head>CIRCUMNAVIGATION OF TARRACONENSIS.</head>
+<p>The Tarraconensis of the Spaniards is bounded on the north by the Cantabrian ocean, and this is of the northern parts; on the summer easts by the whole Pyrenees, from the Oiasos promontory of the Pyrenees until the other promontory of it which lies along our sea, where the sanctuary of Aphrodite is founded; on the winter easts by the Balearic sea; on the south by both the aforementioned Lusitania and the Baetica which lies along our sea; and on the west by the western ocean. And the whole description has this manner; but the things according to part are thus.[…]</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.5">
+<p>Now the length of Tarraconensis, beginning indeed from the western side from the Nerium promontory, and ending at the promontory of the Pyrenees which is in our sea, where the sanctuary of Aphrodite is, is as it were the length of the province according to the middle cut 654 stadia; and the width of Tarraconensis begins indeed according to the northern side from the Cantabrian ocean and the Pyrenean mountain, and ends as toward the south in the northern parts of Lusitania and Baetica and in Urcon city of Baetica, as it were also the distance of the width according to the greater line 845 stadia. And the boundary according to its land is 540 stadia, 33 stadia. It has 40 nations, 215 prominent cities, 5 prominent mountains, 23 prominent rivers, 8 prominent promontories, 2 prominent harbors.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.5">
+<p>And the sailing-around of the parts of Tarraconensis lying by the ocean according to the western and northern side has been told; but the remaining part of it by the Balearic sea, beginning indeed from the Pyrenean mountain and its promontory, upon which we have previously mentioned that the sanctuary of Aphrodite is situated, and ending at Urcon, where the province of Baetica is received, whose parts by the Heraclean strait and the western ocean we have passed through in the beginning, or rather we have clearly passed through in the epitome of the geography of Artemidorus as a sailing-around. All [the distance] from the mouths of the Dorius river to the promontory of the Pyrenees called Oiasso of the sailing-around of the coast of Tarraconensis by the ocean is not more than 1,260 stadia, not less than 1,828 stadia. And all [the distance] from the mountain of Calpe lying by the Heraclean strait until the Oiasso promontory of the Pyrenees of the whole sailing-around of Iberia lying by the ocean is not more than 4,600 stadia, not less than 4,352 stadia. The sailing-around of Iberia therefore which happens by the western and northern ocean from the Calpe mountain and the Heraclean strait until the Pyrenean mountain and its northern end, called Oiasso, has this manner; and we shall proceed to the following things.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.6">
+<head>SAILING-AROUND OF CELTOGALATIA.</head>
+<p>That which is called Celtogalatia extends for the most part both by land and by sea; and it is divided into four provinces, Gallia Aquitania and Gallia quattuor, Lugdunensis and Gallia Belgica and Gallia Narbonensis. But the three aforementioned provinces are adjacent to the ocean, being turned toward the north, while Narbonensis lies in the sea that is according to us and within, facing toward the south. We shall therefore speak of the sailing-around, beginning in order from Aquitania of the nations dwelling by the northern ocean of Celtogalatia; for we promised to record this sailing-around; for the sailing-around of Bonasia we have clearly traversed in the epitome of the geography of Artemidorus, or rather the sailing-around, even if the aforementioned Artemidorus did not make the division of the provinces in Celtogalatia, as also of those in Iberia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.7">
+<head>SAILING-AROUND OF AQUITANIA.</head>
+<p>Aquitania is bounded on the north by a part of the province of Lugdunensis and by the northern ocean that is adjacent to it, and on the east likewise by a part of Lugdunensis along the river Ligera as far as its sources, and by a part of Narbonensis as far as the border facing the Pyrenees, and on the west by the Aquitanian ocean, and on the south by a part of the Pyrenees according to the cape of Oiasso which projects toward the ocean, and by a part of the province of Narbonensis from the head of the Aegeros as far as the aforementioned border facing the Pyrenees. And the whole description of the nation is such, but the matters concerning the part of the coast along the Aquitanian ocean are thus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.7">
+<p>From the cape of Oiasso of the Pyrenees there are the mouths of the river Aturios; and upon them are no more than 450 stadia, no fewer than 350 stadia. And from the mouths of the Aturios to the mouths of the river Signatios are 80 stadia, 150 stadia. And from the mouths of the river Signatios to the cape of Curiannon there are 80 stadia, 100 stadia. And from Curiannon to the mouths of the river Garunna, the size of which is 200 stadia, are 80 stadia, 120 stadia. And from the mouths of the river Garunna there are to its sources ??0 stadia, 80 stadia. Having sailed up the river Tarunna, there lies Burdigala, a city of Aquitania. Here dwell the Santones, whose city is Mediolanium, lying on the sea beside the river Garunnan. And from the mouths of the river Garunna to the cape of the Santones are 725 stadia, 925 stadia. And from the cape of the Santones to the mouths of the river Kanentellos are 85 stadia, 89 stadia. And from the mouths of the river Kanentellos to the Pictonion cape are 200 stadia, 99 stadia. And from the Pictonion cape to the harbor of Sikor are 90 stadia, 6?? stadia. And from the harbor of Sikor to the mouths of the river Ligeros, which happens to be the smallest and is of a size of [...] stadia, are 585 stadia, 595 stadia. And the nation of the Samnites dwell by the river.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.7">
+<p>Now the length of Aquitania, beginning on the one hand from the mouths of the Aturios river and ending on the other at the city of Avaricum, is, as it were according to the greatest line, 584 stadia. The width of Aquitania begins on the one hand from the extremity toward Pyrene and ends as far as the southward turn of the Ligeros river, being 674 stadia. And the boundary of its interior is not more than 550 stadia, nor less than 770. It has 16 nations, 16 prominent cities, 5 prominent rivers, 4 prominent capes, 1 prominent harbor.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.7">
+<p>All [the distances] from the Oiasso cape of Pyrene to the mouths of the Ligeros river of the circuit of the coast of Aquitania are not more than 500 stadia, nor less than 3864 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.8">
+<head>CIRCUIT OF LUGDUNENSIA.</head>
+<p>Lugdunensia Gaul is bounded on the one hand to the north by the Brittanic ocean, and on the other from the east by the Belgic province along the Sequana river, and from the west by the Aquitanic ocean, and from the south by a part of the Narbonensis province. And the general description of this nation has this manner; but the things according to part are thus. […].</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.8">
+<p>The length of Lugdunensia, beginning from the Gabaium cape and ending along the eastern side, as it is joined to Belgica along the Sequana river, is as it were in length 765 stadia. The width of Lugdunensia begins on the one hand from the south from the city of Cabullinum, and ends at the mouths of the Sequana river, being as it were in width 80 stadia. And the circuit of the province across the land is 650 stadia, 600 stadia. It has 25 nations, 16 prominent cities, 1 prominent mountain, 4 prominent rivers, 1 prominent cape, 3 prominent harbors.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.8">
+<p>All [the distances] from the mouths of the Ligeros river until the mouths of the Sequana river of the circuit of the coast of Lugdunensia are 300 stadia, 350 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.9">
+<head>CIRCUIT OF BELGICA TOGETHER WITH GERMANIA UPPER AND LOWER.</head>
+<p>Belgica together with the two Germanias is bounded on the one hand from the north by the northern ocean which extends along Brettania, and from the east by the Rhine river, along great Germania until the head of the river, and further by the mountain from its source toward the Alps, which is called Adoulas, and from the west by the province of Lugdunensia and the previously mentioned Sequana river, and from the south by the remaining part of Narbonensia. And the whole description of the nation is such; but the matters according to part are thus:</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.9">
+<p>For that which is from the sea until the Oubringas river is called Germania lower, and that from the Oubringas river is called Germania upper.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.9">
+<p>And the length of Belgica together with the two Germanias, beginning from the mouths of the Phroudios river, and ending toward the east at the Rhine river which is along great Germania until the head of the river, is as it were in length 26,500 stadia. The width of it comes on the one hand from the Adoula mountain and the common end of the Alps, and ends at the western mouth of the Rhine river, as being in width 42,000 stadia. And the whole circuit of the province across the land of Belgica together with the two Germanias is 115,000 stadia, 120,000 stadia. And Belgica together with the Germanias has 24 nations, 35 prominent cities, 2 prominent mountains, 7 prominent rivers, 1 prominent cape.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.9">
+<p>All [the distances] from the Sequana river until the Rhine river, that is, its so-called western mouth, of the whole circuit of the coast of Belgica together with Germania upper and lower are not more than 90,000 stadia, not less than 75,000 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="31" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<head>CIRCUIT OF GREAT GERMANIA.</head>
+<p>Great Germania is bounded on the one hand from the north by the ocean called Germanic, and from the east by the Sarmatian mountains, and by the part of Sarmatia which is beyond the mountains as far as the head of the Vistula river and also by the river itself, and from the south by the Danube river in its western part (and the Danube is, beginning first of size a', then b', and next of size g', changing and being also called Ister), and from the west by the Rhine river. And the whole circuit of the country is thus; but we shall speak of the parts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="32" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>From the mouths of the Rhine river, that is, from its so-called western mouth, to the mouths of the Oidros river are tp' stadia, stadia[...]. And from the Oidros river to the harbor of Mararmanon are te stadia, sn' stadia. And from the harbor of Mararmanon to the mouths of the Amasius river are chne' stadia, yo' stadia. And from the mouths of the Amasius river to the sources of the same river are btn' stadia, st' stadia. And from the mouths of the Amasius river to the mouths of the Wisourgios river are fx?? stadia, stidici [...]. And from the mouths of the Wisourgios river to the sources of the same river are asp' stadia, ach' stadia. And from the Wisourgios river to the mouths of the Albios river are chke' stadia, stadia [...]. And from the mouths of the Albios river to the sources of the same river are eto stadia, gt' stadia. In this part lie the islands called those of the Saxons. And they are upon them from the mouth of the Albios river psn' stadia, stadia [...].</p>
+</div>
+<div type="textpart" subtype="paragraph" n="33" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>From the Albios river begins the peninsula called Cimbric, which happens to be the greatest. And from the mouths of the Albios river to the first projection of the peninsula lying after the Albin river are 540 stadia, 80 stadia. And from the first projection of the peninsula to the projection of the same peninsula lying next are 260 stadia, 290 stadia. And from the second projection of the peninsula to the next and most northern projection of the same peninsula are 740 stadia, 290 stadia. And from the most northern projection of the peninsula to the first projection after its turn are 340 stadia, 540 stadia. And from the first projection after its turn to its most eastern part are 720 stadia, 560 stadia. And from the most eastern part of the peninsula to the projection of it lying next under this are 2 stadia, 680 stadia. And from under its projection to its turn toward the east are 110 stadia, 740 stadia. Here the circumnavigation of the Cimbric peninsula is completed, while it extends far into the ocean, but is cast obliquely toward the mainland toward the east, so as to form also a greatest gulf along the Syebon river extending inward. And the whole circumnavigation of the peninsula is 840 stadia, 560 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="34" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>The neck of the peninsula is inhabited by the people called Axones, and the peninsula itself by very many peoples. Beyond the peninsula lie 3 islands called Alokiai; and they are from the peninsula 540 stadia, 500 stadia. From the east of the peninsula lie 4 islands called Scandiae, three being small, of which to the middle one from the peninsula are 2 stadia, 170 stadia, and one being greatest and most eastern, and it is called individually Scandia, lying along the mouths of the Vistula river, from which to it are 260 stadia, 150 stadia. And the whole circumnavigation of Scandia is 680 stadia, 2 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="35" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>From the eastern turning of the peninsula to the mouths of the Syebos river are 640 stadia, stadia[...]. From the Syebos river to the mouths of the Ouiados river are 80 stadia, stadia [...]. From the mouths of the Ouiados river to the mouths of the Ouistoula river are 90 stadia, stadia [...]. From the mouths of the river called the Ouistoula to the head of the same river are 2 stadia, 1080 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="36" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>The length of Germany, beginning from the west and the city of Askibourgion and extending to the mouths of the Ouistoula river, is such that the total length of the province is [...] stadia, 540 stadia. Its width comes from the diversion of the river flowing toward the south, which is called Arrabon, and it ends toward the north according to the longer line, that is, according to the Cimbric peninsula and its northernmost projection; such that the width is 650 stadia. The land boundary of Great Germany is 1220 stadia, 1640 stadia. It has within it 60 nations, distinguished cities ??4, distinguished mountains 7, distinguished rivers 4, the Cimbric peninsula, a distinguished harbor, the Orkunion forest, the Gabretan forest.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="37" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.10">
+<p>For all, from the Rhenos river, that is, 85 from its so-called western mouth until the mouths of the Ouistoula river, the circumnavigation of the coast of Great Germany is 1390 stadia, 140 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="38" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.11">
+<head>SARMATIA IN EUROPE.</head>
+<p>Sarmatia in Europe is bounded on the north by the Sarmatian ocean according to the Ouendic gulf, and by a part of the unknown land; and on the east by the isthmus from the Karkinitos river and by the Byke lake, and by the part of the Maeotis lake as far as the Tanais river, and next to it by the Tanais river itself, and further by that which from the sources of the Tanais river leads toward the unknown land in the south; and on the west by the Ouistoula river and by Great Germany beyond the Sarmatian mountains, and by the mountains themselves; and on the south by the Iazyges and the Metanastae from the southern end of the Sarmatian forests as far as the beginning of the Carpathian mountain, and further by Dacia as far as the mouths of the Borysthenes river, and by the coast of the Euxine Sea from there as far as the innermost part of the Karkinitos gulf. And the whole description is such; but we have arranged the parts of Sarmatia more summarily, not adding the number of stadia, because the accurate circumnavigation of this arctic ocean happens to be almost unknown, since it approaches in the north the unknown land, which lies above the Maeotis lake, not being easily known to the majority of men, especially when even Protagoras seems to have omitted the number of these stadia. And the description of the places according to only the mouths of the rivers shall be spoken for the same reasons.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="39" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.11">
+<p>After the mouths of the Vistula river, they receive the mouths of the Chronus river; and from the Cronus river next are the mouths of the Rudon river. These rivers flow into the Oenodic gulf, which begins from the Vistula river extending for the greatest distance. And from the Rhodonos river next are the mouths of the Touruntus river; and from the Touruntus river is received the Chesynus river, and the mouths of this. After the Chesynus river is next the unknown and Hyperborean ocean flowing together with the Hyperborean and unknown land. The Agathursi dwell by the Chesynus river, being the nation in European Sarmatia. Both the Chesynus river and the Touruntis flow down from the overlying mountains, which are called the Ripaean mountains, lying according to the interior between the Maeotis lake and the Sarmatian ocean. The Rudon river is carried from the Alan mountain; and the mountain and this country for a great distance are inhabited by the nation of the Alan Sarmatians, among whom happen to be the sources of the Borysthenes river flowing into the Pontus. The country around the Borysthenes is inhabited after the Alans by those called the Hunni in Europe.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="40" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.11">
+<p>Now the length of Sarmatia is 297 stadia, and the width 749 stadia. It has 16 regions, 23 distinguished cities, 9 distinguished mountains, 4 distinguished rivers, 3 distinguished capes, 3 distinguished harbors, 4 distinguished gulfs, the aforementioned Oenodic gulf and three others. We have therefore completed the circumnavigation of the right-hand parts of Europe, as we promised, with the appropriate care; and we shall pass over to the Prettanic islands.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="41" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.12">
+<head>CONCERNING THE PRETTANIC ISLANDS.</head>
+<p>The Prettanic islands are two, both that which is called Albion and Iuernia. But Albion happens to be greater by far; and it lies opposite Celto-Galatia, and beside Lugdunensis and Belgica, extending as far as great Germania. For it is not compact, as the other islands are, but as if divided and scattered, for the greatest part it spans the northern ocean, having especially two very long isthmuses as if some feet; of which the greater extends as far as the Cimbric Peninsula, and the lesser as far as Aquitania. The other island, Iuernia, lying above it and happening to be more westerly, is smaller in size, and has the same position as the aforementioned one. We shall therefore write the circumnavigation of this former one, and thus we shall proceed to the greater.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="42" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.13">
+<head>CIRCUMNAVIGATIONS OF THE PRETTANIC ISLAND OF IVERNIA.</head>
+<p>The island of Ivernia, the Prettanic, is bounded on the north by the ocean lying above it and called Hyperborean, and from the east by the ocean called Ivernian, and from the west by the western ocean, and from the south-southwest by the ocean called Overgiuian. And the whole position of the island has this manner, but as for the parts it is thus. "Aiboudai, five islands of the Prettanic, as Marcianus in the Periplus."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="43" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.13">
+<p>Now the greatest length of the island of Ivernia, the Prettanic, beginning from the Southern cape and ending at the Obogdion cape, is such that the length of the island is 25 stadia. The width begins from the Sacred cape and ends at the Obogdion cape, such that the width of the island is 1408 stadia. As for its edges, they stand in this manner with respect to the horizons: its northern cape is 120 stadia from the northern horizon; its western cape is [...] stadia from the western horizon; its southern cape is 370 stadia from the equator; and its eastern cape is 400 stadia from the east. It has 16 nations, 11 distinguished cities, 15 distinguished rivers, 5 distinguished capes, 6 distinguished islands. The total of the circumnavigation of Ivernia is not more than 950 stadia, nor less than 6870 stadia.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<div type="textpart" subtype="paragraph" n="44" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<head>CIRCUMNAVIGATION OF THE ALBION BRITANNIC ISLAND.</head>
+<p>Consequently, we shall set forth in order the circumnavigation of the Albion island. The Albion Britannic island is bounded on the north by the ocean called Dog Caledonian, and on the east by the Germanic ocean, and on the west by the Ivernian ocean, with which the Ivernia island [is], still moreover by the Over-Givian ocean, and on the south by the Britannic ocean and by the previously mentioned continents and nations of Gaul. And the whole description of the island has this manner; but the matters according to part are thus: [...] “Londinium, a city of Britannia. Marcianus in its Circumnavigation.”</p>
+</div>
+<div type="textpart" subtype="paragraph" n="45" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<p>Now the length of the Albion Britannic island, beginning on the one hand from the western boundary according to the Damnonion cape also called Ocrio, and ending as far as the Taruvedunon cape also called Orcadus, is such that the greatest length is 850 stadia. The width of it begins on the one hand according to the Damnonion cape also called Ocrio, and terminates at the peninsula of the Neuvantes and the homonymous promontory, such that the width according to the greatest line is 199 stadia. It has within itself 33 nations, 94 distinguished cities, 60 distinguished rivers, 14 distinguished promontories, 1 distinguished peninsula, 5 distinguished gulfs, 3 distinguished harbors. The total of the circumnavigation of the whole island of Albion is not more than 2640 stadia, nor less than 2566 stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="46" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<p>And the circumnavigation of the western and northern ocean of those parts beside Europe and of the Prettanic islands in it has here its end. Just as in the former book, for the sake of clarity, having given at length the number of stadia, we divided into chapters the circumnavigation of those right-hand parts beside Libya of the Arabian gulf and of the Erythraean sea and of the Indian ocean looking toward the south, and we recorded the accurate circumnavigation of all the left-hand parts beside Asia as far as the nation of the Sinae and the unknown land, marking the stadia of all the intervals; so also here we have made the circumnavigation into chapters of the right-hand parts of the ocean which is beside Europe from the Heraclean pillars as far as the unknown land and the Sarmatic ocean ending beside it, and furthermore of the Prettanic islands, adding also the number of stadia; and of the left-hand parts beside Libya of the western and southern ocean, we shall declare the names of the cities and of the harbors, and we shall still mark the designations of the gulfs and of the promontories and of the islands, and at length we shall add to the intervals the number of stadia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="47" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<p>“Two Mauritanias, the one Tingitanian, and the other Caesarean, as Marcianus in the Periplus.”</p>
+</div>
+<div type="textpart" subtype="paragraph" n="48" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<p>Tingis, a city of Maurusia. The citizen was called a Tingitan, as a Memphite, a Zeleite; but Marcianus calls it Tingitanian Mauritania. Therefore the ethnic is Tingitanos and the feminine Tingitane. — “And from Tingis there are eighty stadia.”</p>
+</div>
+<div type="textpart" subtype="paragraph" n="49" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2.14">
+<p>Babai, a city of Libya. Marcianus in the Periplus mentions it.</p>
+</div>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg4003.tlg001.kit-eng1:2">
+<head>CONCERNING THE DISTANCES FROM ROME TO THE DISTINGUISHED CITIES OF THE INHABITED WORLD.</head>
+<p>“Amisa, a city of Germania. Marcianus in the distances from Rome to the distinguished cities.”</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

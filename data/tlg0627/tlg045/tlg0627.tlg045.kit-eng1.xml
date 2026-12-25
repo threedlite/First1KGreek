@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg045.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+            <author>Hippocrates</author>
+            <editor>Émile Littré</editor>
+            <imprint>
+              <publisher>Baillière</publisher>
+              <pubPlace>Paris</pubPlace>
+              <biblScope unit="volume">9</biblScope>
+              <biblScope unit="pp" from="80" to="92">80-92</biblScope>
+              <date>1861</date>
+            </imprint>
+          </monogr>
+          <ref target="https://hdl.handle.net/2027/pst.000022913487?urlappend=%3Bseq=90">Google Books</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg045.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg045.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 7be894bced968e372dcea27a57b4e3653c9dd88ba5709055da0485aba3489c36, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg045.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<head>ON THE HEART.</head>
+<p>The heart is in shape like a pyramid, and in color like a dark red date. And it is wrapped in a smooth tunic; and there is within it a small fluid like urine, so that it would seem the heart to be turning within a bladder; this has come to be for this purpose, so that it may move vigorously within its enclosure; and the fluid is of greatest benefit to one who is feverish. This fluid the heart drains by drinking, taking it up and consuming it, sipping the drink from the lung.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>For man drinks much into the belly; for the stomach is like a large vessel, and it receives the quantity and whatever we choose; but he also drinks into the throat, a small amount, as much as may escape through the windpipe; for the epiglottis is an imprecise valve, and even if it should let through more of a drink, nothing [would be more]. This is a sign: for if anyone, having colored water with indigo or red ochre, should give it to one who is very thirsty to drink, most especially a pig, for the animal is neither careful nor fond of beauty, and then if while he is still drinking you were to cut open the neck, you would find it stained by the drink; but surgery is not for every man. Therefore we are not to be incredulous about the drink, if it eases the windpipe in man. But how does water flowing in unrestrained cause a crowd of coughing and choking? Because, I say, it is carried opposite to the breath. For that which flows through the windpipe, since it is like a small arrow, does not obstruct the ascent of the air, but the connection provides them a certain smooth path; and this fluid is carried away from the lung together with the air.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>The air, therefore, having been produced, must by necessity be expelled in treatment back through the same path by which it was brought in; but as for the fluid, some of it it spits out on its own into the throat, and other it allows to go out together with the air. By this also he divides the palate, when the breath moves backward; and it moves backward according to nature; for these things are not a natural food for man; for how could wind and raw water be food for man? But rather it is the remedy of a related disease.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>As for that which is the subject of the discourse, the heart is a muscle very strong, not by tendon, but by a fleshy connection. And it has two ventricles separated within one enclosure, one here, and the other here; and they do not resemble one another at all; for one lies on the right side at the mouth, communicating with the other [vein], and the right one, I say, is among those on the left; for the whole heart has made its seat in these places; but this one is also entirely wide-hollowed and much more robust than the other, nor does it occupy the extremity of the heart, but it leaves the posterior part firm, and it is as if it were sewn on from the outside. The other lies mostly underneath, and most according to a straight line at the left breast, where it also marks the leap.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>It has a thick enclosure, and a pit has been pitted in it, the form of which is like a cauldron. But for it already clothes the lung with a certain sign, and it checks the intemperance of the heat by surrounding it; for the lung is by nature cold; and it is also cooled by the inhalation.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>Both indeed are rough within and as if having been eroded, and the left more so than the right; for the innate fire is not in the left, so that it is no wonder that the left, breathing unmixedly, became rougher; in this one also a thick wall has been placed for the sake of guarding the strength of the heat.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>They do not open mouths themselves, unless someone cuts away the peak of the vessels and the head of the heart; but if he cuts them away, double mouths will appear upon two ventricles; for the thick vein, ascending from one, wanders the sight, if it is cut open. These are the natural springs of man, and the rivers here up the body, by which the tent is watered, and these also bring life to man, and if they dry up, the man has died.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>And near the natural origin of the veins, the bodies have placed in the cavities soft, tube-like structures, which are called ears, but there are no openings of ears; for these do not hear a shout; but they are organs by which nature seizes the air. And yet I think this construction is the work of a skilled craftsman; for having considered that the organ would be a solid form because of the thickening of the infusion, he then placed for it, since all is attractive, things that blow, just as in the bronze ewers, so that through these it handles the breath. The proof of this argument is this: you would see the heart leaping, diseased, but the ears individually inflating and collapsing.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>For this reason I say also that a vein works the inspiration into the left cavity, and an artery into the other; for the soft is more attractive and has openings. It was necessary for us that the things lying upon the heart be more thoroughly cooled; for the heat in the right side has been impaired in some way, so that because of the disease it did not receive a fitting organ, lest it be entirely overcome by that which enters.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>Remaining is the account of the invisible membranes of the heart, a most worthy-of-inquiry work. For membranes and certain other things in the cavities, like spiderwebs stretching across, living everywhere at the mouths, cast ligaments into the solid heart. These seem to me to be the tensions of the organ and of the vessels, beginnings for the aortae. And there is a pair of them, by which three membranes have been devised on each side, circular from the end as far as semicircles of a circle, which, joining together, wondrously close the mouths, the ends of the aortae; and if someone, knowing the original structure, having removed the heart of a dead man, were to move one of these away and bend the other back, neither water would pass into the heart nor air being cast in; and more so those of the left; for they were devised more precisely according to the rule; for the mind of the human being has come to be in the left cavity, and it rules the soul of the other.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>It is nourished neither by foods nor by drinks from the belly, but by a pure and light-like substance having come to be from the separation of the blood. It obtains the nourishment having received it from the nearest part of the blood, distributing the rays, and apportioning the nourishment as if from a belly and intestines, and this is according to nature; so that the food may not obstruct those things which are within the artery being in a state of agitation, it closes the path upon it; for the great artery feeds the stomach and the intestines, and is filled with nourishment that is not governing. That it is not nourished by visible blood is evident thus: when the animal has been slaughtered and the left cavity has been split open, it appears entirely empty, except for some serous fluid and yellow bile and the membranes, about which I have already spoken; nor is the artery leaving blood behind, nor the right cavity. Therefore, in this vessel, according to my opinion, this is the reason for the membranes.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0627.tlg045.kit-eng1">
+<p>That which on the other hand is brought from the right is also joined by the meeting of the membranes, except that it has not grown as large because of weakness; but it opens into the lung, so as to provide blood to it for nourishment, and it closes into the heart not with a joint, so that the air may be present, but not too much; for here the heat is weak, being dominated by a cold matter; for the blood is not by nature hot, nor is any other water, but it is heated; though it seems to the many to be hot by nature. Concerning the heart, let such things be said.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

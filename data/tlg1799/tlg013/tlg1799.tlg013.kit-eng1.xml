@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg013.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/106/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg013.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1799.tlg013.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 7a0c3cb09cd33b4ec886d570d669db4ef3ee55c1c4cb9ba6ba0855693dccea6d, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="work" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg013.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg013.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="work" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg013.kit-eng1">
+<p>16. Equal circumferences of the circle of the zodiac do not change the invisible hemisphere in equal time, but the one nearer to the winter solstice always does so in more time than the one further away, and those equidistant from the conjunction of either [solstice] do so in equal time.</p>
+<p>Let the horizon in the cosmos be ABG, and let the summer solstice be AB, and let the winter solstice be GT, and let the circle of the zodiac have the position AGE, and let equal circumferences DE, EZ be taken; I say, that the DE, EZ circumferences do not change the invisible hemisphere in equal time, but the DE circumference does so in more time than the EZ circumference.</p>
+<p>For let circumferences HT, TK be taken equal to and opposite to the DE, EZ circumferences; the HT, TK circumferences therefore do not change the visible hemisphere in equal time, but HT does so in more time than KT; but in the time in which HT changes the visible hemisphere, DE changes the invisible, and in the time in which TK changes the visible hemisphere, EZ changes the invisible; the DE, EZ circumferences therefore do not change the invisible hemisphere in equal time, but DE does so in more time than EZ.</p>
+<p>I say, that also in equal time those equidistant from the conjunction of either of the solstices change the invisible hemisphere.</p>
+<p>For let circles DO, KX, ZR, KN, TM, HL be parallel according to which the points D, E, Z, K, T, H are carried. The HT, LM circumferences therefore change the visible hemisphere in equal time; but in the time in which HT changes the visible hemisphere, DE changes the invisible; and in the time in which LM changes the visible hemisphere, XO changes the invisible; the DE, OX circumferences therefore change the invisible hemisphere in equal time.</p>
+<p>17. Of the circumferences on either side of the equinoctial, being equal and equidistant from the equinoctial, in the time in which the one changes the visible hemisphere, the other changes the invisible, and in the time in which the one changes the invisible hemisphere, the other changes the visible.</p>
+<p>Let the horizon in the world be ABG, and let the equinoctial circle be BDG, and let the circle of the zodiac have the position AETh, and let there be circumferences ThK, ZH on either side of the BDG equinoctial, being equal and equidistant. I say that in the time in which ThK changes the visible hemisphere, ZH changes the invisible.</p>
+<p>For let there be a circumference LM equal to and opposite ZH. The ML, ThK circumferences therefore change the visible hemisphere in equal time; but in the time in which ML changes the visible hemisphere, ZH changes the invisible; and in the time therefore in which the ThK circumference changes the visible hemisphere, the HZ circumference changes the invisible. For the same reasons therefore, in the time in which the ThK circumference changes the invisible hemisphere, the HZ changes the visible.</p>
+<p>18. Of equal circumferences in the semicircle taken by the equinoctial toward the summer tropic, the one of them changes the visible hemisphere in more time than the other changes the invisible, and the occurring one that of the occurring one.</p>
+<p>Let the horizon in the world be ABG, and let the summer tropic be AX, and the winter the #8736;O, and let the equinoctial circle be BEG, and let the circle of the zodiac have the position AEO, and let there be equal circumferences ZH, ThK in the TAE semicircle, and let ZH be nearer to the summer tropic; I say that in more time it changes the visible hemisphere than ThK changes the invisible, and the occurring one that of the occurring one.</p>
+<p>For let there be a circumference MN equal to and opposite the circumference TK. Therefore Z is nearer to the summer tropic than MN. Therefore in more time ZH changes the visible hemisphere than MN changes the visible. But in the time in which the circumference MN changes the visible hemisphere, TK changes the invisible; therefore in more time the circumference changes the visible hemisphere than TK changes the invisible.</p>
+<p>Similarly indeed we shall show that also the one falling between the one falling between changes the visible hemisphere in more time than the remaining one changes the invisible.</p>
+<p>Likewise also of equal circumferences in the other semicircle taken by the equinoctial toward the winter tropic, one of them changes the invisible hemisphere in more time than the remaining one changes the visible, and the one falling between that of the one falling between.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,1013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Scholia in Pindarum</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5034.tlg001d.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 168,361 source words in 639 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="168361"/><measure type="passages" quantity="639"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+          <biblStruct>
+            <analytic />
+            <monogr>
+              <author>Scholia Pindar</author>
+              <title xml:lang="lat">Scholia in Nemeonicas et Isthmionicas.</title>
+              <editor>A. B. Drachmann</editor>
+              <imprint>
+                <pubPlace>Leipzig</pubPlace>
+                <publisher xml:lang="lat">B.G. Teubneri</publisher>
+                <date>1927</date>
+              </imprint>
+
+            </monogr>
+            <series><title level="s" xml:lang="lat">Scholia vetera in Pindari carmina</title>
+            <biblScope n="volume">3</biblScope></series>
+            <ref target="https://archive.org/details/scholiaveterainp0000drac/page/n3">InternetArchive</ref>
+          </biblStruct>
+        </listBibl>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5034.tlg001d.perseus-grc1.xml, edition urn:cts:greekLit:tlg5034.tlg001d.perseus-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 8dd9944181d608953a3c8676908e89ec45370293cd0dd0ea1b92bbd7235f5718, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(.+).(.+)" n="line" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+        <cRefPattern matchPattern="(.+)" n="poem" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 08e6ef24efbac4fa, chunks a57be6b327cba4e5, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<div n="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="poem" n="introduction" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<head>Hypothesis of the Isthmian games.</head>
+<p>a. All the ancient games were performed in honor of certain ones who had perished. For the Olympic was performed for Zeus because of Pelops, and the Pythian for Apollo because of the dragon, whom he slew at Pytho, and the Isthmian for Poseidon. And this is the history. The children of Ino and Athamas were Learchos and Melikertes; Athamas indeed slew Learchos, then his mother placed him in a cauldron of hot water, and having remained, she herself also fled at last with Melikertes into the sea, and Ino became one of the Nereids, of whom the poet also makes mention; and this is Leukothea; but Melikertes was transformed into a daemon; and this is Palaimon. Now, while dancing, the Nereids once appeared to Sisyphus and commanded that the Isthmian games be conducted in honor of Melikertes.</p>
+<p>b. In another way. Some say that Theseus, having slain Sinis the Procrustes, established the contest of the Isthmian games in his honor, as he did also the others, as Sophocles says speaking about him: "he who, walking along the coast, tamed the road of the crossroads." Sinis, however, was a son of Poseidon, who, bending trees and then binding to these those who were passing by, by suddenly releasing the trees, destroyed them in this way. Others say they were in honor of Melikertes, when he approached the Isthmus unburied, and while meanwhile a famine was seizing the city of the Corinthians, the god having said that there would be no other solution to the evils than the burial of that man and honor through a funeral contest; and after the Corinthians had done this for a short time, famine beset them again, and the god commanded that the honor toward the hero should exist eternally, and a crown of celery because the plant is subterranean; later however, they also dedicated the contest to the god, performing it alternately, and thereafter they crowned with pine because of the similarity of the plant to the sea and because it is fruitless, just as the sea; therefore also it is without harvest; thus indicating that there is no profit for the victors from the crown except glory, which they also did at Olympia, crowning with wild olive. And the poets say all those who became proud and noble are sons of Poseidon, rightly, observing the wild and unstable nature of the sea and taking from there the image of such a person; which Homer also says indicating this: "the grey sea and the unscalable rocks gave birth to you, because your mind is reckless." Those who carried the body of Melikertes from the Schoinountias—for he was cast away there—were called Amphimachos and Donakinos.</p>
+<p>c. Otherwise. They say the Isthmian games were established for such a reason. Ino, about to be destroyed by Athamas, after he had in madness destroyed her son Learchus, and she herself having remained, seizing the remaining child Melikertes and fleeing through the mountain of the Megarians called Geraneia, and having stood upon the rock called Moluridos, she leaped with the infant into the sea lying beneath. Now, according to the account, they were both divinized, and she was renamed Leucothea instead of Ino, and he Palaemon instead of Melikertes; but the body of the child, having been carried by a dolphin to the Isthmus, was found by Sisyphus, who was then king of Corinth, and he buried him because of kinship; for he was a child of Athamas. Others say that both Sisyphus and Athamas were sons of Aeolus, the son of Zeus. They called the games Isthmian from the Isthmus which separates the two seas. The crown of the games is pine; but the celery from above was also the crown there.</p>
+<p>d. Otherwise. The Isthmian games are held for Melikertes. Athamas, having gone mad because of the anger of Hera and having slaughtered one of the children, Learchus, and being about to likewise throw Melikertes into a boiling cauldron, Ino, having anticipated him, steals him; and while being pursued, she throws herself into the sea with the child; but the Nereids saved her, they who also made her a goddess; and one of them, appearing to Sisyphus, told him to conduct the games. It was silenced for a time because of the robbers, but Theseus, having come, cleansed the places and conducted them a second time.</p>
+</div>
+<div type="textpart" subtype="poem" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Scholia in Isthmionicarum carmen I.</p>
+<p>Of the first ode of the Isthmian poems, the strophe and antistrophe have seven cola. The first is encomiologic. The second is encomiologic except for the last syllable. The third is iambelegos, the last syllable having been transposed to the beginning. It has also become like the Sapphic, having contracted the penultimate and exceeded by one syllable. The fourth is similar to the second. The fifth is prosodiakos. The sixth is Pindaric, from a Sapphic having exceeded by a choriamb and having contracted the penultimate. The seventh is Euripidean.</p>
+<p>The epode has eleven cola. The first is iambelegos, or a catalectic dactylic pentameter. The second is a monometer iambic, catalectic by two syllables. The third is a trimeter dactylic, acatalectic. The fourth is a tetrameter dactylic bucolic. The fifth is a dactylic penthemimeres. The sixth is trochaic or epitritos. The seventh is iambelegos. The eighth is an iambic penthemimeres. The ninth is similar to "who has carried away your mind". The tenth is a prosodiakos hendecasyllable lacking one syllable, of Archilochus or of Charilaus the Erasmonid. The eleventh is Stesichorean.</p>
+<p>Inscr.a. He addressed the ode to Herodotus the Theban, but some say to the Orchomenian. It is better that it be inscribed to the Theban; for he also converses with the Thebans. And next he says: "since he placed six crowns upon the army of Cadmus", that is, upon the Thebans. And again, speaking about him, he says: "bestowing honor upon seven-gated Thebes". That which deceived those who write to the Orchomenian is "the ancestral field of the Orchomenian". To this Didymus says, that it is likely that the father of Herodotus, Asopodorus, having moved to Orchomenus because of certain political disturbances and later having come to Thebes, became an exile. This therefore is also what Pindar says in riddles: "him who was tossed by shipwrecks from immeasurable sea, fortune received in the freezing cold". For he called the flight from the fatherland to Orchomenus a shipwreck.</p>
+<p>b. Otherwise. The Keians requested the poet to write a Delian paean. When he began to write for them, there came the victory of Herodotus, a citizen of Thebes, toward whom he decided to turn his attention more, casting aside that of the god and of the Keians. Therefore Pindar has also made the intrusion of the victory-ode, calling for Delos to excuse him having preferred his fatherland, Thebes, earlier, because he wished to compose the victory-ode for Herodotus being a Theban. For while he was about to write a prosodiakos paean for the Keians and the time was pressing, during which the Delian poem had to be completed, still being occupied with the writing, meanwhile Herodotus the Theban having won the Isthmian games, having left the poem for Delos unfinished, he composes the victory-ode for Herodotus. And the Isthmian games are held every three years.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. My mother: Pindar the Theban also says this. For this is the justification regarding Herodotus, establishing the argument toward Thebes, and having left that which was in his hands, he decided to care for the writing of the victory-ode. In this same [work] he makes arguments both toward the fatherland and toward the heroine, from whom the city is called; for the gold-shielded [one] is based on the heroine, whom they say are the daughter of Asopus and Metope of Ladon.</p>
+<p>b. And the thought is: "O my mother Thebes, I set before and judge your matter to be better than any leisure, and I trust that in no way will rugged and stony Delos, upon which I now lean, avenge herself. What is better or more dear to good men than their own fatherland?" he says. For the [mention] of the noble parents instead of that of the fatherland.</p>
+<p>c. gold-shielded: instead of precious according to the arms; and from this, "O you who have noble men."</p>
+</div>
+<div type="textpart" subtype="line" n="3" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>rugged: the island is rugged and stony; and it is one of the Cyclades according to the Aegean sea. From this it is clear that he was writing for the Keians to Delos, so that he also says, implying this, "in Keos of the winding way."</p>
+</div>
+<div type="textpart" subtype="line" n="4" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>in which I lean: that is, upon which now, in Delos, I had the diligence of the writing.</p>
+</div>
+<div type="textpart" subtype="line" n="6" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. I shall join, O Apollonian [one], the graces of both for you with the gods: two graces; one, because for her he writes the boundless poem, and second, because having been persuaded she gave way to the current encomium of Herodotus.</p>
+<p>b. And the following: "Give way, O Delos honored by Apollo; for it happened according to her that the god, for the sake of two graces of the gods working together, I shall prepare a hymn for you."</p>
+<p>c. And some [read] thus: "I shall yoke the end of both graces, according to which it is necessary to give thanks to you and according to which to the fatherland." As if saying, I shall do both, and I shall hymn Apollo in the time in which it is necessary and I shall complete the victory-ode.</p>
+<p>d. and "dancing" instead of "hymning with a chorus," since the choruses announce the poems in Delos to Apollo. How then does he say that he sings the Delian poem in Keos? Perhaps therefore, taking the lead in their fatherlands, the dancers practiced the songs and thus sent them forth?</p>
+<p>e. from the one following the hymns he says this instead of "hymning," because the hymns were spoken with dancing.</p>
+</div>
+<div type="textpart" subtype="line" n="9" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. in Keos, surrounded by the sea, with men of the sea: he says with those according to Keos. And he called them men of the sea as islanders.</p>
+<p>b. and the following: and the untiring locks of Apollo hymning in Keos which is flowed around on both sides by the sea with the islanders, and the projection of the Isthmus which has been cast forward and is bounded by the sea. So that it may be complete: that I shall hymn both Keos and you, O Delos, and the Isthmus. And afterwards to you again I shall render the victory-ode.</p>
+</div>
+<div type="textpart" subtype="line" n="11" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. six crowns: more in the sense of a figure of speech than of the majority.</p>
+<p>b. otherwise. either numerically six or more in the sense of a figure of speech for many.</p>
+<p>c. "since he placed six crowns upon the army of Cadmus": he is perplexed as to who placed the crowns upon the army of Cadmus, that is, upon the Thebans. Some, therefore, hear it as the Isthmus, as if the Thebans had won the Isthmian games six times; others hear it as Herodotus himself; for this man, being a Theban, had won the Isthmian games six times. Neither of these has been agreed upon in the Isthmian records; for this reason the Aristarcheans, stripping the phrase and taking the word in relation to the victor, say that the prefix six is an excess according to poetic habit; for the whole is: "since he placed," which is to say he surrounded; moreover it is not necessary for a number to be present; for the victor is much more likely to be honored. Aristodemus the Alexandrian, however, refining and dividing, hears the "six" in relation to Herodotus, and the "placed" in relation to Apollo; for the god is the presiding deity of the games. He says, therefore, that by the providence of the god Herodotus had won six times, not Isthmian games, but mixed ones, which Pindar himself mentions: in Thebes, either the Ioleia or the Heracleia, and in Orchomenus the Minyia, and in Euboea the Basileia, and in Thessaly the Protesileia, and now in the Isthmus, and others in the surrounding regions, which Pindar passed through over long distances.</p>
+</div>
+<div type="textpart" subtype="line" n="13" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"in which": in which, the Thebes, and he provided for himself the most opportune entry of the ancestral [homes].</p>
+</div>
+<div type="textpart" subtype="line" n="15" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "bold": the manner is conceptual; for there was one dog of Geryon. Hesiod said "First Orthos."</p>
+<p>b. to the same effect. It is a habit of Pindar to force histories to suit his own convenience; for since there is one dog of Geryon, as Hesiod also testifies—having killed both Orthos and the cattle-tending Eurytion—he himself makes misuse of the plural saying "dogs." And lest he should have considered it unworthy of Heracles to set the dog opposite the labor and achievement of the hero?</p>
+</div>
+<div type="textpart" subtype="line" n="17" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "but I, composing for Herodotus": but I, preparing the hymn for Herodotus, because he himself won by his own effort having competed in the four-horse chariot; but that he also bred horses, I wish to apply it either to the hymn of Castor or of Iolaus.</p>
+<p>b. and what he says is this: I would likewise hymn Herodotus, having bred horses and having competed and won by his own effort, for Castor and Iolaus. Through these things he demonstrates that Herodotus himself drove the chariot in the contest.</p>
+<p>c. and the account is: but I, preparing the song for Herodotus, one part insofar as he won, and another part insofar as he himself drove.</p>
+<p>d. in the four-horse chariot: because he himself bred horses and drove.</p>
+</div>
+<div type="textpart" subtype="line" n="19" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"I am unwilling to guide the reins with others' hands": it is omitted because of the guiding.</p>
+</div>
+<div type="textpart" subtype="line" n="21" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>or for the Castorian: either because Castor was equestrian, or Iolaus. Iolaus however was the charioteer of Heracles; but there are findings of Pindar in the Hyporchemata, as a finding of Castor, as he himself says.</p>
+</div>
+<div type="textpart" subtype="line" n="23" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>for those: even if the history does not allow it, yet he himself shapes the account. For when he says, "for those are the double-spirited of heroes," he himself provides the reason; since these heroes excelled in equestrian arts driving themselves. Specifically however the account will be found according to Iolaus, the charioteer of Heracles, but no longer according to Castor; but he has spoken commonly of both regarding that which happened separately for Castor and Iolaus; for Castor was a Lacedaemonian, while Iolaus was a Theban. And this interpretation is better, so that we may understand the account as referring to both; for those, both Castor and Iolaus, have become the best above all the heroes.</p>
+</div>
+<div type="textpart" subtype="line" n="26" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "and in prizes they touch the most contests": he has given it in the opposite sense. For no one happens upon prizes in contests, but in contests for prizes. The expression is therefore archaic-seeming and most poetic, as is evident even from the Homeric works; and "the one who gaped was pushed aside"; for having been pushed aside he withdrew.</p>
+<p>b. otherwise. Instead of "and in the contests they won the most prizes," and with the tripods and basins and the golden phiales, which were the prizes of the contests, they adorned their own house, having received the crowns of victory.</p>
+</div>
+<div type="textpart" subtype="line" n="30" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "but clear virtue shines": instead of clearly and explicitly.</p>
+<p>b. and the following: "but virtue shines clearly both in the naked stadia and in the races of the hoplites, as having competed in every contest of these." He has used a collective form; for in the contest at Pelia, Iolaus defeats the hoplite, which he has placed as common to both; and Castor took the second prizes in discus-throwing and javelin-throwing; and this too he arranged as common.</p>
+<p>c. and "such things" in a marvelous way; for such were they in throwing the spears.</p>
+</div>
+<div type="textpart" subtype="line" n="33" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>[and whenever with stone discs they threw]: which they call "cut-offs," since the ancients used to cut off from the land as a prize for those who won with the javelin as much as the victor was able to throw.</p>
+</div>
+<div type="textpart" subtype="line" n="35" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. for there was no pentathlon, but for each: he says that at that time the pentathlon contest did not exist, the prize consisting of five contests, but for each there was set a separate end. And by "end" he means either the winning or the crown placed upon each.</p>
+<p>b. otherwise; instead of "the one who won is crowned," but they competed for each one. And there are five contests, which later were mixed into a pentathlon: jumping, discus, javelin, race, wrestling.</p>
+<p>c. or thus. the following: for in the time of Castor and Iolaus the pentathlon was not yet, but separately for each contest there was also the crown.</p>
+</div>
+<div type="textpart" subtype="line" n="36" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. [the end lay in the feat]: and Homer: "and the stone hummed, and they flew down toward the earth."</p>
+<p>b. and "the end lay," instead of "there was a separate one and the crown."</p>
+</div>
+<div type="textpart" subtype="line" n="37" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>having bound themselves with the crowded: of which crowns, having bound their heads with the most sprouts, they appeared illustrious according to Thebes and Lacedaemon. Again, what happened to each has been brought together toward the same thing, saying that they appeared to have won near the Dirce and the Eurotas; for Iolaus is by the Dirce; for this is of Thebes; but Castor is by the Eurotas; for this is a Lacedaemonian river.</p>
+</div>
+<div type="textpart" subtype="line" n="38" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>and with the rushing streams: regarding the Eurotas, "with the rushing streams" is to be heard. It was necessary for each to hear it appropriately regarding his own lands.</p>
+</div>
+<div type="textpart" subtype="line" n="40" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>the son of Iphiclus: the following [meaning is]: Iolaus, being a citizen of the Thebans, is the son of Iphiclus, and Castor, dwelling in Lacedaemon, which is the most distinguished and highest among the Greeks; and collectively, they appeared distinguished.</p>
+</div>
+<div type="textpart" subtype="line" n="41" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>of the lineage of Spartans: for those who were left behind by the Spartans became founders of the Thebans, Hyperenor, Chthonios, Peloros, Oudaios, Echion.</p>
+</div>
+<div type="textpart" subtype="line" n="43" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. dwelling in the high-grounded seat of Therapnae: of Lacedaemon; for Therapnae is a village there. But the high-grounded seat seems to be spoken contrary to the Homeric [style]. For he says: "who came to hollow Lacedaemon, as it were a vessel." But we shall resolve it thus: Lacedaemon is high-grounded in itself. It is hollow in relation to the neighboring cities; or he calls it high-grounded because of the virtues and the good reputation of those dwelling there.</p>
+<p>b. otherwise. That is to say, being a Spartan; for Therapnae belongs to Sparta. And he has called the Spartans Achaeans, since previously the Achaeans inhabited Sparta, and later, after the Heraclidae arrived with the Dorians, they were named Dorians.</p>
+<p>c. it is to be known that in the Laconian region at Therapnae is the sanctuary of the Dioscuri.</p>
+</div>
+<div type="textpart" subtype="line" n="44" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. hail; and I: the speech is from Pindar to the heroes.</p>
+<p>b. and the following [meaning is]: may you be well-pleased, O heroes, and I, carefully providing the hymn to Poseidon and to the divine Isthmus and to Onchestos, shall hymn the happiness of the father of the victory-bearer, Asopodorus, among the honors and the achievements. Onchestos is a coastal place of Boeotia consecrated to Poseidon, as Homer also testifies: "and the sanctuary of Onchestos, a bright grove of Poseidon."</p>
+<p>c. and he spoke of the Aionians, since the Copais lake lies beside the city of Onchestos in Boeotia.</p>
+</div>
+<div type="textpart" subtype="line" n="47" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>condensing the song: tending to the hymn, that is, deeming it worthy of care and diligence.</p>
+</div>
+<div type="textpart" subtype="line" n="51" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. the ancestral acreage of an Orchomenian: it has been mentioned previously that he himself is a Theban, but his father is an Orchomenian.</p>
+<p>b. or the parents of the father are Orchomenians, and the father is a Theban because he was born there.</p>
+<p>c. or Orchomenian because of how he was received by his mother upon falling out; for the mother is an Orchomenian, and the father is a Theban.</p>
+<p>d. Tzetzes: "man, be silent, do not speak rashly for nothing; Orchomenos is a city of the Thebans, but in the manner of a village he describes him as a Theban."</p>
+</div>
+<div type="textpart" subtype="line" n="52" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. that which we are disputing: for Aspodorus, having fled from Thebes, was registered as a citizen in Orchomenos.</p>
+<p>b. otherwise. having been shipwrecked, Aspodorus was cast up in Orchomenos.</p>
+<p>b. that which we are disputing concerning shipwrecks: that which is Orchomenos, for the discourse is upon this, received him while he was burdened by the shipwreck; and he speaks allegorically, comparing the fall to the sea and to winter. But Didymus says it is ambiguous whether he speaks of Herodotus or of Aspodorus; for it can be heard concerning both.</p>
+</div>
+<div type="textpart" subtype="line" n="54" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. by chance: and Aeschylus calls misfortune winter and storm.</p>
+<p>b. by the flight, for chance is common to both.</p>
+</div>
+<div type="textpart" subtype="line" n="56" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>and he who has labored in mind brings foresight: Chrysippus says he intends to show that, while previously having entered the territory prudently so as not to be in danger, and after the descent having secured his own affairs; therefore he says this: he who has suffered becomes foresighted in mind. Alcaeus: "experience is the beginning for a learner." and Homer: "and having suffered, the simpleton knew."</p>
+</div>
+<div type="textpart" subtype="line" n="58" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. if virtues: because he has said that virtues lie beneath, having joined a singular verb, "lies beneath," with a plural. And that he calls the character a tool.</p>
+<p>b. if virtue lies beneath: Aristarchus writes and extracts it with the iota, and accepts the Attic construction, so that the discourse may be: if he is surpassed in virtue in every way, both in the laboring of his own body and in the spending, in the spending as much as he maintained horses, and in the laboring as much as the charioteers; those who find such virtue ought not to bear the knot of the low-born with envious thoughts, that is, they ought not to bear their noble boast enviously, but to praise.</p>
+<p>c. and some [say] thus: if therefore he lies in virtue both spending and laboring, those who find such virtue must not envy nor bring forward malignant words.</p>
+<p>d. and one of these is invalid.</p>
+</div>
+<div type="textpart" subtype="line" n="60" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"it is necessary for those who find him": and these [remarks] are concerning Herodotus being the subject of the discourse, and Pindar repeating the virtue of Herodotus. Some, however, read in the plural, if virtues lie beneath, according to the habit of Pindar, so that it may be: if the virtues | lie beneath in every way in these two things, labor and spending, it is necessary to praise him, Herodotus, and not to envy; or without the iota: if virtue | lies beneath; which is more likely. Didymus says it is better [to read] "for those who find the noble man to hear the boast" among those who praise the victors, so that it may be: it is fitting for those | who find the noble man's boast, that is, the hymn concerning those who have acquired virtue by spending and work, not to envy; so that Pindar also ought not to envy because of the praises for Herodotus. He might call "the noble man's boast" the praise from the good men or the praise from the poems; this is clear from what follows: "a meager gift for a wise man"; and he would be wise, saying this, and praising the good men.</p>
+</div>
+<div type="textpart" subtype="line" n="61" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>b. For to the wise man, he says, a gift is meager, if instead of all sorts of labors it corrects that which is commonly considered beautiful.</p>
+<p>c. "a meager gift for a wise man": because for the wise man, he says, the gift of words is easy and not burdensome. He says the praise is a common beauty; for it extends to those outside. For the encomium occurring concerning one person is an ornament also for the other citizens.</p>
+</div>
+<div type="textpart" subtype="line" n="67" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"to the apple-tender and the plowman and the bird-catcher": to the one tending the apples, to the shepherd, and to the one plowing the land, and to the one hunting birds, and the one whom the sea nourishes; Chrysippus says the merchant, and Didymus says the fisherman.</p>
+</div>
+<div type="textpart" subtype="line" n="69" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "but for the belly everyone warding off hunger": for everyone who cures hunger, he says, applies himself to works and toils.</p>
+<p>b. "aianē" is for some [the word] for the difficult thing from "ai ai", and for others for the continuous hunger from "aien".</p>
+<p>c. And "tetatai" is instead of "speudei".</p>
+</div>
+<div type="textpart" subtype="line" n="71" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"whoever is distinguished in contests or while warring": whoever of men has attained a noble glory in games and wars, having been crowned, receives a high and prestigious prize from the citizens and the praise of the tongue from the strangers. For he says that the encomium is the work of the tongue.</p>
+</div>
+<div type="textpart" subtype="line" n="76" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "and he resembles the earth-shaking son of Cronus": Chrysippus says that he has taken Poseidon because of the proximity of Onchestos, as it happens that there is a sanctuary of Poseidon for the horse-race in Thebes.</p>
+<p>b. and the thought [is this]: it is fitting for us, in exchange, to hymn the most equestrian son of Cronus, Poseidon, being a benefactor of the chariots, giving back the hymn to the god instead of the benefits toward the victor. From this, he speaks of the victories from him as if they had been forgotten.</p>
+</div>
+<div type="textpart" subtype="line" n="77" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>"neighbor in exchange": a neighbor, of the Thebans, as toward Onchestos; for this [place] is in Boeotia.</p>
+</div>
+<div type="textpart" subtype="line" n="79" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "and to call children from you, Amphitryon": it resembles [a phrase] used in common. But he spoke by misuse and according to a conception of Amphitryon, calling children both Heracles and Iolaus, who was the son of Iphiclus, the son of Amphitryon.</p>
+<p>b. And the Iolaea is a contest in Thebes and the Heracleia; and some say they are one and the same.</p>
+<p>c. And he called the Minyan recess Orchomenos; for this is also called Orchomenos of the Minyans; for Minyas dwelt there. This Minyas, some genealogize from Orchomenos, as Pherecydes does, while some conversely genealogize Orchomenos from Minyas, and some genealogize both from Eteocles, while Dionysius records Minyas as the son of Ares, and Aristodemus records Minyas as the son of Aleus, and he records that the Argonauts are called Minyans from this.</p>
+</div>
+<div type="textpart" subtype="line" n="81" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. and that of Damater: because in Eleusis there is a contest of Demeter and the crown was barley.</p>
+<p>b. and the famous grove of Damater: it must be heard that the calling is in common according to all the contests, so that it may be thus: it is fitting to call both the sacred grove of Demeter, the Eleusinian and the Euboean, in which the victor prevailed.</p>
+<p>c. Otherwise. In the races of this and in the contests it is fitting for us to hymn Eleusis and Euboea. As for the "crooked races," everything said must be taken into account; for he says, it is fitting to hymn both Poseidon and the others, Euboean and Eleusinian, because of the races and the contests in them, according to which the one being praised prevailed.</p>
+<p>d. Chrysippus: In Euboea the Royal games are conducted for Hades.</p>
+</div>
+<div type="textpart" subtype="line" n="83" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>Protesilaus, and yours of the Achaean men: the following; and your precinct, O Protesilaus, that in Phylake, I count together with the victories of Herodotus. And it is said that the precinct of Protesilaus is in the Thessalian Phylake. A precinct is called not only the sanctuary and the temple, but also the demarcated land. Homer: "and the Lycians cut a precinct projecting for him." And an epitaphios contest is performed for Protesilaus according to Phylake, according to which the victory-bearer prevailed.</p>
+</div>
+<div type="textpart" subtype="line" n="85" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. to tell all that Hermes the contest-giver: for he says, to have gone through all those crowns which Hermes, the presiding officer of the contests, granted to Herodotus as one competing with horses, the discourse being short, it is too weak to tell.</p>
+<p>b. Otherwise. Either that he extended the songs in relation to the given reward, so that it may be thus: to tell all his contest-victories, the hymn having a short reward does not allow me; or that the symmetry of the spoken words removes the extension and the length. Aristodemus, taking also this, in addition to mentioning him alone among the distinguished, and having passed over the others, says he has spoken a short measure of the hymn because the editions of the epinicians have their rewards according to a number of verses and triads; for this reason he is also restrained by himself.</p>
+</div>
+<div type="textpart" subtype="line" n="88" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "Indeed often also that which has been kept silent": because of these things some say that he alludes to the deficiency concerning the Nemean [games] that happened to him, as if he had been defeated in the contest; for while praying for victory in the other contests, concerning this one he kept silence; because of having been defeated. For it is sometimes more graceful for things to be kept silent than to be spoken. Others say these things are spoken for the grace of the one being praised; that he could extend the panegyric by recounting the victories, but since they were unworthy, he kept silence. Because of this also he adds aphoristically: that which is kept silent provides more grace to the one being praised.</p>
+<p>b. Otherwise. For indeed often also that which has been kept silent brings greater glory. And he says this as if he were unable in speech to interpret the achievements of the victor.</p>
+</div>
+<div type="textpart" subtype="line" n="90" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "may he be lifted up by the wings of the fair-voiced [Muses]": he prays that, just as he succeeded in the previously mentioned contests, so also in the Pythian and Olympic; and that he may obtain the hymns of the Muses.</p>
+<p>b. And the meaning is that he has become illustrious in the panegyric melodies of the fair-voiced Muses and that he may fill his hand with the exceptional and distinguished crowns of the Alpheios from both the Pythian and the Olympic, working honor and glory for the seven-gated Thebes. Thus it is explicitly sealed upon these things that Herodotus was a Theban.</p>
+<p>c. Otherwise. "to block the hand with the olive-branch" he says instead of to be crowned, from the following [context]; as in to hold onto the crowns.</p>
+<p>d. And the olive-branch of the Alpheios he calls the olive tree, from which the crown is for the Olympic victors.</p>
+</div>
+<div type="textpart" subtype="line" n="96" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:1">
+<p>a. "if someone within distributes hidden wealth": if someone among men, having hoarded within unhonored wealth, mocks those who spend for the sake of good reputation, he does not consider that he contracts and sends his own soul unhonored to Hades.</p>
+<p>b. Or rather he does not conceive that by guarding his own soul without glory he [sends it] to Hades; as in he does not realize that he will end without glory.</p>
+<p>c. Chrysippus, however, writes "to the foolish", from which it is indicated "to those blind to things", since wealth also is blind.</p>
+<p>Subscr. End.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="2" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the second type, the strophe and antistrophe are eight cola. The first is prosodiakon hyperkatalekton. The second is ephthemimeres trochaic Euripidean. The third is the same, Euripidean. The fourth is Pindaric from Sapphic. The fifth is trochaic dimeter akatalekton. The sixth is trimeter dactylic akatalekton. The seventh is enkomiologikon. The eighth is Stesichorean.</p>
+<p>The epode is seven cola. The first is penthemimeres dactylic. The second is Pindaric. The third is Praxillean. The fourth is trochaic dimeter akatalekton. The fifth is trimeter trochaic into iamb. The sixth is Pindaric from Sapphic. The seventh is trochaic dimeter.</p>
+<p>Inscr.a. This victory ode has been written indeed for Xenocrates of Akragas, but it is sent to Thrasybulus through a certain Nikasippus, so that it is an apostolic one. As for this Xenocrates, some, having mentioned him previously, say he is the brother of Theron, while Artemon, having dealt very extensively with matters concerning the Siceliots, says that he alone is a kinsman of Theron. This Xenocrates has won not only Isthmian games with horses, but also Pythian games in the 125th Pythiad, as Aristotle records; and Simonides, praising him, lists both of his victories. The Thrasybuluses of Sicily are two: one is the son of Deinomenes, the youngest brother of those concerning Hiero and Gelon, and the other is the brother of the wife of Hiero, whom Pindar now mentions; but Aristarchus has taken it that Thrasybulus is the brother of Xenocrates, and some [take him to be] the son of Xenocrates. Asklepiades, however, casts doubt, saying that the words are addressed to Xenocrates after he had died, because many things in the song are spoken of as having happened in a past time, which would have been spoken of as present, if he were still alive. Kallistratos says that Pindar, not having obtained the appropriate reward because of some pettiness of Xenocrates, is conversing with Thrasybulus his son, and that he did not write the song for Xenocrates, he says, but for Thrasybulus; for indeed the interpolation concerning silver is a reproach, as he wishes to receive the appropriate reward.</p>
+<p>Inscr.b. It is better that Thrasybulus be the brother of Xenocrates rather than the son, not as some [say] the father.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "The men of old, O Thrasybulus: the men of old, O Thrasybulus, those who mounted the musical chariots and shared in the lyre, these easily struck the children's hymns with musical bows, if anyone, being beautiful, possessed the season of the body producing the memory of Aphrodite." That the diligence of the lyric poems was concerning children's loves is a common saying.</p>
+<p>b. Pindar worked out the prologue again for himself, seeking the reward for the writing of the victory ode. He says that the old ones among the lyric poets had their diligence toward beautiful things without reward, whereas at present poems are sold for silver. These things extend also to those concerning Alcaeus and Ibycus and Anyteris, and if some of those before him seem to have occupied themselves with children's matters; for these are older than Pindar; for they say that Anyteris, when asked why she writes hymns not to the gods but to children, replied that these are gods to them.</p>
+</div>
+<div type="textpart" subtype="line" n="2" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>gold-diademed: a diadem is properly a kind of ornament around women's heads; Homer: "a diadem and a veil"; but now by extension he speaks of honors.</p>
+</div>
+<div type="textpart" subtype="line" n="7" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>whoever being beautiful: whoever, along with being beautiful, was also in his prime.</p>
+</div>
+<div type="textpart" subtype="line" n="8" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>the bloom: it would be the bloom saying [of Aphrodite] the season of the body and the flower of beauty; but the bride-maid is in opposition to Aphrodite, that is, the bloom of the body producing the memory of Aphrodite.</p>
+</div>
+<div type="textpart" subtype="line" n="9" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "for the Muse was not yet greedy for gain": now, he says, they arrange rewards for the victory odes, Simonides of Keos having first begun this.</p>
+<p>b. "nor a hireling," which is one asking for reward for the things she did. From this also Callimachus says: "for I do not nourish the Muse as a hireling, as the Chian grandson of Hyllichus." He would be saying these things against Simonides, slandering the man as a lover of silver.</p>
+<p>b. and the following: "for the Muse in the old time was not yet greedy for gain, nor arranging poems for reward, nor did the sweet and melodious songs, having revealed their candid song, be sold for the sake of Terpsichore."</p>
+</div>
+<div type="textpart" subtype="line" n="13" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>either faces having been adorned and having become bright, because the earrings adorned the faces as those of the sellers, so that it might seem they were passing by; and selling themselves for silver and being called for hire. He has therefore spoken periphrastically from the fact that those who write receive silver. Something of this sort also Anacreon has said, and could it be that the reference is to the things said by him? For he says: "nor did the silver-clad Pytho shine."</p>
+</div>
+<div type="textpart" subtype="line" n="15" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "now she lets go the word of the worker to guard": now she lets go, who? the Muse evidently. And he extends these things also to Simonides.</p>
+<p>b. instead of "they give to us," the time suggests saying.</p>
+<p>c. and the following: "but at the present time greed lets go and gives to say" the word of Aristodemus walking close to the truth: "money. money is a man." Pindar, however, has not revealed the name. This Aristodemus, therefore, being a Spartan, having become poor and having lost the company of his friends, said: "money, money is a man." And it is nothing surprising if, Aristodemus being a Spartan, he called him an Argive; for such a thing is also to be found in Homer. For he says Helen to be an Argive: "yet she was a Lacedaemonian."</p>
+</div>
+<div type="textpart" subtype="line" n="17" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>"money, money is a man": this is recorded among the proverbs by some, but it is an aphorism of Aristodemus, as Chrysippus says in the work concerning proverbs. This Aristodemus Pindar does not place by name, as it being obvious who is the one saying this, but he only noted the fatherland, that he is an Argive; Alcaeus, however, places both the name and the fatherland, not Argos, but Sparta; for they say that once Aristodemus spoke a word in Sparta not without weight: "money is a man; but no one is poor who is neither cowardly nor dishonorable." And perhaps Pindar called the Spartan an Argive, since the whole Peloponnese was called Argos homonymously with the city; Homer therefore calls Helen an Argive instead of saying Lacedaemonian; and he said Argive instead of Peloponnesian. And Andron the Ephesian records Aristodemus as a Spartan among the seven wise men.</p>
+</div>
+<div type="textpart" subtype="line" n="18" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "who said, having been left both by possessions and by friends": this is the Aristodemus who uttered such a thing, having been deprived both of wealth and of friends.</p>
+<p>b. And some hear it thus: that Aristodemus, having become deficient in money, was also deprived of friends.</p>
+</div>
+<div type="textpart" subtype="line" n="19" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "for you are wise; I do not sing of things unknown": these things those around Callistratus say they have contributed to him; for it is evident that, requesting a fee from Thrasybulus, he first brought forward the saying concerning money and added: "I do not sing of things unknown, for you are wise and will understand for what purpose these things are said." And some, accenting the *agnōta* on the antepenult, do not hear it according to the common usage instead of "I do not sing of things unknown," but they say that he says it also in the Isthmian [ode] concerning victory; "I do not sing," he says, "concerning unknown things." Didymus, however, says that the status of the poet is diminished, if the victory of Xenocrates is not already known before the victory-ode is composed; for Pindar again says that victories are obscure and undistinguished in which he himself has written nothing. Ridiculous.</p>
+<p>b. And the intellect: you happen therefore to be wise, O Xenocrates, and you perceive the riddle of the speech; for I do not speak of unknown things. Then from a common source is "I sing"; I sing also of the Isthmian victory, which Poseidon, having granted it to Xenocrates competing with horses, provided that a crown of celery from the Corinthians be placed upon his locks, honoring the most equestrian man, being glory and light to the demus of the Akragantines. And from the speech addressed to him, it was brought down to the speech concerning him.</p>
+<p>c. He says "of Dorian crowns" instead of "of the Isthmians," because the Dorians inhabited the Peloponnese.</p>
+<p>d. Or "of Dorian celery from the Corinthians," because the Dorians inhabited Corinth, and Corinth is the gateway of the Peloponnese; for they say that Alethus founded it, whence also the Corinthians are Alethidae.</p>
+<p>e. For those competing in the Isthmian [games] the crown is dry celery, but moist for those in the Nemean [games].</p>
+</div>
+<div type="textpart" subtype="line" n="26" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "at Crisa is Eurysthenes": he says this because he has won the Pythian [games]; for Crisa is a place of Phocis.</p>
+<p>b. But the thought is: in Crisa, Apollo looked upon Xenocrates with favor, and to him competing he granted the victory.</p>
+</div>
+<div type="textpart" subtype="line" n="28" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "and there by the graceful favors of the daughters of Erechtheus": and where, he says, having been joined by the favors of the illustrious Athenians, in the blessed Athens, he did not fail in the charioteering hand.</p>
+<p>b. Otherwise. Locally, in that place. In Athens, Apollo, who was joined by the favors, for this is common to both, did not fail in the two-bridled hand under the horse-striking light, that is, Theron. For Nicomachus, being an Athenian, was charioteer for both, for Theron and Xenocrates. As for Xenocrates, it is not possible to hear this; for he did not seize the Olympic victory, but Theron did. Pindar, however, customarily makes the victories common to both of them. And he says that Nicomachus was taken away from the rich Athens, since he was an Athenian; whom the Eleans, because he had shown kindness to the envoys of the libations having come to Athens, welcomed back among themselves, when he was charioteer for Theron.</p>
+</div>
+<div type="textpart" subtype="line" n="31" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>two-bridled hand: by synecdoche, instead of him who easily and without deviation directs the reins.</p>
+</div>
+<div type="textpart" subtype="line" n="34" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "whom also the heralds saw": whom the heralds, he says, those announcing the time and the hour of the Olympic contest and being envoys of the libations for Zeus in Elis, recognized after having experienced something pleasant from him because of the hospitable reception, and with their pleasant voice they welcomed Xenocrates approaching with the knees to the honorable Nike; and from this, as a winner. And they welcomed him according to their Olympic land, which they call the grove of Zeus the Olympian, where the sons of Aenesidamus, Theron and Deinomene, were also mixed with the immortal honors of victory.</p>
+<p>b. Otherwise. The heralds, who announced the hours and the time of the Olympic contest, according to which it was completed.</p>
+</div>
+<div type="textpart" subtype="line" n="36" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>Elean of Zeus: of the Elean Zeus, who is honored in Elis. And Elis is the region of Olympia.</p>
+</div>
+<div type="textpart" subtype="line" n="37" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>hospitable deed: for he received them and entertained them hospitably.</p>
+</div>
+<div type="textpart" subtype="line" n="42" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>that the immortals of Aenesidamus: the sons of Aenesidamus are Theron and Deinomene, whom he mentions specifically as tyrants of Sicily; but the victory-bearer is a Sicilian.</p>
+</div>
+<div type="textpart" subtype="line" n="44" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "and indeed not unknown to you are the houses": and indeed the houses are not unknown to you, instead of [saying] countless, O Thrasybulus, nor [are they unknown to] lovers of hymns nor of lofty songs; and again from this he says hymns.</p>
+<p>b. Otherwise. Either he spoke of Olympia itself periphrastically as houses, or the houses of hospitality are not unknown to you, which is better.</p>
+<p>c. but the [word] *enti* instead of *eisin* is Doric.</p>
+</div>
+<div type="textpart" subtype="line" n="47" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "for neither frost nor a rocky path occurs": he says that the road does not become rough for those who praise illustrious men, but on the contrary it is easy and easy to traverse; for they themselves provide the starting points for the praises.</p>
+<p>b. for he speaks of the honors of the Heliconians, those of the Muses, that is to say the hymns and the songs.</p>
+</div>
+<div type="textpart" subtype="line" n="51" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>"with a long discus I would hurl a javelin": having cast my discourse far and greatly, he says, and praising the victory-bearer, I shall surpass the others, in how much also Xenocrates had a sweeter and more distinguished manner than all men.</p>
+</div>
+<div type="textpart" subtype="line" n="54" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "he was modest in conversing with strangers": it is ambiguous. Either he himself, he says, was worthy of modesty in conversing with strangers, or he himself felt modesty in conversing with strangers. But Diodorus, the pupil of Aristophanes, not having understood that the [word] *ēn* lies upon the time that has passed, says that a lament has been written, nor having understood that among poets the tenses are interchanged, nor the thing said at the end "Nikasippus, far-away, when you come as a guest to my home"; [this is addressed] to the living, not to the deceased.</p>
+<p>b. or it is thus: he was respectable in associating with the citizens.</p>
+</div>
+<div type="textpart" subtype="line" n="55" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "and considering horse-breeding according to the law of the Panhellenes": either he himself legislating the breeding of horses among the Greeks, or knowing the breeding of horses to be lawful among the Greeks. But the [word] *ēn* is common to both.</p>
+<p>b. or thus: considering horse-breeding; and breeding according to the law and custom of the Greeks.</p>
+<p>c. either judging and establishing for the Greeks, or making them distinguished, according to the custom.</p>
+</div>
+<div type="textpart" subtype="line" n="57" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "and all the diets of the gods he welcomed": and he welcomed all the festivals of the gods favorably. From this he shows that he lived piously also toward the gods.</p>
+<p>b. or thus: according to his thought he welcomed and received; he did not lead the festivals merely as a law and custom, but having a personal affinity toward the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="58" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "never did an east wind blow upon his hospitality": he used the word more allegorically by metaphor from the sails of ships which run with the east wind and do not furl; for he likened envy to a wind, and the table of guests to a ship sailing easterly and harmlessly. He says that the sail of the table, [Xenocrates] by which he welcomed the guests, was never furled by an east wind blowing, but he always used full sails for the meals of the guests.</p>
+<p>b. Chrysippus thus: Xenocrates was never so constrained as not to make the table abundant.</p>
+<p>c. and the meaning is thus: never did some envy, blowing upon his hospitable table, in which he entertained the visiting guests, stop the meals of hospitality, but with full sails he showed friendliness to all.</p>
+</div>
+<div type="textpart" subtype="line" n="61" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "but on the other hand at times toward Phasis with summer things": Phasis is a river of Scythia; and the winds around it are coldest. And that of the Nile: some mean certain surges of the Nile, and some that his surge comes from the east; therefore the place participates in a most warm and healthy temperament. Through these things he represents the appropriateness of Xenocrates regarding the seasons by speaking allegorically; for he was thus well adapted to the seasons, just as those who in summer are driven toward winter things, and in winter toward summer things.</p>
+<p>b. and the meaning again regarding the hospitality of Xenocrates is thus: Xenocrates, showing friendliness to guests, sailed with the sail of his table in summer toward colder things, and in winter sailing toward warmer things; so that from everywhere the well-tempered and auspicious nature of his hospitality is revealed. Or perhaps the thought should be heard regarding the guests, so that it may be: each, he says, of those being guests, from heat and fatigue hastened toward coolness and recovery as if toward him, and from winter toward warmth.</p>
+</div>
+<div type="textpart" subtype="line" n="63" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>a. "not now because the minds of mortals are envious": not because, he says, around the minds of men there hang envious hopes and dispositions, that is, not because men are envious, should one, having inherited the virtue of his father, be silent; but let him speak of the thoughtless who are envious.</p>
+<p>b. and he has placed the hopes instead of one of these: care, intellect, disposition. c. Therefore, he says, let him not hand over the virtue of his father in silence, but let him bring it into the public; for having achieved victory, he has well advanced the virtue of his father by his own glory.</p>
+</div>
+<div type="textpart" subtype="line" n="66" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>"since I did not make them as if they were standing still": since I did not, he says, make the hymns such that they remain in one place and stand like statues. He says the same thought elsewhere: "I am not a statue-maker, so as to make ornaments that stand still upon the same pedestal."</p>
+</div>
+<div type="textpart" subtype="line" n="68" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:2">
+<p>"these, Nikasippos, distribute": from this it is clear that he sends the hymn to Xenocrates to Akragas through Nikasippos to Thrasybulos, the brother of Xenocrates; for "distribute" is instead of "read". Sophocles in the collection of the Achaeans: "and you, having the folds of letters in thrones, [distribute], who is not present, who agreed." And Parthenios in the Arete used "distribute" instead of "read"; and Boukolos distributed in the Doric dialect.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="3" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the third kind, the strophe and antistrophe are ten cola. The 1st is a trochaic dimeter acatalectic. The 2nd is the same. The 3rd is a trochaic epitrite. The 4th is an anaclasty ionic dimeter catalectic. The 5th is an encomiologic. The 6th is the same. The 7th is a trochaic dimeter acatalectic. The 8th is a hepthemimerous dactylic. The 9th is a trochaic dimeter acatalectic. The 10th is the same.</p>
+<p>The epode is eleven cola. The 1st is a prosodic dodecasyllable. The 2nd is a monometer ionic or anapaestic. The 3rd is a dactylic trimeter acatalectic. The 4th is a Euripidean. The 5th is similar to "who has carried away your senses". The 6th is similar to "to Erasmonides Charilaus". The 7th is a trochaic dimeter acatalectic. The 8th is a Euripidean. The 9th is a prosodic dodecasyllable. The 10th is a Euripidean. The 11th is an iamb.</p>
+<p>Inscr. It is written of Melissus the Theban. This man won at Isthmia and Nemea, and he is attributed to the song of horses because Pindar does not make clear the kind of contest, whether it was a kelite or a tetrhippon; but he says only that he is to be crowned in a horse race.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"if any among men should be fortunate": the meaning is: if anyone is fortunate in contests or in wealth, as he who is able to bear abundance in prosperous affairs without becoming insolent, he is worthy of being praised by the citizens. As for how, he will make it clear himself.</p>
+</div>
+<div type="textpart" subtype="line" n="6" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"Zeus, and great virtues follow mortals from you": men are fortunate from you; for it is not through themselves, but through the providence of the gods; from which great virtues also follow them.</p>
+</div>
+<div type="textpart" subtype="line" n="7" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>a. "but happiness lives more abundantly for those who look back": "back" is the return of that which is to come and of that which will happen after these things. Homer: "not thinking of what is behind".</p>
+<p>b. And the meaning is: happiness lives for a longer time and remains with those who look back and turn around, increasing as it goes; for those who are not overbearing receive praises instead of their labors; but for crooked-minded and lawless men, happiness does not follow in the same way.</p>
+<p>c. As for example, flourishing prosperity will never converse with the wicked.</p>
+</div>
+<div type="textpart" subtype="line" n="11" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"the reward of glorious works": he says that for the well-reputed achievements, it is fitting to provide the good men with an encomiastic discourse, and such a discourse must be raised and elevated by graces.</p>
+</div>
+<div type="textpart" subtype="line" n="15" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"there is also a share of twin prizes for Melissus": there is also a portion of double prizes and of winning for Melissus, so as to turn his soul toward the sweetest joy; this, having received the crowns in the primary places of the Isthmus, instead of [the one] having won in the Isthmus; and those things are in the hollow and deeper valley of the lion, that is, Nemea, having won in the horse race. For he proclaimed Thebes, he says. This therefore he says as [Melissus] having won both at the Isthmus and at Nemea in the horse race.</p>
+</div>
+<div type="textpart" subtype="line" n="24" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"know indeed Cleonymus": you know indeed the most ancient excellence and glory concerning the chariots of Cleonymus. And he remembers this Cleonymus as an ancestor of Melissus on the father's side; for his father is Telesiad. And in the following song he has called his kinsmen the Cleonymids in general.</p>
+</div>
+<div type="textpart" subtype="line" n="26" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>a. "and from the mother's side kindred to the Labdacids": as on the mother's side [he is] from Labdacus and Oedipus, being of Cleonymus. Therefore he says: "and from the mother's side kindred in wealth". For the lineage of the mother of Melissus and Cleonymus is joined to the Labdacids who excelled in charioteering.</p>
+<p>b. "the clear thing": the maternal lineage is traced back to the Labdacids, and being partners in the wealth of their good reputation, they acquired a sufficient amount by competing with chariots. For they were not divided by wealth instead of ruling through wealth, that is, they acquired wealth.</p>
+</div>
+<div type="textpart" subtype="line" n="29" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>"time with rolling days": he suggests through these things that the ancestors of Melissus dealt with varied fortunes. For life, he says, while winding through the days and in the years, produces different and different circumstances. Perhaps therefore he looks toward the things rumored concerning the Labdacids, but it is better toward the things said in the following song; for he says that four kinsmen of Melissus perished during the war.</p>
+</div>
+<div type="textpart" subtype="line" n="31" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:3">
+<p>a. "indeed children of gods who are unhurt": instead of the gods, just as Greeks [are] children of Greeks.</p>
+<p>b. The thought is: only the gods do not have a change toward evil; for these are unhurt; but he says that the things of humans are most easily overturned.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="4" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the fourth type, the strophe and antistrophe and the epode have the same meter as the third.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "To me there are ten thousand of the gods": of the gods, of the Muses and of Apollo.</p>
+<p>b. Or, "by the providence of the gods there is to me a ten thousand-fold way toward the hymns"; he says that he has many ingenious devices and starting points for the praises of Melissus because of the victory in the Isthmian games.</p>
+<p>c. And the thought is thus: with the Muses permitting | there is to me everywhere, not obstructed but fortunate, the way of the hymns, O victory-bearer; for having won the Isthmian games, you have provided ingenious devices for the hymn | to sing the ancestral virtues of your house.</p>
+</div>
+<div type="textpart" subtype="line" n="6" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "he says Cleonymidai": he has called the ancestors of Melissus Cleonymidai from some ancestor Cleonymus. But figuratively, regarding the occurrences of fortune, he says thus: they said that once they fell out of the kingdom.</p>
+<p>b. And the thought is: with the agonistic virtues, your ancestors, continuously shining with happiness, traverse the mortal end of life by chance.</p>
+</div>
+<div type="textpart" subtype="line" n="8" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "at times a different wind": it is similar to "and the age, with rolling days, exchanged other things for others"; for from these things he suggests the misfortune concerning the house of Melissus. b. And the thought is thus: at times a different and not the same wind, blowing from fortune, provides that all men be carried along by circumstances.</p>
+</div>
+<div type="textpart" subtype="line" n="11" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "these therefore are said to be honored among the Thebans from the beginning": that is, they are still honored from above, the Cleonymidai, because they are Labdacids and provide proxeny to the perioikoi.</p>
+<p>b. And the thought is thus: your ancestors therefore, from above and from the beginning, have been reputed throughout Thebes to have become honored and illustrious, being guests of all those dwelling there, and being completely strangers to the clamorous insolence.</p>
+<p>c. Chrysippus therefore [says]: he has likely spoken of the "dog-like" insolence because the insolent are talkative.</p>
+<p>d. And "orphans" means as those deprived of insolence, not being insolent, but quite the opposite, gentle and equitable.</p>
+</div>
+<div type="textpart" subtype="line" n="15" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "as many as are the testimonies concerning men": as many as the testimonies of virtue are brought against men, both those living and those dead, the Cleonymidai have surpassed them in every respect, he says.</p>
+<p>b. In another way: whatever testimonies of the greatest reputation are brought among men, both those who have passed away and those living, these [men] appear to have received them in every matter.</p>
+<p>c. Or thus: if anyone, whether having died before or being now present, possessed something outstanding, they possessed this.</p>
+</div>
+<div type="textpart" subtype="line" n="18" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "to the furthest virtues": the fame of their virtues has reached from Thebes as far as the pillars of Heracles; that is, their courage has been proclaimed in every way until the ends.</p>
+<p>b. And the thought is: by their inherent virtues they also touch the pillars of Heracles, and it is fitting for this virtue not to seek anything greater.</p>
+<p>c. And Chrysippus [says] thus: your courageous deeds are manifest both at home and reach as far as the pillars of Heracles.</p>
+<p>d. And he said "pillars" instead of "of the pillars", just as he touches "crowns" instead of "of the crowns".</p>
+</div>
+<div type="textpart" subtype="line" n="21" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "and no longer to hasten a longer virtue": he says that virtue is not able to send [itself] beyond the pillars of Heracles.</p>
+<p>b. Similar to that of Gadirons, the not endless [path] toward darkness. But the "it is necessary" is missing.</p>
+<p>c. Chrysippus says "to hasten" instead of "let them hasten".</p>
+</div>
+<div type="textpart" subtype="line" n="23" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>"and they became horse-breeders": and they had a capacity for horse-breeding, and they were pleasing to Ares, that is, they were also experienced in wars, which is to say, warlike.</p>
+</div>
+<div type="textpart" subtype="line" n="25" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "but indeed in one day": Chrysippus has given that four kinsmen have fallen in one day in war against them, and he says that this has grieved the house.</p>
+<p>b. And the thought is: but in one day the roughest winter of war made the most blessed hearth of four men desolate.</p>
+</div>
+<div type="textpart" subtype="line" n="29" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "now again after winter": now, he says, just as spring has come for him having conquered out of winter, as the earth springing forth from winter brings out the roses. That is, the house blooms for them from the beginning.</p>
+<p>b. But Chrysippus [says] that after that misfortune they were blossomed and the winter [passed].</p>
+<p>c. He speaks allegorically concerning life; the house of Melissus, he says, has passed into spring. For the [mention of] variegated months is either because variegated and many things happen in time, or because of the variegated fruits, by which the whole earth becomes variegated through the blossoming of the plants, which is better.</p>
+</div>
+<div type="textpart" subtype="line" n="32" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>And the shaker of earth: Poseidon. And it has happened in accordance with [the epithet] earth-shaker.</p>
+</div>
+<div type="textpart" subtype="line" n="33" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. Dwelling in Onchestos: for the place is sacred to the god, as Homer also says.</p>
+<p>b. And he called the Isthmus a sea-bridge because there is sea on either side and the stretching zone resembles a bridge.</p>
+<p>c. And the clear meaning is thus: Poseidon, the shaker of the earth, who dwells in Onchestos and [who is] the sea-bridge before the walls of Corinth, this one, having been gratified by the hymn upon the victory for the lineage of Melissus, strengthens again their old glory which had grown weak and was being nursed from its bed. For it had breathed its last and become invisible.</p>
+<p>d. Otherwise. The god awakens their slumbering fame and it is renewed; since in the misfortunes both wealth was diminished and the equestrian art was silenced, but now it has attained victories.</p>
+</div>
+<div type="textpart" subtype="line" n="39" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "but awakening the cheek shines": the aforementioned. He says, a fame awakening shines, and in such a way as the bringer of dawn, being compared to the other stars, because of the victory of Melissus. In the same manner Euripides has also used [this]; "having seen the great misfortune of Ino, now my eye awakens."</p>
+<p>b. And the thought: but rising again and having become transparent, it shines thus upon the cheek, just as the bringer of dawn is more distinct among the other stars.</p>
+</div>
+<div type="textpart" subtype="line" n="42" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "And that she to the women [of] Athens": which fame and glory in Athens and Sicyon, according to the contest of Adrastus, having proclaimed the victory of his chariots, brought it into hand.</p>
+<p>b. Otherwise. The fame, he says, the aforementioned, having proclaimed the victory of your chariot in Athens and Sicyon, bestowed upon you such things as I now write to you through the hymns; such things your ancestors also had from the poets who existed then; as [is seen] in the epinicians written for some of them.</p>
+<p>c. And the following: "such were the encomia of your ancestors upon the crowns and the games." Others [say], your ancestors also had such songs from the poets of that time. This, Chrysippus says, is because other poets had encomized the victories according to the time in the past.</p>
+</div>
+<div type="textpart" subtype="line" n="47" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "nor did he refrain from participating in panegyrics": nor, he says, did he separate his superior chariot from the common panegyric festivals.</p>
+<p>b. And what he says is this: that they were so fond of competition and fond of glory, that they competed even in the games of the common panegyric festivals; and they rejoiced in contending against all the Greeks concerning the breeding of horses. For of those who do not enter themselves into a contest and do not attempt a game, there is no memory, which is to say, the life of men who do not toil in the games is passed over in silence.</p>
+<p>c. Chrysippus, however, says, let it be noted, that the place is [marked] because of the phrasing; for he wishes to say the opposite: the talk of those who are inexperienced and inactive is unknown, which is to say, if one does not attempt good deeds, this man becomes without glory. Ridiculous.</p>
+</div>
+<div type="textpart" subtype="line" n="52" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "there is an obscurity of chance": the following: but the end of the outcome of those who fight is incomplete, before it arrives at the end and the victory, which is to say to conquer. For often chance gives both of these and of those, both of victory and of defeat. And the thought is directed toward this for him: your ancestors continuously persisted in breeding horses, although the chance according to the game has an unknown outcome. Which [is seen] also in others; toward a work loosened by danger.</p>
+<p>b. Otherwise. And for those who compete, whatever the contest may be, that which will result from chance is obscure and unforeseen, before the end comes to pass, whether they will conquer or not.</p>
+<p>c. And the clear [meaning]: and also for those who fight according to war the outcome of chance is obscure, before the end arrives; for chance gives different things to different people, and often it has made the one superior in skill be displaced from the necessary [position] by those who are inferior.</p>
+<p>d. and the [word] *katamarpsai* instead of *katamarphthēnai*, to be brought together. it is therefore sealed by these things, that often chance has made the superior in skill be defeated by the inferior.</p>
+<p>e. and the [word] *technē* now instead of by guile and some device. | but Homer [says]: "and around technical bonds were cast"; instead of technically; from this also the [word] *atechnōs* means without guile.</p>
+</div>
+<div type="textpart" subtype="line" n="58" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "behold indeed the purple strength of Ajax": the [word] *tamōn* is to be taken in relation to the strength.</p>
+<p>b. and the [phrase] *opsia en nykti* is understood in three ways; for either the lateness of the day; for when it is late in the day, then it is the beginning of the night; such as from evening; or according to the lateness of the night, such as midnight, after the late hour of the night, so that the whole is similar to that which is in the unmilked night, when they do not milk toward evening; or that toward dawn, when it is late in the night before the daybreak. and for those who hear the daybreak, the things from the history also agree; for he who writes the Aethiopis says concerning the daybreak that Ajax killed himself. c. and someone would be at a loss as to why, seeing Ajax, it is appropriate; unless it is that Melissus, being short, was superior in skill to those who were more courageous and larger in body, which also Ajax suffered under Odysseus in the judgment of the prizes and arms, having been deprived of these and defeated by the crafty one.</p>
+<p>d. but Chrysippus says enigmatically that the history concerning Ajax is placed [here]; for it is unclear whether it extends to the wrestling that occurred against Odysseus, when he conquered by guile, or to the things concerning the judgment of the arms. but he says it is better that just as Ajax, being larger in the contest while carrying Odysseus, was defeated by guile by him, so also Melissus, the opponent being larger, conquered by skill.</p>
+<p>e. Chrysippus says thus: "behold Ajax, who being great brought shame upon the Greeks by making their bad judgment manifest, since they had pleased Athena."</p>
+<p>f. And the meaning is: "you certainly know the power of Ajax, that murderous and warlike power, which in his late years, having cut through himself with his own sword and having destroyed not a few, has a reputation among the Greek youths who have gone to Troy."</p>
+</div>
+<div type="textpart" subtype="line" n="63" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "but Homer has honored you through men": Chrysippus says that this is ambiguous, whether he speaks concerning Ajax or concerning Odysseus; for Pindar always admires Ajax, but now the statement agrees with Odysseus. And indeed the saying, "who expressed all his virtue according to the rod," agrees with Odysseus, since the Odyssey is recited more so than the Iliad; and the Iliad is a common praise of many, but the Odyssey is of Odysseus alone; and he would not, wishing to set forth the superior being diminished by the inferior through chance and skill, have introduced Ajax while praising him under Homer; for this was the proof of the one being praised by him. According to these, the one [part] lying otherwise will be corrective, and the statement: "although Odysseus became inferior, Homer has honored him." Ridiculously. For the same irrationality can remain. For saying these things, he remains upon his own judgment, and he will be accusing the poet while disparaging Odysseus.</p>
+<p>b. Otherwise. He left out whom Homer has honored, but it is to be understood that it is Odysseus; for the other [part] has a separation having been confused by the statement; but nevertheless, although Odysseus was worse, Homer has honored him.</p>
+<p>c. And the meaning is thus: "but Homer in his own poetry has made Ajax most honorable, who, having set up all his virtue in the praises, expressed it according to the recitation by a composition of divine words, and has given to those after these things to sing the virtue of Ajax in children's games and songs."</p>
+<p>d. As for "according to the rod," some [understand it] instead of "according to the recitation," for example: "not allowing him to fall on the ground, he raised him up like a statue, and expressed it according to the rod," that is, he recited it; but others do not hear "according to the rod" now, since the rhapsodes delivered the poems with a staff, but [understand] "according to the rod" instead of "according to the line."</p>
+<p>e. And "to thrum" instead of "to sing" and "to hymn."</p>
+<p>f. Or thus: to sing those after these things, because the song follows the threnody.</p>
+<p>g. Or for others to thrum, to sing for the men who will follow.</p>
+<p>h. Or after the hymns to the gods; for in other places he says: "From where also the Homeridae [derive] many things from the song."</p>
+</div>
+<div type="textpart" subtype="line" n="68" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "this immortal voice creeps": for this praise is immortal and much-rumored, which whoever speaks well, and over the fruitful earth and across the sea the unquenchable ray of the beautiful achievements travels, that is, the hymn.</p>
+<p>b. Or thus: the praise, he says, whatever is spoken well, having a voice, creeps everywhere and travels, it does not remain in one place.</p>
+<p>c. Chrysippus said that he speaks of the poem of Homer itself as being immortal, or of the actions contained within the poem.</p>
+</div>
+<div type="textpart" subtype="line" n="73" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. may we happen upon prudent Muses: since he has spoken beforehand, "this immortal voice creeps," he has brought it forward prayerfully; may it happen also for us to happen upon the prudent Muses, so that from them we may be illuminated by the fire, in order that I may hymn Melisson similarly to Homer.</p>
+<p>b. Or thus: if only we may happen upon the eager Muses, to bring up that torch, that is, such a torch of praises, and for the pancratiast Melisson; for he is a companion also to the good reputation of the crowns, since it is fitting for him, being of achievements, to have a crown.</p>
+</div>
+<div type="textpart" subtype="line" n="77" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. by the boldness of Telessiades: for it is likely by boldness: some [say] thus: for Melisson, the offspring of Telessiades, as having Telessiades as father. Others mark and bring it forward thus in the "ernē": by the boldness of Telessiades it is likely, as having Telessiades as an ancestral competitor.</p>
+<p>b. And the mind: for to the descendant of Telessiades [and] the eagerness, being similar in the labors and the opponents he was such in boldness, as lions are in hunting, and in the devices technical as a fox, which, turning back craftily from the onset and the whirring of the eagles, has often struck back.</p>
+<p>c. In another way. Being native in boldness; he hunts the spirit of lions in the labors. And by boldness, he says, he is like a lion hunting, but according to mind like a fox, which, leaning back on its back to defend itself readily, withstands the onset of the eagle when it leaps upon it wishing to seize it. His wrestling seems to teach this, as having overcome even the larger one by skill while lying on the ground. For the fox also defends itself on its back with its feet, some grasping and some biting.</p>
+</div>
+<div type="textpart" subtype="line" n="81" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>But it is necessary to darken the enemy who pushes: it is fitting, he says, to bring the enemy to a dishonorable state by employing every moving device. He says this as one having conquered by the device of the victor. And "to darken" is instead of "to diminish." Hesiod says: "easily the gods darken him." Because of these things it is presented that Melisson was a roller, and having overturned himself he came around.</p>
+</div>
+<div type="textpart" subtype="line" n="83" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. For he did not receive a nature like that of Orion: that is, he was not oversized, but on the contrary, he was stunted and insignificant according to the appearance of the body, yet in the contests he happened to be heaviest. Some historians describe Orion as oversized.</p>
+<p>b. In another way. For he did not receive a nature like that of Orion: for Orion is renowned for bravery, as Homer also says: "the longest indeed the wealth-giving acre nourished and many more beautiful ones along with the famous Orion." And again Pindar, knowing the victor to be short according to the body, hints that he made himself exceedingly well-bodied and manly by his own skill, because Orion, being such, desired those above himself and attempted to force Artemis.</p>
+</div>
+<div type="textpart" subtype="line" n="87" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "and indeed once the houses of Antaeus": again he attaches another defense, that according to Antaeus and Heracles. For Antaeus, dwelling in the wilderness of Libya and having the solitude as a provision for his inhumanity, by wrestling was defeating those who approached, whom Heracles, coming upon him, killed. This therefore he says: and Heracles, being small in comparison to Antaeus, came upon him, but nevertheless he was not defeated. And he called him short not in vain, but because some say he was proportionate in body. Herodoros therefore says in Oedipus that he exceeded the others, so that the whole body was four cubits and one foot.</p>
+<p>b. "but the mind": and once to the houses of Antaeus from Thebes, short in appearance and body, but unconquerable in soul, Heracles came wrestling into the grain-bearing Libya.</p>
+<p>c. Chrysippus says, less accurately, that he called Libya wheat-bearing; for not all of it is such. Unless perhaps because it lies beside Egypt, which is very wheat-bearing.</p>
+</div>
+<div type="textpart" subtype="line" n="92" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. "with the skulls of strangers": he says specifically that Antaeus used to pave the temple of Poseidon with the skulls of the strangers who were defeated. For they relate that Diomedes the Thracian did this, and Bacchylides says Euneos did so against the suitors of Marpessa, and others say Oenomaus, as Sophocles does.</p>
+<p>b. In another way. So that he might seize Antaeus who was blocking the precinct of Poseidon there with the heads of the strangers who were not raised up; for he suffered inhumanity and at the same time impiety toward the gods. And having seized him, Heracles received as a reward for the achievement the ascent to Olympus. Then Pindar deviates from the achievements of Heracles and makes the discourse, and says that having searched all the earth and the deep-bottomed sea and having reached the end; for indeed primarily the hollow of the hand is so called because we use it for offering and striking, but now he arranged it from the hollow to the bottom; and having well-arranged the way and the voyage for ships by day, he went up to Olympus together.</p>
+<p>c. That man, he says, having discovered the breadth of the sea, having made tame the land and the sea and having cleansed them of robbers and wild beasts, ascended to Olympus.</p>
+</div>
+<div type="textpart" subtype="line" n="104" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. For him [he offers] above Alcmene: the Electride gates in Thebes, upon which the Thebans perform sacred rites honoring Heracles and the eight children born to him from the Megara of Creon, who were taken away according to the anger of Hera while he remained absent.</p>
+<p>b. Otherwise. Chrysippus says that Amphitryon dwelt by the gates called Electride; after these things Heracles retrieved the children from Megara by these gates, upon which the Thebans every year both offer prayers to the children and conduct funeral games.</p>
+<p>c. For Heracles, he says, we increase the burnt offerings, that is, the incense; that is, for his sons we continuously increase burnt offerings according to the year; for he does not speak in a general sense.</p>
+<p>d. Chrysippus, however, [says that] from periphrasis he has spoken of the altars themselves as crowns of altars; or he has spoken of the new things as new-offerings according to paragoge.</p>
+<p>e. And the meaning is thus: for Heracles, the citizens providing the sacrifice above the Electride gates and the young crowns of the altars, we increase the sacrifices of the eight children of war who died for him, whom Megara the daughter of Creon bore.</p>
+<p>f. And he said "bronze-adorned" because the children of Heracles became victims of violent death. And that he says they are eight.</p>
+<p>g. Otherwise, Lysimachus says concerning the children of Heracles from Megara that some record them as having been murdered not by Heracles but by certain foreigners; and some say that they killed Lycus the king; but Socrates says they were murdered by Augeas. And concerning the number they differ; for Dionysius in the first [work] [names] Kyklon, Therimachus, and Deikoon, and Euripides adds Aristodemus to them; and Deinias the Argive [names] Therimachus, Kreontiadis, Deikoon, Deion; and Pherecydes in the second [work] [names] Antimachus, Klymenos, Glenon, Therimachus, Kreontiadis, saying that they were thrown into the fire by their father; and Bato in the second of the Attic histories [names] Polydorus, Aniketon, Mekistophonon, Patrokles, Toxokleiton, Menebrontes, Chersibion. Herodoros, however, says twice that Heracles remained; but he was purified by Sikalos, as Menecrates says, stating that his sons were eight and were called not Heracleidae, for Heracles was not yet named, but Alcaeidae.</p>
+</div>
+<div type="textpart" subtype="line" n="110" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. To shine in the sunsets: he says this as referring to those legal [rites] performed toward evening for the Alcaeidae. Therefore, he says that the ritual fire remains throughout the whole night until the rising of the sun.</p>
+<p>b. Otherwise, it is a custom to perform sacred rites toward sunsets for heroes, and toward sunrises for the gods; and symbolically, for each, the sacrifice is owed both toward increase and decay for the two respectively.</p>
+<p>c. And the meaning is thus: for these children of Heracles, the flame of the sacrifices appearing toward the sunsets in place of the solar glows shines continuously through all the night, kicking the air with the stirring smoke. He has used a harsher metaphor; for it was necessary to say stirring or touching the ether, the stir of the smoke. Homer says it better: "and the stir reached the heaven, whirling about with smoke."</p>
+</div>
+<div type="textpart" subtype="line" n="114" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. And second the prize of yearly contests: after the sacrifices, he says, on the second day of the annual competitions the end is completed for them. This is a work of courage; for the Heraclean games are completed there.</p>
+<p>b. In another way. It is ambiguous whether after the sacrifice on the following two days the contest of the Heracleans is completed, with the pentathlon and the equestrian on the former day, and the gymnastic on the succeeding; or whether second together with that which is after the sacrifice, as on the day following the dawn of the contest being led.</p>
+</div>
+<div type="textpart" subtype="line" n="117" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>there his head having been whitened with myrtles: in which contest having been crowned with myrtles the victor had a double victory, a third among children according to the time he reached, having been fortunate and obeying the opinion of the trainer. And the part about myrtles, because in Thebes those winning the Iolaeans are crowned with crowns of myrtle. For they are crowned with myrtle because it is a crown of the dead.</p>
+</div>
+<div type="textpart" subtype="line" n="120" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>a. a third additionally, of the steersman: he gives him three victories in total according to the local contest, and he says that having competed before children he won, and he had also two others in the same contest after these.</p>
+<p>b. In another way. As this funeral [monument] was crowned for him thrice, twice among children, and once when he became a man. Chrysippus: he clarifies now that he won second against men, and once the contest against children; and the third lies upon the first; therefore also the word additionally is added, because he won first against children.</p>
+</div>
+<div type="textpart" subtype="line" n="123" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:4">
+<p>with Orseas then him: and with the skilled Orseas, praising and dancing for the victor, he will sing praises, dripping the grace from the Muses pleasantly for those in the orchestra. And Orseas is a proper name of the oil-applicator.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="5" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the fifth type, the strophe and antistrophe are eight cola. The first is Pindaric encomiastic, having moved the last syllable to the first. The second is trochaic ending in an iamb. The third is the same as the first. The fourth is penthemimeres dactylic. The fifth is the same as the first. The sixth is dimeter trochaic acatalectic. The seventh is trochaic epitritus. The eighth is trochaic dimeter acatalectic.</p>
+<p>The epode is eleven cola. The first is the same as the first of the strophe. The second is trochaic trimeter catalectic Archilochean. The third is Pindaric from Sapphic. The fourth is penthemimeres dactylic. The fifth is trochaic trimeter into an iamb. The sixth is the same as the first of the strophe and epode. The seventh is Pindaric from Sapphic. The eighth is penthemimeres dactylic. The ninth is ionic dimeter catalectic. The tenth is penthemimeres. The eleventh is penthemimeres iambic.</p>
+<p>Inscr.a. Hephaistion says that this song was written after the one for the men of Thallon, and that Pytheas wrote it; therefore it ought also to have been placed first. For in that one he says that Phylakidas won at the Isthmias only once: "O Zeus, having first received the crowns of some unwearied ones at Nemea, now again for the mistress of the Isthmus and the Nereids"; then, it would be a third. For since he had won first and once at Nemea, [...] at the Isthmus, he prays for a third at Olympia. But because of this one twice: "the virtue of Phylakidas lies double among the blooms at the Isthmus." Those who arranged them, he says, were perhaps confused because in the sixth he says: "we mix a second bowl for the Muses"; for he assumes that it calls that one the second of this. But it is not so. Rather, he prepares for him as a second that which was written for Nemea and a song for the Nemeans, the beginning of which is: "I am not a statue-maker so as to polish"; which was also the first, as is evident from the poems.</p>
+<p>Inscr.b. Some, preparing in advance that it was written for Phylakidas alone, say that Pytheas did not win at the Isthmus, so that the song, being Isthmian, was not written for him also; for he too won at Nemea, just as Phylakidas did. But they are mistaken; for in the song written for Midas he relates, as if it were his own matter, that Pytheas also won at the Isthmus. He speaks of Pytheas already having died: "if I should [sing of] some man among the dead," and the following lines. Thus, the arrangement of the song of the Mother of Helios for the men of Thallon is sound. The ones who arranged Pindar are not to be blamed; for they did not arrange him according to times, but according to types.</p>
+<p>Inscr.c. Otherwise. Kallistratos says that it was written for Phylakidas alone, and that the victory of Pytheas was included from without, just as also in the song after this one, where Euthymenos is their kinsman.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. Mother of Helios, the many-named Theia: in accordance with Hesiod; for he too genealogizes Theia as the mother of Helios: "Theia bore great Helios and bright Selene, having been coupled by Hyperion in love."</p>
+<p>b. Otherwise. They genealogize Helios from Theia because she is the cause of the sight and the vision for us, homonymously to that which happened concerning the vision, just as also Eros and Elpis. And there are those who say that she is named from the verb *thein* [to run]; for the sun is always in flight; from this reasoning also the father Hyperion, because he goes above us.</p>
+</div>
+<div type="textpart" subtype="line" n="2" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "they reckoned you, O Theia, as the source of gold and the powerful": we know Pindar to be a lover of gold everywhere. Therefore, here also, by praising wealth and hinting at it, he provides evidence of his own silver-loving preference, as it is fitting that those being praised should reward Pindar with gold.</p>
+<p>b. Otherwise. Helios is from Theia and Hyperion, and gold is from Helios. To each of the stars a certain material is attributed; and to Helios gold, to Selene silver, to Ares iron, to Kronos lead, to Zeus electrum, to Hermes tin, to Aphrodite copper.</p>
+<p>c. The clear meaning is thus: "You are multi-named and honored, Theia; for your sake, men have reckoned gold to be exceedingly powerful, far beyond other possessions. For ships competing in the sea, as if trading, and horses under chariots, and again those competing together, because of your honor, O mistress, gold, become marvelous and glorious in the competitions by sea; and in the competitive prizes they have attained a surpassing glory, if the greatest number of crowns should crown one who has competed and conquered, according to the hair, having conquered either by hands or by the swiftness of feet."</p>
+<p>d. Otherwise. They established the custom. For your sake, he says, O Theia, we have both honored gold and marveled at the races of ships and horses. For if we did not behold the divine, we would not have set these things in motion.</p>
+</div>
+<div type="textpart" subtype="line" n="9" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"in competitive prizes": this is naturally regarding the horses and the chariots; but "he brought fame" is singular; for it is a habit of Pindar to fall from a plural number to a singular.</p>
+</div>
+<div type="textpart" subtype="line" n="13" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "strength is judged": power is present through the gods.</p>
+<p>b. Otherwise. Either the strength of men is tested or it is separated by the goodwill of the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="14" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "two things for you are the guardians of life": the experiencing of good and the hearing of praise, being two things, shepherd and protect the hopeless guardian of life, that is, the one with bad hope, as "aprosopos" means "kakoprosopos". But some write "alpniston", that is, the sweetest and most auspicious; and they say that with this spelling the things of the antistrophe also agree.</p>
+<p>b. The meaning of the mind is thus: only two are the most beautiful blossoms of life, which alone shepherd the wretched life of men, brightening it with happiness, if someone, experiencing well and having been praised for good, hears a word. Either the statement is more general toward those who have this kind of soul, or toward the victor as one who is happy and being praised.</p>
+</div>
+<div type="textpart" subtype="line" n="18" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "do not be a sorcerer that Zeus may become": because he has joined them inappropriately. For previously the discourse is about something; if someone experiences well, he says; then, as if directing the discourse toward someone, he says: "do not be a sorcerer that Zeus may become."</p>
+<p>b. And the meaning is: do not seek to become a god; for the magnitude of happiness is sufficient for you, if some share of these beautiful things should seize you; for it is fitting by nature for those who are mortal to have also the things of happiness present.</p>
+</div>
+<div type="textpart" subtype="line" n="21" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. But what about in the Isthmus double: "And for you in the Isthmus, O Phylakidas, a double virtue flourishes and lies in good repute, while in the Nemea for both of you, for you and Pytheas of the pancration, a common virtue lies." And my soul, he says, tastes of the encomiums not without the memory of the descendants of Ajax; for both are Aegineans.</p>
+<p>b. Such as: the descendants of Ajax breathe upon me toward the praising of you; for those around Phylakidas are Aegineans.</p>
+<p>c. Or thus: I do not praise you apart from including the descendants of Ajax in your hymns, but I praise them along with you. For I came together with the musical Graces and with the sons of Lampon to this well-governed city, Aegina. And the being with the Graces and the sons of Lampon is in common.</p>
+</div>
+<div type="textpart" subtype="line" n="28" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. If however it has been stretched toward the path of god-given works: Pindar directs the speech to himself. If this life beholds toward a most pure path of divine works, let him not be envious to stir up and speak the hymn fitting to the song instead of the labors and achievements.</p>
+<p>b. Such as: let him not be envious of him in being praised and in enjoying the knots resulting from those things for which he labored.</p>
+</div>
+<div type="textpart" subtype="line" n="32" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>And also good warriors of heroes: for also among the heroes, the good and courageous ones gained the encomiastic speech even after death from the poets, and they are praised [all the time] both in lyres and in the varied harmonies of flutes throughout all time.</p>
+</div>
+<div type="textpart" subtype="line" n="36" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. But a care for the wise of Zeus is manifold: they used to call the poets wise and skillful. Sophocles: "toward a skillful man me."</p>
+<p>b. But the meaning is: to the wise men, having become courageous, they granted the care of encomiums, and through the will of Zeus, being honored, [they granted] this care and composition of encomiums. For the word "to revere" is used instead of "to marvel at," "to honor," "to respect." And to revere the gods is to marvel at them. Homer: "reverence holds me as I look upon," instead of "astonishment and marvel."</p>
+</div>
+<div type="textpart" subtype="line" n="38" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>in indeed the bright sacrifices of the Aetolians: and indeed in the sacrifices and the illustrious and splendid festivals of the Aetolians the strong sons of Oineus are praised, and in Thebes the most skilled horseman Iolaus has honor, and Perseus in Argos, and that of Castor and Polydeuces upon the streams of the Eurotas; again he holds the honor in common.</p>
+</div>
+<div type="textpart" subtype="line" n="44" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. but in Oinonae the great rages of Aeacus: that is, in Aegina; for thus it was called formerly before the daughter of Asopus of the Boeotian river was brought there by Zeus as Aegina.</p>
+<p>b. But the meaning is: but in Aegina the great-souled and courageous ways of the sons of Aeacus are praised and they prove to be most honored, those who by their own alliances stormed the city of the Trojans, first having campaigned with Heracles because of the injustice of Laomedon, as Homer also relates saying: "who once came here for the sake of the horses of Laomedon"; and second with the Atreidae. Again he has used the collective mode; for they did not storm Ilium twice the same men, but Telamon indeed with Heracles, and Neoptolemus with the Atreidae; but having taken what happened to each, he spoke it as one.</p>
+</div>
+<div type="textpart" subtype="line" n="48" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "come now to me from the ground, speak": come now to me, O Muse, upon a straight path and through a level one; for this is what is meant by "from the ground"; and sing the praises of these from the beginning and speak, who it was that slew Cycnus and Hector and Memnon the leader of the Ethiopians, he who conversed with the opponents in bronze, either he who slew many with bronze or he who was harmed by bronze; for each is according to valor; and who it was that wounded the courageous Telephus with his own spear by the banks of the river Caicus of Mysia. Then according to the resolution is the discourse: these men did such and such things, to whom the discourse assigns Aegina as their fatherland.</p>
+<p>b. Otherwise. The discourse is addressed to the Muse; speak to me the things concerning them, he says, from the roots. Or "come" by way of metaphor from that of ships; lead the way to the front having begun from above and speak from the beginning, who are those who slew Cycnus, Hector, Memnon. And it is clear that one of the Aeacids is Achilles.</p>
+</div>
+<div type="textpart" subtype="line" n="55" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "the mouth brings forward Aegina for them": that is, for those previously mentioned. And according to the resolution is the discourse: these men did such and such things, to whom the discourse assigns Aegina as their fatherland.</p>
+<p>b. And what he wishes to say is this: if anyone were to ask them, who are those who have performed the aforementioned things, all would say that they are those from Aegina.</p>
+</div>
+<div type="textpart" subtype="line" n="56" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "a tower has been walled long ago": a tower most high has been constructed long ago from the virtues of the Aeacids, to ascend and be raised by the hymn as much as he wishes.</p>
+<p>b. Otherwise. So great are the virtues concerning the Aeacids, so that a tower might be built from them. And he speaks allegorically as he did previously concerning these; therefore he also spoke of a high wall. But he wishes to say that good reputation has stood firm for them, so that through virtue they may ascend upon it.</p>
+<p>c. As their virtue is raised like a wall; for he is accustomed to speak of growth as a tower and a wall, since to increase and raise is said to be to tower.</p>
+</div>
+<div type="textpart" subtype="line" n="58" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"my well-tuned tongue has many arrows": he speaks of the comic words metaphorically as arrows, as also in other places: "I have many swift darts from a bow."</p>
+</div>
+<div type="textpart" subtype="line" n="60" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "and now to bear witness in Ares": either in the Peloponnesian war; for he flourished according to the victory of these; or because this epinikion was written shortly after the naval battle at Salamis.</p>
+<p>b. The meaning is thus: and even now in the much-destroying war, he would bear witness by the virtue of the Aeginetans to those things which Salamis, having been restored from dangers, did for the Aeginetans according to the naval battle. For when the Persians had attacked Salamis, the Aeginetans allied themselves and, having performed the greater part of the war, achieved success.</p>
+<p>c. Or thus: and indeed in Ares and in the hailing rain of Zeus and in the much-destroying slaughter of innumerable men, he would bear witness to those things which the city of Ajax, Salamis, having been set upright by the sailors of the Aeginetans; for they are islanders.</p>
+</div>
+<div type="textpart" subtype="line" n="63" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "in much-destroying Salamis the rain of Zeus": he has called the war a rain, as if it were sent down by the god, because of the multitude of the barbarian army. He alludes to the naval battle of the Greeks around Salamis, in which the Aeginetans took the highest honors, as both Herodotus and Ephorus say.</p>
+<p>b. The meaning is: in which, in the much-destroying war, the multitude of the fallen was equal in number to the hailing rain of Zeus.</p>
+</div>
+<div type="textpart" subtype="line" n="65" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"but nevertheless let boasting be drenched in silence": but nevertheless, even if the achievements of the Aeginetans are such, drench and cover them with silence because of external envy; for indeed Zeus distributes all things to men, both the good and the bad.</p>
+</div>
+<div type="textpart" subtype="line" n="67" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "in lovely honey and such honors": some say thus: being in such honey and pleasure and such honor, they love the epinikion joy, which is the hymn.</p>
+<p>b. Or thus: the honors of the victors love and cherish the epinikion song as honey; just as sweetness is in honey, so are the epinikion songs to those who win.</p>
+<p>c. Or thus: and such honors, although being in honey, that is, being pleasant, nevertheless love the victory-bringing joy, that is, they love the joy from the composed epinikion songs. For he speaks of the honors as the glories arising from those who win.</p>
+<p>d. But the thought is thus: in such pleasure of the word and in the honor of the achievements, they receive the encomium of the victory lovingly and not arrogantly, although it is present for them to boast upon the honor of the achievements.</p>
+</div>
+<div type="textpart" subtype="line" n="70" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"let some one who strives be agitated": the phrase is imperative. Let some one, he says, strive in the games and hold fast to the prizes, emulating the lineage of Cleonicus; and Cleonicus is the father of Lampon, and Lampon of Phylacides; for by no means is the diligence of long-term labors hidden and invisible.</p>
+</div>
+<div type="textpart" subtype="line" n="73" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"nor how many expenditures of hopes": Aristarchus says thus: nor did how many expenditures happen to them upon the hopes which had stepped forth concerning the victory, I was not shaken in voice, nor was I saddened in voice, but on the contrary I hymn-ed them. But some write more appropriately with the nu, "shook the sight," so that it may be a Pindaric form: the expenditures did not shake, nor has their toil been blinded, but it is sharp-sighted and has beautiful results. So that it is: nor did how many expenditures shake and sadden the sight of hopes, that is, that which is to be in the future.</p>
+</div>
+<div type="textpart" subtype="line" n="75" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "I praise also Pytheas in sweat-taming [labors]": this Pytheas was the trainer of Phylacides and anointed him, either being the brother of Phylacides or some person with the same name as him. I praise therefore, he says, also his anointer, having made the sweat-taming labors to make the course of blows easy-flowing. For he was a pancratiast, which is why the blows were easy-flowing.</p>
+<p>b. Or he calls the impulse and the diligence of blows "the course of blows," so that he may speak of the pancration; for the lunges of the hands are continuous.</p>
+<p>c. And "in sweat-taming [labors]" refers to the athletes who exhaust their thighs in gymnastics, or to those who exhaust the thighs of their opponents.</p>
+</div>
+<div type="textpart" subtype="line" n="77" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>a. "with the right hand, with the mind an opponent": that is, having equal achievements in the intellect and in the achievements of the hands. b. Such as being equally well-suited in each.</p>
+</div>
+<div type="textpart" subtype="line" n="78" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:5">
+<p>"take for him the crown": some say the phrase is addressed to Aegina: accept for him the crown; others say it is addressed to the Muse. And he speaks of the epinikion crown, and of the well-woven fillet as the ribbon made of yellow wool interwoven with the crowns.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="6" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the sixth type, the strophe and antistrophe are composed of thirteen cola. The 1st is iambelegoi. The 2nd is trochaic ending in an iamb. The 3rd is a trochaic dimeter acatalectic. The 4th is a dactylic hexhemimeres. The 5th is an iambic dimeter hypercatalectic. The 6th is a penthemimeres dactylic. The 7th is an iambic dimeter acatalectic, found after the 5th. The 8th is a dactylic trimeter acatalectic. The 9th is a trochaic epitritus. The 10th is a trochaic trimeter catalectic. The 11th is an iambic dimeter acatalectic. The 12th is a bacchiac. The 13th is an iambic dimeter hypercatalectic.</p>
+<p>The epode consists of eleven cola. The 1st is a Pindaric from the eleven-syllable Sapphic. This is common. The 2nd is an iambelegoi with the end transposed to the beginning. The 3rd is a trochaic dimeter acatalectic. The 4th is a penthemimeres. The 5th is a Euripidean. The 6th is according to the Archilochean; Erasmonid Charilae. It is, however, composed [...] exceeding by one syllable and diminished by one trochee from the ithyphallic of the ithyphallic. The 7th is a trochaic dimeter acatalectic. The 8th is an enkomiologicon. The 9th is an enkomiologicon differing by one syllable from the penthemimeres iambic. The 10th is according to the 11th Sapphic [...]</p>
+<p>Inser. This epinikion was composed for Phylakidas and Pytheas and Euthymenes, pancration athletes, at Isthmia and Nemea. Of those mentioned, this Euthymenes was a maternal cousin.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>"Flourishing of men as when at a symposium": as, he says, a symposium companion flourishes and a second krater, so also we for the sons of Lampon, they flourish and thrive by the victories, and we shall set a second krater of musical enkomia for the noble generation of Lampon, that is, for the achievements of the sons of Lampon.</p>
+</div>
+<div type="textpart" subtype="line" n="4" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>"in Nemea first, O Zeus, I mix": having received, he says, the flower of the crowns in Nemea, for you, O Zeus, first we mix a krater. The first therefore krater is for Zeus Olympian, the second for Earth and the heroes, the third for Zeus the Savior.</p>
+</div>
+<div type="textpart" subtype="line" n="7" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>"now again for the master of the Isthmus": now however, for the one who has won in the Isthmus, that is the Isthmian games, the younger Phylakidas, for his master Poseidon and the Nereids we mix the second krater.</p>
+</div>
+<div type="textpart" subtype="line" n="10" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "and let there be a third for the Savior, mixing": the phrase is prayerful. He prays to mix the third krater of the songs, after he has won the Olympic games. And they called the third krater for Zeus the Savior, as Sophocles also does in Nauplius: "Zeus, ender of sorrow", and "a libation for Zeus the Savior from a third krater". For they mixed the first for Zeus Olympian, the second for the heroes, and the third for Zeus the Savior. As Aeschylus also does in the Epigoni: "libations first for Zeus and Hera of the beautiful marriage. Then: the second mixing I allot to the heroes; then: a prayerful libation for Zeus the Savior as a third". And they called the third for Zeus the Savior because those who drink this become steady, while those after this fall into ruin and lawlessness and licentiousness. And they also called it perfect because the third number is perfect, having a beginning, a middle, and an end.</p>
+<p>b. And the meaning is: let us also set a third krater for the Savior and for Zeus Olympian and hymn the Aegina with pleasant songs. This can indeed be done in this way: to pour a libation according to Aegina; and it can also be done as follows: to pour a libation down upon Aegina. Gracefully, the pouring down was kept figuratively as if referring to a krater and a complete libation. And what he says is this: may he also win the Olympic games.</p>
+</div>
+<div type="textpart" subtype="line" n="14" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "if indeed any of men, rejoicing in spending": if indeed, he says, any of men, also rejoicing in spending for such things, and not withholding expenditure, and in the laboring of his own body, that is, also having been fond of labor, practices the god-given virtues, which are those given and established by the gods, the god also plants glory together with him; participating in all these things, he says, he casts anchor at the furthest limits of prosperity, as if he sets sail for the peak of happiness, so that he could not proceed further than the happiness that falls to a human being.</p>
+<p>b. But the thought is: for if any of men, rejoicing and being glad in spending, should have a sweeter outcome, and should accomplish the virtues from the gods, and fortune should grow for him a boundless glory, let him know already that he has moored himself toward the last and furthest limit of happiness.</p>
+</div>
+<div type="textpart" subtype="line" n="20" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>He prays with such opposing prayers: in such ways, he says, Lampon, the son of Cleonicus, having encountered happiness, prays that henceforth he may receive both death and old age.</p>
+</div>
+<div type="textpart" subtype="line" n="23" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>I [call upon] high-throned Clotho: I, he says, call upon the honored Clotho and her sisters to complete his prayers, which is to hear and follow the prayers of the dear man and to put an end to them. He had prayed beforehand both to win at Olympia and to mix a third krater. But "decrees" are not properly the prayers, but the commands. A prayer is the request from those who are inferior.</p>
+</div>
+<div type="textpart" subtype="line" n="27" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>And you, O gold-charioted descendants of Aeacus: and you, O honored according to your chariots, descendants of Aeacus, I say it most clearly and plainly that it is lawful and customary for me, entering into the memory of Aegina, to first sing a song of praise. So that the hyperbaton may be thus: for me, traveling to this island, before you, O gold-charioted descendants of Aeacus, it is lawful to glide with hymns and to sing a song of praise.</p>
+</div>
+<div type="textpart" subtype="line" n="31" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. Ten thousand of beautiful works: for of the good works, he says, the ways of the songs of praise are many and great, so that the song of praise crosses even beyond the Nile and reaches toward the Hyperboreans sharply and without hindrance.</p>
+<p>b. Otherwise. There are many ways, hundred-paced, that is, great, and according to what follows, they carry your deeds into the hymns; the glory has reached to your furthest limits as far as the Nile and the Hyperboreans. And it has seized the limits on either side, wishing to speak of the entire inhabited world.</p>
+</div>
+<div type="textpart" subtype="line" n="32" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. Let them be cut: let them be accomplished. Let them be set before.</p>
+</div>
+<div type="textpart" subtype="line" n="33" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>b. Let them be cut, hundred-paced: let them be accomplished, let them be set before, being wide in succession.</p>
+</div>
+<div type="textpart" subtype="line" n="34" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>Nor is he so barbarian: nor does anyone happen to be so barbarian, nor is the city of a foreigner such that it does not hear the glory of Peleus | a hero, blessed and favored by the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="38" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>nor that which is of Ajax the son of Telamon: nor that city of Telamon, the son of Ajax and of his father; thus from a common source, it does not fail to hear the glory; whom Telamon he brought along for the strongest war with his Argive attendants, Heracles, being a willing ally and [bringing] great harm to the heroes dwelling in Troy on account of the wrongs of those of Laomedon. For Heracles seems to have accomplished many things together with Telamon.</p>
+</div>
+<div type="textpart" subtype="line" n="45" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. and he took Pergamian: and he plundered Pergamum, he says. For thus he spoke of the acropolis of the Trojans so called, as | also Homer remembers: "at holy Pergamum"; and together with Telamon he took the multitudes of the nations in Cos. And of this history | also Homer remembers: "and later you brought her away, dwelling well among the Coans."</p>
+<p>b. but the meaning is: together with Telamon, having also overcome the nations of the Coans, he took them.</p>
+</div>
+<div type="textpart" subtype="line" n="47" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. and the cattle-driver equal to a mountain finding Alcyone among the Phlegraians: Phlegra is a place of Thrace. And Alcyone spent time along the Thracian Isthmus.</p>
+<p>b. but cattle-driver he says is the herdsman, since he drove away the oxen of Helios; from which also [came] the war of the gods against the Giants.</p>
+<p>c. but "he did not resort to" signifies the opposite from the opposite; he did not resort [to it], but he used [it]; for example, Heracles having shot many of the enemy, he treated them with contempt;</p>
+<p>d. but the meaning is: in Phlegra, Heracles, seeing Alcyone, whose body was distorted and monstrous, did not resort to his own bow and remained, but calling Telamon the son of Ajax for this voyage and this alliance, he happened to find Telamon prospering.</p>
+<p>e. otherwise. These things are not completed, not having the appropriate [connection], which indeed Aristarchus notes. And there are those who say they are crossed, because he has placed specifically as if in a separation "he did not resort to"; but calling the son of Ajax; running back to the beginning of the history. But it is not specific, if "but" is placed instead of "and"; calling the son of Ajax. Now he begins with the parts, having precisely set forth the whole beforehand.</p>
+</div>
+<div type="textpart" subtype="line" n="53" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "the one standing in the skin of the lion": this is a particularity. For Telamon did not command Heracles to enter into the skin and to pray, but Heracles himself did this by his own private choice. And the history has been taken from the great Eoians; for there it is found that Heracles is making a guest-friendship with Telamon and entering into the skin and praying, and likewise the messenger eagle, from which he received the name Ajax.</p>
+<p>b. And some hear it thus: having seen this Heracles standing in the skin of the lion in the skin, Telamon, who was suddenly present in the skin, exhorted him, as he came from the road, to pour a libation; that is, not putting aside the skin, but to begin the libations as he was. As it is similar to: "Hephaestus, speak here first, Thetis now honors you."</p>
+<p>c. But the meaning is: this Heracles, having stood with the skin of the lion, Telamon commanded him to perform libations and to sacrifice to the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="58" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "he gave to him a most portable wine-bowl shuddering with gold": Aristarchus says it is spoken by metaphor from boars; "having shuddered well with a crest"; as the bowl has projections and is thickened by the artistry of the gold, it resembles a shuddering boar. So that it may be similar to: "and the battle shuddered as mortal men would perish." For he says the battle shudders because of the points of the spears.</p>
+<p>b. And some heard "the brilliant", since because of the glints it shines like rays and an ecstasy occurs.</p>
+<p>c. "shuddering with gold": he speaks because of the polishing.</p>
+<p>d. But the meaning is: and the good Telamon provided for him a wine-receiving bowl and one shining with gold.</p>
+</div>
+<div type="textpart" subtype="line" n="60" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>"what he, lifting his unconquerable hands to the sky": but he, having lifted his unconquerable hands to the sky, spoke such a word: "O Father Zeus, if ever you have heard my prayers willingly and with readiness, I beseech you now with divine prayers, that Telamon may beget a son from the wedded Eriboea, the most manly." For Telamon was desiring the begetting of children.</p>
+</div>
+<div type="textpart" subtype="line" n="67" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. to fulfill a portion: the fulfilling is in common; to fulfill a child for this one, and I beseech you to fulfill the fortunate Telamon, my friend.</p>
+<p>b. but the wandering is instead of moving about, being around, or circling, or weaving through; therefore also appropriately in the beginning he commanded Heracles to stand against the lion-like gift.</p>
+<p>c. but the spirit let it follow, or rather courage and strength let them follow him equally to the spirit of the lion; or thus: and let the soul follow Ajax, invulnerable and not yielding, just as also the body.</p>
+</div>
+<div type="textpart" subtype="line" n="72" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. these things therefore we say: having said these things, he says, Zeus sent to Heracles the great and prominent eagle of the birds; and a pleasant joy moved him, and he spoke such things as if he were a most precise seer.</p>
+<p>b. or thus: joy pricked him, that is, he rejoiced in his soul.</p>
+</div>
+<div type="textpart" subtype="line" n="76" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>A child shall be to you, O Telamon: a child shall be born to you, O Telamon. And indeed the divine suggests that he call Ajax, after the name of this bird that appeared, the name being called from the outside, being noble in all the labors and toils of war and foremost of other crowds; so that we may hear from the outside what is to be. It is clear therefore that according to the flight and the appearance of the eagle Telamon called the child Ajax.</p>
+</div>
+<div type="textpart" subtype="line" n="82" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>for me it is long to lead all virtues: for me it is a great and indescribable thing in word to relate all the virtues of the descendants of Aiax; for I have come, O Muse, briefly according to the manner of the Argives, to Phylakidas and Pytheas and Euthymenes, the giver and treasurer of the encomia.</p>
+</div>
+<div type="textpart" subtype="line" n="87" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. it shall be told somewhere in the shortest terms: that is, let it be told in brief. The Ionians are indeed long-winded, but not only Laconians, but also Argives are concise. Sophocles in the Mad Odysseus: "you know all, I have told all the things attempted; for a story in Argolis is cut short."</p>
+<p>b. but the mind: the encomium shall be spoken in brief words; they received victories competing in pancration.</p>
+</div>
+<div type="textpart" subtype="line" n="89" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. three from Isthmus: he says that three [victories] were in Isthmus, and those of them from the renowned Nemea, both the good sons of Lambon and the maternal uncles of these, they received victories in common. And maternal uncles, instead of the maternal uncle, is Euthymenes, because he is the mother's brother of the sons of Lambon.</p>
+<p>b. and the word hoian he has spoken marvelously instead of hopoian; and what kind and how great a portion of hymns they brought to light on account of their own courageous deeds.</p>
+<p>c. or thus: they brought, he says, the portion of the hymns to light. And he speaks of the portion of hymns of himself, which, having conquered, they brought to light. For example, the hymns concerning those around Phylakidas became prominent because they conquered.</p>
+<p>d. Psalychiadai however is a clan in Aegina, from which he is the victory-bearer. And the lineage of the Psalychiadai they moisten with the most beautiful dew of the Graces, he says, referring to the hymns.</p>
+<p>e. otherwise. He spoke comprehensively that which happened to each separately; for Phylakidas conquers twice at Isthmus and once at Nemea, and Euthymenes once at Isthmus, and Pytheas at Nemea; whom indeed he calls the maternal uncle of these as being appropriate according to the mother; for it is not probable to hear mother's brother.</p>
+</div>
+<div type="textpart" subtype="line" n="95" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>and they raised up the house of Themistius: and having raised up also the house of Themistius by their own good reputations, they inhabit this god-beloved city. And Themistius was an ancestor of them, whom he also mentions in the Nemean victories; if indeed you arrive at Themistius so as to sing.</p>
+</div>
+<div type="textpart" subtype="line" n="97" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>and Lambon practicing the study of Hesiod in deeds: study for you is a help in work. And Lambon, he says, having continuously given study to deeds, honors and accepts the word of Hesiod, and saying the line to his own children he exhorts them to hold fast to contests and good reputation, attaching a common good reputation to his own fatherland.</p>
+</div>
+<div type="textpart" subtype="line" n="102" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. and he is loved by strangers for his benefits: and he is honored also on account of the benefits to strangers; for he happens to be hospitable; following those things appropriate to his own mind, and holding fast to those things appropriate to himself and considering them.</p>
+<p>b. or thus: because of being hospitable he is honored both by strangers and by citizens, and while considering the moderate things, he acts and does.</p>
+</div>
+<div type="textpart" subtype="line" n="105" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "the tongue is not outside the mind": that is, he babbles nothing untimely, but what he considers. For for many the tongue runs ahead of the mind.</p>
+<p>b. or thus: and his tongue and his speech are not outside the necessary minds, instead of him not sounding forth precipitously.</p>
+</div>
+<div type="textpart" subtype="line" n="106" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>a. "you would say him to be such a man among athletes": if someone were to say that Lambon himself is such a man among the athletes, as among heterogeneous rocks the Naxian javelin is, being able to place athletes most foremost. For those according to the Naxos in Crete are considered most different from the other javelins. Thus he says that he differs from the other anointed ones among the athletes by as much as the Naxian ones differ from other javelins.</p>
+<p>b. and the mind: if you were to say that Lambon himself is among the other athletes as strong as the Naxian [stone] is among the other stones. For the Naxian stone is made for a javelin.</p>
+</div>
+<div type="textpart" subtype="line" n="108" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:6">
+<p>"behind them the pure water of Dirce": he speaks allegorically now; I water, he says, them with the water from Dirce, which the Muses made to rise; that is, with my stream, namely the poem, I water them. For he is Theban, and Dirce is in Thebes; therefore he says that the hymn has been sprung from it. And pîsai is for the watering, and they were saying pîsas for the watering-vessels.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="7" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>Of the seventh type, the strophe and antistrophe are eight cola. The first is an antispastic trimeter catalectic. The second is an ionic tetrameter closing with an iambic, short-catalectic. The third is catalectic from a penthemimerous iambic and a dimeter trochaic. The fourth is an ionic trimeter short-catalectic. The fifth is a dactylic trimeter catalectic; the last is short. The sixth is an ionic dimeter catalectic. The seventh is an iambic dimeter short-catalectic. The eighth is an iambic dimeter short-catalectic.</p>
+<p>The epode is also eight cola. The first is an antispastic trimeter acatalectic. The second is a paliambic trimeter acatalectic. The third is an ionic dimeter catalectic. The fourth is an antispastic trimeter catalectic. The fifth is a dactylic trimeter acatalectic. The sixth is an ionic dimeter catalectic. The seventh is a dactylic trimeter acatalectic. The eighth is an epionic dimeter acatalectic.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. The discourse is celebratory toward Thebes, by using which he is counted among those who praise it unnoticed.</p>
+<p>b. And the mind is thus: Which of the local good things that have arrived, O most blessed Thebes, most gladdened your soul?</p>
+</div>
+<div type="textpart" subtype="line" n="3" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "or as a companion of the bronze-beater": according to the clashing cymbals in the rites of Demeter. For the goddess, circling with cymbals and tympana and sounding with these, was seeking so that all might hear and inquire what she seeks. He called Dionysus a companion of Demeter, according to the mystic account, because Zagreus Dionysus, who was born from Persephone and is called Iacchus by some, sits beside her; and according to the natural account, because the use of wine accompanies the dry food which belongs to Demeter, since the grape is edible and suitable for drinking.</p>
+<p>b. And the mind: Did you then bring up and give birth to the fair-haired Dionysus, the companion of the bronze-beating Demeter?</p>
+</div>
+<div type="textpart" subtype="line" n="5" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "or as a midnight gold": or when, with the midnight dripping with gold, I received Zeus, the leader of the gods.</p>
+<p>b. Otherwise. He speaks specifically of Zeus raining gold when he was mixing with Alcmene; or he has transferred to Alcmene the things told about Danae.</p>
+</div>
+<div type="textpart" subtype="line" n="9" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"when having stood in the doorways of Amphitryon": when, having stood at the doors of Amphitryon, he went to his wife with divine generative organs. And for all [cases], the word "cheered" is to be understood as meaning "gladdened."</p>
+</div>
+<div type="textpart" subtype="line" n="11" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "or when about Tiresias": or when by the frequent and consistent prophecies of Tiresias.</p>
+<p>b. He calls Iolaus "horse-skilled," because he served as charioteer for Heracles. And for all, "your spirit cheered" means gladdened.</p>
+</div>
+<div type="textpart" subtype="line" n="13" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"or the Spartoi tireless-fighters": those who were sown at Thebes from the dragon's teeth, of whom Euripides also makes mention; or he says the Spartoi who are very warlike. For Pherecydes says that there are two kinds of Spartoi; for he says that Ares and Athena gave half of the teeth to Cadmus, and the other half to Aietes; but Androtion says that Cadmus, fleeing from Phoenicia, came to Thebes with a sufficient number of scattered companions, from where, because they were mixed and scattered, they were called Spartoi; and the Thebans falsely distorted the things concerning them.</p>
+</div>
+<div type="textpart" subtype="line" n="14" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "or when from the loud shouting [he sent] strong Adrastus": from the battle, because of the noisy voices in it. That Adrastus was saved from the seven companies is clear.</p>
+<p>b. And the mind: or when, O Thebes, you sent away Adrastus, having been orphaned, from the strongest battle, with ten thousand and innumerable soldiers to equestrian Argos.</p>
+</div>
+<div type="textpart" subtype="line" n="18" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "or the Dorid colony": the Heracleidae had received an oracle from the god to take the Aegidai, and in this way to seize the Peloponnese. These were Phlegraeans from above, a tribe in Aegina. And those who received [the colony] according to the Pythian oracle, not falling away from hope, and having seized the Peloponnese, resettled the Aegidai into Thebes. Some say that the Aegidai from above are Athenians; some say a tribe in Thebes called the Aegidai, from whom they came as allies against Lacedaemon and seized it; some, because certain people in Lacedaemon are so named from a certain Aegeus of Thebes, who they say assisted the Heracleidae in the conquest of Laconia. Some Argives write this because the wife of Aristodemus, the descendant of the Heracleidae, is called Argian, from whom were born Procles and Eurysthenes, those who hold Laconia.</p>
+<p>b. The meaning is: either when you prepared the descent of the Heracleidae into Dorida to stand on a secure foundation; for your descendants, the Aegidai, seized Amyclae according to the oracles of Pythian Apollo. c. Otherwise. One would not now be saying "Aegidai" referring to the Athenians; for the matter concerns Thebes. And there are Aegidai, a phratry of the Thebans, from which certain people came to Sparta to assist the Lacedaemonians in the war against the Amyclaeans, having used as leader Timomachus, who first arranged all things for war for the Lacedaemonians, and was honored with great honors among them; and his bronze breastplate is set out for the Hyacinthians; the Thebans called this a weapon. Aristotle also records these things in the Constitution of the Laconians. Some, however, say that Pindar now does not mention the war against the Amyclaeans nor the Aegidai with Timomachus, but those who descended into the Peloponnese with the Heracleidae, whom Aristomachus the Clead and Cleadas the son of Hyllus were leading; for it is said that then from Thebes the Aegidai who participated in the descent came to the Dorians together with the Athenians; and that the Aegidai from Thebes are the Athenians from above. Since two embassies of the phratry of the Aegidai of the Thebans have happened to Sparta, it is a task to declare which one Pindar now mentions. Could it perhaps be the second? For Aristotle says that when the Laconians were warring against the Amyclaeans, as they had learned from god to take the Aegidai as allies, they were traveling toward Athens. Having stopped in Thebes, they called upon the flourishing phratry of the Aegidai. And having heard after dinner the priest praying for the gods to give good things to the Aegidai and having compared the oracle, from there they took the alliance.</p>
+</div>
+<div type="textpart" subtype="line" n="23" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "but grace sleeps when old": Aristarchus says that this spoken thing gives an underlying meaning, that when Pindar was writing, some of the Thebans were not showing gratitude toward the Lacedaemonians. But if the following things are posited, "unless it be unforgetting of wisdom", he will be speaking in a general sense, which he was accustomed to say often; that all grace, having become old, sleeps and has withered, and that men are forgetful of such a matter as that which does not become unforgetting and happen to be of some hymn.</p>
+<p>b. And what he says is this: all grace, he says, awakens from old works and falls into oblivion, and men also become forgetful of that which the utmost blossom of wisdom does not seize by the illustrious praises of words and yoke together with commendations.</p>
+<p>c. Or thus: but men are forgetful of that which does not come to the utmost blossom of wisdom, yoked to the illustrious praises of words.</p>
+<p>d. Otherwise. The poem having been yoked together with the hymns.</p>
+</div>
+<div type="textpart" subtype="line" n="27" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "rejoice then in sweet-sounding song": the speech is addressed to the city; if you were benefited by those people, he says, and now rejoice.</p>
+<p>b. So that the victory of Strepsiades may not be silent, rejoice and lead together with sweet-sounding hymn. Either the preposition "before" or "with" is superfluous; for one is sufficient.</p>
+<p>c. Otherwise. Here he has departed from the pine tree. Having been gladdened, O Thebes, by the older beauties, dance also upon the present and upon Strepsiades.</p>
+</div>
+<div type="textpart" subtype="line" n="30" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "and to see the forms": the judgment of beauty, he says, is not inferior. It is not like that in Homer: "therefore you did not have senses upon your appearance".</p>
+<p>b. Or thus: and it brings also the virtue of the soul not shaming the beauty of the body.</p>
+</div>
+<div type="textpart" subtype="line" n="34" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "and to a mother of the same name": the mother of Strepsiades is of the same name. This woman was taken away during the Peloponnesian War.</p>
+<p>b. But the thought is: he provided to his mother of the same name both the good reputation and the pleasure of the victory, to whom, to the mother, the Peloponnesian war provided and imposed death; but in honor he is equal to the good men. If however the honor is according to a straight fall, the thought is such: for honor stands opposite and is close to all the good men, and especially for those who preferred the soul over the fatherland, honor lies instead of the soul. So it is clear that the speech is addressed to one who has perished.</p>
+</div>
+<div type="textpart" subtype="line" n="37" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "let it be clear, whoever in this cloud": whoever, he says, in the cloud of Ares, that is, in the war, defends the flow of blood against those bringing destruction to the enemies, let such a person be one increasing the greatest glory among the citizens for his own kin. He says these things as concerning Salamis, where Lampon acted bravely.</p>
+<p>b. Otherwise. In the cloud of war, he says, meaning the harmful destruction of the battle, from a metaphor of winters. And the entirety of the allegory is preserved.</p>
+</div>
+<div type="textpart" subtype="line" n="44" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"you however child of Diodotus": he [says] to the son of Diodotus, Strepsiades, who is of the same name as the victor, and he makes the speech as if to one surviving; you however, child of Diodotus, placing Meleagrus and Hector in praise and desiring the virtues of these, you perished in war fighting in front for the fatherland.</p>
+</div>
+<div type="textpart" subtype="line" n="50" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"there the best had the final hopes of the strife of war": hoping for the final things, which is to perish, and not shrinking from this.</p>
+</div>
+<div type="textpart" subtype="line" n="51" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "and they endured grief not speakable": I the chorus, differing from the one who died, he says, endured. |</p>
+<p>b. your household members.</p>
+<p>c. But the thought is: I endured the grief and unbearable misfortune of you having fallen, but upon the present Poseidon gave fair weather from that winter, as if after the arrival of the winter things a painless fair weather received you from the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="53" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "I shall sing, fitting the locks with crowns": the phrase is ambiguous. For either, having fitted my own head with the crowns, I shall sing of the victor; or thus: I shall sing of the victor, fitting the head of the victor with the crowns; and he says this to the musicians. |</p>
+<p>b. Otherwise. He said the opposite; for he wishes to say, fitting the crowns to the locks.</p>
+</div>
+<div type="textpart" subtype="line" n="55" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "and let not the envy of the immortals be bold": Aristarchus hears [this] upon the meaning of provoking, but he says it also applies to the meaning of disturbing. Let not, he says, the envy from among the gods disturb me, if, pursuing and hunting this thing which is pleasant in life every day according to the present day, I spend my life in peace.</p>
+<p>b. Or thus: and let not the envy from the gods shatter [me], because being peaceful and gentle every day, I grow old in peace, and arrive at the allotted time. But if we place the completion according to the envy, the thought will be such: if only, that which is pleasant, having pursued and received it every day, I might have arrived in peace at old age and the allotted time. And the phrase will be as if from the victor, whereas that [part] is as if from the poetic persona.</p>
+</div>
+<div type="textpart" subtype="line" n="59" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"for we die all the same": for once all humans fall under one and the same death, but the things of the spirit and of fortune are no longer equal and similar for all.</p>
+</div>
+<div type="textpart" subtype="line" n="60" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "a spirit [is] fated": that is to say, the spirit is not manifest to humans, nor does it know what will happen.</p>
+</div>
+<div type="textpart" subtype="line" n="61" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>b. "if anyone tastes long things, he is short of reaching them": if indeed anyone looks at things beyond himself and strives to obtain them, this person is short and weak in arriving at the end of his desire and going into the strongest stronghold of the gods.</p>
+<p>c. Or thus: every human is weak, if anyone looks at long things as if he would touch the heaven and the dwelling of the gods. You are mortal, he says; set the present well.</p>
+</div>
+<div type="textpart" subtype="line" n="63" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. "because winged Pegasus cast [down]": an example that man must not lift himself up to heaven, [since] Bellerophon took Pegasus.</p>
+<p>b. and the mind; for indeed Pegasus cast down and overturned his own master Bellerophon, who had desired among the powerless and had wished to arrive at the gathering of the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="67" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>a. but that which is sweet by justice: but that which has become sweet from injustice receives a bitter end.</p>
+<p>b. such as those who gain unjustly do not enjoy until the end.</p>
+</div>
+<div type="textpart" subtype="line" n="69" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:7">
+<p>"come to me, O you flourishing with golden hair": but for us, O Apollo flourishing with the golden hair, grant that having competed in your Pythian games we may bind a manly crown. He prays therefore that the Pythia may crown him.</p>
+</div>
+</div>
+<div type="textpart" subtype="poem" n="8" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1">
+<p>The eighth kind is monostrophic; it is twenty-two cola. The 1st is Phalaecian. The 2nd is similar to "whoever carried away your mind". The 3rd is epichoriambic dimeter hypercatalectic. The 4th is iambic trimeter brachycatalectic. The 5th is nine-syllable Sapphic exceeding the Glyconean by one syllable. The 6th is iambic dimeter brachycatalectic. The 7th is trochaic from iambic catalectic. The 8th is iambic dimeter brachycatalectic. The 9th is antispastic dimeter brachycatalectic. The 10th is the same. The 11th is the same. The 12th is the same. The 13th is iambic dimeter catalectic. The 14th is nine-syllable Sapphic exceeding the Glyconean by one syllable. The 15th is ionic from a shorter brachycatalectic. The 16th is iambic dimeter brachycatalectic. The 17th is epionic dimeter acatalectic. The 18th is trochaic dimeter brachycatalectic. The 19th is iambic dimeter brachycatalectic. The 20th is long. The 21st is dactylic penthemimeres. The 22nd is iambic dimeter hypercatalectic. The 23rd is antispastic dimeter brachycatalectic.</p>
+<div type="textpart" subtype="line" n="1" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. To Cleander someone in age as well: to Cleander someone and in his age mocks the illustrious song of his labors, that is to say, the glory which will come to him through the victory-song; for such a ransom and redemption is like a solution of the labors according to the contest; thus he spoke the hymn for the victor. For he took the mastery both of the labors and of the Isthmian victory and still of the Nemean.</p>
+<p>b. and the thought is: let the hymn, placed beside the eagerness of Telesarchus, arouse a glorious solution and reward for Cleander and for his age, being a solution and reward both of the Isthmian victory and of that in Nemea, since indeed he found victory and mastery of the contests having contended bravely.</p>
+</div>
+<div type="textpart" subtype="line" n="8" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"though I also grieve in spirit": therefore I, Cleander, although grieving in soul on account of the ancestors who have passed away, nevertheless ask the honored Muse to be summoned and to be present.</p>
+</div>
+<div type="textpart" subtype="line" n="12" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "having been released from great mournings": as it is possible to surmise, some who were attached to Cleander died in the naval battle about Salamis; for the song is composed upon the war already having been successfully concluded for the Greeks; thus it appears in these things: "since the stone over the head of Tantalus", and the following.</p>
+<p>b. "from great mournings": those from war; and it is evident that the Greeks conquered.</p>
+</div>
+<div type="textpart" subtype="line" n="14" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "nor let us fall into orphanhood of crowns": that from the great mournings we may not fall into dishonor and orphanhood of crowns, nor may the sorrows press upon us and increase further.</p>
+<p>b. others say, in the second person, instead of "let us heal". He says: let us not flatter the evil things nor lament them forever.</p>
+</div>
+<div type="textpart" subtype="line" n="17" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "having ceased from unavailing evils": having obtained a respite from the useless sorrows and mournings, let us play something sweet and bring it to the people after the pains, since someone of the gods has rolled away the Tantalian stone that was suspended over our head, the unbearable and terrible pain for Greece; he says the war of Xerxes.</p>
+<p>b. otherwise. It is to be known that after the defeat of the Persians and the expedition of Xerxes against the Greeks this victory-song was written; for he has spoken of the stone of Tantalus metaphorically regarding the fear of the aforementioned expedition hanging over and expected by the Greeks, because it is told in myth that a stone was suspended over Tantalus, as Euripides also has said: "flying in the air, fearing a rock surpassing the crown of the head, and he pays this penalty".</p>
+</div>
+<div type="textpart" subtype="line" n="23" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"but for me, the fear of those who were passing by: but for me the fear and the anxiety of the evils that arrived have now been loosened by the joys of victory."</p>
+</div>
+<div type="textpart" subtype="line" n="26" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "every thing at one's feet is always a precious thing": for Pindar says that one should always hold fast to the things that are present and existing and not reach for those that are to come.</p>
+<p>b. Or thus: "it is proper to observe and well arrange every matter that is at one's feet."</p>
+<p>c. "but it is always better to look toward every matter that is at one's feet."</p>
+<p>d. And what he says is this: that in a time of victory and joy falling to us, let us hold onto the things at our feet.</p>
+</div>
+<div type="textpart" subtype="line" n="27" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "for a deceptive age hangs over men": variegated and easily changeable.</p>
+<p>b. And the meaning: for indeed the time of life is suspended for humans, the passage of life being circular and flowing forward.</p>
+<p>c. Or thus: "for time finds many changes, winding the passage of life," that is, the way of life.</p>
+</div>
+<div type="textpart" subtype="line" n="30" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "they are remedies for mortals": the things that fall upon one after liberty are remedies even if misfortune exists. Having been liberated therefore and having conquered the Persians, even if you have come to be in misfortune, be of good cheer.</p>
+<p>b. Or thus: "but nevertheless, toward the things that have happened, these are bearable, with liberty also being present."</p>
+</div>
+<div type="textpart" subtype="line" n="32" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "a good hope is necessary": it is proper for men to care for the hope of good things; it is proper also in seven-gated Thebes for him who was nourished by both Thebes and Aegina to give the hymn which is a bloom of the Graces.</p>
+<p>b. Or thus: "indeed the Theban must give thanks to Aegina and receive the flower from the Graces." For what purpose does he say this? Because the one who has conquered is an Aeginetan, but he himself is a Theban.</p>
+</div>
+<div type="textpart" subtype="line" n="37" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "because of their father, the daughters became twins": Thebes and Aegina are the daughters of Asopus of the Boeotian river, younger in their origin; for Metope and certain others had been born first.</p>
+<p>b. And the meaning: that indeed from the daughters of Asopus, Aegina and Thebes were born later, and both having pleased Zeus have become honored.</p>
+<p>c. Otherwise. For this reason he says that the Theban should give thanks to the Aeginetan, since the heroines Thebe and Aegina became sisters; for both are of Asopus; thus are those who genealogize Thebe from Zeus, as Lycus does in the work concerning Thebes. For after the things concerning Deucalion, he says that Zeus, having mixed with Iodama of Iton, daughter of Amphictyon, begot Thebe, whom he gave to Ogygus, from which time Thebe was called Ogygian.</p>
+</div>
+<div type="textpart" subtype="line" n="41" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"the one indeed by callirrhoe Dirce": he who Zeus settled the one by the callirrhoe Dirce and established her as mistress of the love-dear city; and he says this because she is the mother-city of Boeotia.</p>
+</div>
+<div type="textpart" subtype="line" n="45" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "and you, having brought him to the Oenopian island, let him sleep": he turned the discourse toward Aegina; and he says, O Aegina, having transported him to the Oenopian island, he slept together, where you begot the most illustrious Ajax for the great-sounding Zeus, the wisest of all men. He spoke the word "let him sleep" in a favorable manner, as also Homer: "the two having gone into the halls sat down."</p>
+<p>b. And he named the island Oenopian from Oenone of Budion.</p>
+<p>c. But it is better to say that she is from some hero Oenopus.</p>
+</div>
+<div type="textpart" subtype="line" n="50" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"of this one, god-like sons excelled": of this Ajax, the equal-to-god children were the best, and the sons of the children happened to be the most warlike, and they became courageous in fighting the battles, and most temperate and wise in soul.</p>
+</div>
+<div type="textpart" subtype="line" n="57" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "these things also the assemblies of the blessed remembered": these things, he says, also the gatherings of the gods remembered, when Zeus and Poseidon contended over Thetis, each desiring to make her a wife for himself.</p>
+<p>b. Otherwise. These things also the assemblies of the gods discussed. It extends to those things: Zeus, wishing to approach Thetis, was hindered by Prometheus; then it seemed right to betroth her to Peleus. The story has been rumored both by writers and poets, and it lies accurately also with Aeschylus in Prometheus Bound. But Pindar disagrees with the rest and uniquely says that Poseidon also contested concerning the marriage; or it must be sought whom Pindar followed.</p>
+</div>
+<div type="textpart" subtype="line" n="64" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"for love held": but not her: for love and desire, he says, held both of those marriages concerning her, but in no way did the unfading minds of the gods consent to the marriages being concluded, since they had heard of those things which were apportioned.</p>
+</div>
+<div type="textpart" subtype="line" n="67" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"and good-counseling spoke": and good-counseling justice also spoke and prophesied that the one born from Thetis should become superior to his father. And concerning this they disagree; for Aeschylus says that Prometheus does this, while this man says Themis.</p>
+</div>
+<div type="textpart" subtype="line" n="75" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"with Zeus having mixed or by Zeus among brothers": it is hyperbatically arranged in relation to the sea-god; therefore, either having mixed with Zeus she shall bring forth a child superior to the father, or again among the brothers of Zeus she shall bring forth a child superior to Zeus; and he spoke in the plural instead of "to the brother," namely Poseidon; and this form is customary for Pindar; for instance, "of fathers and of women the Cadmean," instead of Zeus and Semele.</p>
+</div>
+<div type="textpart" subtype="line" n="76" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"but these things stop": turning the discourse away, he brought it forth as if Themis herself were speaking. "But these things stop and cease"; and he speaks of the things concerning the mixing with Thetis; and having happened upon human marriages, let her behold her son dead in war, similar to Ares in his hands during the battle.</p>
+</div>
+<div type="textpart" subtype="line" n="83" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"my part is to allot to Peleus": this is equivalent to "according to me" or "according to my opinion," as in "this is pleasing to me." But he speaks ethically: I command | that Peleus should receive the portion of the marriage apportioned by the gods.</p>
+</div>
+<div type="textpart" subtype="line" n="85" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"whom they say is most pious": whom, namely Peleus, they say is most pious, who nourishes the land of Iolcos. And from the Thessalian city of Iolcos he wishes to denote all of Thessaly; for Peleus reigned over this, and Iolcos was not under Peleus.</p>
+</div>
+<div type="textpart" subtype="line" n="88" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"of those going into an unfading cave": Attic style; let them go; as also Homer; let the two themselves be witnesses. Let the messages concerning the marriage, he says, go into the unfading cave of Chiron, instead of: "let it now seem manifest to us to Chiron."</p>
+</div>
+<div type="textpart" subtype="line" n="92" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"let him pledge twice the leaves of strife": instead of "the leaves of contentions"; and it is more figurative to say "the standings" or "the strifes" of the contentions, as in the case of Ibycus "the branch of Enyalios" and Homer "the scent of Ares." But what two kinds of strifes was Thetis about to provide for the gods? For no strife had previously arisen from her, so that this would be the second mentioned on account of her marriage. Therefore he says this: since a strife shall now exist for you concerning the marriage of Thetis between the two differing gods, let him not prepare one side against the other; or he says that the strife of the Titans had previously occurred, and that a second would be if an immortal child were born from her; or that Poseidon and Zeus contended over Aegina, when Poseidon also seems to have transferred the island, as others say and Orpheus, cited by Pythainetos.</p>
+</div>
+<div type="textpart" subtype="line" n="93" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "in the divided-moon evenings": that is, in the nights of the full moon; for during these they performed marriages.</p>
+<p>b. instead of "let her be given in marriage in the full-moon night."</p>
+<p>c. and the thought: in the nights illuminated by the moon he would loosen the bond of the end of virginity for the hero Peleus. And he spoke "the bridle of virginity" more harshly and in a dithyrambic manner, wishing to denote virginity by periphrasis. If one should wonder why they married during full moons.</p>
+</div>
+<div type="textpart" subtype="line" n="95" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "those on the eyelids nodded to the immortals": those around Zeus, he says, having nodded with their eyelids, confirmed the end of the things spoken.</p>
+<p>b. or "they nodded with their eyelids" according to Homer; as in "and with dark | eyebrows the son of Cronus nodded." And in a humble way he spoke the whole face from the eyelids.</p>
+</div>
+<div type="textpart" subtype="line" n="100" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "and the fruit of the words did not perish": the beginning of the words was not destroyed, he says.</p>
+<p>b. or thus: the fruit of the words which he spoke did not perish, but was brought to completion; for Thetis was married to Peleus.</p>
+</div>
+<div type="textpart" subtype="line" n="104" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "and they showed the mouth of the wise as young": and the new mouths of the wise, he says, showed to the inexperienced the excellence of Achilles; for not only Homer, but also many others of the younger [...]</p>
+<p>b. or thus: the mouths of the wise have made the excellence of Achilles always to flourish and to be newer to the inexperienced.</p>
+</div>
+<div type="textpart" subtype="line" n="109" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"and Mysia vine-clad": he who is Achilles also stained the vine-leaved plain of Mysia by the slaying and the removal of Telephus. And he says this for both things, that Mysia is wine-bearing, and that Achilles removed Telephus, the son of Augeas and Heracles, having been fenced in by vine-shoots.</p>
+</div>
+<div type="textpart" subtype="line" n="111" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"and he bridged the return for the Atreidai": he cast a bridge, he says, for the return for the Atreidai, having removed the men who were holding and guarding Troy; for these are ligaments and like a sinew holding together a body; whom he describes next.</p>
+</div>
+<div type="textpart" subtype="line" n="113" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"those who once guarded them from battle": those, he says, ligaments, that is, the most noble of the city were guarding and hindering Achilles from crowning the work of the fiercely-raging battle, that is, making war against them; for Achilles removed both the strength of Memnon and Hector and the other best men.</p>
+</div>
+<div type="textpart" subtype="line" n="119" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "to whom is the house of Persephone": to those who excel, Achilles became a messenger of the descent into Hades.</p>
+<p>b. or thus: to whom, signaling Hades instead of removing them. For by removing them he became as the cause of the descent into Hades for them, and he renders illustrious Aegina, his own fatherland, and his own root, he says the ancestors.</p>
+</div>
+<div type="textpart" subtype="line" n="125" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"the songs did not leave him even having died": him then, Achilles, the praising songs did not leave even having died, but upon him both beyond the funeral pyre and upon the tomb itself the Muses stood and cast a much-rumored lament. And he refers these things to the second nekyia: "and all nine Muses in succession behind with a beautiful lament."</p>
+</div>
+<div type="textpart" subtype="line" n="130" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>"it seemed therefore also to the immortals": it seemed therefore also to the gods to give the good man, even having perished, the hymns of the Muses, that is, for him to obtain encomia.</p>
+</div>
+<div type="textpart" subtype="line" n="133" xml:base="urn:cts:greekLit:tlg5034.tlg001d.kit-eng1:8">
+<p>a. "this also now bears a reason": to praise therefore the good and departed man, he says, bears a reason.</p>
+<p>b. or thus: wherefore also now it has reason to hymn him having died as Achilles.</p>
+<p>c. or also thus: wherefore also now the discourse leads us toward the encomium of Nicocles, who became divine and is the ancestor of Cleander.</p>
+<p>d. and the mind: wherefore also now the discourse urges us and the chariot of the Muses to hymn the monument and the excellence of the achievements of the most courageous Nicocles and to honor him.</p>
+<p>e. as he says of Nicocles having won at the Isthmian games; for the discourse is about him.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

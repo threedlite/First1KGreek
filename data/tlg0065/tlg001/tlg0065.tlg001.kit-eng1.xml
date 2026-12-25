@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Periplus Scylacis (development)</title>
+<author>Scylax of Caryanda</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0065.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 8,441 source words in 36 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="8441"/><measure type="passages" quantity="36"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="deu">Karl Müller</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0065">Scylax of Caranda</author>                          
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                        </monogr>                 
+                        <ref target="https://archive.org/details/geographigraeci00philgoog/page/14/mode/2up" />             
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0065.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0065.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c4ad2e89a4583397a7cf5c78c871cf4c29428866ed760af1a8c06e7f0c635efc, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                
+
+                 <cRefPattern n="section" matchPattern="(\.+).(\.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts sections</p>
+                </cRefPattern>
+                
+                <cRefPattern n="chapter" matchPattern="(\.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts chapters</p>
+
+                </cRefPattern>
+
+               
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0bb6dbeb25b81b40, chunks ee81bad9bc4d350f, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0065.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<head>PERIPLUS OF THE SEA OF THE INHABITED WORLD OF EUROPE AND ASIA AND LIBYA BY SCYLAX OF CARYANDA and what and which nations each, next and lands and harbors and rivers and what lengths of the sailings, and the seven inhabited islands, according to how each lies from the mainland.</head>
+<head>EUROPE.</head>
+<p>I shall begin from the Pillars of Heracles which are in Europe […] until the Pillars of Heracles which are in Libya, and until the great Ethiopians. Now the Pillars of Heracles are opposite one another, and they are distant from one another by a sailing of one day. From the Pillars of Heracles which are in Europe there are many trading stations of the Carthaginians and mud and tides and open seas.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>IBERIANS. Of Europe first are the Iberians, a nation of Iberia, and the river Iber […] Then Emporion (a Greek city which has the name Emporion); these are colonists of the Massaliotes. The sailing along the coast of Iberia is seven days and seven nights.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LIGURIANS AND IBERIANS. And from the Iberians there are Ligurians and Iberians mixed until the river Rhone. The sailing along the coast of the Ligurians from Emporion until the river Rhone is two days and one night.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LIGURIANS. From the river Rhone there are Ligurians until Antium. In this land there is a Greek city, Massalia, and a harbor […]. These are colonists of Massalia. The sailing along the coast of this from the river Rhone until Antium is four days and nights. And from the Pillars of Heracles until Antium all this land is well-harbored.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>TYRRHENIANS. And from Antium there is the Tyrrhenian nation until the city of Rome. The sailing along the coast is four days and four nights.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CYRNOS. Along Tyrrhenia lies the island of Cyrnos. Now from Tyrrhenia the sailing to Cyrnos is a day and a half; and there is an inhabited island in the middle of this sailing, which has the name Aethalia, and many other deserted islands.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SARDO. And from the island of Cyrnos to the island of Sardo the sailing is a third part of a day. And there is a deserted island in between. From Sardo to Libya the sailing is a day and a night, and to Sicily from Sardo the sailing is two days and a night. I return again to the mainland, whence I had turned away toward Cyrnos.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LATINI. The Latini possess the territory from Tyrrhenia as far as Circaeus. And the monument of Elpenor is of the Latini. The sailing along the coast of the Latini is a day and a night.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>OLCOI. The Olcoi possess the territory of the Latini. And the sailing along the Olcoi is one day.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CAMPANI. The Campani possess the territory of the Olcoi. And these are Greek cities in Campania: Cume, Neapolis. Near these is Pithekoussa, an island and a Greek city. The sailing along Campania is one day.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SAUNITAI. The Saunitai possess the territory of the Campani; and the sailing along the Saunitai is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LEUCANOI. The Leucanoi possess the territory of the Saunitai as far as Thurii. The sailing along Leucania is 6 days and 6 nights. And Leucania is a coast. In this are these Greek cities: Poseidonia, Elea, Lao, a colony of the Thurians, Pandosia, Plateae, Terina, Hipponion, Mesma, the cape and city of Rhegion.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SICELIA. Beyond Rhegion is the island of Sicelia, distant from Europe 12 stadia from Rhegion to Pelorias. In Sicelia these are the barbarian nations: Elymi, Sicani, Sicels, Phoenicians, Trojans. These are barbarians, but Greeks also dwell there. The cape of Sicelia is Pelorias. From Pelorias these are the Greek cities: Messene and its harbor, Tauromenium, Naxos, Catana, Leontinoi; and to the Leontinoi is a sailing up the river Tyrias of 20 stadia; the river Symaithos and the city Megaris and the harbor Xiphoneios. Possessing the territory of Megaris is the city Syracuse, and in it are two harbors: one of these is inside the wall, and the other outside. After this is the city Heloron and the cape Pachynus. From Pachynus these are the Greek cities: Camarina, Gela, Akragas, Selinus, the cape Lilybaeum. From Lilybaeum is the Greek city Himera, and after Himera is the island city Aiptara, and the Greek city Mylae and its harbor. There is from Mylae to the island Lipara a sailing of half a day.</p>
+<p>I return again to the mainland, whence I had turned away. For from Rhegion these are the cities: Locri, Caulonia, Kroton, the sanctuary of Hera at Lacinium and the island of Calypso, in which Odysseus dwelt with Calypso, and the river Crathis and Sybaris and the city Thurii. These are Greeks in Leucania.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>IAPYGIANS. After Leucania there are the Iapygians, a people as far as Mount Orivonos in the Adriatic Gulf. A sailing along Iapygia is of six days and six nights. In Iapygia Greeks dwell, and these are the cities: Heracleion, Metapontion, Teras, and the harbor of Hydrus at the mouth of the Adriatic or of the Ionian Gulf.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SAUNITES. After the Iapygians from Orivonos there is the people of the Saunites, extending from the Tyrrhenian Sea into the Adriatic. A sailing along the land of Saunitis is of two days and a night.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>OMBRICIANS. After the Saunites there is the people of the Ombricians, and in it is the city Ankon. This people honors Diomedes, having been benefited by him; and there is a sanctuary of him. A sailing along Ombricia is of two days and a night.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>TYRRHENIANS. After the Ombrician territory are the Tyrrhenians. And these also extend from the Tyrrhenian Sea on the outside into the Adriatic; and in it is a Greek city, and a river; and an inland sailing into the city along the river is as 20 stadia. And there is on it a road to the city of Pisa of three days.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CELTS. After the Tyrrhenians there is the people of the Celts, left behind from the expedition, in narrow places as far as Adria. There is here the innermost part of the Adriatic Gulf.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>VENETI. After the Celts there is the people of the Veneti, and the river Heridanos among them. From here a sailing is of one day.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ISTRIANS. After the Veneti there is the people of the Istrians, and the river Istros. This river also flows out into the Pontus in a manner opposite [...] to Egypt. A sailing along the land of the Istrians is of a day and a night.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LIBURNIANS. After the Istrians there is the people of the Liburnians. In this people there are cities by the sea: Lias, Idassa, Attienites, Dyurta, Aloupsos, Olsos, Pedetai, Hemionoi. These are ruled by women and the women are the husbands of free men; and they mix with their own slaves and with the men of the neighboring districts. Along this country there are these islands, of which I have the names to say (and there are also many others unnamed): Istris island of some stadia, and width 90, Electrides, Mentorides. These islands are large. Catarbates river. The sailing along the Liburnian country is of two days.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ILLYRIANS. After the Liburnians there is the people of the Illyrians, and the Illyrians dwell by the sea as far as Chaonia, which is by Corfu, the island of Alcinous. And there is a Greek city there, which has the name Heracleia, and a harbor. And there are also those called Lotophagi barbarians, these: Hierastamnai, Boulinoi (Hullinoi), and the Hulloi who are of the same border as the Booolinoi. These say that Hullos, the son of Heracles, settled them; but they are barbarians. They inhabit a peninsula slightly smaller than the Peloponnese. From the peninsula there is a straight projection; the Boulinoi dwell here. The Boulinoi are an Illyrian people. The sailing along the country of the Boulinoi is of one long day to the river Nestos.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>NESTOI. From the Nestos the sailing is bay-like. And all this bay is called Manios. The sailing along it is of one day. There are in this bay islands: Proteras, Krateiai, Olynta. These are distant from one another 200 stadia, or slightly more, according to Pharos and Issa. For there is here the new Pharos, a Greek island, and Issa island, and these are Greek cities. Before sailing to the river Narona, much country extends strongly into the sea. And there is an island of the coastal country nearby, which has the name Melite, and another island near this one, which has the name Corfu the black; and this island projects strongly from the coastal country at one of the headlands, and at the other headland it borders on the river Narona. From Melite it is distant 20 stadia, and from the coastal country it is distant 8 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MANIOI. From Nestos is the river Narona; and the entrance into the Narona is not narrow; into it sail both a trireme and ships to the upper emporion, distant from the sea 100 stadia. These are the Manioi, an Illyrian people. Inside the emporion is a great lake, and the lake belongs to the Autariatae, an Illyrian people. And there is an island in the lake of 240 stadia; and this island is very fertile. From this lake the river Narona flows out. And from the Narona to the river Arion is a voyage of one day; and from the river Arion a voyage of half a day; and the stones of Cadmus and Harmonia are there, and a sanctuary distant from the river Rizoun. From the river Rizoun to Bouthoe is the voyage […] and the emporion.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>EGCHELEIS. The Egcheleis are an Illyrian people, possessing the Rizoun. From Bouthoe to Epidamnos, a Greek city, is a voyage of a day and a night, and a journey of three days.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>TAULANTIANS. The Taulantians are an Illyrian people, in whose territory Epidamnos is, and a river flows by the city, which has the name Palamnus. From Epidamnos to Apollonia, a Greek city, is a journey of two days. And Apollonia is distant from the sea by stadia, s and the river Aias flows by the city. From Apollonia to Amantion it is 120 stadia. Further inward toward the Ionian is Oricus. Of Oricus, it belongs to the sea by 100 stadia, and of Amantia by 60 stadia. All are neighbors in the interior, the Atintanes, beyond Oricus and Carea […] as far as Dodona. Along these are the Ceraunian mountains in Epirus, and there is a small island near these, which has the name Sason. From here to the city of Oricus is a coastal voyage of a third of a day.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ORICIANS. (The Oricians inhabit the land of Amantia.) And the (Amantians) are Illyrians from Bullonai as far as here. The mouth of the Ionian Gulf is from the Ceraunian mountains as far as the cape of Iapygia. At the city of Hydroenta in Iapygia, from the Ceraunians, the sailing is about 80 stadia; there is the mouth of the gulf; and the interior is the Ionian. There are many harbors in the Adriatic; and the Adriatic is the same as the Ionian.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CHAONIANS. After the Illyrians are the Chaonians. And Chaonia is well-harbored; and the Chaonians dwell in villages. The sailing along Chaonia is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CORCYRA. Opposite Chaonia is the island of Corcyra, and a Greek city is in it, having three harbors by the city; one of these is closed. Corcyra extends more toward Thesprotia than toward Chaonia. I go over again to the mainland, from where I had turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>THESPROTIANS. After Chaonia are the Thesprotians, a people. These also dwell in villages; and this land is also well-harbored. Here is a harbor, which has the name Elaia. Into this harbor flows the river Acheron; and there is the Acherusian lake, from which the Acheron flows as a river. The sailing along Thesprotia is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CASSOPES. After Thesprotia is the people of Cassopia. And these also dwell in villages. These inhabit as far as the Anactorian Gulf. The sailing along the land of the Cassopes is half a day. The Anactorian Gulf is slightly less than 200 stadia from the mouth to the innermost part. The width of the mouth is 4 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MOLOTTIA. After Cassopia are the Molotti, a people. And these dwell in villages; they settle here in small numbers by the sea, and in the interior they cling together. The sailing along the land of Molottia is 100 stadia;</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>AMBRAKIA. After Molottia is Ambrakia, a Greek city; and this is distant from the sea 80 stadia. There is also on the sea a wall and a closed harbor. From here Greece begins to be continuous until the river Peneios and the city of Homolios of Magnesia, which is by the river. The sailing along Ambrakia is 300 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>AKARNANIA. After Ambrakia there is the people of Akarnania, and the first cities there are Argos the Amphilochian and Anaktorion and a harbor, and outside the Anactorian Gulf these: Akte and the city of Leukas and a harbor; this extends to the Leukatan, which is a cape far off in the sea[...]. This city formerly and the Epileukadioi were named. The Akarnanes, having fallen into strife, took a thousand settlers from Corinth; and the settlers, killing them, hold their land themselves. This is now an island, the isthmus having been broken through. After these is the city of Phara and near these is the island of Ithaca, and a city and a harbor; after these is the island of Kephalenia. I return again to the mainland, from where they left off. After these is the city of Alyxia, and near this the island of Karnos, and the city of Astakos and a harbor and the river Achelous and the city of Oiniadai; and to these (the cities) there are sailings up the Achelous. There are also other cities of the Akarnanes in the interior. The sailing along Akarnania is two days[...]. And Akarnania is entirely full of harbors; and near these many islands lie, which the Achelous, by depositing silt, makes into a mainland. The islands are called Echinades; and they are deserted.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>AITOWAIA. After Akarnania there is the people of Aetolia, and cities in it are these: Kalydon, Halikarna, Molykreia; and the Delphic Gulf; the mouth of the gulf is 20 stadia, and upon it is a sanctuary; and the city of Naupaktos; and in it there are many other cities of the Aetolians in the interior. The sailing along Aetolia is one day. And Aetolia lies beside all of Locris from the interior until the Aenianes.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LOCRIANS. After the Aetolians there is the people of the Locrians, among whom are those called Ozolae, and these cities: Euanthis, Amphissa. There are also for these cities in the interior. The sailing along the land of the Locrians is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>PHOCIANS. After the Locrians there is the people of the Phocians along the Cirrhatian plain, and the sanctuary of Apollo and the city of Delphi and the city of Anticyra, where they best collect hellebore. The sailing along the land of the Phocians is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>BEOTIANS. After the Phocians there is the people of the Beotians, and these cities: Korsioi, Siphae and a harbor, Eutretos and the wall of the Beotians. The sailing along Boeotia is less than half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MEGARIANS. After the Beotians there is the people of the Megarians, and these cities: Aegosthena, Pygai, the Geranean wall, Aris. The sailing along the land of the Megarians is 100 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CORINTH. After the Megarians is the city of Corinth and a sanctuary, Aechaiion, the Isthmus. From here already begins the Peloponnese. There is from the sea the road across the sea that is before us through the isthmus 60 stadia. These are all bay-like. The sailing along the land of the Corinthians is half a day.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SICYON. After Corinth is the city of Sicyon. The sailing along this is 300 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ACHAEANS. After Sicyon is the people of the Achaeans, and these cities are among them: Pellene, Aegira, Aegai, Aegion, Rykes, and outside at Rhion Patrae, Dyme. The sailing along the land of Achaia is 200 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ELIS. After the Achaeans there is the people of Elis, and these cities are in it: Cyllene and a harbor, and the river Alpheios; there is also another association of cities, Elis, in the interior. Along this land is the island of Zacynthos, in which there is both a city and a harbor. The sailing along the land of the Eleans as far as the Lepreatae[...] is 200 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ARCADIA. After Elis there is the people of Arcadia. Arcadia extends to the sea along Lepreon from the interior. There are for them these large cities in the interior: Tegea, Mantineia, Heraia, Orchomenos, Stymphalos. There are also other cities. The sailing along the land of the Lepreatae is 100 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MESSENIA. After Arcadia there is the people of Messenia, and these cities are in it: (first Messene and a harbor;) Cyparissus, distant from the sea 7 stadia, Ithome in the interior, distant from the sea 100 stadia. The sailing along the land of Messenia is 9 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LACONIA. […] the people of Lacedaemon, and these cities are in it: Asine, Mothone, the harbor of Achilleus and opposite to this the harbor of Psamathos. Between both of these, projecting into the sea, is the sanctuary of Poseidon, Tainaros; and Las, a city and harbor, Gytheion in which there is a small ship-shed, and a wall, and the river Eurotas, and Boia, a city, and Malea cape. Along this lies Cythera island and a city and harbor. And along this is Crete island. After the aforementioned cape Malea are Side city and harbor, Epidaurus city and harbor, Prasia city and harbor, Methana city and harbor. There are also many other cities of the Lacedaemonians. In the interior is Sparta and many others. The sailing along the land of the Lacedaemonians is three days.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CRETE. Opposite Lacedaemon lies the island of Crete; for Lacedaemon lies nearest to Eurotas. The sailing from Lacedaemon until the cape of Crete, on which is the city of Phalasarna, is a journey of one day. From Phalasarna is the cape of Krios Metopon. Toward the south wind is the sailing to Libya, and to the peninsula are the Haliaedes of the Cyrenaeans, a sailing of one day and night. Crete is long by 245 stadia, and narrow, and it is stretched from the setting of the sun toward the rising of the sun. Greeks dwell in Crete, some colonists of the Lacedaemonians, some of the Argives, some of the Athenians, and some from the rest of Greece from wherever they happened to be. Some of them are also autochthonous. There are many cities in Crete. [...] as a cape is the first city toward the setting sun, the aforementioned Phalasarna and a closed harbor; Polyrhhenia, and it extends from the north toward the south; the sanctuary of Artemis Dictynna toward the north wind, the territory of Pergamia, and toward the south Hyrtakina; Cydonia and a closed harbor toward the north; in the interior is the city of Elyros; toward the south is the city of Lissa and a harbor by Krios Metopon; toward the north wind is the territory of Apteraia; then Lampaia, and this extends on both sides, and the river Mesapios is in it; [...] after Osmidan are Eleuthernai toward the north; toward the south are Sybrita; [...] and a harbor; toward the south Phaistos; toward the north Oaxos and Knossos; and toward the south Gortyna, Rhaucos; in the interior is Lyktos, and this extends on both sides; toward the north wind is Mount Kadistos and a harbor in it, Olous, and all [...]; Praisos extends on both sides; Granos is the cape of Crete toward the rising sun. There are also other cities in Crete; it is said to be a hundred-city city.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CYCLADES ISLANDS. The Cyclades are these, inhabited opposite the Lacedaemonian territory: Melos and a harbor, and opposite this Kimolos, and opposite this Oliaros, and opposite this Sikinos, this also a city; and opposite this Thera, and opposite this Anaphe, and opposite this Astypalaia. I return again to the mainland, from where I turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ARGOS. After Lacedaemon there is the city Argos, and in it Nauplia, a city and a harbor; in the interior are Cleonae and Mycenae and Tiryns. The sailing along the Argive territory in a circle (for there is a gulf called the Argolic) is 150 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>EPIDAURUS. After Argos is the territory of Epidaurus; for it reaches into this gulf 30 stadia. After the territory of Epidaurus are Halia and a harbor. This is at the mouth of the Argolic gulf. The sailing around this is 100 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>HERMION. After this there is the city Hermion and a harbor. The sailing around this is 80 stadia. After Hermion is the cape Scyllaion of the gulf toward the isthmus; and the Scyllaion is of Troezenia. Directly opposite it is the cape Sounion of the territory of the Athenians. Along this is the island Belvina and a city. Of this gulf, from its mouth inward to the isthmus, there are 270 stadia. This gulf itself is very straight at the mouth.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>TROEZENIA. After Hermion is Troezenia, a city and a harbor. The sailing along it is 30 stadia. After these is the island Calauria and a city and a harbor. The sailing along it is 20 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>AEGINA. Along this is the island and city Aegina and two harbors. I return again to the mainland, from where I turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>EPIDAURUS. After Troezenia is the city Epidaurus and a harbor. The sailing along the territory of Epidaurus is 30 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CORINTHIA. After Epidaurus is the territory of the Corinthians toward the east, and the fortification Kenchreai and the isthmus, where is the sanctuary of Poseidon. Here the Peloponnese ends. There is also outside the isthmus territory for the Corinthians, and the fortification Sido and another fortification Cremmyon. The sailing along the territory of the Corinthians as far as the borders of the Megarians is 20 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MEGARA. From the territory of the Corinthians is the city Megara, and a harbor and the fortification Nisaea. The sailing along the territory of the Megarians as far as Japidos (for this is a mountain of the territory of the Athenians) is 110 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ATTICA. After the Megarians are the cities of the Athenians. And first of Attica is Elosis, where there is a sanctuary of Demeter and a fortification. Opposite this is Salamis, an island and a city and a harbor. Then the Piraeus and the skele and Athens. The Piraeus has three harbors. Anaplystos is a fortification and a harbor; Sounion is a cape and a fortification; the sanctuary of Poseidon, Thorikos is a fortification and two harbors; Ramnous is a fortification. There are also many other harbors in Attica. The sailing along the territory of the Athenians is 400 stadia from the territory of Japidos to Sounion 150 stadia; from Sounion as far as the borders of the Boeotians 250 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>CYCLADIC ISLANDS. Opposite Attica are islands called the Cyclades, and these cities are in the islands: Keos (this is a tetrapolis; and a harbor, Koressia, Iulis, Carthaea); Helene; Kythnos, an island and a city; Seriphos, an island and a city and a harbor; Siphnos; Paros having two harbors, one of which is closed; Naxos; Delos; Rhene; Syros; Mykonos (this is a dipolis); Tenos and a harbor; Andros and a harbor. These are the Cycladic islands. Below these are other islands, these toward the south: Ios and a harbor (in this Homer is buried); Amorgos, this is a tripolis and a harbor; Ikaros, a dipolis.</p>
+<p>After Andros is the island of Euboea; this is a tetrapolis; and in it are Karystos, Eretria and a harbor, Chalcis and a harbor, Hestiaia and a harbor. Euboea from the sanctuary of Kenaios Zeus to Geraiston, the sanctuary of Poseidon, has 350 stadia; as for the width, Euboea is narrow. Opposite Eretria are Skyros and a city; Ikos, this is a dipolis, Peptarethos, this is a tripolis and a harbor; Skiathos, this is a dipolis and a harbor. After these I sail again to the mainland, from where I had turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>BOEOTIANS. After Athens is the Boeotian nation; for these also border upon this sea. And there is in it first the Delian sanctuary, Aulis sanctuary, Eurepos, a fortification, Anthedon a fortification, Thebes, Thespiae, Orchomenos in the interior. There are also other cities. The sailing along the territory of Boeotia from Delion as far as the borders of the Locrians is 200 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>LOCRIANS. After the Boeotians are the Locrians nation. And there are for them these cities along Euboea: Larymna, Cynos, Opus, Alope; and there are also many others for the Locrians. The sailing along their territory is 400 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>PHOCIANS. After the Locrians are the Phocians; for these also extend to this sea. And there are for them these cities: Thronion, Knemis, Elatea, Panopeus. And there are also other cities for them in the interior. The sailing along the territory of the Phocians is 400 stadia.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MELIEANS. After the Phocians are the Melieans and the Melian gulf. (In this gulf are those called Limodorieans, these: Erineos, Boion, Kytinion). There are here Thermopylae, Trachis, Oita, Heracleia, the Spercheios river. MALIEANS. After the Melieans is a nation. And for the Malieans the first city is Lamia, and the last is Echinos; and there are also other cities for the Malieans, as far as the gulf reaches. And upon the territory of the Malieans they dwell from above from the interior, the Aenianes, and through them flows the Spercheios river.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>ACHAEANS. Outside the Malian gulf are the Achaean Phthiotians nation; and they are also in the Pagasetic gulf for one who sails in on the left, as far as the half of the gulf. The cities of the Achaeans are these: Antrone, Larissa, Melitaia, Demetrion, Thebae; and there are also other cities for the Achaeans in the interior.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>THESSALY. After the Achaeans Thessaly follows upon the sea from the interior through a narrow passage into the Pagasetic gulf, 30 stadia. And there are these cities of Thessaly upon the sea: Amphanion, Pagasae; and in the interior Pherae, Larissa, Pharsalus, Kieron, Pelinnion, Skotousa, Krannon. And there are also other cities of the Thessalians in the interior. And Thessaly extends in the interior beyond the Aenianes and Dolopones and Malieans and Achaeans and Magnesians as far as Tempe. And the length of the Pagasetic gulf is from the mouth to the innermost part of Pagasae a sailing of one day before noon. And its mouth is 500 stadia. And in the Pagasetic gulf is the island Cycynthos and a city.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MAGNESIANS. There is a people of Magnesians by the sea, and these cities: Iolkos, Methone, Korakai, Spalauthra, Olizon, Isai harbor. Outside the Pagasetic gulf are Meliboea, Rhizous, Eurymenai, Myrai. In the interior dwell the people Perraiboi, Hellenes. Until this point from Ambracia is continuous Greece; and approximately also upon the sea all Greece is likewise.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>MACEDONIA. From the Peneios river there are the Macedonians as a people, and the Thermaic gulf. The first city of Macedonia is Herakleion; Dion, Pydna a Greek city, Methone a Greek city and the Haliakmon river, Aloros a city and the Lydias river, Pella a city and a royal residence in it and a sailing up to it along the Lydias; Axios river, Echedoros river, Therme a city, Aeneia Greek, Pallene a long cape extending into the sea, and these cities in Pallene are Greek: Potidaea in the middle blocking the isthmus, Mende, Aphytis, Thrambeus, Scione, Canastraion of Pallene a sacred promontory. Outside the isthmus are these cities: Olynthus Greek, Mekyberna Greek, Sermylia Greek and the Sermylic gulf, Toronk a Greek city and harbor, Dion Greek, Thyssos Greek, Kleonai Greek, Athos mountain, Akrothoi Greek, Charadrous Greek, Olophyxos Greek, Akanthos Greek, Alapta Greek, Arethousa Greek, Bolbe lake, Apollonia Greek. There are also many others of Macedonia in the interior. It is gulf-like; and the sailing around the gulfs is of two days. After Macedonia the Strymon river this one shall mark off Macedonia and Thrace.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>THRACE. Thrace extends from the Strymon river until the Ister river which is in the Euxine Sea. And there are in Thrace these cities of the Greeks: Amphipolis, Phagres, Galepsos, Oisyme and other trading stations of the Thasians. Along these are Thasos island and city and two harbors; one of these is closed. I return again from where I turned away. Neakolis, and along this is Daton a Greek city, which Kallistratos the Athenian settled, and the Nestos river, Abdera city, the Koudetos river and the cities Dikaia and Maroneia. Along these are Samothrake island and harbor. Along this on the mainland are trading stations Drys, Zone, the Hebros river and upon it the fort Duriskos, Ainos city and harbor, the forts of the Aenians in Thrace, the Black Gulf, the Black river, Deris trading station, Kobrys trading station of the Cardians and another Cypasis. Along the Black Gulf is Imbros island and city, and Lemnos island and harbor. I return again to the mainland, from where I turned away. After the Black Gulf is the Thracian Peninsula and these cities in it: Kardia, Ide, Paion, Alopekonnessos, Araplos, Elaious, Madytos, Sestos at the mouth of the Propontis, which is 6 stadia. Inside the Aigos river are Kressa, Krithote, Paktye. Until here is the Thracian Peninsula. From Paktye to Kardia through the neck on foot 100 stadia, from sea to sea; and a city in the middle, which has the name Agora. The length of the peninsula from Kardia to Elaious (for this is the longest) is 20 stadia. After the peninsula are these Thracian forts: first Leuke Akte, Teiristasis, Herakleia, Ganos, Ganiai, Neon Teichos, Perinthos city and harbor, Daminon fort, Selymbria city and harbor. From this to the mouth of the Sea are 50 stadia. The place up the Bosporus until one reaches Hieron is called Anaplous. From Hieron of the mouth is the width of the Sea 7 stadia. And there are in the Sea these Greek cities in Thrace: Apollonia, Mesembria, Odessocolis, Kallatis and the Ister river. The sailing along Thrace from the Strymon river until Sestos is of two days and two nights, and from Sestos until the mouth of the Sea two days and two nights, and from the mouth until the Ister river three days and three nights. The total sailing around from Thrace and the Strymon river until the Ister river is eight days and eight nights.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>SCYTHIA. TAURI. After Thrace there are the Scythians, a people, and these Greek cities among them: the Tyris river, Nikonion city, Ophiousa city. And upon the Scythian land dwell the Taurians, a people, a promontory of the mainland; and the promontory is into the sea. And in the Taurian land dwell Greeks[...] these: Chersonesos trading station, Crius' forehead, a promontory of the Taurian land. After these there are Scythians again, and these Greek cities in it: Theodosia, Cytaea and Nymphaia, Panticapaeum, Myrmikeion. The sailing straight from the Ister river to Crius' forehead is of three days and three nights, and that along the land is double; for there is a gulf. And in this gulf there is an island, and the island is deserted, which has the name Leuke, sacred to Achilles. From Crius' forehead the sailing to Panticapaeum is of a day and a night; and from Panticapaeum to the mouth of the Maeotis lake it is 20 stadia. And the Maeotis lake is said to be half of the Pontus. And in the Maeotis lake, those sailing straight in, have on their left the Scythians; for they settle from the outer sea across the Taurian land into the Maeotis lake.</p>
+<p>SYRMATAI. a people and the Tanais river, which delimits Asia and Europe.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:1">
+<p>THE TOTAL COASTLINE OF EUROPE. From the Heraclean columns which are in Europe, sailing around the gulfs along the land, calculating how many are written, nights instead of these days, and, where stadia are written, the daily sailing instead of the 50 stadia, the coastline of Europe becomes, the half part of the Pontus being equal to the Maeotis lake, 133 days.</p>
+<p>And the greatest rivers in Europe are the Tanais, the Ister, the Rhone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<head>ASIA.</head>
+<p>SAUROMATAE. Asia begins from the Tanais river, and its first people in the Pontus are the Sauromatae. The Sauromatae are a people ruled by women.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MAIOTAI. Among those ruled by women are the Maiotai.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>SINDOI. After the Maiotai is the Sindoi people; for these extend also to the outside of the lake; and there are Greek cities among them, these: the city of Phanagorus, Keoe, the Sindic harbor, Pathos.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>KERKETAI. After the Sindic harbor is the Kerketai people.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>and a Greek city Torikos and a harbor.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>ACHAIOI. After the Toretai is the Achaioi people.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>HENIOCHOI. After the Achaioi is the Heniochoi people.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>KOAIKE. After the Koraxoi is the Kolike people.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MEAAGCHAAINOI. After the Kolike is the Melanchlainoi people, and among them the Metasoris river and the Aigipios river.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>GEAONES. After the Melanchlainoi are the Gelones.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>KOACHOI. After these is the Kolkhoi people and Dioskuris city and Gyenos a Greek city and the Gyenos river and the Kherobios river, the Khorsos river, the Arios river, the Phasis river and Phasis a Greek city, and a sailing up the river of 290 stadia, to a large barbarian city (malah), from where Medea was; there is the Rhis river; the Isis river, the Leiston river, the Apsaros river.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>BYZHERES. After the Kolkhoi is the Byzheres people and the Daraanon river and the Arion river.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>EKECHEIRIEIS. After the Byzheres is the Ekecheirieis people, and the Pordanis river, and the Arabis river, Aimne a town, Odeinios a Greek city.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>BECHEIRIKH. After the Ekecheirieis is the Becheiroi people, the Becheirik harbor, Becheirias a Greek city.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MAKROKEPHAAOI. After the Becheiroi is the Makrokephaloi people, and the Psoron harbor, Trapezus a Greek city.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MOSSYNOIKOI. After the Makrokephaloi is the Mossynoikoi people, and the Zephyrios harbor, Khoirades a Greek city, the island of Areos. These inhabit mountains.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>TIBARHNOI. After the Mossynoi is the Tibarnoi people.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>CHAAYBES. After the Tibarnoi are the Chalybes people, and the Genetes closed harbor, Stameneia a Greek city, and Iasonia a Greek acropolis.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>ASSYRIA. After the Chalybes is the Assyria people and the Thermodon river and the Greek city Themiskyra, the Aukastos river and a Greek city, the Halys river and Karoussa a Greek city, Sinope a Greek city, Kerasus a Greek city and the Okherainos river, Harmene a Greek city and harbor, Tetrakis a Greek city.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>PAPHLAGONIA. After Assyria is the Paphlagonia people. There is in it Stephane harbor, Koloussa a Greek city, Kinolis a Greek city, Karambis a Greek city, Kytoris a Greek city, Sesamos a Greek city and Parthenios river, Tieion a Greek city and harbor, Psyllas and Kallichoros river.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MARIANDYNOI. After Paphlagonia are the Mariandynoi people. There is here Herakleia a Greek city, and Lykos river and another river Hypios.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>BITHYNOI. After the Mariandynoi are the Thracian Bithynoi people, and Sagarios river and another river Artanes and Thunias island (the Heracleians inhabit it) and Rhebas river. Then immediately is the crossing and the previously mentioned sanctuary at the mouth of the Pontus, and after this is the city Chalcedon outside […] Thrace, after which is the Olbianos gulf. The sailing from the Mariandynoi until the innermost part of the Olbianos gulf (for so great is the Thracian Bithynia) is of three days. And from the mouth of the Pontus, until the mouth of the Maeotis lake, the sailing is nearly equal, both that along Europe and that along Asia.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MYSIA. After Thrace is the Mysia people. There is the sailing on the left of the Olbianos gulf sailing out into the Kianos gulf as far as Kios. And Mysia is a coast. Cities in it, these are Greek: Oldia and harbor, Kallipolis and harbor, a cape of the Kianos gulf, and on the left Kios city and Kios river. The sailing of Mysia to Kios is of one day.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>PHRYGIA. After Mysia is the Phrygia people, and again these are Greek: Myrleia and Ryndakos river and on it Besbikos island, and Plakia city and Kyzikos on the isthmus blocking the isthmus, and inside the isthmus Artake. Along this is Prokonnesos island and city and another island with a good harbor, Elaphonnesos; the Prokonnesians cultivate it. On the mainland there are cities Priapos, Parion, Lampsakos, Perkote, Abydos, and the mouth of the Propontis is here at Sestos.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>TROAS. From here Troas begins, and Greek cities in it are these: Dardanos, Roiteion, Ilion (and it is distant from the sea 120 stadia) and in it is the river Skamandros. And an island lies by these things, Tenedos and a harbor, from where Cleostratus the astrologer is. And on the mainland are Sige and Achilleion and the Cauldrons of the Achaians, Kolonai, Larissa, Hamaxitos and a sanctuary of Apollon, where Chryses used to serve as priest.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>AEOLIS. From here the region called Aeolis is. And Greek cities in it on the sea are these: [...] Kebre; Skepsis, Neandreia, Pityeia. The sailing along Phrygia from Mysia as far as Antandros [...].</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>LESBOS. By these things is the Aeolian island Lesbos, having five cities in it, these: Methymna, Antissa, Eressos, Pyrrha and a harbor, Mytilene having two harbors. And by this island is an island and a city; and the name of this is Pordoselene. I go up again to the mainland, from where I had turned away toward the islands.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>MYGIA. From Antandros and the Aeolian region, the area below was formerly the region of Mysia as far as Teuthrania, but now it is Lydia. The Mysians have risen up into the mainland above. And there are Greek cities in it and in Mysia, these: Astyra, where is the sanctuary of Adramyttion. And the region is Lesbian; and beyond this is the region of Chios and the city Atarneus; below these on the sea is the harbor Pitane and the river Caicus. After Pitane are Elaia, Gryneion, a place of the Achaians; in this place it is said that the Achaians deliberated concerning Telephus whether they should make war or depart; the city Myrina and a harbor, Cyme and a harbor (and beyond Cyme in the interior is a Greek city, Aigai) and Leucae and harbors and Smyrna, in which Homer was, Phocaea and a harbor and the river Hermos, Clazomenae and a harbor, Erythrae and a harbor. Along these is the island Chios and a harbor. I go up again to the mainland. Gera city and harbor, Teos city and harbor, Lebedos, Colophon in the interior, Notion and a harbor, the sanctuary of Apollon Claudius, the river Cayster, Ephesus and a harbor, Marathesion and in the mainland Magnesia a Greek city, Anaia, Panionion, Erasistratios, Charadrous, Phocaea, Acadamis, Mycale; these are in the region of the Samians. Before Mycale is Samos an island having a city and a closed harbor. This island is not smaller than Cios. And I go up again to the mainland from where I had turned away. At Mycale is the city Priene having two harbors, one of which is closed; then the river Maeander. The sailing along Mysia and Lydia, from Astyra until the river Maeander, is of two days and one night.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>CARIA. After Lydia is the region of Caria, and cities in it, these are Greek: Heracleia, then Miletus, then Myndos and a harbor, Halicarnassus and a closed harbor and another harbor around the island and a river, Calymna island, Caryanda island and city and harbor (these are Carians), Kos island and city and closed harbor. Along these is the Ceramic Gulf of Caria, and Nisyros island and a harbor. I go up again to the mainland. Triopion sacred promontory, Knidos Greek city and the territory of the Rhodians which is on the mainland, Kaunos Carian city and closed harbor, Cryassos promontory. Rhodes along this is an island and city; and an ancient tripolis in it, these are the cities: Ialysos, Lindos, Kameiros. And along Rhodes these are inhabited islands: Chalceia, Telos, Kasos, Karpathos; this is a tripolis. And the sailing along Caria, from Maeander river to Cryassos, which is a promontory of Caria, is of two days. I go up again to the mainland, from where I had turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>LYCIA. From Caria is the region of Lycia; and these are cities of the Lycians: Telmissos and harbor, and Xanthus river, through which there is an inland route to Patara city and harbor; Phellos city and harbor; along these is the island of the Rhodians Meggistos; Limyra city, to which the inland route is along the river; then Gagaia city, then Chelidoniai, promontory and two islands and Dionysias island, promontory and harbor of Sidyros. Beyond this is a sanctuary of Hephaestus on the mountain and much spontaneous fire burns from the earth and is never extinguished. And if you proceed from the sea further inland, there is Phaselis city and harbor (but this is a gulf) and Idyros city, Lyrnateia island, Olbia, Magydos and Catarractes river, Perge city and sanctuary of Artemis. From a straight course the sailing of Lycia is from […] days and night; but the one along the land is double this; for it is gulf-like.</p>
+</div>
+<div type="textpart" subtype="section" n="101" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>PAMPHYLIA. After Lycia is the Pamphylia nation, and in it are these cities: Aspendos city; to this the inland route is along the river; and the river is Eurymedon; then Sulleion city, another city Side, a colony of the Kymeans, and a harbor. The sailing along the coast of Pamphylia from Perge is half a day. There are also other cities of Pamphylia, Cibyra, then Coracesion.</p>
+</div>
+<div type="textpart" subtype="section" n="102" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>CILICIA. After Pamphylia is the Cilicia nation, and in it are these cities: Selinus, Charadrus city and harbor, Anemurium cape and city, Nagidos city and it has an island. Toward the Seton harbor a Poseideion, Salos, Myous, Kelenderis city, and Aphrodisios harbor and another harbor, Olmi Greek city […] distant, Sarpedon deserted city, and a river, Saloi Greek city, Zephyrian city, Pyramus river and Mallos city, to which the inland route is along the river, Adana emporium and Myriandos harbor of the Phoenicians, Thapsakos river. The sailing along the coast of Cilicia from the borders of Pamphylia until the Thapsakos river is three days and two nights. From Sinope which is in the Pontus through the mainland and Cilicia to Soli there is a road from sea to sea of five days;</p>
+</div>
+<div type="textpart" subtype="section" n="103" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>CYPRUS. Opposite Cilicia is the island of Cyprus, and in it are these cities: Salamis Greek, having a closed winter harbor, Carpasia, Keryneia, Aipeithis of the Phoenicians, Soli (and this also has a winter harbor), Marion Greek, Amathus (they are autochthonous) all these having deserted harbors. There are also other cities in the interior, barbarians. I return again to the mainland, from where I turned away.</p>
+</div>
+<div type="textpart" subtype="section" n="104" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>SYRIA AND PHOENICIA. After Cilicia is the nation of Syrians. In Syria, the Phoenician nation dwells along the sea, upon a narrow strip less than or about forty stadia from the sea, and in some places the width is not even fifteen stadia. From the Thapsakos river there are Tripoli of the Phoenicians, Arados island and harbor, the royal city of Tyre, which is about eight stadia from the land, and on the peninsula another city, Tripoli; this is Aradus and Tyre and Sidon; in the same place three cities, and each has its own circuit of the wall; and the mountain Face of God, Trieres and harbor, Berytus city and harbor, Borinos, Porphyreon city, Sidon city and closed harbor, Ornithon city of the Sidonians (From the city of Leontes until the city of Ornithon […]), Sarapta city of the Tyrians, another city Tyre having harbors within the wall, and this is the royal island of the Tyrians, and it is distant three stadia from the sea;</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>Palcityrus city and a river which flows through the middle, and the city of the Ekdippones and a river, and Ake city, outside which is the city of the Tyrians; Carmel mountain, a sanctuary of Zeus; Arados city of the Sidonians […] and a river of the Tyrians; Doros city of the Sidonians; Joppa city; they say that here Andromeda was exposed to the whale; Ascalon cities of the Tyrians and royal. There is there the border of Coele Syria. The sailing along the coast of Coele Syria from Thapsakos until Ascalon is 490 stadia. Arabia. After Syria are the Arabs, a nation, nomads riding horses and having pastures of all kinds of livestock, sheep and goats […] and camels; it is this […] it is the many things which […] also Egypt […] in it col […] it is from the […] Ixothen sea […] sea […] and […] […] […] […] […] […] […] coastal […]</p>
+</div>
+<div type="textpart" subtype="section" n="106" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:2">
+<p>[…] and of Arabia, from the borders of Syria until the mouth of the Keilos which is in Pelusium, for this is the border of Arabia, 310 stadia. […] Arabia of Egypt until the Nile from which the Ara- […] Egyptians; and they bring tribute always […] to the Arabs. Egypt. After Arabia is Egypt; and cities are in it these: Pelusium city and harbor and royal; this makes the mouth of the Nile. First is the Pelusian, the border of Arabia; second the Tanitic, on which also is a royal city; third the Mendesian and a city; fourth the Phatnitic; fifth the Sebennytic and the city of Sebennytos; Butos a lake, where there is a city and a royal place; sixth the Bolbitic and a royal city; seventh the Canobic, and Thonis a city; after these is a lake whose name is Mareia. This lake is already in Libya […] if indeed the […] council […] e. […] […] […] […] […] […] […]</p>
+<p>and the Pelusian. And again it splits in two. The Sebennytic, one part goes into the Mendesian, and the other into the sea; and from the Mendesian to the Phatnitic mouth; and from the Pelusian to the Tanitic mouth; and that from the Canopic until the Sebennytic lake, and the Bolbitic mouth flows from the lake. And there are many lakes and marshes along the sea of Egypt. And Egypt is of such a shape as to be similar to an axe. For it is wide along the sea, and narrower in the interior, and at Memphis the narrowest of itself; then, going into the interior from Memphis, it is wider, and according to its upper part the widest. The part above Memphis is the greatest part of Egypt or that along the sea. And the Canopic mouth defines Asia and Libya. The coastal voyage of Egypt from the Pelusian mouth is 340 stadia. And the circumnavigation of Asia (for it is circular), calculating according to the same method as about Europe; it is written, it is 257 days. And at the Canopic mouth there is a deserted island, which has the name Canopus; and there are in it the signs of Menelaus, of the steersman from Troy, whose name is Canopus, the monument. And the Egyptians and the neighbors of those places say that Pelusium reached the Casion, and Canopus reached the island, where is the monument of the steersman.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="107" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<head>LIBYA.</head>
+<p>Libya begins from the Canopic mouth of the Nile. ADYRMACHIDAE. A people of Libyans, the Adyrmachidae. From Thonis moreover is the voyage to Pharos, a deserted island, 340 stadia. And in Pharos are many harbors. Water moreover is drawn from the Mareotis lake; for it is potable. And the inland voyage into the lake is short from Pharos. There is also a Peninsula and a harbor; and the coastal voyage is 60 stadia. From the Peninsula moreover is the Plinthine gulf. And the mouth of the Plinthine gulf to the White coast is a voyage of a day and a night; and that to the innermost part of the Plinthine gulf is twice as much. It is surrounded in a circle. From the White coast moreover to the Aodamanteion harbor is a voyage of half a day. And from the Aodamanteion harbor to the Paraitonion harbor is a voyage of half a day. There is Apis, a city. Up to this point, therefore, the Egyptians rule.</p>
+</div>
+<div type="textpart" subtype="section" n="108" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<p>MARMARIDAE. From Apis, the Marmaridae are a people of Libyans as far as the Hesperides. From Apis to the Tyndarian rocks is a voyage of a day. And from the Tyndarian rocks to the harbor of Plynes is a voyage of a day. From Plynes to Great Petrantos is a voyage of half a day. From Petrantos to Menelaon is a voyage of a day. From Menelaon to Kyrthaneion is a voyage of a day. From Kyrthaneion is the harbor of Antipygos; a voyage of 150 stadia. From Antipygos is Small Petras, Aimen; a voyage of half a day. From Small Petrantos is the Peninsula of Achilides, a harbor (these are of the territory of the Cyrenaeans); a voyage of a day. In the middle of Petrantos and the Peninsula are the islands of Aedonia and Plateiai. And there are roadsteads beneath them. From here the silphium begins to grow in the earth[...]; and it extends from the Peninsula through the inland region as far as the Hesperides, being at most 470 stadia from the land. Aphrodisias is an island with a roadstead; Naustathmos is a harbor. The voyage from the Peninsula is of one day, and from Naustathmos to the harbor of Cyrene is 100 stadia. From the harbor to Cyrene is eighty stadia. And Cyrene is in the inland region. These harbors are all-receiving. And there are other refuges under islets and roadsteads and many coasts in the intervening territory. From the harbor of Cyrene as far as the harbor that is at Barca is 80 stadia; and the city of the Barcaeans is 100 stadia from the sea. From the harbor that is at Barca to the Hesperides is 250 stadia. From Cyrene, there are harbors, and there are settlements divided as far as the Hesperides, these: the gulf of Phykous; and above here is the garden of the Hesperides. And there is a place deep by 170 cubits, precipitous in a circle, having no descent anywhere; and it is two stadia everywhere, not less, in width and length. This is shaded by trees entwined with one another, as if most dense. The trees are lotus, various apple trees, pear trees, plum trees, mimaiykula, sycamores, vines, myrtles, laurels, ivy, olives, baskets, almonds, walnuts. Of the settlements which have not been mentioned, there are (and) according to the garden Ampelos, Apios, alternating 30 stadia, Peninsula, most gardens, Zenertis, Taucheira, the village of Kaukalos, the city and harbor of the Hesperides, and a river at the city called Ekkeios. According to these places from the Peninsulas of the Antidones, some are of the Cyrenaeans and some are of the Barcaeans as far as the Hesperides.</p>
+</div>
+<div type="textpart" subtype="section" n="109" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<p>NASAMONES AND MAKAI. From the Hesperides there is a great gulf, which has the name Syrtis, and to say it as it is most likely estimated, 500 stadia. Its width from the Hesperides to Nea Polis on the other side is a voyage of three days and three nights. The Nasamones, a nation of Libyans, dwell around it as far as the innermost part on the left; and of these Libyans, the Makai are beside the Syrtis as far as the mouth of the Syrtis. For one sailing into the Syrtis from the Hesperides, there are the Heracleian shores; and of these there are Drepanon, three Pontian islands, which after these are called Leukai. In the deepest part of the Syrtis (in the innermost part) are the altars of Philainos, a drinking-place, the salt-marsh of Ammon [...] of the Syrtis. From this place, dwelling beside the Syrtis, the Makai winter on the sea closing in the livestock, and in summer, when the waters have receded, they drive the livestock into the interior upward with themselves. After the Syrtis there is a beautiful place and a city, which has the name Kinyps, but it is deserted. From Nea Polis it is a distance of 180 stadia (entirely) to the Syrtis; and under them is the river Kinyps, and there is an island below beside the river. The depth of the Syrtis inward from the Hesperides toward the altars of Philainos to the innermost part of the gulf is a voyage of three days and nights; and the width from the river Kinyps toward the Leukai islands is a voyage of four days and four nights.</p>
+</div>
+<div type="textpart" subtype="section" n="110" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<p>LOTOPHAGI. Outside the Syrtis dwell Libyans, the Lotophagi people, as far as the mouth of the other Syrtis. These use the lotus for food and drink. From Nea Polis of the territory of the Carthaginians is the city Graphara. To this is a sailing of one day from Nea Polis. From Graphara is the city and harbor Abrotonon. The sailing to this is of one day. From Abrotonon are Taricheiai, a city and harbor. A sailing from Abrotonon of one day. Near these is an island, which has the name Bracheion, after the Lotophagi near Taricheiai. This island is 4,000 stadia, and the width is slightly less. It is distant from the mainland about 3,000 stadia. On the island grows lotus, which they eat, and another, from which they make wine. The fruit of the lotus is in size as much as a small fig. They also make much oil from baskets. The island bears much fruit, wheat and barley. The island is fertile. A sailing from Taricheiai to the island is of one day. After the island is the city Epichos. From the island to Epichos is a sailing of half a day. From Eschidon[...] a sailing of one day; and an island is upon it, deserted. After this is the island and city Kerkinitis, and near this is Thapsos. A sailing from this to Thapsos is of a day and a half. From Thapsos [...] of the small and there is Adrymetos, a great gulf inward, in which is the small Syrtis, called Kerkinitis, much more difficult and harder to sail than the other Syrtis, of which the perimeter is 2,000 stadia. In this Syrtis is situated the island called Tritonis and the river Triton, and from there is the sanctuary of Athena Tritonis. It has a mouth; the lagoon is small, and in the mouth an island is upon it; and when there is a high tide, sometimes the lagoon appears not to have an entrance. This lagoon is great, having a perimeter of about 1,000 stadia.</p>
+<p>And Libyans dwell all around it [...] nation, and a city further on toward the setting of the sun; for all these [...] Libyans are called fair-haired, most unblemished in beauty. And this land is the best and most fruitful, and pastures are with them both greatest and most numerous; and they themselves are wealthiest (and most beautiful). After this Syrtis there is Neapolis. A sailing from Adrymetos to Neapolis is of a day. After Neapolis there is Hermaia cape and city. A sailing from Neapolis to Hermaia is of a day and a half. From Neapolis it is 290 stadia on foot to the isthmus toward the other sea, the one toward Carthage. And there is a coast, through which the isthmus is. A sailing from the river here to Carthage is half a day. And the land of the Carthaginians is in a gulf.</p>
+</div>
+<div type="textpart" subtype="section" n="111" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<p>CARTHAGE. After the isthmus is Carthage, a city of Phoenicians and a harbor. A sailing from Hermaia to Carthage is half a day. Next are islands at the Hermaia cape, Pontia island and Cosyrus. A sailing from Hermaia to Cosyrus is one day. From the Hermaia cape toward the rising sun there are three small islands according to this, inhabited by Carthaginians: Melite a city and harbor, Gaulus a city, Lampas; this one has two or three towers. And from Cosyrus to the Lilybaeum promontory of Sicily is a sailing of one day. After Carthage is Ityke a city and harbor. A sailing from Carthage to Ityke is one day. From Ityke is Hippu Cape, Hippon a city, and a lagoon is on it, and islands in the lagoon, and around the lagoon these cities (in the islands): Psegas a city, and opposite it many Naxian islands, Pithekousai and a harbor; opposite them also an island and a city in the island, Euboea; Thapsa and a city and harbor, Caucacis a city and harbor, Sida a city, Julius cape, a city and harbor, Hebdomos a city and harbor, Akion island, a city and harbor is on it, Psamathos island, a city and harbor; and a gulf. In the gulf are Bartas island and harbor, Chalca a city on the river, Arylon a city, Mehs a city and harbor, Sige a city on the river, and before the river Akra island, a great city and harbor, Akros the city and the gulf in it, a deserted island named Drinaupa, the Heraclean pillar in Libya, Abithyke cape, a city on a river and opposite it the Gadeira islands. From Carthage to this is the best sailing by way of the Heraclean pillars, a sailing of seven days and seven nights. GADEIRA. These islands are toward Europe, one of these has a city; and Heraclean pillars are according to these, the one in Libya low, and the one in Europe high. These are capes opposite one another; and they are distant from one another by a sailing of one day. The sailing of Libya from Egypt from the Canopic mouth until the Heraclean pillars, calculating according to the same things as has been written in Asia and Europe, sailing around the gulfs is 100 days. As many as settlements or trading stations have been written in Libya, from the Syrtis that is by the Hesperides until the Heraclean pillars in Libya, all are of the Carthaginians.</p>
+</div>
+<div type="textpart" subtype="section" n="112" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:3">
+<p>After the Heraclean pillars, sailing outward, having Libya on the left, there is a great gulf as far as the Hermian cape. For there is also here a Hermian cape. And in the middle of the gulf lies the place and city of the Pontians. Around the city lies a great lake, and in this lake lie many islands. Around the lake grow reeds and bulrushes and sedge and rushes. The birds that are the Meleagrides are here, and nowhere else, unless they are brought out from here. To this lake is the name Kephisias, and to the gulf Kotes. And there are between the Heraclean pillars and the Hermian cape. From the Hermian cape great nets are stretched, indeed from Libya toward Europe, not projecting above the sea but the waves wash over them. The net is stretched to the other cape of Europe that is opposite; to this cape is the name Sacred promontory. From the Hermian cape there is a river, Anides; and this flows into a great lake. After Anides (then) there is another great river, Lixos, and a city of the Phoenicians, Lixos, and another city of the Libyans is across the river and a harbor. After Lixos is the Crabis river and a harbor and a city of the Phoenicians named Thymiateria. From Thymiateria […] to the Soloen cape, or it reaches furthest into the sea. All this region of Libya is most renowned and most sacred. Upon the promontory of the cape there is a great altar, of […], Poseidon. In the altar are engraved men, lions, dolphins; they say that Daedalus made them. From the Soloen cape there is a river, to which is the name Xion. Around this river dwell sacred Ethiopians. Near these things there is an island, to which is the name Kerne. The sailing from the Heraclean pillars to the Hermian cape is two days. From the Hermian cape to the Soloen cape the sailing is three days. From Soloen to Kerne the sailing is seven days. The whole of this sailing is from the Heraclean pillars to the island of Kerne twelve days.</p>
+<p>Beyond the island of Kerne it is no longer navigable because of the shallowness of the sea and mud and seaweed. The seaweed is in width like a construction and on top sharp, so as to prick. The merchants are Phoenicians; and once they have arrived at the island of Kerne, they moor their round ships, having made tents for themselves on Kerne; and having unloaded the cargo, they transport it themselves in small boats to the mainland. There are Ethiopians by the mainland. These Ethiopians are there, toward whom they are arranged. They trade for skins of deer and lions and leopards and skins of elephants and teeth, and of the domestic livestock. The Ethiopians use ornaments […] of dots, and bowls from the ivory of the elephant; and their women use ornaments of ivory of the elephant; they also use ivory ornaments for the horses. These Ethiopians are the largest of all men whom we know, larger than four cubits; and some of them are even five cubits; and they are bearded and long-haired, and these are the most beautiful of all men. And he rules them who is the largest. There are also horsemen and javelin-throwers and archers, and they use projectiles that have been heated. The Phoenician merchants bring in to them perfume, Egyptian stone, carved gemstones, Attic pottery and vessels; for the molded things are valuable among the Kushites at the festival. These Ethiopians are meat-eaters, milk-drinkers, and they make much wine from vines; and the Phoenicians carry that same wine away. There is also for them a great city, to which the Phoenician merchants sail in. Some say that these Ethiopians dwell continuously from here to Egypt, and that this sea is continuous, and the coast is Libya.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="113" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:4">
+<head>DIAFRAGM</head>
+<p>through the sea from Europe to Asia, approximately straight and direct.</p>
+<p>The diaphragm begins from Euripus which is by Chalcis and is to Geraiston stadia [missing].</p>
+<p>From Geraiston to Paionion of Andros stadia 80.</p>
+<p>From Andros to the Aulon stadia 200.</p>
+<p>Of the Aulon, the crossing to Tenos stadia 12.</p>
+<p>Of that island, to the cape which is by Rhenaea stadia 79.</p>
+<p>And of the crossing to Rhenaea stadia 100.</p>
+<p>Of that Rhenaea and of the crossing to Mykonos stadia 100.</p>
+<p>From Mykonos, the crossing to the Melantian rocks, slightly less than a proaristidion, 100 stadia.</p>
+<p>From the Melantian rocks, the sailing to Ikaros is a proaristidion.</p>
+<p>Of that Ikaros, stadia 9 on its length.</p>
+<p>From Ikaros, the sailing to Samos is a proaristidion.</p>
+<p>Of that Samos, stadia 200.</p>
+<p>From Samos to Mykale, of the crossing stadia 600 (16?).</p>
+<p>The whole, if they sail from Samos by the shortest route, 1290 stadia, not adding the sailing.</p>
+</div>
+<div type="textpart" subtype="section" n="113a" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:4">
+<head>113. Another straight crossing in a direct line.</head>
+<p>as far as Cythera stadia 30 (130?).</p>
+<p>Of those Cythera the length is stadia 100 (200?).</p>
+<p>To Aegilia the sailing is a proaristidion.</p>
+<p>Of Crete itself the length is stadia 255 (155?).</p>
+<p>From Crete to Carpathos stadia 100 (500?).</p>
+<p>Of that Carpathos the length is stadia 100 (90?).</p>
+<p>There is of the crossing the crossing stadia 560.</p>
+</div>
+<div type="textpart" subtype="section" n="114" xml:base="urn:cts:greekLit:tlg0065.tlg001.kit-eng1:4">
+<head>SIZES OF ISLANDS.</head>
+<p>Greatest is Sardinia. Second Sicily. Third Crete. Fourth Cyprus. Fifth Euboea. Sixth Kyros. Seventh Lesbos. Eighth Rhodes. Ninth Chios. Tenth Samos. Eleventh Corfu. Twelfth Kasos. Thirteenth Cephalonia. Fourteenth Naxos. Fifteenth Kos. Sixteenth Zakynthos. Seventeenth Lemnos. Eighteenth Aegina. Nineteenth Imbros. Twentieth Thasos.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

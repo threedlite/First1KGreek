@@ -1,0 +1,951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>7 works (development)</title>
+<author>Eusebius of Caesarea</author>
+<editor role="translator">translate_kit 1.3.0 (bc6093c-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2018.tlg007.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 195,663 source words in 874 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="195663"/><measure type="passages" quantity="874"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="mul">Eusebius Werke</title>
+            <author>Eusebius</author>
+            <editor>Erich Klostermann</editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>J. C. Hinrichs</publisher>
+              <date>1906</date>
+            </imprint>
+            <biblScope unit="volume">4</biblScope>
+          </monogr>                        
+          <ref target="https://archive.org/details/eusebiuswerke04euse/page/n35/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2018.tlg007.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2018.tlg007.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 83a88b3a33d0a448b48822772c25fb8ea868dd7f174334a2e96c13261d5588ed, fetched 2026-12-01; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+          <p>This pointer pattern extracts book, chapter and section.</p>
+        </cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts book and chapter.</p>
+        </cRefPattern>
+        <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts book.</p>
+        </cRefPattern>
+      </refsDecl>
+      
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (bc6093c-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (bc6093c-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units f32e1bc373bd2bc0, chunks 55a9d964505b3553, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1">
+<div n="urn:cts:greekLit:tlg2018.tlg007.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1">
+<div type="textpart" subtype="chapter" n="Pin" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.Pin">
+<p>Discourse 1.</p>
+<p>⟨a from where Marcellus began he wrote this composition.</p>
+<p>b that he did not examine the divine scriptures accurately.</p>
+<p>c Marcellus concerning the proverbs among the Greeks.</p>
+<p>d that he slandered both the ecclesiastical teaching and those presiding over it.〉</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>The premise of his writing became a half-brotherhood, and the cause of this was zeal and envy, which indeed have precipitated countless others into the extremes of evils; for zeal and envy from the beginning wrought fratricide. Having set out from there, the man, having written this one and only composition as if he had gained nothing, immediately beginning from his own hearth he purposed to war against the holy ministers of God, neglecting to speak and write toward the great and numerous crowd of heretics defiling his own country, which indeed he ought most of all to have done (if there were present with him the power of a saving word), driving away the enemies of the church of God of the nation of the Galatians as if he were a good shepherd driving away some wolves and wild beasts.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But he, as if beholding his own country full of some peninsula of creeping venom-shooters, having risen up against the ministers of God without cause and in vain, let loose his anger. And against these not those who happen to be, but those who by the grace of God are most fitting to all in both life and philosophical conduct; 〈and not only to those living〉, but also to those who have fallen asleep in Christ; and among these those whose reputation for the virtue of piety and the practice of divine words is, as it were, heard throughout the whole inhabited world. And of these same people he did not make evil mention once, but many times and in various ways, having made slanders and calumnies against them without restraint.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Now moreover he has used curses against them, such as women in a quarrel, being reviled and insulted by those who had done him no harm. Therefore also, beyond what is necessary, the writing fell to him into a long and immoderate length, as if the whole were nearly composed of ten thousand single discourses.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>It is therefore fitting that, having sharpened a slanderous tongue against the holy ministers of God and having exercised himself in these things in an irreverent and fearless manner, proceeding further he advanced to the most preeminent of all, subjecting the only-begotten and beloved Son of God to such impious blasphemies, the like of which it is better to hear a little later as being spoken by him, and not by me.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>By the presentation of his own words, I shall for now stand in opposition and overthrow of them without bringing forward long speeches, since neither are the men blasphemed by him some unknown and obscure persons, but are known to all even while remaining silent,</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>nor is the blasphemy against Christ of God something contested and unknown, as if it had need of some greater and more rational diligence for its refutation; thus, to all those who have shared in the ecclesiastical grace, both small and great together, having been spoken only once, the emptiness of this stranger [and] theologian has become manifest. Therefore I shall use only brief notes, giving body to the discourse by connection and order, indicating only the irrationality of the things brought forward.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But before proceeding to his utterances, I would necessarily advise those who encounter the writing of the man, especially if some should be Galatians, not to forget the divine voice of Paul the apostle, who, writing to those Galatians, exhorts them not to be turned away "from him who called you in the grace of Christ to another gospel" ("for there is no other," as he himself said, "unless some are disturbing you and wishing to pervert the gospel of Christ"),</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>and to pay necessary attention to that same point, by which also the so great an apostle, restraining himself, added for the silencing of those attempting to distort men, saying "but even if we or an angel from heaven should preach to you contrary to what we preached to you, let him be accursed."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Which, having taken it up again, he says a second time, "as we have said before and now I say again, if anyone preaches to you contrary to what you received, let him be accursed." But what was this, contrary to which there was not to be preached another gospel, unless it was in any case that very thing which the Savior has written having spoken to his disciples whom he is delivering, "having gone, make disciples of all the nations, baptizing them into the name of the Father and of the Son and of the Holy Spirit"?</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>For this grace of the knowledge of the Holy Trinity he alone has granted to us through the mystical rebirth, having ministered this to neither Moses nor any of the prophets for the former people; for it was fitting for the Son of God alone to preach the paternal entirety to men for the sake of grace, since "the law was given through Moses," but through "Jesus Christ" alone, as through a "only-begotten son" [Jesus], "grace and truth" came to be.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Hence it is right that, in the pedagogical manner, he delivered to the former people who were infants "elements of the beginning of those of God" "of words," making them inexperienced of the error of polytheism and knowing how to proclaim one God alone. But the saving grace, providing for us a certain super-cosmic and angelic knowledge, was uncovering the mystery that had been kept silent long ago for the former people, proclaiming the God who is beyond all things, known to men of old, to be both God and Father of the only-begotten Son, and granting the power of the Holy Spirit through the Son to those who are worthy.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>From this, in a way, the church of God, having received the holy and blessed and mystical triad of Father and Son and Holy Spirit for a saving hope through the rebirth in Christ, preserves it. And this was the gospel, which it is not permitted to change into another gospel, which is not other; the great apostle still testifies here to the Galatians, crying out through the epistle to them "even if we or an angel from heaven should preach to you something other than what you received, let him be accursed" (Gal 1:8). Far off, as is likely, neither bishops nor rulers nor teachers ought to pay attention, if any of them, distorting, should pervert the true word of the faith.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Who then was this [one] who taught to know God the Father and handed over to recognize the Son of God and participated in aspiring toward the Holy Spirit? These things would be the marks of Christians alone, thus in some way the holy church of God being distinguished from the Jewish manner.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>For just as that [one] rejected the polytheistic and Greek error by the confession of one God, so also the exceptional knowledge of the church concerning the Son adds something better and more [something], teaching to know the same God Father of an only-begotten Son, the Son being truly a son and living and existing. "For as the Father has life in himself (so also he gave to the Son to have life in himself" (John 5:26)), the only-begotten of God was teaching, saying this himself,</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>so that both the Father may be truly Father (not becoming so in some way only as far as a voice, nor having possessed the appellation falsely; but in truth and in deed the father of an only-begotten son) and the Son truly Son. But he who assumes the Son to be a bare word and testifies to be only a word and many times says this same thing as if he were nothing other than a womb, remaining within in the resting Father but active in creating the creation, similarly to our [word] which rests in silence but is active in sounds, it would be evident to some Jewish and human coinciding mindset that he denies the true Son of God.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>For if indeed someone were to ask a Jew, if God has a Word, he would in any case say: since [and a Word] and more Words he has, all Jews would confess this. But that he also has a Son, having been asked, he would no longer confess.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But if someone not among the Jews but among the bishops were to introduce this opinion, giving only the Word himself as being united to God and this to be eternal and unbegotten, being one and the same as God, while being different in names of father and son but being one in essence and hypostasis, how would it not become evident that he is imitating Sabellius, and has been alienated from both the knowledge and grace in Christ? For he does not seek nor doubt nor ask &lt;them. If the only-begotten son of God was and had been before, the rule of the church would permit it; but with a confessed and unquestionable faith, with much confidence and boldness he teaches to confess God to be the father of the only-begotten son, and neither to think the father to be the son nor the son to be the father; but to revere the one as unbegotten and eternal and without beginning and first and only father, and to believe the other to have been begotten from the father and to have come into existence and to be the only only-begotten son, and to know him as God as being truly the son of God.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>If therefore someone should appear opposing these things, and should define a word of God in this manner as is done among men, &lt;how could he not be refuted&gt;, not thinking nor considering that nothing mortal nor human ought to be attributed to God, who is beyond all things, nor indeed anything of those things which ascend into our conception, even if the divine scriptures, guiding those who encounter them as if they were children, speak more humanly about him, surrounding him with hands and feet and eyes and voices and words and a mouth and a face and ten thousand other such things; which indeed it is fitting to transfer toward god-befitting conceptions, imagining that nothing mortal nor human is in God; for "God is spirit, and those worshipping him must worship in spirit and truth," the Savior himself taught.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But if spirit, it is evident that it is divine, superior to every sensible and composite body, so as to have neither a sensible word, sounding from a tongue and heard by mortals through utterance, nor a tongue nor a voice nor a face nor &lt;anything&gt; else compared to mortal and human reasoning.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>For if something else, "which eye has not seen nor ear has heard, nor has it ascended into the heart of man," is such as "the things which God has prepared for those who love him," the divine apostle taught, the giver of all these things himself would be more ineffable than these all, as it would be much more true to say in the theology concerning him that eye has not seen nor ear has heard nor has the knowledge of the apprehension concerning him ascended "into the heart of men."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>The same word would be so also concerning the generation of the son. Of these things the Savior himself would worthily become a hierophant for us, thus asserting "all things were delivered to me by my father, and no one knows the son except the father, nor does anyone know the father except the son."</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>For if indeed someone were to contradict these things, and not the son, to whom the father delivered all things, he would dare to say that he is subordinate, and he would define the word itself as being only similar to that among men, sometimes resting in God similarly to the one among us who is silent, and sometimes acting similarly to the one among us who sounds forth in speaking; then this same person, at some time not even four hundred years ago, would say (I know not how) that he had taken flesh and through it had completed the economy according to man, and then had become the son of God and had come to be Jesus Christ, being proclaimed both king and image "of the invisible God," and firstborn "of all creation," not having been shown to be prior at any time; then, upon the same absurdity, not even from the time he supposed, giving to Christ the life and kingdom into infinity and eternity, he would bring neither a fitting end for him nor such as for those who through him shall be made worthy of the promises which the savior himself has promised, promising eternal life and incorruption and immortality and the kingdom of the heavens to those who love him;</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>furthermore, according to the expected hope of these things, he would say that for all others everything of the kingdom shall endure into an unending age, but for Christ alone a deprivation of all these things shall happen, the kingdom having been ceased for him, and the flesh which he took having been left desolate, while he, the word existing in God, being separated from the body (even if this be immortal and incorruptible), would be joined to God, so as to become again one and the same with God as he was also before; what would be lacking in this for an excess of impiety?</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Therefore, for these things, the testimony of the apostolic distinction is necessary, having said "even if an angel from heaven should preach a gospel contrary to that which you received, let him be anathema." It is fitting for me to marvel when contemplating the apostolic mind. For as if decreeing for the future to those Galatians the precisely defined theology of the Savior, he writes there at the beginning of the epistle to them, in a manner newer than what is customary, thus: "Paul apostle, not from men nor through man but through Jesus Christ."</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Indeed, one would not find him writing thus to others; for it is likely that there were no others to whom he wrote concerning the faith in the same way. For since they supposed Christ to be a mere man, he applied the correction, not teaching as a man at the beginning of the epistle; and proceeding, he said to the same people that "my gospel, which was preached to you, is not according to man, nor did I receive it from man nor was I taught it, but through a revelation of Jesus Christ." Through these things, again, it is set forth that Jesus Christ was not a man.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But what was he, if not a man? Proceeding again, he clarifies, saying "but when it pleased God, who appointed me from my mother's womb, to reveal his Son in me." You see how clearly he proclaimed the Savior as the son of God. And for this reason, God.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>And that he knew him to be the son of God even before the incarnate presence, he sets forth most clearly, choosing in the same epistle to the Galatians "but when the fullness of time had come, God sent forth his Son, having become from a woman." Therefore, not now, but before he became from a woman, the Father sent him being and existing as a son; so that he who was long ago the son of God might become the son of man, having become "from a woman."</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>But he also teaches that he became a mediator of the law of Moses, distinguishing the matter of the mediation through which he says "what then? the law was laid down because of the transgressions, until the seed to whom it was promised should come, having been ordained by angels in the hand of a mediator. And the mediator of one is not, but God is one." You hear how in these things the apostle taught the Galatians to know one God from that one, and one mediator of God and angels.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Which indeed he also made clear in other places, saying "for there is one God; one also is the mediator of God and men, the man Jesus Christ." But while at times he named him a mediator "of God and men," it is fitting that he called him a man because of the incarnation; but when he introduced the same one not as a mediator of God and men, but of God and angels, he no longer named him a man, but says only a mediator, having said that the law was ordained "by angels in the hand of a mediator,"</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>necessarily clarifying the name of the mediator by a division in saying "and the mediator of one is not, but God is one." Therefore neither would God be the mediator (for of whom would he even become a mediator?) nor would the mediator himself be God; for "the mediator of one is not."</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Therefore he stood as a middle between two. Between which of these, he clarifies, naming angels and God; being in the middle of whom, he says that the son of God took the law in his own hand from the father, but it was ordained "by angels" to the first people. Therefore from that one the son was mediator both of God and angels, before he became "mediator of God and men."</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>And he was not as a bare word of God, without substance, being one and the same as God (for he would not be a mediator in such a way); but he was and had been before as "only-begotten son full of grace and truth." And he was mediating for the father providing the law "through angels" to men. This, therefore, teaching to those ignorant and unlearned in the theology of the son of God, the apostle was sealing by saying "and the mediator of one is not." For the mediator does not have a nature to be defined by one.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Wherefore this one is not of one, but is necessarily middle between two, being neither of those of whom he happens to be middle; so that he is neither the god over all nor one of the angels, but middle and mediator of these, when he mediates for the father and the angels; just as again, when he becomes "mediator of God and men," being middle of each order he is neither of those of whom he is mediator, neither being himself the one and only god nor likewise a man like the remaining men.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>What then, if nothing of these, but the only-begotten son of God, now having become mediator of men and God, but long ago in the time of Moses being mediator of God and angels? And I write these things to them, handing them over thus as the great apostle says "the law given through angels in the hand of a mediator.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>And the mediator of one is not, and God is one." Therefore "one" is "God," and "one is the mediator" both of God and of all created beings, not having begun the saving mediation now, but also before his theophany among men, just as the discourse has demonstrated.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Since these things have been set forth briefly to those Galatians from the single epistle addressed to them, which provides both the mystery [and] rebirth of the saving faith "into the name of the father and of the son and of the holy spirit," and since in the divine writings the testimonies from the divine scriptures are sealed by unwritten tradition for the catholic church of God from the ends of the earth to the ends, it is time now also to examine the words of Marcellus and to promise the proofs of those things which have been announced to us, lest anyone should think that we are slandering the man.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.1">
+<p>Since my aim is to express the things spoken through brief statements, I shall not recount all the voices of the man, but I shall use only the concise ones, passing over the majority as if they were superfluous and repeating themselves. But before the proof of the things spoken, I think it necessary first to present to those who encounter them that he did not even accurately examine the available words of the divine readings, so that it may be known to those who still are ignorant of him what kind of person he was when he proceeded to the audacity of the things spoken.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>For immediately, when the prophet Zechariah, according to the times of the return having occurred from Babylon, mentions the great priest, namely the son of Josadak, who together with Zerubbabel led those who returned from Babylon, this brave and wonderful writer, having been ignorant of these things, places indeed the word of Zechariah through which he remembers Jesus, but having been cast far from the history, he says that he referred to Jesus the successor of Moses.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And again, when the apostle wrote in the epistle to the Galatians this manner "but the upper Jerusalem is free, which is our mother," he either overlooked it or did not understand or he deliberately distorts the word. I write "but our Jerusalem is above; for this one serves with her children."</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And again, when our Savior said to Peter "get behind me, Satan, you are a stumbling block to me, because you do not think the things of God but the things of men," not understanding how the word was spoken to the apostle and for what reason, he says that these were spoken to the devil. At the same time he places so many errors within one section, writing in this manner "that no name greater than Jesus of those named on the earth has come to be; the gospel testifies, where 'the angel' said to Mary 'do not fear, for you have found grace with God. And behold you will conceive in the womb and give birth to a son, and you shall call his name Jesus."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"this one shall be great, and the son of the Most High he shall be called"; it is also evident from the prophecy of Zechariah, having prophesied long ago concerning this name, for he says "the Lord 'showed' to 'me' Jesus the great priest, standing before the face of an angel of the Lord. And the devil stood at his right hand to oppose him. And the Lord said to the devil: may the Lord rebuke you, who has chosen Jerusalem."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"for when did he rebuke him? when he joined with his own word the man loved by him. 'the one who has chosen' he says 'Jerusalem,' obviously this one of ours, concerning which the apostle says 'but our Jerusalem is above; for this one serves with her children'."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"for at that time in the great Jerusalem of it, that is, in our church, having become, he rebuked the devil according to the prophecy saying 'get behind me, Satan, because you are a stumbling block to me'. This therefore is the great priest, whose type the Jesus of that time preserved."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"for it was not possible for that one to be called a great priest, although he had become glorious in all things, if Moses had not been named great (for Moses was not yet great, since he heard God as a servant and God was named by him the God of Pharaoh) |"</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"But if anyone thinks that Jesus was called great because he himself was deemed worthy to lead the people into the holy land and performed many other wonderful things, let him know also that for this reason the greatness spoken of concerning Jesus did not differ so much by a matter of the type, but by the fact that a little later he was going to lead his own people into this great Jerusalem." You see how much he was ignorant of, having been led astray from the history, and not having been able to understand the Jesus revealed by the prophet Zechariah.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>For the one was the son of Jozadak, of the tribe of Levites, having assumed the high priesthood from the lineage of Aaron, because of which he also happened to be a great priest, just as the prophet teaches saying "and the Lord showed me Jesus the great priest."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>But the successor of Moses [indeed a son], who was leading the people into the land of the promise and having done many other wonderful things, happened to be [indeed the son] of Nun, of the tribe of Ephraim, having nothing in common with the priesthood. How then could he, who has so far slipped from the obvious word and being ignorant of the plain history, be worthy for the teaching of the highest theology? And concerning Peter it is likewise necessary to understand why "get behind me" was said to him,</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>and what is the interpretation of the name of Satan, and why also he called him a "stumbling block," and how almost at one and the same time both "you are blessed, Simon bar Jonah" and "get behind me, Satan" were spoken to him,</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>and what is the meaning of "to go behind" [and] of the Savior (for he himself clarified this by joining immediately after "if anyone wishes to come behind me, let him deny himself and take up his cross, and let him follow me"; which indeed Peter himself performed in deed a little later, having been perfected by martyrdom),</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>but it is also necessary to seek on what grounds he blessed him and on what grounds he rebuked him; but he, not having attended to any of these things, claimed that these were spoken to the devil, contrary to the scripture.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>Did he therefore ignore this alone? Did he not also, proceeding further, having remembered the resurrection of our Savior, and later wishing to show that even before him in the prophetic times someone is brought forth having been raised from the dead, stumble again here, saying first that Elisha the prophet raised [one] from the dead; having ignored that even before Elisha, Elijah the great raised the son of the widow who had died, as is to be learned from the third book of Kings?</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And he seems to ignore this also, because of which he writes these things thus: "the apostle says that he is not only the firstborn of the 'new creation,' but also the firstborn 'from the dead,' for no other reason, it seems to me, but so that through the firstborn 'of the dead,' as it has also been said 'firstborn of all creation,' it might be possible to be known." For our Lord Jesus Christ was not the first to rise from the dead; but he who rose through Elisha the prophet rose earlier, and Lazarus rose before his resurrection, and in the time of the passion "many bodies of those who had fallen asleep" rose.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And this, it seems to me, Marcellus has placed without consideration, I speak of the "many bodies of the sleeping saints" having been raised before him. For he did not attend to the whole of the gospel writing teaching that "after his &lt;raising&gt;" the bodies of the saints were raised.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>You would find him stumbling also in the exposition of the apostolic statement. For the divine apostle, writing to the Romans, says these things: "set apart for the gospel of God, which he promised beforehand through his prophets in holy scriptures concerning his son, who was descended from the seed of David according to the flesh, appointed son of God in power according to the spirit of holiness."</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>But he—I do not know with what mindset—distorts the apostolic word here also. Instead of "appointed," he made it "predestined," so that he might be similar to those predestined "according to foreknowledge."</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>He says therefore according to the word thus: "Just as the almighty God predestined the church long ago, so also the economy of Christ according to the flesh, through whom he predestined the race of the god-fearing to be called 'to adoption,' having first established it in his own mind. For this reason the apostle clearly speaks beforehand by the holy spirit 'of the predestined son of God,' saying." And again he says in other places: "This is he concerning whom Paul spoke 'of the predestined son of God'."</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And here he corrupted not only the apostolic word, but also the very thought of it by the addition of that which is before the purpose. Doing things similar to these, while the psalmody contains "from the womb before the morning star I brought you forth," he has also here used an addition that is in no way acceptable, so as to be blamed by the one who does not claim the same as he.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>Listen therefore how he writes, saying: "For this reason it seems good to me now to pass over those things about which I have not previously passed over."</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"For most of the things written by him have become clear to us from those already mentioned. He says 'from the womb before the morning star I brought you forth'; for he certainly thought that the stolen purpose would coincide with the opinion of the heresy. Therefore, having extracted the most important part of the composition, he wished to signify his ancient rebirth." And since in these things he stretched himself strongly, blaming the one who wrote correctly concerning his own error, while saying nothing himself, he hands over to those who encounter it the testimony of the same reading.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>Proceeding further, the same man introduces the Savior saying "I am the day," claiming thus: "for since there was darkness previously because of the ignorance of godliness, and the day was about to appear (for 'I' he says 'am the day'), it is reasonable that he names the morning star."</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And in another place he says: "since after the assumption of the flesh Christ and Jesus are proclaimed, as well as life and way and day." And again proceeding, he places the words of the apostle: "but our Jerusalem is the one above."</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And why must I prolong this, since it is available for the one wishing to gather similar things from the spoken words out of the whole composition and to oversee the simplicity of the man. From this simplicity he will hear him calling Solomon the prophet many times and naming the Proverbs a prophecy;</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>just as in those things where he says "for this reason the most holy prophet Solomon said 'to receive turns of words,' and again 'sayings of wise men and riddles,'" he names the proverb a prophecy, and again "therefore it seems to me that this wisest prophet has spoken the first words of prophecy proverbially."</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>And second and third and many times, as I have said, he does this, being ignorant that "there are divisions of gifts" even if it is "the same spirit," and to one "is given a word of wisdom" according to the apostle. "To another a word of knowledge according to the same spirit, to another faith in the same spirit, to another prophecy." Therefore Solomon, having received the gift of wisdom, has been testified to;</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>"for the Lord gave wisdom to Solomon," as the scripture says. "And he was made wise above all men"; nor did he possess a prophetic life nor the character of prophecy, which is known from the "the Lord says this" and those of a similar kind, through the words he manifests as his own.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>But he, having seen none of these things, as if granting something to the man, calls him a prophet, not understanding that the prophets "went about in hair shirts, in goatskins, wanting. Afflicted, ill-treated." And he says that the Proverbs of him are a prophecy, [if] nowhere does the divine scripture teach this, while he the wisest, together with the divine spirit, having given to this book the name PROVERBS, and to the other ECCLESIASTES and to the third SONG OF SONGS,</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.2">
+<p>nor does he disregard the divine, nor apply a human reasoning to these utterances. Rather, he attempts to interpret his own divinely-inspired scripture through Greek examples. He has not listened to Paul the apostle saying "but we received not the spirit of the world but the spirit which is from God, that we might know the things granted to us by God; and we speak not in words taught by human wisdom, but in those taught by the holy spirit, comparing spiritual things ‹to spiritual things›. But a psychic man does not receive the things of the spirit of God; for it is foolishness to him. And he is unable to know, because he is judged spiritually." And having been ignorant of these things, the noble man attempts to set forth for us the meaning of the divine Proverbs from Greek readings, writing this manner to them in these words:</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>"For nothing is absurd, I think, in my having reminded you briefly of some proverbs from without. BUT SHE HAS DIED; SHE TEACHES LETTERS." This</p>
+<p>proverb, regarding the appearance of the letter, someone might assume it was said according to those who teach letters; since indeed another among them said "you were teaching letters, and I was attending." But that it is not so was stated by those who wrote the memoirs; rather, since the Sicilians, they say, having conquered the Athenians in war, saved only those who were pursuing education, bringing their teachers to the children, and were killing all the others, some of them having fled and returned and being asked by Athenians about certain things differing from them, they said that he had spoken BUT SHE HAS DIED; SHE TEACHES LETTERS.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>And what about THE GOAT THE KNIFE? Someone might assume [it was said], so that I may place first the things said concerning it, in some way because the goat being sacrificed looks toward the knife the proverb is said. But the ancients certainly did not say this; for the thing spoken would not have been a proverb, if indeed it were thus (for this was inconsistent with what is apparent to be the meaning), but they say that this is said concerning those who bring evils upon themselves. For they say that a Median woman in Corinth, having killed children, hid the knife there; but the Corinthians, bringing a black goat given to them according to an oracle, were at a loss for a knife, and the goat, scratching with its foot, found the knife of the Median woman and was sacrificed by it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>And what does SALT OF OAK mean? Someone says: for it is not possible from the readily available to recognize the proverb. The ancients, as they said, before the farming of grain, eating acorns, since this fruit was later found to be as they thought, directing their mind toward that and rejoicing in the change, they were saying SALT OF OAK; and they said that this was the proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>Again, concerning other proverbs spoken by most of the wise among them in many and diverse books, what have those who chose to interpret the proverbs written about it, which it is necessary in the present work to mention, * * * but so that we may examine Asterion, and whether he, knowing accurately the distinction of the proverb from external studies, yet having feigned ignorance in the present work, so that his own will might seem to be plausibly constructed through the use of the proverbial expression. It is GLAUCOS' ART. The external wise men, having mentioned this proverb, explained it differently. |</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>For one of them said that a certain Glaucos, having become an expert in a certain art † which was most wonderful among many, perished together with it by sea, without anyone yet having heard of it. Another, testifying to the utmost experience of music in Glaucos, says that the bronze discs constructed by him were four, so that a certain care of the striking might produce the harmony of the sounds; and from this the proverb is said to have arisen.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>And another says that there is dedicated among the Alyattic offerings a wonderful crater and a stand for a crater, the work of Glaucos of Chios. Another says that Glaucos himself dedicated to Delphi a bronze tripod, having constructed it in such a way that when it was struck thickly, both the legs on which it stood, and the surrounding upper part, and the crown upon the cauldron, and the rods placed through the middle, would sound with the voice of a lyre. And again another says that the proverb was spoken because some Glaucos was thought to have produced something greater.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>You see how the difficulty of the proverb is shown also through this, through the fact that those wishing to explain this proverb do not agree even upon its interpretation. Thus it seems that the matter of the proverb is something difficult to find even among those outside. Therefore, one of the wise men among them, having gathered together the proverbs spoken by many and in different ways, wrote six books on them, two of the metrical ones, and four of the non-metrical ones.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>These proverbs, it seems to me, were named so by those outside for no other reason, but because, having encountered the Proverbs of the wisest Solomon and knowing through them that nothing is to be learned clearly from what is spoken in them out of the readily available, they themselves, wishing to emulate the prophetic writing, wrote in the same manner as that one. Then, as they were unable to devise any other name more appropriate than that one, they named these proverbs.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>Through such juxtapositions Marcellus attempts to teach the church of God to consider the divinely inspired writings. I have set forth all this long and tasteless superfluity wishing to show his folly of excessive and untimely ambition, which the man has used, in the case of the Greek discourses ostentatiously, and in the case of the divine things forgetfully.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>For he would never have fallen into such nonsense if he had remembered the apostolic instructions, through which it is exhorted that we should "speak not in words taught by human wisdom, but in those taught by the spirit, comparing spiritual things to spiritual people, the things granted to us by God."</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>nor did he perceive how it was said that "the natural man does not receive the things of the spirit of God, for they are foolishness to him, and he is not able to know them, because they are judged spiritually." Having been ignorant of these things, he imagined that the wise men of the Greeks had possessed knowledge of the wisdom granted by God to Solomon, and knowing this, they desired to imitate the prophetic writing, as he himself says.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>And how were the natural men able to know the divine things and to imitate them, not knowing how to compare "spiritual things to spiritual people," the divine apostle having declared that the natural man does not receive the things of the spirit of God? And the same having said that the natural man is not able to know the spiritual things, "because they are judged spiritually," the noble man, contradicting the apostle, claims that those who made the Greek proverbs wrote in the same manner as Solomon.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>Thus he says regarding the wording: "since, having encountered the Proverbs of the wisest Solomon and knowing through them that nothing is to be learned clearly from the readily available [text] of the things spoken in them, they themselves, having desired to imitate the prophetic writing, wrote in the same manner as he." Consider also in another way from the citations themselves how far he strayed from the truth, saying that those among the Greeks wrote in the same manner as Solomon.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>For Solomon, being moved by a God-given wisdom, set forth all his writing in a discourse of piety for the benefit and salvation of souls; but for the exercise of the intellect of those who encounter it, he used obscure problems and turns of speech and sounds brought forward through riddles. And this is witnessed at the beginning of the book, saying "for having heard these, the wise will become wiser, and he who has understanding will acquire governance, and will understand the parable of obscure words, and the sayings of the wise and riddles,"</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>and again "to receive turnings of words." These things, indeed, being thus, are easy to learn from those things brought forward in the book, since they cannot be understood unless we pass from the ready-at-hand word to the mind contemplated from it; for example is the "to the bee there were three daughters loved with love, and these three did not add to her. And the fourth was not satisfied to say enough,"</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>and "wisdom built for herself a house, and she raised seven pillars; she slaughtered her own sacrifices, she mixed in a bowl her own wine," and as many other things similar to these, which cannot be understood otherwise, neither ready-at-hand nor from some history, unless by sole metaphor and inversion of the word. But the proverbs of the Greeks that have been set forth have taken their beginnings from certain histories.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>For "SHE HAS DIED SHE TEACHES LETTERS" was examined through this history, he says, and through another again, a certain kind of action having happened, "THE GOAT THE SWORD" is said; and "SALT OF OAK" likewise, because those eating acorns once ceased from such food. But if even a certain Glaucus, having become skilled in some art, was remembered differently by those who disagreed afterward in the discourse concerning him, what does this have to do with the divinely-inspired Proverbs? For not like the Greek proverbs do these also admit their solution from some history. Therefore, ignorantly and without experience of the contemplation of the divine scriptures, and also contrary to the apostle, Marcellus declared that the wise men of the Greeks, happening upon the Proverbs of Solomon, learned and desired the prophetic letter and wrote in the same manner as that one.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.3">
+<p>These things having been said to us for the proof of the manner in which the man has failed even with respect to the divine scriptures, the time now calls to examine also the unhealthy opinion of his faith, as, believing contrary to the ecclesiastical teaching, he slandered both it and those presiding over it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>I shall set forth first by what means he attempts to contradict those who write correctly and ecclesiastically, slandering those who wrote, and constituting himself as a sole combatant in a struggle against all. For now he makes his contradiction against Asterion. Now against Eusebius the Great.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And afterwards he turns against Paulinus, the man of God, who is truly most blessed, a man honored as a presbyter of the church of the Antiochians, and having presided excellently over that of the Tyrians, and having shone forth so greatly in the episcopate that the church of the Antiochians was made as his own good.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>But even this man, having lived blessedly and having rested blessedly, long since having fallen asleep and nothing disturbing him, this marvelous writer mocks. And having passed from this one, he wars against Origen, long since he too having ceased from life. Then he campaigns against Narcissus, and pursues the other Eusebius, and together he annuls all the ecclesiastical fathers, pleasing no one more than himself alone.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>He writes therefore, mentioning all these poorly by name in this manner: "I shall begin, then, from the letter written by him to contradict each of those who have not written correctly. He has written that he believes in Father God Almighty, and in his only-begotten son God, our Lord Jesus Christ, and in the Holy Spirit; and he says that he has learned this manner of piety from the divine scriptures."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"I, however, whenever he says this, accept the things said very much, for this manner of piety is common to all of us, to believe in Father and Son and Holy Spirit; but whenever, not having contemplated the divine power, he calls the Father father and the Son son in a more human way for us through some artistic contemplation, I no longer praise such a contemplation as harmless."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"For through such a contemplation it happens that the heresy now being devised by them is increased, which I think is easy to demonstrate clearly from his own words. For he said that one must believe the Father to be truly father and the Son truly son and the Holy Spirit likewise."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Marcellus said these things to Asterius, not being pleased that one must confess the Father to be truly father and the Son truly son and the Holy Spirit likewise. Wherefore, following this, he attempts through longer discourse to dismantle the argument concerning these things. For he is unwilling to confess that Christ is truly a living and subordinate son, as it is plain and similar to human speech.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And since he said that this heresy is now being devised, it must be shown how, proceeding, he remembers Origen who existed long ago as agreeing with those now being slandered against him. But I, and many more men older than Origen with whom I have encountered ecclesiastical writings, and various letters of bishops and synods written long ago, through which one and the same character of faith is demonstrated.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Therefore he has not slandered correctly in saying that 〈this〉 heresy is now being devised by those being slandered. After these things, having proceeded a little, he speaks ill not only of Asterius, but also of the great Eusebius, under whose episcopate the most and clearest provinces and cities were transformed, speaking thus of this manner: "I shall remind you of the things which he himself has written, recommending himself to those who are badly written by Eusebius, so that you may know that he clearly departs from the former promise."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"For he has written in these words thus: 'for the main point of the letter is to bring the generation of the Son to the will of the Father, and not to declare the begetting of God to be a passion. Which the wisest of the fathers declared in their own compositions, having guarded against the impiety of the heretics, who fabricated some bodily and passive procreation of God, dogmatizing the emanations.'"</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And against these voices he makes a great contradiction following this, after which he joins together saying "so that Asterius, wishing to speak against Eusebius as having written badly, having remembered both the nature of father and the nature of [the] unbegotten, has become an accuser of himself. For it was much better to leave the depth of the meaning of Eusebius, as he himself has written, lying in brevity unexamined, than, having used such a contemplation, to bring the cunningness of the letter into the light."</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>and after other things he adds "now let us examine one certain thing spoken among those written by Asterius; for this man said: 'for the father is another, who begat from himself the only-begotten word and firstborn of all creation.' Having joined both, he has written only-begotten and firstborn, while there is much contradiction in the names of these things, as it is easy even for those most slow to learn to know."</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"for it is clear that the only-begotten, if he were truly only-begotten, can no longer be firstborn, and the firstborn by way of being ⟨firstborn〉 cannot be only-begotten." And in these things he accuses Asterius in vain; for the voices which call the son of God sometimes only-begotten son and sometimes firstborn of all creation happened to be not his but of the divine scripture.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Again he joins to these saying "but having abandoned the true knowledge, he has now exhibited to us a cunning contemplation. For not having from the divine scriptures the will to construct his own, he runs to the most wise fathers, as he thinks, claiming they are fathers; which the most wise of the fathers denied in their own compositions."</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"Asterius says that the fathers of himself have been denied as fathers and a dogma concerning God has been written from their own choice. For the name of dogma has the will and opinion of human beings."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"That this is so is sufficiently witnessed to us by the dogmatic art of the physicians, and the things called ⟨dogmas⟩ of the philosophers also witness; that those things which pleased the senate are still even now called dogmas of the senate, I think no one is ignorant of." And these things Marcellus, having forgotten the apostolic voice which says concerning the savior "having abolished the law of commandments by dogmas," was led to say, but he also blames the fact that one must follow the fathers, while the divine scripture says, ask your father and he will tell you;</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"your elders, and they will tell you; and do not remove eternal boundaries which your fathers set." Then, being indignant that he called Paulinus blessed, and at the same time again mentioning Eusebius poorly, he writes thus: "for having wished to speak in support of Eusebius, who wrote the letter poorly, having first not expanded it in a teacherly manner, he said, the dogma arranged the letter, for the writing was not for the church nor for those who are ignorant but for the blessed Paulinus, having called him blessed for this reason, that he had the same opinion as Asterius. Therefore, since we have learned from the most wise fathers of Asterius, I consider it consistent to say that he became a teacher both of Paulinus and of others."</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"for from the letter of Paulinus, that he also became the teacher of that man would become evident to us." And having said some other things, he again slanders the same man as not having received Origen correctly, saying thus: "Paulinus did not write these things imitating an evangelical teaching, but admitting that some are moved thus of themselves, and some are led in this manner from the readings of the aforementioned men."</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"then finally, as bringing a certain crown to the proof, he subscribed to his own letter from the sayings of Origen, as being more able to persuade than the evangelists and the apostles. And these sayings are these: it is time, having taken up again concerning the father and the son and the holy spirit, to examine a few of the things then left out; concerning the father, as being indivisible and unpartitioned, he becomes father of the son, not projecting him, as some think."</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"for if the son is a projection of the father and an offspring from him, such as are the offspring of living beings, it is necessary for both the one projecting and the one projected to be body."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Next, after the presentation of the voices of the Origenists, he brings forward, saying, "Origen wrote these things, not wishing to learn about the eternity of the Word from the holy prophets and apostles, but having given himself more, he dares in vain to narrate a second hypothesis of the Word." And against these things which were rightly spoken by Origen, concerning the fact that one must not assume the generation of the divinity of the Son to be something bodily and passive, he argues, most of all that he has given a hypostasis to the Son. And he brings forward Origen again, speaking badly, arguing against those things which were rightly written by him in these matters, "that Origen, writing such things, used his own dogmas, from which it is clear that he also overturns his own things many times. For in another place, whatever he says concerning God, it is inconsistent to mention. He writes thus:"</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"For God did not begin to be father being hindered, as the humans who become fathers are, by the not being able yet to be fathers. For if God is always perfect, and there is available to him the power to be father himself, and it is good for him to be father of such a son, &lt;why&gt; does he delay and deprive himself of the good and, as it is possible to say, from that out of which he is able to be father, is he not &lt;become father&gt;? The same, however, is to be said concerning the holy spirit."</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"How then, after Origen had written this also, did the blessed Paulinus, according to him, think it not dangerous to hide this, but to use for the construction of those things which seemed to himself correct against the opponents, the account of which I would not even say it is possible for Origen himself to have given?" In these things Marcellus, having said that Origen spoke contrary to himself, deceived himself, not being able to understand that through the former presentation he was indicating the incorporeal and impassible nature of the Father, but through the latter, that he had not generated the Son in time before all ages.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Again, together with other things concerning Origen, the same man writes these things: "Yet if it is necessary to speak the truth concerning Origen, this it is fitting to say, that having just departed from the lessons according to philosophy, and having preferred to converse with divine words before the accurate apprehension of the scriptures, because of the abundance and the prestige of the external education, having begun to write more quickly than was necessary, he was carried away by the words of philosophy [and] wrote some things not well through them. For it is evident that he still remembered the dogmas of Plato,"</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"and the difference of the principles with him, he wrote a book ON PRINCIPLES, and he placed this title upon the composition. The greatest evidence of this is that he did not make the beginning of the words from anywhere else but from the statements spoken by Plato; for he wrote beginning thus:"</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"those who have believed and have been persuaded, they would find this spoken thing thus said in the Gorgias of Plato." Nor, if it were brought forward, would he have brought a slander against Origen having said: those who have believed [or] also have been persuaded, and having joined next: that grace and truth have come "through Jesus Christ" and that Christ is the truth according to what was spoken by him: "I am the truth." For what fellowship could Plato ever have with these things?</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>No book ON PRINCIPLES of Plato is remembered, nor did Origen similarly think concerning principles as Plato, who saw one single ungenerated and without beginning and beyond all principle, and this to be the father of one only-begotten son, through whom all things came to be.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>But he, having also in these things proven Origen a liar, adds together with other things, saying: "For since Asterius said that the Word was begotten before the ages, the statement itself convicts him of lying; so that he failed not only in the matter, but also in the letter. For if 'before the age he established me' says the Proverb, how did he himself say that he was begotten before the ages? For it is one thing to have been established before the age, and another to have been begotten before the ages."</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Having said these things and adding others for the overthrow of the claim that the Son was begotten before the ages, he adds in these words: "I consider it fitting to add more proofs to those already spoken for those who encounter the saints, as if they had truly received the seeds and beginnings of this exposition, so that the choices of those who distort the things concerning faith may be even more clearly refuted. For indeed they abandoned the God who begot them, and they dug for themselves pits that are crushed."</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Having said such things and having reviled through these, he next attempts to show that the Son is not even an image of God, saying thus: "I consider it appropriate to speak briefly also concerning the image. For it is written: 'another is he who was begotten of him, who is the image of the invisible God.' For this reason Asterius mentions the image of the invisible God, so that he may teach that the God of the Word differs by as much as a man seems to differ from his own image."</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And having said some other things in between, he brings forward: "Is it not then evident that before the assumption of our body the Word in himself was not an image of the invisible God? For it is fitting for the image to be seen, so that through the image that which is currently unseen may be able to be seen." And he adds: "How then has Asterius written that the Word of God is an image of the invisible God? For the images of those of whom they are images are indicative even when those are absent, so that the absent one seems to appear through them."</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"But if it happens that the Word is also invisible while God is invisible, how can the Word in himself be an image of the invisible God, while he himself is invisible?" And proceeding further he reviles again, saying thus: "How then do those who are 'full of guile and cunning,' to speak apostolically, transfer the spoken word to its first creation, as they think, and these things of David having clearly spoken concerning his birth according to the flesh?"</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And stretching out a long discourse between these things, he brings forward: "What then will he say to these things? For I do not think that he has anything to say concerning this. Nor do I consider that he would clearly and openly confess to others that which he hides in his own mind, as it is clear that he learns from those things which he has written. For the Father who begat from himself the only-begotten Word and firstborn of all creation, he says, is another; alone the alone, perfect the perfect, king a king, lord a lord, god a god, an unvarying image of essence and will and glory and power. These spoken words clearly refute his wretched opinion concerning divinity."</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"For how can the Lord, having been begotten and [the] god, as he himself previously said, be able to be the image of god? For the image of god is one thing, and god is another. So that if he is an image, he is not lord nor god, but the image of a lord and a god; but if he is truly lord and god, the lord and [the] god can no longer be the image of a lord and a god."</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And he has spoken these things being utterly blind, not having considered how also the son can sometimes be called a living image of his own father, when he is most similar to the father. This therefore also the scripture teaches, saying "And Adam lived one hundred and thirty years, and begat in his own likeness and according to his image; and he called his name Seth".</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And concerning the divinity of the son the apostle teaches, saying "who being in the form of god deemed not it a spoil to be equal with god, but emptied himself", and again "who being the radiance of glory and the character of the substance". And in other places it has been said "for he is the radiance of eternal light, and a stainless mirror of the energy of god, and the image of his goodness".</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Again the apostle, saying "having put off the old man, and having put on the new which is being renewed unto knowledge according to the image of the creator", it is evident that he teaches not that the flesh is the image of god.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And having turned again to the bishops, Marcellus writes thus: "for indeed that which is according to Asterion does not grieve us so much, that he was led to write such things, but that even some of those who seem to be presiding over the church, having forgotten the apostolic tradition, and having preferred the things from outside the divine, dared both to write and to teach certain such things, which possess no less a delusion than that of the aforementioned."</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And with other things he adds: "for having come upon a letter of Narcissus the Neroniad presiding, which he wrote to a certain Christos and Euphronius and Eusebius, as the holy bishop had asked him whether, as Eusebius of Palestine says there are two substances, so he also might say, I knew from those things written that he answers believing there to be three substances." Having said these things, he passes from Narcissus to Eusebius, accusing him that he confesses the word of god to be god.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And he writes also these things concerning him: "for having dared to divide the word of god and to name the word another god, distinguished in substance and in power from the father, into what a blasphemy he has fallen is clearly easy to learn from the statements written by him."</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"he has written with these words thus: surely the image and that of which the image is are not conceived as one and the same, but rather two substances and two things and two powers, as there are also so many designations." And slandering these things as well, he adds saying: "how then did these not intend to teach and write the same things, having been turned to the worst path by those from outside, Eusebius having spoken similarly to Valentinus and Hermes, and Narcissus to Marcion and Plato?"</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>Next, he weaves together a long and absurdly endless discourse, claiming to have learned by hearing that Eusebius once spoke with someone in Laodicea, and he writes as one who has learned by hearing concerning the things of which he was not ignorant, and he adds, saying: "it is necessary to cry out to the Lord with both tears and mourning, 'we have sinned, we have been impious, we have committed lawlessness,' and we have done evil before you, and now, having changed our minds, we deem ourselves worthy to obtain philanthropy from you."</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"He was joining these things to himself, he was bringing these things forward to say because of the immeasurable goodness and philanthropy of God. However, it was inconsistent for the God who cares with philanthropy and justice to contradict one saying 'if an enemy reproached me, I would have borne it, and if he who hates me boasted against me, I would have hidden myself from him. But you, man of equal soul, are my leader and my companion; who for the same thing gave me sweet bonds, we walked in harmony in the house of God'."</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>"For it is evident to us, the ministers of Him, that we know from His own utterance, for 'behold' He said 'I will be with you all the days' of your life 'until the end of the age'. Then, in any case consistently, he would have brought forward subsequent sayings following the preceding ones. 'Let death come upon them, and let those living descend into Hades; for there is wickedness in their hearts'. For the scripture says that those who are in the darkness of impiety are to be swallowed down by Hades as dead; for they happened to be dead, even while seeming to live."</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And again next he accuses Eusebius of these things, as having spoken to the church when he was passing through Ancyra at that time, which things he says he learned by hearing. Concerning which, being indignant, he writes such things: "but while the apostle writes such things concerning the faith of the Galatians; Eusebius, transferring the apostolic thought, because of which the apostle for the aforementioned reason said 'my children whom I again am in travail for until Christ be formed in you', descended to the Galatians as if they did not have a right opinion concerning God."</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“For he truly labored with a certain sharp and bitter labor, because the Galatians were ignorant of piety, not honoring as that one did, nor speaking of two essences and things and powers and gods.” He preserves these things so that he may bitterly revile him who has spoken nothing more, as he himself writes, than the apostolic utterance. And now he admits that Eusebius speaks of two gods, as if he were theologizing the son of God together with the father; but proceeding in the following sections, as if having forgotten what he has accused him of here, he attempts to slander the same man as saying that Christ is a mere man.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>In the following sections, he appends to those things presented a certain great and long absurdity, weaving together for himself both things that are and things that are not, solely according to those who said "our lips are with us; who of us is lord"?</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>through which it is shown, as I said at the beginning of the composition, that he has leaped upon the scripture out of overflowing hatred and brother-hatred. And having moved on from these things, Asterion again dramatizes, extending a long narrative also about him, how he departs, and where and when and to whom. And having left this, he turns again to Paulinus, the man of God, writing these things to them in these words:</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“And to these words the father of this man, Paulinus, being persuaded, does not hesitate to speak and write the same things, sometimes saying that Christ is a second god and that this god has become more human, and sometimes defining him to be a creature. And that this is so, and that he once said to us, while passing through Ancyra, that Christ is a creature.”</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And again, while mythologizing, he says that he conversed with Paulinus. Then he slanders the blessed one as having spoken of many gods, and having left Paulinus, he occupies himself again with Eusebius, saying “Thus also Eusebius of Caesarea has written, and he himself having the same opinion concerning gods both for Paulinus and for those outside.”</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“For he has written not as if there were only one god, but as if the only true god were one. Whence, therefore, having learned this, Paulinus, the father of Asterius, thought that there were younger gods.” And in these things he accuses him of introducing the glories of gods, while he himself denies the divinity of the Son. And having set forth the words of Eusebius, he does 〈not〉 understand that it was not his voice teaching that the Father alone is the true god,</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>but that of our Savior who said “that they may know you, the only true god.” And with other things he adds, saying “for from where will they be able to show us from the divine speakers that one is unbegotten and one is begotten in such a way as they have believed him to be begotten, since neither prophets nor evangelists nor apostles have said this?”</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>If only, as if having recorded himself in contests to strike down all at once, he passes over to Narcissus and says “so that even if someone says, preparing first that there is a first god and a second, as Narcissus has written in those words”</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“(for neither does he who says ‘let us make man according to our image and according to our likeness’ concede that he himself and his Father are two, as we have heard in part from the testimony of the Lord and of the holy scriptures). If therefore Narcissus for this reason wishes to divide the word of the Father in power, let him know that the prophet who wrote as the god spoke ‘let us make man according to our image and according to our likeness,’ he himself wrote ‘and god made the man.’”</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>And having moved from Narcissus to Asterius, he writes these things “for Asterius declared in this respect alone that the Father and the Son are one and the same, according to which they agree in all things. For he said thus: and because of the exact agreement in all words and works ‘I and the Father are one.’” And again he seizes upon Eusebius, saying “for they wish the Savior to be a man; and it is evident from the things by which Eusebius has craftily turned the sayings of the apostle toward his own will.”</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“For as one wishing to give birth to the greatest blasphemy from some ancient song, ‘he poured out the evil’ according to the saying of the Savior ‘from his own treasure.’”</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“For wishing to show the Savior to be a man alone, thus he spoke, uncovering for us a mystery of the apostle which is most secret: therefore most clearly and the divine apostle, delivering to us the secret and mystical theology, cries out and has cried ‘one is the god,’ then after the one god he says ‘one mediator of god and men, man Christ Jesus.’”</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“25 If therefore he says that he is a man, attending only to the economy according to his flesh, in any case he agrees to that also, that there is not even hope in him. For ‘cursed’ the prophet Jeremiah said is ‘the man who puts his hope in man.’”</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>You see how wickedness blinds. Then indeed he himself, having testified to one confessing the son to be god, and having complained on this ground against one introducing the word of god as being god in essence and power, now he slanders the same person as saying that Christ is a mere man, obviously contradicting himself both in what he has said and in what he next brings forward speaking again about him: “but the aforementioned, having cared briefly for the holy prophets, as if sounding out some secret and hidden theology of the apostle, said ‘one god’; he said ‘one also is the mediator of god and men, man Christ Jesus.’”</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“5 | And he who wrote these things and is greatly arrogant in the remembering of the scriptures 60|29 did not consider that the most holy apostle who wrote this also wrote that ‘who while existing in the form of god deemed not the being equal to god a thing to be grasped, but emptied himself, taking the form of a servant, having become in the likeness of man and having been found in appearance as a man.’”</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“You see how (as if having foreseen by the spirit the wickedness of these) the sacred apostle thus in another part wrote ‘as a man’ and ‘having become in the likeness of man,’ so that he might stop their so great blasphemy.” And after other things he slanders the same person thus: “how then, not having come to these, does Eusebius wish the Savior to be only a man?”</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>“Not daring indeed to say this openly, but wishing this, he is refuted by the statements of his own.” And he who said these things also censured the same person as proclaiming the Son to be god, writing thus: “for having dared to divide the word of God, and having named the word another god, distinguished in essence and in power from the Father, into what a blasphemy he has fallen.”</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>If Marcellus, setting forth so many things and still far more than these, not only against the bishops but also against the healthy and ecclesiastical faith, it would be clear of what disposition he himself was. That the man cared nothing for the truth, you would find if you encountered those letters of the bishops, in which you will find him mutilating the whole body of the thought of the words and concealing the entire connection, grasping at fragments and maliciously making a slander of these.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>For immediately he slanders Eusebius from the obvious, as having spoken of Christ as a mere man, since in his own letter he has made a citation of the apostolic voice, through which the apostle himself said “for there is one God, and one mediator of God and men, the man Christ Jesus.”</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>This apostolic word, therefore, as if it were Eusebius's, the most wise man has slandered, not understanding that he was slandering the apostle; but the voices of him carried in the same letter, and those in his other writings devoted to the divine scriptures, which have been distributed in every place, he has passed over in silence, hiding by silence those things which it was not [his wish] to slander.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:1.4">
+<p>One would find him having done the same regarding the rest of the letters which he slandered. These things, taking care for the symmetry of the discourse, we shall yield to those who wish to make an accurate discernment of them, hastening ourselves now to reveal the remainder of Marcellus's dissonance concerning the Son of God, so that it might become manifest to all how he himself thought concerning the Son of God.</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="book" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1">
+<div type="textpart" subtype="chapter" n="Pin" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.Pin">
+<p>2.</p>
+<p>a that Marcellus thought the Son of God neither to be nor to preexist before the birth from the virgin.</p>
+<p>b how Marcellus thought concerning the Word in God.</p>
+<p>c how Marcellus thought concerning the flesh which the Word took on.</p>
+<p>d what kind of end Marcellus brings to the kingdom of Christ and to the flesh which he took on.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>The faith, or rather the unbelief, of the Galatian toward the Son of God. The time now calls me, after the exposition of those things slandered by him, to bring into the light, and having briefly passed through the appearance of the letter, to strip bare the evil opinion which for a long time had been concealed in the man. And to demonstrate to all, through the testimony of his own voices, that a man who was leading the church of Christ thought that God had neither a son to be nor to preexist nor at all ever to have existed before being born through the virgin, but saying that it was only a Word, naturally growing together with God, eternally attending and united to him, such as the word in a human being might be.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>For he himself uses this as an example, having said that there is a Word within God himself, sometimes resting, and sometimes significantly operating, producing by the single energy of the Father, just as we who are presiding in saying something and speaking might operate. That no one would thus say that the significant and energetic Word is a son is evident to all. But he who gives this concerning God, I do not know how he says that the non-subordinate Word took on flesh and operated in it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>And then for Christ to have come into being, and Jesus, and a king, and the image of God, and the beloved, and a glorified son, and indeed even the firstborn of all creation, not having been previously, to have come into being then despite not being subordinate; and the paradoxical nature of the account, that it should begin at least four hundred years—not even all of these years—and again these should abruptly cease after the time of the judgment, with the Word being one with God, as being nothing other than God, and the flesh which he took to be left deserted by the Word, so that neither the son of God should then be subordinate, nor the son of man whom he took.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>And indeed to this end he turns, as if having become dull, hearing neither the angel Gabriel, announcing to the Mother of God clearly and explicitly concerning the one who was to be born from her and who would come forth "from the seed of David according to the flesh" (Luke 1:32), saying "behold you shall conceive in your womb and give birth to a son, and you shall call his name Jesus. This one shall be great and shall be called the son of the Most High, and the Lord God shall give him the throne of David his father, and he shall reign over the house of Jacob forever, and of his kingdom there shall be no end" (Luke 1:31-33), nor understanding the voices of Daniel the great prophet, sealing these very things through which he foreannounced in the divine spirit saying "and behold with the clouds of heaven a son of man was coming, and he reached the Ancient of Days; and he was brought before him.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>And to him was given the dominion and the honor and the kingdom, and all the peoples, tribes, languages shall serve him; his authority is an eternal authority which shall not pass away, and his kingdom shall not be destroyed" (Daniel 7:14). But neither did Isaiah persuade him, concerning the unending kingdom of the son of man, he himself decreeing thus "for a child was born to us, a son was given to us,</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>"whose government is upon his shoulder, and his name shall be called Angel of great counsel, Wonderful Counselor, Mighty God, Ruler, Prince of Peace, Father of the coming age. For I shall bring peace and health to him.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>Great is his government, and of his peace there shall be no end, upon the throne of David and upon his kingdom, to establish it and to take it over in judgment and in righteousness, from now and unto the ages."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>Therefore consistent with these things was also that which Gabriel announced as good news to the virgin, that the one from her would reign "unto the ages," saying that "of his kingdom" there would be no end. But Marcellus, in order to dare to write contrary to all these things, let it be learned from his own voices, through which he denied both the divinity and the humanity of the Son of God more innovatively than according to any atheist heresy.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>For among the heterodox, some, having stated that the Son of God did not exist before nor pre-exist, supposing him to be a man like the others from a man, they said that he was honored with adoption, and having given this, they confessed an immortal and unending honor and glory and eternal kingdom for him; but those who denied the man to be a son of God posited a pre-existing god. But the ones who are strangers to the church drifted to such an extent of error. He, however, having guided the church of God for so many times, removes the existence of the Son of God, while perhaps he believes that he himself, having served his altar, will be fashioned for eternal and immortal life, but he deprives the high priest of this.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>For we have "a great high priest" according to the apostle "who has passed through the heavens, Jesus the Son of God," whom he does not dare to say either exists before or pre-exists, but neither that he shall be nor shall be together with the saints of God according to that very promise of the kingdom of the heavens. For while all the saints participate in the kingdom of God in incorruptible and immortal bodies, he deprives only Christ and the flesh which he took of it.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>And he does not fear that the author of the resurrection, the cause of eternal life to all, should fall out not only of the kingdom, but also of this very life, asserting it as if someone were to give eyes but take away the light which is the provider of the flashing of these. And neither Gabriel, so great an angel of God, nor the great prophet Daniel, concerning whom it was said "Are you not wiser than Daniel?", nor Isaiah so great, nor the remaining choir of the prophets, persuaded the man not to write nor to think such things,</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>nor the Jews themselves, with whom the expected Christ is still now, whom they have become accustomed to call Elimened, it is hoped that he will have the kingdom incorruptible and immortal. But he has become worse than even these, he who dared to be impious toward the Son of God both at the beginning and at the end, whom not even the divine apostle underestimated by not being impious in such a way, saying on the contrary "The word is faithful; for if we suffered together, we shall also live together; if we endure, we shall also reign together," and that we shall be heirs of God, but certainly not without Christ, for he says "heirs</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>of God, and joint-heirs with Christ, if indeed we suffer together so that we may also be glorified together." And again he says "but if we died with Christ, we believe that we shall also live together with him, knowing that Christ, having been raised from the dead, dies no longer; death shall no longer be master of him,"</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>and again "but the gift of God is eternal life in Christ Jesus our Lord." Therefore, eternal life shall not be procured for us in any other way than "in Christ Jesus our Lord"; and our hope is not simply to live, but to be glorified with him and to inherit with him and to reign with him; for all things for us shall be from his fellowship.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>which the same man teaches, having said "faithful is God, through whom you were called into the fellowship of his Son Jesus Christ our Lord." And what is the fellowship? He sets it forth by saying "and raised up" and saying "and seated him in the heavenly places in Christ Jesus, so that he might show in the ages to come the exceeding riches of grace in kindness toward us in Christ Jesus."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>And the same man also taught these things concerning the Savior, asserting "but he, because he remains into the age, has an unbreakable priesthood; whence he is also able to save to the end those coming to God through him, always living to intercede for them."</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.1">
+<p>Indeed, he also said that Melchizedek remains a priest "into perpetuity" because he was made like "to the Son of God." But that Marcellus dared to write the opposite regarding all these things a little later will be set forth; now, however, let us first see how he thought concerning the fact that the Son of God is neither the beginning nor subordinate.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Having demonstrated to those who have remained silent that the Son of God is truly a living Son, he makes his own glory manifest by writing with these words: "was there not therefore, before descending and being born through the virgin, only a Word? For what else was there before taking on human flesh, the one who descended 'in the last days,' as he himself has written, and [that which] was born of the virgin? It was nothing other than Word."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Then, proceeding further, he calls him eternal, defining him as unbegotten in this way. For he writes thus: "do you therefore hear the harmony of the Holy Spirit, witnessing to the eternity of the Word through many and different persons?"</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>"And for this reason it begins from the eternity of the Word; saying 'in the beginning was the Word' and saying 'and the Word was with God, and God was the Word.' Using three successive testimonies, he wishes to show the eternity of the Word." And along with other things he adds: "for previously, as I have said many times, he was nothing other than Word."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And he adds that he was not even an "image" of the "invisible God," asserting "is it not therefore evident, that before the assumption of our body the Word in himself was not an image of the invisible God?" And again, along with other things, he brings forward "what then was this [being] that descended before he became man? in some way he says: spirit. For if he wishes to say something other than this, the angel who spoke to the virgin will not agree with him, [saying] 'the Holy Spirit will come upon you.' But if he says that he is spirit, hear the Savior saying 'God is spirit'."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Clearly from this, since the Savior spoke concerning the Father "God is spirit," Marcellus is refuted, having said that the Father himself became man. And he takes further pride, writing thus "let him therefore learn that a Word of God has come, not a word named by misuse, as they say, but being a true Word."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And again he adds these things to those already spoken "for if the examination of the Spirit alone were to take place, it would seem reasonable that he is one and the same as God; but if the addition according to the flesh in the Savior were to be examined, the deity alone seems to be expanded in operation; so that it is reasonable that he is truly an indivisible monad."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And he further establishes this through those things by which he writes thus in the following [sections] "to say therefore that he was begotten before the ages seems to have been spoken consistently; for that which proceeds becomes the offspring of the preceding Father. The other [point] has no longer been grasped by him healthily or piously."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>"For it has been customary to say that the one who proceeded from him is not Word, and that this is the true manner of the generation, but simply son only, providing a certain appearance of human aspect to those who hear." And in these things, with a bare head, he denied the son, while it is evident that he introduced a simple Word as if some sort of commander of the things to be made from those things he brings forward saying "whom all the divine scriptures thus proclaim."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For David says concerning him 'by the word of the Lord the heavens were established'. Again the same [man] 'sent out his word and healed them'. And Solomon 'wicked men will seek me, and they will not find. For they hated wisdom, and the word of the Lord they did not choose'. And Isaiah 'for from Zion shall go forth' said 'law and a word of the Lord from Jerusalem'."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“And again Jeremiah says 'the wise were ashamed' 'and they were terrified and they were captured, because they rejected the word of the Lord'. And Hosea the prophet [said] 'they hated' [he said] 'him reproving them in the gates, and a holy word they abhorred'. And Micah likewise himself, remembering concerning the word [that it is] 'from Zion', said 'law shall go forth, and a word of the Lord from Jerusalem'."</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Collecting so many sayings concerning the commanding word, Marcellus says that such a thing is also the word God 'who in the beginning was with God'. Therefore he brings forward, claiming “and the sacred apostle and disciple of the Lord John, teaching clearly and explicitly at the beginning of the gospel, naming the word of the Pantokrator as something previously unknown among men. Thus he said 'in the beginning was the word, and the word was with God, and God was the word'. Not using a single testimony, he indicates the eternity of the word.”</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And he adds to these, selecting next “so that in saying 'in the beginning was the word' he may show by power the word to be in the father (for God is [in] the beginning of all things that have come into being 'from whom all things'), and in 'and the word was with God' the word to be by energy with God (for 'all things' 'came to be through him, and without him came to be not even one thing'),”</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“and in having said that the word is God, [he intends] not to divide the divinity, since the word is both in him and he is in the word; ‘for the father says, in me, and I in the father.’” And further to these things he adds, stripping bare his own mind through those things which he brings forward next, saying “the sacred apostle and disciple of the lord, John, remembering his eternity, became a true witness of the word, saying ‘in the beginning was the word,’ saying ‘and the word was with God, and God was the word.’”</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“Not mentioning here anything of the generation of the word, but using three mutually reinforcing testimonies, he confirmed that the word was in the beginning.” And he adds to these things, saying “we recognize that the economy according to the flesh differs for man, but we have believed that the eternity according to the spirit is united to the father.”</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Proceeding from these things, he says further these things “if therefore he himself says these things ‘I came forth from the father and I have come,’ and again ‘and the word, which you hear, is not mine, but of the father who sent me’ and ‘all things whatever the father has are mine,’ it is evident that rightly he also said ‘in me is the father and I in the father,’ so that the word who says this may be in God, and the father in the word, because the word is the power of the father.”</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For a trustworthy witness has spoken that he is ‘the power of God’ and ‘the wisdom of God.’ Therefore, it is not because of the precise harmony in all things by words and works, as Asterius said, that the Savior says ‘I and the Father are one,’ but because it is impossible for either the word of God or God of his own word to be divided. Since Asterius thinks that the Savior has spoken this because of the harmony in all things, and since he wishes to learn without attending to the truth concerning the second economy, it is necessary to remind him how sometimes it is possible to see a lack of harmony according to appearance.”</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For thus the spoken words teach us. For what harmony is there at the time of the passion of this one saying ‘Father, if it be possible, let this cup pass,’ while adding also that ‘yet not as I will, but as you.’ For it was not harmonious first to say ‘let this cup pass’; nor does it seem to possess harmony the thing being added, for he says ‘not my will, but yours, Father, be done.’”</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“You hear how the letter reveals a lack of harmony according to appearance, one willing, and the other not willing. For that the Father willed is evident from the fact that what he willed has happened; that the Son did not will is evident from the fact that he avoids it. And again he says ‘I do not seek my own will but the will of the Father who sent me.’”</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“How then does he say that the Savior has spoken ‘I and the Father are one’ because of the harmony in all things?” and shortly after he adds “how is the Son able to have harmony with the Father or the Father with the Son, while the Son says ‘all things whatever the Father has are mine.’ For it was contrary for the Son to surpass the Father by saying ‘all things whatever the Father has are mine.’”</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For this reason, passing over the saying that all things which the Father has are common, he said ‘all things which the Father has are mine.’ However, it was not proper for one who is in harmony to speak thus, but rather that all things which the Father has are common. For if the Acts of the Apostles, praising the harmony of those approaching the faith at that time, stated ‘all things were common to them,’ and he ought to consider it common for all things to be so among men who are able to be in harmony, how much more was it necessary for the Father and the Son to participate in fellowship, being divided into two hypostases? Now however, in saying ‘all things which the Father has are mine,’ the Son appears to surpass the Father; but in claiming not to be the master even of his own word, but the Father also of this,”</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“(for the word which you hear, he says, is not mine but of the Father who sent me), he shows the Father taking away the proper things of the child. Both these, according to the opinion of Asterius, appear to have been spoken inconsistently.”</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For it was necessary for the one in harmony not to snatch away rightfully those things belonging to the other, for this indeed is grasping, but to consider the things belonging to each to be common. So that when we look toward the human flesh, we shall not find the Savior having spoken ‘I and the Father are one’ as Asterius has written; for the Savior did not say ‘I and the Father are one’ because of an exact harmony in all things in words and works, as he himself has written.”</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For if this were the case, he would in any event have said: I and the Father agree with one another in all things. Now however he said, ‘I and the Father are one.’ Therefore, if there were some disagreement in those things, and it is necessary for the Master to speak the truth, it is fitting for the Savior to know precisely whenever he says ‘I and the Father are one,’ that at such a time he does not say this looking toward the man whom he took upon himself, but toward the Word who proceeded from the Father.”</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“For if some disagreement were to seem to be, this ought to be attributed to the weakness of the flesh, which the Word did not have before he took it upon himself. But if unity were spoken of, this appears to differ from the Word.”</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“From which it is evident that he not only rightly said ‘I and the Father are one,’ but also that: ‘I have been with you for so long a time, Philip, and you say: show me the Father,’ that he did not mean by these eyes, but by those capable of seeing the intelligible things. For both the Father who exists and the Word of him are invisible to the eyes of the flesh. Therefore he did not say this to Philip because of a harmony in all things.”</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Having said so many things, having taken up the matter from the beginning, he dogmatizes the manner thus: “for before all creation there was a certain silence. As it is likely that the Word was in God. For if Asterius has believed God to be the maker of all things, it is evident that he himself will agree with us that the one always exists, never having received a beginning of being, and that the things that have come into being were created by him and came into being out of non-beings. For I do not think him to believe this either, to the one saying to be something and unborn, but to be precisely convinced that heaven and earth and all things existing in the heavens and on earth were created by God.”</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“If therefore he believes this, it is necessary for him also to agree that except for God there was nothing else. The Word therefore had his own glory, being in the Father.”</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And having said these things, he brings forward other things: “the authority given to him Asterius calls glory, and not glory alone but pre-cosmic glory, not considering that before the world had come into being there was nothing else except God alone.”</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>Having said these things, Marcellus, and having denied the Son implicitly through them, so that he might convince us precisely what he thought the Word of God to be, he makes his intention clearer by comparing him to our own discourse, through which he writes these things: “for just as all things that have come into being ⟨have come into being from the Father through the Word, so also those things spoken from the Father through the Word⟩ are signified. For this is why also the most holy Moses calls the Word an angel here, because he did not appear through anything else, but so that he might announce these things to Moses which he was determined to make known to the sons of Israel; and he was determined to make known that they should believe there to be one God. I”</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“wherefore also to him ‘I am the being’ he said, so that he might teach that there is no other god besides himself. This, I think, is easy for those who think rightly to know even from a small and humble example according to us.”</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“for it is not possible for anyone to separate the Word of man in power and substance; for the Word is one and the same with the man, and is separated from nothing by anything other than the mere energy of action.” And he displays his intention even more, through which next he says this: “for indeed God had no need of another preparation for construction, such as matter or some other human preparation, but of this preparation in his own thought.”</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“since therefore it was impossible for God to conceive concerning the construction of heaven without the Word and the wisdom present with the Word, he rightly said ‘when he prepared the heaven, [the Word] was present with him’.” And he adds again, likening the Word of God to the human word, in order to show him to be without substance, and he writes thus: “here ‘I am the being’ the Father says to Moses, but he speaks clearly through the Word.”</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“for everything that the Father says, he appears to say everywhere through the Word. And this is evident even from ourselves, insofar as small things are likened to great and divine things; for we also do everything that we wish to say and to do, according to our ability, by our own word.”</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>then, having said some other things, he adds, “how then did Asterius, pretending to follow the holy scriptures simply and fearfully, not know this part saying ‘the Lord your God, this God is in the heaven above and upon the earth below, and there is no other besides him,’ and that ‘he is one’ and besides him another ‘there is not’?”</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>and proceeding again he asserts, saying, “not as a metaphor is he named Word, even if those who teach differently, lying, should tear it apart, but he exists as Word both properly and truly.” And he adds, “for what other hidden mystery was there than that according to the Word? Thus then the mystery was hidden ‘in God’ this one previously, so that no one of the former people should clearly know the things according to the Word, but that we now should enjoy the richness ‘of the glory’ and of the hidden mystery.”</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>and after these things again he has used a human image, writing this manner, “for who thus, either of the holy angels or of righteous men, was trustworthy to loosen the punishment decreed to him from the face of God,”</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“unless it be the Word himself, both accompanying and knitting together, toward whom the Father said ‘let us make man’ ‘according to our image and likeness,’ there not being another god capable of knitting together with him. For ‘I’ am, he says, ‘God first and I after these things, and besides me another God there is not.’ Therefore neither was there any younger god, nor was any other God existing ‘after these things’ capable of cooperating with God.”</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>“But if someone, using a certain small and human example according to us as through an image, should examine the divine operation: just as if a skilled man, a sculptor, wishing to fashion a statue, first observes its forms and characters within himself, then conceives what width and length are fitting, and examines the proportion of the whole in each part. Having prepared the available material of bronze and having prototyped the future statue in his own mind and believing himself to see it intellectually, he is conscious of the Word cooperating with him. By which [Word] he calculates and by which he is accustomed to do all things (for nothing becomes beautiful that is not by the word). Beginning this sensible work, he exhorts himself as if to another, saying: come, let us make, come, let us fashion a statue; thus the God, the Master of all things, making the animate statue from earth, does not exhort some other but his own Word, saying: ‘let us make man,’ not in the same manner as others; for by the Word all creation came into being.”</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And after other things he adds to these: “Now I believe the divine scriptures, that there is one God. And the Word of this one [God] proceeded indeed from the Father, so that ‘all things through him’ might come to be; but after the time of the judgment and the correction of all things and the disappearance of all opposing energy, ‘then he himself shall be subject to him who subjected all things to him,’ ‘to God and Father,’ so that the Word may be in God just as he was also previously before the world was. For since no one existed prior to God alone, and since all things were about to come to be through the Word, the Word proceeded in active energy, this Word being of the Father.”</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And again he sets forth the same thought more clearly, saying: “For before the world was, the Word was in the Father. But when the almighty God purposed to make all things in the heavens and on earth, the genesis of the world stood in need of active energy; and for this reason, since there was no other existing except God (for it is confessed that all things have been generated by him), then the Word, having proceeded, became the maker of the world, he who previously within was preparing it intellectually.”</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>And again after all things he brings forward, saying: “And for this reason he does not call himself a son of God, but &lt;everywhere he calls himself a son of man&gt;, so that through such an admission he may prepare the man to become a son of God through the communion with him, and after the end of the work again, as a Word, may be united to God, fulfilling that which was previously spoken by the apostle: ‘then he himself shall be subject to him who subjected all things to him, so that God may be all and in all.’ For he will be then such as he was previously.” Through so many things Marcellus, with bare head, blasphemed the son of God.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>For if God and the Word in him were one and the same, no one could ever become father to himself, just as he is not son to himself, being &lt;one&gt; and alone; and since he was one alone and the same God as his own Word, it is evident that he was not father while there existed for him no son, nor son while there was not subordinate to him a father.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>What then the man has put forward concerning the son of God neither being nor previously existing, but a simple Word existing within God himself, and this sometimes resting and sometimes acting with active power, we have known through the passages set before us. And these very things, having placed them many times and in different ways by his own scripture, he brought a great heap of superfluous words into the composition. But we, being satisfied with his own proofs against himself from the voices which he set forth, will not deem the absurdity of this Judaizing dogma worthy of a rebuttal.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.2">
+<p>From here, regarding the things said by him concerning the flesh, which he says the Word in God took up by energy alone, let us proceed to see how he transfers the theology carried out in the divine scriptures concerning the only-begotten Son of God onto the flesh, while denying the Son of God who truly exists previously, but theologizing the flesh, which the irreverent one was defining as being to be abandoned by the Word a little later;</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>"For the Word 'was in the beginning' (John 1:1), being nothing other than Word. But the man who was united with the Word, not existing previously, became a man, as John teaches us saying 'and the Word became flesh' (John 1:14). For this reason, therefore, he seems to mention the Word alone; for whether the divine scripture mentions the name of Jesus or of Christ, it seems to name the Word of God who is after the human flesh. And if anyone should claim that before the new covenant the name of Christ &lt;or&gt; Jesus could be shown to refer to the Word alone, he will find this spoken prophetically, as is also evident from this: for he says 'the kings of the earth and the rulers were gathered together on the same side against the Lord and against His Christ' (Psalm 2:2)."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And after other things he brings forward "it is reasonable therefore that before the descent &lt;this was&gt;, as we have said many times, Word; but after the descent and the taking up of the flesh he has encountered various things and insults, since 'the Word became flesh' (John 1:14)." Observe how through these things Marcellus does not wish the name of Jesus and Christ and the remaining designations to lie upon the Word, but upon the flesh which he took up. But the vigilance is necessary, so that when he himself again casts off the flesh, he might be convicted as one irreverent toward the Christ of God. After the things mentioned before, proceeding next, he writes such things concerning the body of the Savior:</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>“And let Asterius not think this to be improbable, that the body, being younger than he, was able to attain to such antiquity; but let him consider that although it happens that the human flesh is most of all younger, yet the Word, having deemed it worthy to take this up through a pure virgin and having united himself to it, not only worked out the man created in himself as ‘firstborn of all creation,’ but he also wishes himself to be the beginning of all, not only of those on earth, but also of those in the heavens.”</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>Having said so many things along with other apostolic voices, through which he theologizes the Son of God, claiming “that he is the image of the invisible God, firstborn of all creation; for in him were created all things, those in the heavens and those on the earth, whether thrones or dominions or principalities or powers, all things were created through him and into him; and he is before all and all things have held together into him,” he refers them to the flesh, not blushing to take such voices of the apostle as applying to the flesh. Concerning which, proceeding further, Marcellus himself writes these things: “If then (the Savior) confesses that the flesh profits nothing, how does he allow that which is from earth and profits nothing in the coming ages to be joined to the Word as being beneficial to him?”</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again concerning the same flesh he adds: “How is it still possible that the form of the servant, which the Word had taken, being a form of a servant, should be joined to the Word?” But he who having said such things concerning the flesh now calls it “the image of God” and “firstborn of all creation,” and that it is before all and that “all things in the heavens and those on the earth, thrones, dominions, principalities, powers, were created in it.”</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>but he writes thus: “Is it not then so that if he is ‘firstborn of all creation’ and ‘in him all things were created’, it is fitting for us to know that the apostle now remembers concerning his economy according to the flesh?” And he confirms the argument bringing forward next: “Therefore ‘firstborn of all creation’ he was named because of the birth according to the flesh, not because of the first creation, as they think.”</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And he adds further: “Therefore this most holy Word was not named ‘firstborn of all creation’ before the becoming man (for how is it possible for the one who always is to be the firstborn of something?), but the first ‘new man’, in whom God willed ‘all things to be summed up’, this one the divine scriptures name ‘firstborn of all creation’.” And again he brings forward: “You hear how not only these things, but also the pre-existing things ‘both in heavens and on the earth in him’ according to the new creation happen ‘to be created’.”</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>These then are the things through which he has said that he is named firstborn of all creation because of the flesh; but see how also the “The Lord created me the beginning of his ways for his works” he refers again to the flesh, not attending to the divine scripture in the Proverbs where wisdom speaks this manner: “I the wisdom have dwelt as a counsel, and knowledge and understanding I have called upon; through me kings reign, and the powerful write righteousness”.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>To which the same wisdom adds next: “In ways of righteousness I walk, and in the midst of the path of justice I wander, that I may grant to those who love me to exist, and I may fill their treasures with good things. If I announce to you the things happening daily, I shall remember to number those from eternity.”</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>“The Lord created me the beginning of his ways for his works, before the age he established me; in the beginning before he made the earth,” and these things following. To these, Marcellus, not wishing to apply his mind, and having become focused on one thing alone, that of not confessing the Son of God, refers the presented theology to the flesh, and having deviated from the straight path, he devised for himself an ascent, writing word for word thus:</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>“This chapter therefore of the Proverbs does not wish to present the beginning of the divinity, as they themselves think, of our Savior, saying ‘the Lord created me,’ but the second economy according to the flesh; therefore he also mentions creation in reference to the human flesh.”</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And following he adds further: “Indeed the creation differs in its treatment according to his humanity. Therefore he says ‘the Lord created me the beginning of his ways for his works,’ he created me evidently through the virgin Mary, through whom God chose to unite the human flesh to his own Word.”</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And with other things he adds, saying: “This therefore being the case, it is consistent to consider in the mind this chapter spoken proverbially, ‘the Lord created me the beginning of his ways for his works.’ For our Master God truly created that which was not; for the flesh, which the Word took, &lt;was not existing &lt;but he created it as not existing&gt;&gt;.” And he brings forward again, saying: “Indeed this is the ‘the Lord created me the beginning of his ways for his works.’”</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>He introduces further: “‘before the age he established me,’ calling this foundation the economy predestined according to his flesh. As also the apostle says ‘for no one can lay another foundation than the one which lies, which is Jesus Christ.’ And of one age he mentions here, from which he says the things concerning Christ were established.”</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he confirms the same word, saying “it is right that the prophet said ‘before the age he established me,’ clearly that according to the flesh, because of the communion with the Word who is truly his son.” And he adds further “then he says ‘in the beginning’ ‘before he made the earth.’ What kind of earth is this ⟨or⟩ clearly our flesh, the earth having become again after the transgression? For ‘earth’ he says ‘you are and into earth you shall return.’ For it was necessary that this should obtain healing, having in some way communed with the holy Word.”</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>But see how in these things Marcellus falls into contradiction with himself. For having said in another [place] that the ⟨flesh⟩ is the ‘beginning of ways’ of God created, and having said again that the same is the ‘foundation,’ he brings forward the ‘before he made the earth.’ Then he interprets the earth again to be the flesh, not seeing that he has no consistency | to say that before the flesh the flesh was created and after the creation of the flesh to name the flesh again.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And he still adds to these things, saying further “then he says ‘before he made the abysses’; here the prophet says proverbially that the abysses are the hearts of the saints, those having the gift of the spirit in their own depth.”</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And in these things you may notice how, having taken the ‘the Lord created me’ to be spoken concerning the flesh, then being constrained by the scripture saying ‘before he made the abysses,’ he interprets the abysses as the hearts of the saints saying they are such, but he does not perceive that the hearts of the saints, namely those of Abraham and Isaac and Jacob and Moses and Elijah and Melchizedek and the remaining prophets, came into being before the flesh of the Savior.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>How then is it possible to refer to the flesh "before he made the abysses"? And again he brings forward other things, saying, "what then is also this main point 'before the springs of the waters came forth'; he says they are the holy apostles." But this mystery is presented to us by the scripture of Exodus, foretelling long ago the types of the apostles, for since the number of the apostles is twelve, it remembers twelve springs.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he brings forward the same thing, writing thus: "it is therefore fitting that concerning the birth according to the flesh the Master spoke through the prophet Solomon saying 'before the springs of the waters came forth'."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>Then immediately, having passed through some other things, he brings forward: "since we have spoken concerning those who went before, it is consistent also to fill up what is lacking. And what is lacking is that according to the mountains and the hills. For 'before the mountains were established' he says, 'before all the hills he begets me'." He says the mountains and hills are the apostles and the successors of the apostles, so that he may proverbially mark their righteous governance among other men.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>Having set forth some such interpretations, he passes over again to the apostolic utterances, speaking things contrary to the apostle. For the one taught that the one who precedes is the son of God and "the firstborn of all creation," that "all things through him, and in him" were created, and that he is "before all," witnessing with a great shout; but the other casts this theology also upon the flesh, and a little later denies this as well.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And he says thus: "for this reason it fittingly brings forward 'who is the image of the invisible God'. When did he become an image, or at what time did the creature receive [it] 'according to image and according to likeness'? For previously, as I have said many times, he was nothing other than Logos." And he persists in clarifying the same thing more nakedly, through which he says: "is it not obvious, therefore, that before the taking on of our body the Logos by himself was not the image of the invisible God; for it is fitting for the image to be seen, so that through the image that which is now not seen may be able to be seen."</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he adds, saying: "How then has Asterius written that the Logos of God is the image of the invisible God? For the images of those of whom they are images are indicative even when those are absent, so that the absent one also seems to appear through them. But if, while God is invisible, it happens that the Logos is also invisible, how can the Logos by himself be the image of the invisible God, while he himself is invisible? For it is impossible for that which is not visible to ever be made manifest through the invisible."</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And in these things Marcellus does not perceive that if we should grant the flesh to be the image of God, it would be necessary to say that the flesh of all men and the faces of their bodies are images of God, so that according to him the Savior possessed nothing exceptional. But he, as if having forgotten those things which he wrote after this concerning the flesh (having called it "the form of a servant" from an apostolic citation and for this reason saying that it is not possible for the Logos to be united because of the being "the form of a servant",</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>but also having said with his own head "how does that which is both from the earth and of no use in the coming ages fit to be united to the Logos?"), he asserts that the flesh upon the one present [is] to be the image of the invisible God, confirming demonstratively "that before the taking on of our body his Logos was not the image of the invisible God."</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again after the things set forth he brings forward, saying: "Therefore it is evident from everywhere that the flesh which became joined to the Logos is said by the sacred apostle to be the image of the invisible God, so that through the visible also the invisible may appear. For 'image' 'is' the apostle saying 'of the invisible God'. Now clearly, whenever he took on the flesh which became according to the image of God, he became a true image of the invisible God."</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>"For if through this image we were deemed worthy to know the Logos of God, we ought to believe the Logos himself speaking through the image 'I and the Father are one'. For it is possible for no one to know either the Logos or the Father of the Logos apart from this image."</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he brings forward: “Thus also the apostle says, as we have mentioned a little before, ‘he emptied himself taking the form of a servant,’ signifying for us by the form of the servant the human flesh, which our master God, shaping by his own wisdom, said ‘let us make man’ ‘according to our image and likeness,’ rightly naming the human flesh an image. For he knew precisely that it would be an image a little later than his own Logos.”</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>After these things he attempts to establish that also “before the morning star I begot you” was spoken concerning the flesh, and he writes thus: “For this reason, since the morning star indicating the day was rightly named by the prophet David, it is no longer just to seek who this morning star happens to be; for this was the star appearing at that time, both bringing and indicating the day to the magi.”</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>“It is therefore evident that ‘before the morning star I begot you’ was said by the almighty master concerning the Logos born through the virgin together with human flesh, clearly this also signifying of the gospel, that first our master was brought forth through the virgin, and later the star indicating the day appeared.”</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>Proceeding from these things, he adds again: “For the man has taken not only the authority over the things on earth, but also those in the heavens, rightly; for if when he became ‘man’ and ‘mediator of God and men’ then all things were created through him,” as the apostle said, “both those in the heavens and those on earth,” it is precisely consistent to know that authority has been given to him not only over those on earth, but also over those in the heavens.” And again with other things he brings forward: “For if the sacred gospel says concerning some glory given to him from the father, the man seems to have received this through the Logos. For having become ‘mediator’ according to the sacred apostle ‘of God and men,’ by the glory given to him from the father he glorified the god-fearing men.”</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he adds these things: “And he deemed the man who had fallen through transgression worthy to be joined to his own Logos through the virgin. For what other greater glory could there be among men than this glory? And having said ‘I glorified you,’ he brings forward saying ‘I will glorify again,’ so that through an excess of philanthropy, in the second glory after the resurrection of the flesh, he might make the previously mortal man immortal and glorify him with such a glory, so that he might not only be delivered from the former servitude, but also be deemed worthy of a glory above man.”</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he adds: “So that, as I have said, having been previously deceived by the devil, he might prepare the man himself to conquer the devil again. For this reason he took the man, so that he might prepare him to receive the beginning of authority accordingly.” And he further adds saying: “For this is the beloved one, the man united with the Logos, concerning whom the evangelist said ‘This is my beloved son, in whom I am well pleased.’”</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And again he brings forward: “That the Logos of the invisible God was about to be born through a virgin and to take human flesh, and so that through it, having overcome the devil who had previously prevailed over man, he might prepare him not only to become incorruptible and immortal, but also co-throned with God in the heavens.”</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>All these things it is necessary to keep in memory because of the things that Marcellus will hereafter bring forward against the flesh which the Logos of God took. For as one forgetting all these things which he himself had set forth, he brings a conclusion that is neither auspicious nor pious concerning the saving body. In addition to all these, just as those former things were corrected in him, he attempts to show also that ‘The Lord has reigned, let the earth rejoice’ is referred to the flesh.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And he says thus: “The one therefore having descended and having taken flesh through the virgin was established king over the church, clearly so that through the Logos the man who had previously fallen out of the kingdom of the heavens might be able to obtain the kingdom. God, wishing this man who had previously fallen out of the kingdom because of disobedience to become lord and god, worked out this economy. Therefore the most holy prophet David says prophetically: ‘The Lord has reigned, let the earth rejoice.’”</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>And along with other things he brings forward: “For which reason, as one having received the beginning of a kingdom at a certain time from our lord Christ, the prophecy says: ‘but I was established king by him.’” And again he brings forward: “For because of this also he shall reign [so that] having become in human flesh, and having been established king through the Logos, the man who was previously deceived ‘shall abolish all rule’ of the devil ‘and power and authority.’”</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.3">
+<p>Having said so many things concerning the flesh of the Savior, and still much more than these, having said that it is the image “of the invisible God” and the firstborn “of all creation” and the king and Jesus and the Christ and the beloved and whatever other things he enumerated, declaring that the Logos is called all these things because of it, it is now time to observe what end he places upon it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For because of this he shall reign having become in human flesh, and having been established king through the Logos, the man who was previously deceived ‘shall abolish all rule’ of the devil ‘and power and authority.’ For ‘it is necessary for him to reign’ he says ‘until he places his enemies under his feet.’ The sacred apostle says therefore that this is the end of the kingdom of our lord Christ, that all things be subjected to his feet.” And after a short while he adds: “The apostle reveals here a greatest mystery to us, saying that there shall be an end to the kingdom of Christ; and the end is then, when all things are subjected under his feet.”</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>And furthermore, working out the same argument, he writes thus: “We have said among our preceding discourses that our master Christ has had the beginning of a kingdom, using as proof the divine scriptures. There is one saying, ‘but I was made king by him upon Zion, his holy mountain,’”</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“another, ‘the lord has reigned, let the peoples be angry,’ and again, ‘the lord has reigned, let the earth rejoice.’ And in general there are ten thousand sayings available to be shown as testimony that the man has taken the beginning of a kingdom through the Logos. If therefore he took the beginning of a kingdom not more than four hundred years before all years, it is nothing paradoxical if the apostle says that he who happened upon this kingdom so little time before shall hand over the kingdom, clearly to the God who established him, as the scripture says, king.”</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>And with other things he writes thus: “Does it not seem that by operation alone, because of the pretext of the flesh, he has been separated from the father to such an extent, until the time approaching the judgment appears, so that those who have pierced him in this way, having seen the one who was pierced according to the prophecy, may likewise the remaining thing happen consistently.”</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For since all are about to be subjected to Christ in the time of the end, as the apostle said, in this way ‘he himself shall be subjected to the one who subjected all things to him.’ What then do we learn concerning the human flesh, which the Logos took for us not four hundred full years ago? Whether perhaps the Logos shall have this also in the coming ages, or only until the time of the judgment? For it is necessary that what was said by the prophet be confirmed in deed. ‘They shall see,’ he says, ‘the one whom they pierced’; and they clearly pierced the flesh.”</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>and he adds with other words, “for since the Logos did not take flesh that he himself might be benefited, but so that the flesh through the communion with the Logos might obtain immortality, it is evident even from the statement of the Savior himself. For concerning the flesh, which he was having while he spoke to the disciples, he says thus: ‘Does this scandalize you? If therefore you see the Son of Man going away where he was before? The Spirit gives life, the flesh profits nothing.’ If therefore he confesses that the flesh profits him nothing, how does he allow that which is both from the earth and profits nothing to be joined to the Logos in the coming ages as being useful to him?”</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For this reason it seems to me that the Almighty Master says to him, ‘Sit at my right hand until I make your enemies a footstool for your feet.’ He seems to separate him by operation alone because of the human flesh, and as if defining for him a certain spoken time of the seat at the right hand, he says thus to him, ‘until I make your enemies a footstool for your feet.’”</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“And the sacred apostle, interpreting this spoken prophecy of David more clearly for us, said something like this: ‘for it is necessary for him to reign until he places his enemies a footstool for his feet.’ Therefore his economy and kingdom according to man seem to have a certain limit. For he wishes nothing else than this which was spoken by the apostle, ‘until he places his enemies a footstool for his feet.’”</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“Therefore, once he has the enemies as a footstool for his feet, he no longer has need of this kingdom in part, being king over all in general; for he reigns together ‘with God and the Father,’ of whom the Logos was and is.”</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For the Logos himself did not take a beginning of kingdom by himself, but the man who was deceived by the devil became king through the power of the Logos, so that having become king he might conquer the devil who had previously deceived him. For this reason also the Acts of the Apostles, concerning this man, whom the Logos of God took and having taken sits at the right hand of the Father, teach thus, saying ‘whom heaven must receive until times of restoration.’ And these, as defining a certain boundary and a fixed term in which it is fitting for the economy according to man to be joined to the Logos, say this.”</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For what else does ‘until times of restoration’ wish, or what does it signify for us but a coming age, in which all things must happen to achieve perfect restoration? If therefore Paul said that in the time of the restoration of all things even creation itself shall be changed from slavery into freedom (for he says ‘that the creation itself shall be set free from the bondage of corruption into the freedom of the glory of the children of God),”</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“how would it still be possible for the Logos to maintain the form of the servant, which the Logos had taken, the form being that of a servant? Clearly then and explicitly, in a certain short time of both the past and the coming ages, the economy of the Logos according to the flesh happened to have come into being for us. And that this would have both a beginning and thus an end, the divine Paul has said, speaking in such a way: ‘then the end, when he delivers the kingdom to God and the Father.’”</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>To these things, among others, he adds: “did he not then take human flesh not for himself, but for us? And if he seems to have taken it for us, and all things concerning us shall find an end by his providence and energy at the time of the judgment, there will no longer be need even of this partial kingdom.” Marcellus, having said these things, then perceiving that he had fallen into an absurdity, adds these things to those spoken: “but if someone should say that for this reason the human flesh is worthy of the Logos, because through the resurrection he made it immortal, let him know that not everything which is immortal is worthy of God.”</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“for God is greater even than immortality itself, he who is able by his own will to make even non-existent things immortal. And that not everything immortal is worthy to be united with God is evident also from the beginning and authority, and from the angels being immortal yet differing in nothing regarding the unity of God.”</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>Having said these things, and perceiving himself as having fallen as it were into an abyss of absurdity, he attempts to recall himself, in a certain way confessing that he knew nothing of the things he was saying; therefore he introduces, saying: “but if someone should inquire about this flesh which has become immortal in the Logos, what do we say to him? That we consider it not safe for us to dogmatize concerning those things which we have not accurately learned from the divine scriptures.”</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“for how is it possible for those who overturn the dogmas of others to do this?”</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“but we shall say to those wishing to learn an accurate word from us concerning this, that being persuaded by the sacred apostle we know that it was fitting for us to see the hidden mysteries in this way, as he himself said: ‘for now we see’ he says ‘through a mirror in an enigma, but then face to face; now we know in part, but then we shall fully know even as we have been fully known.’ Therefore do not ask me concerning those things which I have not clearly learned from the divine scripture.”</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>“For this reason, therefore, I shall not be able to speak clearly even concerning that divine flesh which participated in the divine Word. Now however I believe the divine scriptures, that there is one God, and the Word of this one came forth indeed from the Father, so that ‘all things through him’ might come to be; but after the time of the judgment and the correction of all things and the disappearance of all opposing energy, ‘then he himself shall be subject to the one who subjected all things to him,’ the ‘God and Father,’ so that the Word may be in God just as he was previously.”</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>This wonderful writer brought such an end to the flesh of our Savior, having forgotten what he had said concerning it in the preceding parts.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>If only he who thus clearly revealed that the saving body would become deserted by the Word after the time of the judgment were pretending piety and saying that he does not know how to answer if anyone were to ask him concerning the flesh, and were to say to the questioner: do not ask me concerning things which I have not learned.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>But even a chance person would have said to him: why then do you mock yourself, O man? Why do you push yourself over cliffs, defining in writing concerning things which you have not learned? Why do you not preserve those things which you received from the ecclesiastical fathers and teachers, but instead you introduce a new and strange distortion into life, giving a temporary and later beginning to the kingdom of Christ and assuming an end for it, and denying the truly only-begotten Son of God and positing instead a bare Word, without mind and without substance, which you say is nothing other than one and the same as God, which indeed anyone denying the Son of God would rightly say?</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>For a Word not hypostasized is not a son, just as the word in a man would never be called the son of a man, consisting only in the energy of the one speaking. You say, upside down, that this one was born a son of God from the Father not even four hundred years before through the assumption of the flesh; and that he was named both Jesus and Christ, became the image "of the invisible God" and the "firstborn of all creation," and indeed then became king, beginning all these things from the revealed time, and then at the time of the completion of all these things he will suddenly cease.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>Where then have you learned these things? Who became a teacher of these things to you, which bishops, what council, what letter of ecclesiastical men? And where would the immortal body ⟨of the savior fit? For confessing it to be immortal and naming it divine, he would certainly assume it to be both incorruptible and indissoluble. Being such, it remains clearly coherent and indissoluble. But you take away the Word from it and you join it to God.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>Will not then the body alone, without the Word, stand in immortal and incorruptible irrationality and immobility? And how will the Word himself enter into God and be joined again to him after the separation from the flesh? Was he not in God when he was joined to the flesh? But being in him always, being co-eternal and one and the same as God. How then did he exist in the body? If indeed he dwelt in it as a soul, he would therefore be in a hypostasis, separated from the Father, and living and hypostasized in the flesh which he assumed.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>What then prevented him from confessing him to be a living son of God even before the constitution of the world? But he would perhaps have said that he became only in energy and not in the hypostasis of essence and in the body; for he says that he was joined to the flesh by active energy alone (to move it and to do whatever is carried in the Gospels), while by essence he was joined to God, as being his inseparable and non-distant Word.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>If indeed he says these things, let him answer us when we ask: did the energy of the Word reach only this flesh, and not also other men who are holy to God? And regarding all the remaining creations of the Word, does not the same Word act? And indeed we have learned that "by the word of the Lord the heavens were established" and "all things came to be through him, and without him was there made not one thing". Therefore he acts also upon all things.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>We have known from the divine scriptures also that "the word of the Lord came to Hosea the Bezrite", and "the word of the Lord came to Isaiah the son of Amoz", and "the word of the Lord came to Jeremiah". And upon each prophet the same Word of God acted. Therefore, did he not pass over to all those of equal value to the only-begotten Son of God, and was nothing more present to the Savior, if indeed he was moved by energy alone by the Word who is joined to God?</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>But Marcellus does not even grant to the Christ of God the bringing of things equal to the prophets. For they will find eternal life, both immortal and unending, living for all ages in the proclaimed kingdom of the heavens and enjoying good things "which eye has not seen and ear has not heard and into the heart of man &lt;has not&gt; ascended"; but the Christ of God himself, the common savior of all, "the firstborn of the dead", the hope of the resurrection of the saints, will then alone be left behind, his kingdom having ceased and the life-giving flesh having been left desolate and irrational, so that he neither pre-exists being the Son of God nor endures into infinity according to the teaching of Marcellus.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>Therefore it is reasonable that these things move the king toward the man who is as truly god-beloved and thrice-blessed, although he has flattered him ten thousand times and many praises of the king have passed through his writing. And these things also cause the holy synod, having assembled in the royal city from various provinces of Pontus and Cappadocia, Asia and Phrygia and Bithynia, Thrace and the parts beyond, to condemn the man because of his writing and not wishing that he be forced. These things also compelled us to proceed toward the subsequent examination, while at the same time standing by the holy synod in their glories, and at the same time commanding the fellow-ministers to do this, making it possible.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>But above all I consider it necessary that the letter has come to pass because of those who have thought that the man was wronged. For it is necessary to heal the suspicion of our brothers by making manifest that which for long times had secretly instilled into him unbelief concerning the Son of God, but now has been detected through his own writing, which he brought himself without anyone else accompanying him, and having given it to the king, it was fitting to discern the things written; perhaps hoping that for the sake of the praises in it he himself might obtain favor from the king, while the bishops maligned by him would be subjected to punishment.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg007.kit-eng1:2.4">
+<p>However, the outcome did not proceed according to his hopes. For the judge of these things was God and Christ Jesus himself, who is denied by the writer, who, knowing the secret things of the man, was preparing that he should become his own accuser and at the same time his examiner without anyone else accompanying him. Whence, while he who was beautifying himself in the writing belongs to the king, he handed over the judgment of the written things to the synod; and the holy synod of God rejected the letter, reasonably, since it confesses neither the beginning nor the end of the Son of God piously.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

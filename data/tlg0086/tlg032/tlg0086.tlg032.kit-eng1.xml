@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg032.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 322,702 source words in 1,360 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="322702"/><measure type="passages" quantity="1360"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Aristotelis Opera</title>
+                        <author>Aristotle</author>
+                        <editor>Immanuel Bekker</editor>
+                        <imprint>
+                            <publisher>Oxford University Press</publisher>
+                            <pubPlace>Oxford</pubPlace>
+                            <biblScope unit="volume">6</biblScope>
+                            <date>1837</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/36/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg032.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg032.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 dde155c51b831b445bf8be620ba08ac0ee9b52c96a1b6c77cbbcdef0d56f9ed3, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p></cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"> 
+            <p>This pointer pattern extracts chapter.</p></cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units db53c5c9e263b3d0, chunks 267182a15797203e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg032.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>That intellects follow bodies, and are not themselves impassible with respect to the motions of the body. This becomes quite evident both in diseases and in infirmities; for intellects appear to be altered greatly by the sufferings of the body.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>And conversely, that the body suffers along with the sufferings of the soul becomes apparent concerning both loves and fears and griefs and pleasures. Furthermore, in things occurring by nature, one would more readily perceive that body and soul are naturally related to one another in such a way that for the most part they are causes of sufferings for each other.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>For no animal has ever been born such that it had the form of one animal and the intellect of another, but always the body and the soul of the same, so that it is necessary for such-and-such an intellect to follow such-and-such a body. Furthermore, regarding other animals, those expert in each one are able to perceive from the form, as [is the case with] courageous horses and hunting dogs.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>If these things were true (and these things are always true), it would be possible to practice physiognomy. Now the physiognomists who preceded have attempted to practice physiognomy in three ways, each according to one. For some practice physiognomy from the genera of animals, assigning a certain form of animal and an intellect to each genus.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>Others, based on this, took a certain body, and then assumed that one having a body similar to that body also had a similar soul. Still others did this, but did not test it from all animals, but from the genus of humans itself, distinguishing according to the nations how much their appearances and characters differed, such as Egyptians and Thracians and Scythians, making the selection of signs in the same way.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>And some [did so] from the apparent characters, what disposition follows each character, for the one who becomes angry, the one who fears, the one who lusts, and indeed for each of the other sufferings. It is possible to practice physiognomy according to all these ways, and still according to others, and to make the selection of signs differently.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>Those, then, who practice physiognomy according to characters alone make mistakes, first because some, not being the same, have the same characters upon their faces, for instance, both the one who is courageous and the one who is shameless have the same, while being very far apart in their minds; and second because at certain times they do not have the same characters but those of others; for it has happened that those who are miserable have spent the day pleasantly and have taken on the character of the cheerful, and the opposite, that a cheerful person has been saddened, so that the character upon the face has changed.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>Furthermore, in addition to these things, one would infer about few things from those which appear. And those who practice physiognomy from animals do not make the selection of signs correctly. For it is not possible, having examined the form of each of the animals, to say that whoever has a body similar to this will also have a similar soul. First, for as a matter of speaking, no one would find a human being so similar to an animal, but rather somewhat resembling it,</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>furthermore, in addition to these things, the animals have few signs that are their own, but many that are common; so that when someone is similar not according to the particular but according to the common, why would this person be more similar to a lion than to a deer? For it is likely that the particular signs signify something particular, and the common signs signify something common. The common among the signs, therefore, would clarify nothing for the one practicing physiognomy.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>If, however, someone were to select the particulars of each of the animals, he would not be able to attribute to whom these are signs. For it is likely that the particular is particular, and no one could possibly grasp anything that is particular to none of the animals being studied in physiognomy; for the lion is not courageous alone, but also many other things, nor is the hare cowardly alone, but also ten thousand other things.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>If therefore, by selecting neither the common signs nor the particular ones, nothing clear becomes evident, it would not be right to examine each of the animals individually, but rather the selection should be made from humans who undergo the same affection; for instance, if someone were to observe the signs of the courageous, he must examine, having taken as one the courageous qualities of the animals, what affections exist in all these, but have happened to none of the other animals.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>For if someone were to select in this way, that these are the signs of courage in the chosen animals, there would be a common affection not only of courage among those in the intellect, but also of something else; thus he would be at a loss whether the signs are of courage or of the other thing. But it is necessary to select from the greatest number of animals, and from those having no other common affection in the intellect, of which he is observing the signs.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>Whatever of the signs is permanent, it would signify something permanent; but as for those that are both arising and departing, how could the sign be true if that which is in the intellect is not remaining? For if someone were to assume a sign to be permanent yet both arising and departing, it might perhaps be true, but it would not be equitable, not always accompanying the thing.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:1">
+<p>Whatever affections occurring in the soul do not change in any way the signs in the body, which the practitioner of physiognomy uses, such characteristics would not be for the art; for instance, regarding opinions and sciences, it is not possible for a physician or a kithara-player to be recognized; for he who has learned whatever lesson has changed nothing of the signs which the practitioner of physiognomy uses.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>It is necessary, then, to define concerning what things physiognomy is, since it is not concerning all things, and from what sources the signs of each are taken, and then immediately to explain one by one concerning the most prominent ones. Now physiognomy is, as its name also says, concerning the natural affections of those in the intellect, and concerning those acquired which, in occurring, shift the signs being studied in physiognomy. What these are will be explained later.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>From what kinds the signs are taken, I will now say, and they are all: for they determine by physiognomy both from movements, and from shapes, and from colors, and from the characters appearing on the face, and from hair, and from smoothness, and from the voice, and from the flesh, and from the parts, and from the form of the whole body.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>In general, then, such are the things which the practitioners of physiognomy say concerning all the kinds in which the signs are. If indeed such a course of action were unclear or not well-marked, the things spoken would have been useful.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>Now perhaps it is better to state more precisely, regarding each one, all those things which are prominent among those being studied by physiognomy, stating both the signs and what each is and to what it refers, as much as has not been made clear in the things mentioned before. Now the colors signify: the sharp ones, heat and blood; and the white-red ones, intelligence, when this color occurs upon smooth skin.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>And the hair: the soft ones, cowardice; and the hard ones, courage. This sign has been taken from all animals. For most cowardly are the deer, the hare, and sheep, and they have the softest hair; but most courageous is the lion, the wild ox, and they bear the hardest hair.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>And it is possible to see this same thing also among the birds; for in general those who have hard feathers are courageous, and those who have soft ones are cowardly, and it is possible to see this same thing in parts both among the partridges and among the roosters.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>Similarly, this same thing happens also among the kinds of humans; for those dwelling under the bears are both courageous and hard-haired, while those toward the south are cowardly and bear soft hair. And shagginess signifies talkativeness.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>This is referred to in the genus of birds; for it is characteristic of the bird that shagginess about the body is about the belly, while about the intellect it is talkativeness. As for the flesh, that which is hard and well-conditioned signifies by nature insensibility, while that which is smooth and lush is unstable, unless this happens in a strong body and one having the extremities under control.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>As for movements, those that are slow signify a soft intellect, and those that are quick, warmth. Regarding the voice, that which is deep and prolonged signifies courage, and that which is high and raised, cowardice. The forms and the affections appearing on the faces are taken according to the similarities to the affection.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>For when one suffers something, he becomes as if he has such a thing; for example, when someone becomes angry, the sign of the same genus is irascibility. The male is larger and stronger than the female, and the extremities of the body are stronger and more fleshy and better-conditioned and better according to all virtues.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>Stronger than the signs on the parts are those taken in the habits in the appearances and those according to the movements and the forms. Generally, it is easy to believe in one of the signs; but when one takes more agreeing toward one thing, then one would rather assume according to the probable that the signs are true.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>There is another way according to which one might practice physiognomy; however, no one has mastered it. For example, if it is necessary for the irascible and the difficult and the small in habit to be envious, even if he is not marked by envy, it would be possible for the physiognomist from those former things to find the envious man; most of all such a particular way would be that of the one who has philosophized.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>For the ability to assume that some things being is necessary is characteristic of philosophy; which is when one practices physiognomy contrary to this according to the affections and the evils.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>Concerning the voice, observing according to the affection, someone might think that a sharp voice is to be attributed to the irascible. For the one who is indignant and angry is accustomed to strain the sound and to speak sharply, while the one who remains sluggish both lets go of the tone and speaks deeply.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>And again of the animals, those that are courageous are deep-voiced, and those that are cowardly are sharp-voiced; for instance the lion and the bull, and the howling dog, and among the roosters those that are spirited speak with deep voices; but the deer and the hare are sharp-voiced.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>But perhaps in these things also it is better not to attribute courageous or cowardly based on whether their voice is deep or sharp, but rather that the strong voice is to be assumed as courageous and the slack and weak one as cowardly.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:2">
+<p>But it is best, when the signs are not agreeing but are opposing, to attribute nothing, unless it is clear which of the divided ones are more reliable, and above all to refer to species but not to all the genera. For it is more similar to that which is sought; for we do not practice physiognomy on the whole genus of human beings, but on some within the genus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a courageous man are coarse hair, the form of the body upright, bones and ribs and the extremities of the body strong and large, and bellies broad and prominent; shoulder blades broad and spaced apart, neither too tightly joined nor entirely loose; neck strong, not excessively fleshy; the chest both fleshy and broad, hip prominent, calves drawn down; eye bright, neither too wide-open nor entirely closing; the color upon the body more ruddy; forehead sharp, straight, not large, lean, neither smooth nor entirely wrinkled.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a cowardly man are soft hair, the body shrunk, not advancing; and the calves drawn up; around the face pale; eyes weak and blinking, and the extremities of the body weak, and small legs, and hands thin and long; and the lower back small and weak; the form abrupt in movements; not bold but recoiling and startled; the disposition upon the face fickle, downcast.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a man of intelligence are flesh more moist and softer, not too lean nor excessively oily; the areas around the shoulder blades and neck leaner, and those around the face, and the areas around the shoulder blades tight, and the lower parts loose; the areas around the sides supple; and the back less fleshy; the body white-ruddy and clear; the skin thin, the hair not too coarse nor too black, the eye bright, moist.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of an insensitive man are the areas around the neck and the legs fleshy and entwined and bound together, the hip socket round, the shoulder blades drawn upward, the forehead large, round, fleshy, the eye greenish and dull, the calves around the ankle thick, fleshy, round, the jaws large, fleshy, the lower back fleshy, the legs long, the neck thick, the face fleshy, sufficiently short. The movements and the form and the disposition appearing upon the face he assumes according to the similarities.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a shameless man are the eye wide-open and bright, eyelids reddish and thick; slightly curved; shoulder blades raised upward; in form not upright but slightly leaning forward, in movements quick, the body fiery; the color reddish; round-faced; the chest drawn up. Signs of a refined man.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>In movements slow, and speech slow and voice breathy and soft, the eye dull, black and neither too wide-open nor entirely closed, blinking slowly; for those who blink quickly with the eyes signify either the cowardly or the hot-tempered.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a confident man are a forehead of good size and fleshy and smooth, the areas around the eyes lower. And the face appears more sleepy, neither sunken nor clouded. And in movements let him be slow and relaxed; in form and in the disposition upon the face let him appear not aggressive but good.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a disheartened man. The wrinkledness of faces and lean eyes sunken, and likewise the sunkenness of the eyes signifies two things, one the soft and feminine, the other the downcast and disheartened. In form low and in movements hesitant.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of an effeminate man are a drooping eye, trembling of the knees; an inclination of the head toward the right; the movements of the hands are backward and limp, and the gaits are twofold, one of the person who winds about, and the other of the person who holds the loins tight; and the glances of the eyes, such as Dionysius the sophist was.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a bitter man are the face contracted; dark-skinned, lean; the areas around the face stretched, the face wrinkled and fleshless; straight-haired and black-haired.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a hot-tempered man. Upright in body, in form broad-chested, spirited, fiery; shoulder blades standing out and large and wide; extremities large and strong; smooth around the breasts and around the pubes, well-bearded; the growth of the hair is abundant, having descended downward.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a mild man. Strong in appearance, fleshy; the flesh moist and abundant; well-sized and symmetrical; backward in form; the growth of the hair is stretched upward. Signs of an ironic man are the areas around the face more full, and the areas around the eyes wrinkled; the face appears sleepy in disposition.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Signs of a small-souled man. Small-limbed, small-featured, lean, small-eyed and small-faced, such as a Corinthian or a Leucadian would be, lovers of luxury, dancers of the galaea, and choral dancers. Lovers of abuse are those whose upper lip is elevated; and the appearances are forward, fiery.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Merciful are those who are refined and fair-skinned and have fat eyes and the nostrils stretched from above, and always weep. These same people are also lovers of women and woman-born and in disposition erotic and ever-mindful and clever and warm-blooded. The signs of these have been spoken. The wise man is merciful, as is the cowardly man and the orderly man; the ignorant and shameless man is unmerciful.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Good eaters are those for whom the distance from the navel to the chest is greater than the distance from there to the neck. Signs of a glutton. Fair-skinned and thick with straight hairs and thick and black; and the temples thick with straight hair; the eye small and fat and glistening.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:3">
+<p>Forgetful are those who have the upper part larger and are vulture-like and warm, having well-nourished flesh, and refined in appearance, and thick around the belly. Mindful are those who have the upper part smaller and refined and more fleshy.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>It seems to me that the soul and the body are sympathetic toward one another; and the state of the soul, being altered, alters with it the form of the body, and again the form of the body, being altered, alters with it the state of the soul. For since it is of the soul to be distressed and to be joyful, it is evident that those who are distressed are more gloomy and those who are joyful are cheerful.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>If indeed it were the case that the form upon the body remained while the soul was released, then the soul and the body would be sympathetic even thus, but not persisting together with one another. Now however it is evident that each follows the other. This is most clearly shown from this.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>For madness seems to be concerning the soul, and physicians, purging the body with drugs and having used certain diets in addition to them, rid the soul of madness. By the treatments of the body, both the form of the body is released and the soul is rid of madness at the same time.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>Since therefore both are released at the same time, it is evident that they persist together with one another. It is also apparent that forms similar to the powers of the soul arise in bodies, so that all things in animals are indicative of some same thing. And many of the things which animals do are the passions of animals, some specific to each species and some common.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>Concerning the specific works of the soul, therefore, the passions according to the body are specific; but concerning the common ones, they are common. Common, therefore, are both insolence and the ecstasy concerning the sexual organs. Among the crested ones, insolence is common, and among donkeys and pigs, the state concerning the sexual organs.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>Specific, however, is the barking in the case of dogs, and the braying in the case of donkeys. As for how the common and the specific must be discussed, it has been spoken. One must however have much experience toward all things, if one intends to be capable himself of speaking about each of these things.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>For since the things observed concerning bodies are said to be referred to the similarities, both those arising from animals and those arising from actions, and certain other ideas arise from heat and from cold, and it happens that some of these appearing upon bodies have made use of small differences and are called by the same name, such as the palenesses both from fears and from pains (for these both make use of the same name, and have a small difference toward one another), and when the difference is small it is not easy to recognize except by having acquired the appropriateness from the habit of the form, there is therefore both the quickest and best way from the appropriateness, and it is indeed thus that by using this one distinguishes many things.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>And it is useful not only in general, but also for the selection of signs; for each of the things selected must also be such as the thing being selected intends.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:4">
+<p>Furthermore, according to the selection of signs, and by the syllogism, which one must use wherever anything happens, by adding the appropriate things to those that are present, such as if he were both insolent and petty, and if he were a thief and a slave, and a thief consequently to the insolence, and a slave to the pettiness. Concerning each of such things, therefore, one must make the method adapting this manner.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>Now first I shall attempt to discourse concerning animals, which of them it is appropriate to exchange toward being courageous and cowardly and just and unjust. The genus of animals must be divided into two forms, into male and female, attaching that which is appropriate to each form.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>And there are similarities. We attempt therefore to feed the souls of the females of the beasts as more tame and softer than those of the males, and as being less strong, accepting more readily both the feeds and the hand-habituations. So that being such, they would be in any place more spiritless than the males.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>And this is apparent in us where, once we are mastered by spirit, we are both more difficult to defend against and, most of all, we are strengthened toward not letting anything go unpunished, and we are driven toward being forced and acting, toward whatever the spirit may impulse.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>It seems to me also that the females become more vicious than the males, and both more rash and more reckless. For the women and those things fed around us are in many ways apparent; but concerning those around the forest, all who are shepherds and hunters agree that they are such as has been said before.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>But indeed this also is clear, that in each genus the female is smaller-headed than the male and narrower-faced and thinner-necked, and has weaker breasts, and is broader-sided, and the hips and the thighs are more fleshy than those of the males, having thick knees and thin shins, and more delicate feet, and the whole form of the body would be most pleasant or more noble, more slender and softer, having used moister flesh.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>The males are in all these things opposite, being by nature more courageous and more just in genus, while that of the female is more cowardly and more unjust. These things being thus, it seems that of all animals the lion has most perfectly attained the form of the male.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>For he has a well-sized mouth, and the face is more square, not excessively bony, the upper jaw not protruding but balancing the lower, the nose thicker rather than thinner, bright concave eyes, neither too round nor too long, of moderate size, well-sized eyebrows, a square forehead, more concave in the middle, and beneath the forehead toward the eyebrows and the nose as if a cloud had risen.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>Above the forehead along the nose he has sloping hairs as if a mane, a moderate head, a long neck, of symmetrical thickness, having used yellow hairs, neither curly nor excessively twisted; the parts around the collarbones more open rather than blocked; strong shoulders, and a youthful chest, and the back broad and well-sided and moderately well-backed; an animal less fleshy in the hips and the thighs; strong and sinewy legs, and a youthful gait, and the whole body jointed and sinewy, neither too hard nor too moist.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>They walk slowly, and stride widely, and shake in the shoulders when they proceed. These then are the things concerning the body; but those concerning the soul are giving and free, magnanimous and competitive, and gentle and just and affectionate toward whatever it associates with.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>The leopard, of those appearing to be courageous, is more female-formed, except for the legs; this contributes to it and achieves a certain work of strength.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>For it has a small face, a large mouth, small eyes, protruding, concave, and they themselves more wide-set; a longer forehead, more curved toward the ears than flat; an excessively long and thin neck, a narrow chest, and a long back, fleshy hips and thighs, but the parts around the groins and belly more smooth; the color is variegated, and the whole is without joints and asymmetrical.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:5">
+<p>The form of the body is therefore such, but those things concerning the soul are small and stealthy and, to speak generally, treacherous. The most prominent animals of those appearing to be courageous have been described in terms of both the form of the male and that of the female. As for the others, whatever they happen to be, it is already easy to transfer. As many things as it is fitting to perceive for the purpose of physiognomy from the animals will be stated in the selection of signs.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>The selection of signs is taken thus with respect to human beings. Those whose feet are well-formed and large, both jointed and sinewy, are strong in the things concerning the soul; this is referred to the male sex. Those who have feet that are small, narrow, unjointed, and either pleasant to look at or more robust, are soft in the things concerning the soul; this is referred to the female sex.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those whose toes of the feet are curved and shameless, and those whose nails are curved; this is referred to the birds with hooked nails. Those whose toes of the feet are closed together are timid; this is referred to the quails among the lake-birds that have narrow feet.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom the parts around the ankles are both sinewy and jointed are strong in their souls; this is referred to the male sex. Those whose ankles are fleshy and unjointed are soft in their souls; this is referred to the female sex.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have shins that are both jointed and sinewy and strong are strong in the soul; this is referred to the male. Those who have shins that are slender and sinewy are hare-like; this is referred to the birds. Those who have shins that are very fleshy, as if slightly ruptured, are loathsome and shameless; this is referred to the effeminate.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those with thin knees are catamites; this is referred to the effeminate. Those having thighs that are bony and sinewy are strong; this is referred to the male. Those having thighs that are bony and fleshy are soft; this is referred to the female.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have buttocks that are pointed and bony are strong, while those who have fleshy buttocks are soft. Those who have little flesh, as if wasted away, are malevolent; this is referred to the apes.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those with narrow waists are fond of hunting; this is referred to the lions and the dogs. Indeed, one would see that among the dogs those most fond of hunting are narrow-waisted. Those whose parts around the belly are lean are strong; this is referred to the male.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who are not lean are soft; this is referred to the effeminate. Those whose back is both well-sized and strong are strong in their souls; this is referred to the male. Those who have a back that is narrow and weak are soft; this is referred to the female.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have well-formed sides are strong in their souls; this is referred to the male. But those who lack sides are soft in their souls; this is referred to the female. Those who are bulky around the sides, as if swollen, are talkative and foolish; this is referred to the oxen or to the frogs.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have the part from the navel to the breastbone greater than the part from the breastbone to the neck are gluttonous and insensitive; gluttonous because they have a large vessel with which they receive nourishment, and insensitive because the senses have a narrower space, being joined to that which receives nourishment, so that the senses are burdened through the fillings or deficiencies of foods.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have breasts that are large and well-jointed are strong in their souls; this is referred to the male.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have the upper back large and fleshy and well-jointed are strong in their souls; this is referred to the male. Those who have it weak and fleshless and without joints are soft in their souls; this is referred to the female. Those for whom the upper back is very curved and the shoulders are drawn together toward the chest are malevolent; this is referred to the appearance, because it hides what ought to appear in front.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who have the upper back concave are gaping and senseless; this is referred to the horses. Since it must be neither very curved nor concave, the middle should be sought for that which is well-formed.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those whose acromia and shoulders are well-jointed are strong in their souls; this is referred to the male. Those whose shoulders are weak and without joints are soft in their souls; this is referred to the female. I say the same things as concerning the ankles and thighs.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those whose shoulders are supple are free in their souls; this is referred to from the appearance, because freedom is appropriate to the appearing form. Those whose shoulders are stiff and drawn together are unfree; this is referred to the appearance.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those whose parts around the collarbones are supple are perceptive; for when those around the collarbones are supple, they easily receive the movement of the perceptions. But those for whom the parts around the collarbones are blocked are unperceptive; for when those around the collarbones are stiff, they are unable to receive the movement of the perceptions. Those who have a thick neck are strong in their souls;</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>this is referred to the male. But those who have it thin are weak; this is referred to the female. Those whose neck is thick and fleshy are spirited; this is referred to the spirited bulls. Those whose neck is well-sized but not excessively thick are magnanimous; this is referred to the lions. Those whose neck is thin and long are cowardly; this is referred to the deer. But those whose neck is very short are malicious; this is referred to the wolves.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those whose lips are thin and loose at the edges of the junctions, as if the part toward the junctions were cast over the upper lip toward the lower, are magnanimous; this is referred to the lions. One might also see this in the large and strong dogs,</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>those whose lips are thin and hard, with the part standing up according to the canine teeth, those having it thus are noble; this is referred to the pigs. But those having thick lips and the upper one hanging over the lower are foolish; this is referred to both the donkeys and the apes. Those who have the upper lip and the two gums standing forward are fond of barking; this is referred to the dogs.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those having the tip of the nose thick are sluggish; this is referred to the oxen. Those having the nose thick from the top are unperceptive; this is referred to the pigs. Those having the tip of the nose pointed are difficult to appease; this is referred to the dogs. But those having the tip of the nose rounded and blunt are magnanimous; this is referred to the lions.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those having the tip of the nose thin are bird-like. Those with it hooked, led straight from the forehead, are shameless; this is referred to the ravens. But those having it hooked and articulated from the forehead are magnanimous; this is referred to the eagles.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those having the nose concave, the parts before the forehead rounded, and the roundness standing upward, are lecherous; this is referred to the roosters. Those having a bridge of the nose are lecherous; this is referred to the deer. Those whose nostrils are flared are hot-tempered; this is referred to the passion that occurs in the spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having the face fleshy are sluggish; this is referred to the oxen. Those having thin faces are attentive, but those having fleshy faces are cowardly; this is referred to the donkeys and the deer. Those having small faces are small-souled; this is referred to the cat and the monkey. Those whose faces are large are dull; this is referred to the donkeys and oxen.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Since it must be neither small nor large, the middle state of these would be equitable. Those whose face appears small-looking are unfree; this is referred to the appropriateness.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom things like bags hang down from the eyes are wine-bibbers. This is referred to the passion; for those who have fallen deeply into intoxication have things like bags before the eyes. Those for whom they stand up are sleepy; this is referred to the passion, because for those who have risen from sleep, the things upon the eyes hang down.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having small eyes are small-souled; this is referred to the appropriateness and to the monkey. But those with large eyes are dull; this is referred to the oxen. Therefore, the well-natured person must have eyes neither small nor large. But those having concave eyes are evildoers; this is referred to the monkey. Those who are bulging-eyed are foolish; this is referred both to the appropriateness and to the donkeys.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Since one must be neither bulging-eyed nor concave-eyed, the middle state would prevail. Those whose eyes are slightly more concave are great-souled; this is referred to the lions. Those for whom it is to a greater extent are gentle; this is referred to the oxen.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having a small forehead are ignorant; this is referred to the pigs. But those having it excessively large are dull; this is referred to the oxen. Those having it round are unperceptive; this is referred to the donkeys. Those having it a longer flat surface are unperceptive; this is referred to the dogs.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those having a square forehead proportionate to the forehead are great-souled; this is referred to the lions. Those having it clouded are self-willful; this is referred to the bull and the lion. Those having it smooth are flatterers; this is referred to the affection that comes into being; one would see this in the case of dogs, because dogs, when they fawn, have a smooth forehead.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Since therefore both the clouded state indicates self-willfulness and the smooth state indicates flattery, the middle state of these would be well-proportioned. Those having frowning foreheads are irritable; this is referred to the affection, because those who are irritated are frowning. Those who are downcast are mournful; this is referred to the affection, because those who mourn are downcast.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having a large head are perceptive; this is referred to the dogs. Those having a small one are unperceptive; this is referred to the donkeys. Those having pointed heads are shameless; this is referred to the curved-clawed animals. Those having small ears are ape-like, and those having large ones are donkey-like; one would see also that the best of dogs have moderate ears.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those excessively black are cowardly; this is referred to the Egyptians and Ethiopians. Those excessively white are cowardly; this is referred to women. The color that completes courage must be a middle between these. Those who are blond are high-spirited; this is referred to the lions. Those who are red-haired are excessively cunning; this is referred to the foxes.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those who are pale and have a disturbed color are cowardly; this is referred to the affection that comes from fear. Those who are honey-colored are cold-blooded; and cold things are slow-moving; and being slow-moving in respect to the body, they would be slow. Those for whom the color is red are sharp, because all things in respect to the body, being heated by motion, turn red.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom the color is flame-like are manic, because things in respect to the body that have been strongly heated possess a flame-like color; and those who have been extremely heated would be manic. Those for whom the color is inflamed around the chest are difficult to appease; this is referred to the affection; for in those who are angry, the areas around the chest are inflamed.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom the veins around the neck and the temples are stretched are slow to anger; this is referred to the affection, because this happens to those who are angry. Those for whom the face is reddish are bashful; this is referred to the affection, because for those who are bashful the face becomes reddish.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom the jaws become reddish are wine-flushed; this is referred to the affection, because for those who are intoxicated the jaws become reddish. Those for whom the eyes become reddish are beside themselves with anger; this is referred to the affection, because those who are beside themselves from anger make their eyes reddish.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those for whom the eyes are very black are cowardly; for a very black complexion was shown to signify cowardice. Those who are not very black but incline toward a yellow color are courageous. Those for whom the eyes are grey or white are cowardly; for the white color was shown to signify cowardice. Those who are not grey but bright-eyed are courageous; this is referred to the lion and the eagle.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who are wine-colored are timid; this is referred to the goats. Those who are fire-colored are shameless; this is referred to the dogs. Those with pale eyes, having their eyes agitated, are cowardly; this is referred to the affection, because those who have been frightened become pale in color, not uniform. Those who have glistening eyes are timid; this is referred to the roosters and the ravens.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having hairy shins are timid; this is referred to the goats. Those who are very hairy around the chest and the belly never remain with the same people; this is referred to the birds, because these have the chest and the belly most hairy. Those having the chest very smooth are shameless; this is referred to the women. Since therefore it is necessary to be neither very hairy nor smooth, the middle state is best.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having hairy shoulders never remain with the same people; this is referred to the birds. Those having the back very hairy are shameless; this is referred to the beasts. Those who have the neck hairy in the back are free-spirited; this is referred to the lions. Those who are bearded on the chin are courageous; this is referred to the dogs.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those with joined eyebrows are difficult; it is referred to the similarity of the passion. Those having the eyebrows drawn down toward the nose and drawn away toward the temple are compliant; it is referred to the pigs. Those having the hairs on the head bristling are cowardly; it is referred to the passion, because those becoming fearful bristle.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having the hairs very curly are cowardly; it is referred to the Ethiopians. Since therefore both the bristling and the very curly refer to cowardice, those moderately curly would be leading toward courage; it is referred also to the lion.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those having the part of the forehead toward the head receding are free-spirited; it is referred to the lions. Those having the hairs on the head projecting forward upon the forehead down toward the nose are unfree; it is referred to the appropriateness, because the appearance is slave-like.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>One who is long-striding and slow-striding would be a slow-attacking person who is effective, because long striding is not urgent, but slow striding is lingering. A short-striding, slow-striding, slow-attacking person is not effective, because striding shortly and slowly is not urgent. A long-striding, fast-striding person is not attacking, but effective, because speed is effective, but length is not urgent.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>A short-striding, fast-striding person is attacking, but not effective. Regarding the carriage of the hand and forearm and upper arm, the same things are referred to. Those who shake their shoulders with them upright and extended are reckless; it is referred to the horses.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who shake their shoulders while hunched are high-minded; it is referred to the lions. Those walking with their feet turned out and with feminine calves; it is referred to the women. Those who crowd and rub together with their bodies are flatterers; it is referred to the passion.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who lean toward the right in walking are effeminate; it is referred to the appropriateness. Those having the eyes quick-moving are sharp, rapacious; it is referred to the hawks. Those with squinting eyes are cowardly, because they turn first in the eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who look downward, and those for whom one eyelid has fallen over the eyes, standing in the middle of the vision, and those who raise their sight under the upper eyelids, looking softly, and those who have lowered the eyelids, indeed all those looking softly and loosely, are referred to appropriateness and to women.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who move the eyes through frequent time, and those having a flickering movement upon the eye, as if they were attending, are thoughtful; for if the soul becomes very strongly engaged in some thought, the vision also stands still.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who speak loudly with a deep tone are insolent; it is referred to the donkeys. But those who speak starting from a deep tone and end in a sharp tone are ill-tempered, complainers; it is referred to the oxen and to what is appropriate for the voice. But those who converse with sharp, soft, broken voices are effeminate; it is referred to women and to appropriateness.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who speak loudly with a deep tone, not broken, are referred to strong dogs and to appropriateness. Those who speak softly and without tone are gentle; it is referred to the sheep. But those who speak sharply and cracked are frivolous; it is referred to the goats.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those who are very small are quick; for because the flow of blood occupies a small space, the movements arrive very quickly at the thinking part. But those who are very large are slow; for because the flow of blood occupies a large space, the movements arrive slowly at the thinking part.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Those of the small who have used dry flesh or colors which occur to the bodies through heat achieve nothing; for while the flow is in a small space and fast because of the fiery nature, the thinking is never consistent, but rather one thing upon another, before the excess passes.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those of the large who have used moist flesh, or colors which occur through coldness, accomplish nothing; for while the flow is in a large space and slow because of the coldness, it does not coincide in arriving at the thinking part.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those of the small who have used moist flesh and colors through coldness become efficient; for while the movement is in a small space, the sluggishness of the temperament provides a symmetry for the first efficiency.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But those of the large who have used dry flesh and colors through heat become efficient and perceptive; for the heat has corrected the excess of size of both flesh and color, so as to be symmetrical toward efficiency.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>Thus it has been said that those things exceeding in the size of bodies or falling short in smallness are, as it happens, efficient and as incomplete. But the middle nature of these is best for perceptions and most perfect in efficiency, for whomever it is attributed to; for the movements, not being through a large space, arrive easily at the mind, and they do not overflow as they would in a small space.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>So that for one who is to be most perfect both in being proposed for efficiency and intending to perceive, the size must be moderate. The asymmetrical are cunning; this is referred to passion and the female. For if the asymmetrical were cunning, the symmetrical would have been just and courageous.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>But the reference of symmetry is to be opened toward the good conduct and intelligence of bodies, but not toward the lack of the male, as was divided at the beginning. It is well that all the signs, as many as have been mentioned before, refer to propriety and toward both male and female; for these have been divided by the most perfect division, and it was shown that the male is more just than the female and more courageous and, to speak generally, better.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0086.tlg032.kit-eng1:6">
+<p>In the whole selection of signs, some signs rather than others indicate the underlying subject clearly. More clear are those occurring in the most opportune places. The most opportune place is that around the eyes and the forehead and head and face, second is that around the breasts and shoulders, then around the legs and feet; but those around the belly are least. To speak generally, these places provide the clearest signs, since there also the greatest propriety of intelligence occurs.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

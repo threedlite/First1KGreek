@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg053.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+            <author>Hippocrates</author>
+            <editor>Émile Littré</editor>
+            <imprint>
+              <publisher>Baillière</publisher>
+              <pubPlace>Paris</pubPlace>
+              <biblScope unit="volume">9</biblScope>
+              <biblScope unit="pp" from="298" to="306">298-306</biblScope>
+              <date>1861</date>
+            </imprint>
+          </monogr>
+  <ref target="https://hdl.handle.net/2027/pst.000022913487?urlappend=%3Bseq=308">HathiTrust</ref>
+        </biblStruct>    
+        
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg053.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg053.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 c7d55db6db30b7d9e0f8c98a2ec0a563fd2edca7ce8b98dfcbc401f4c4067564, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg053.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<head>ON CRITICAL DAYS.</head>
+<p>I consider it to be a great part of the art to be able to examine oneself regarding those things which have been written correctly; for he who has learned and makes use of these would not, in my opinion, greatly err according to the art. It is necessary, therefore, to learn thoroughly the condition of the seasons precisely and of each of the diseases; what is good, and what is dangerous, either in the condition or in the disease; what symptom is long and fatal; what is long and recovering; what is acute and fatal; what is acute and recovering. The order of the critical days is to be observed from these things, and one is aided in predicting from these; furthermore, from these it is [known] whom, when, and how one must treat by diet.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>The greatest sign for those who intend that the sick should survive is if the heat is not contrary to nature; and other symptoms likewise; for nothing contrary to nature becomes terrible, nor fatal; second, if the season itself does not ally itself with the symptom; for in most cases the nature of man does not conquer the power of the whole. Then, if the areas around the face become lean, and the veins in the hands and in the canthi and upon the eyebrows have stillness, not having had stillness before. This, if the voice becomes weaker and smoother, and the breath clearer and thinner, is a remission of the disease on the following day; these things, therefore, must be observed for the critical days, and if the side of the tongue is coated as if with white saliva; and if the same has happened at the tip of the tongue, [it is] less so; if indeed these are small, then remission of the disease on the third [day]; if still thicker, tomorrow; if still thicker, today. This, the whites of the eyes must necessarily darken at the beginning of the disease, if the disease is strong; these things, therefore, becoming clear, indicate complete health; a tremor, if it is slower, [is a sign], but if it becomes intense, it is a sudden death.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Acute diseases occur from bile whenever it flows over the liver and settles in the head. Thus he suffers these things: the liver swells and is distended toward the diaphragm by the swelling, and immediately pain falls upon the head, most especially in the temples; and he does not hear sharply with his ears, and often he does not see with his eyes; and shivering and fever seize him. These things, therefore, happen to him at the beginnings of the disease intermittently, sometimes intensely, and sometimes less so; but however much the time of the disease progresses, both the pain is greater in the body, and the pupils of the eyes are contracted, and he sees dimly, and if you bring the finger toward the eyes, he will not perceive it because he does not see; by this you would know that he does not see, for he does not blink when the finger is brought. And he removes the tassels from the garments, if indeed he sees them, thinking them to be worms. And whenever the liver is more distended toward the diaphragm, he becomes delirious; and it seems to him that reptiles and other all sorts of beasts appear before his eyes, and soldiers fighting, and it seems to him that he himself fights against them, and he says such things as if he were seeing, and he goes out, and he threatens, unless someone should think to stop him, and if he stands up, he is unable to lift his legs, but falls. The feet become always cold; and whenever he sleeps, he starts from sleep, and sees terrible dreams. This we know, that he starts and is afraid from dreams, when he becomes lucid; for he relates the dreams such as they were and what he did with his body and what he said with his tongue. Thus, therefore, he suffers in this way. There is when he also becomes voiceless the whole day and night, breathing much thick breath. When he ceases from being delirious, he immediately becomes lucid, and if someone asks him, he answers correctly, and knows all things being said; then again a little later he lies in the same pains. This disease falls upon most especially in travel, and if he walks a deserted road; but it seizes also in other ways.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Tetanus is of two or three kinds; if it occurs from a wound, he suffers these things. The jaws are fixed as if they were wood, and they are not able to open the mouth, and the eyes weep excessively and are drawn, and the nape of the neck is fixed, and the legs are not able to bend, nor the hands and the spine; and when it is deadly, the drink and the foods, which he had previously eaten, sometimes come back through the nostrils.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>He who has opisthotonos suffers for the most part the same things through abundance, but it occurs when he falls ill in the tendons of the neck those at the back; and he falls ill either from a constriction, or from a grape-cluster, or from the armpits becoming inflamed; and in some, a spasm occurs also from fevers having arisen from the head; and already also from wounds. This man is drawn backward, and because of the pain both the nape of the neck is fixed and the chest, [and] he wails. This man is strained violently, so that he is barely held by those present, lest he fall out of the bed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Tetanus is less deadly than the former; it occurs from the same causes, and the whole body is strained equally.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Burning fever in those previously mentioned does not occur equally; for by nature they are all as if compelled to have fever. Therefore, the man has much thirst and a violent fever. The tongue is ruptured becoming rough, and becomes dry, and its color at first is pale, as it is accustomed to be, but as time passes it becomes black; and if it should become black in the beginnings, the crises are swift, but if later, they are more prolonged.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Sciatica, however, occurs most often for the majority from these things, if one has been exposed in the sun for a long time, and the hips have been heated through, and the fluid that is present in the joints has been dried up by the heat. That it is dried up and thickened is this great sign: for the patient is unable to turn and move the joints because of the pain of the joints and because the vertebrae have become thickened together. He suffers more in the loins and the vertebrae from the side of the hips and the knees; and the pain remains for the longest time in the groin, and also in the hips, acute and burning; and if someone raises him up or moves him, he wails because of the pain, as much as he is greatest able; and sometimes also a spasm occurs and a chill and fever. It occurs from bile; it occurs also from blood; and pains similar [occur] from all the diseases, and a chill and fever sometimes seize him suddenly; but it must be considered thus.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Jaundice, however, is acute and kills quickly; and the whole skin is very saffron-colored or more greenish, just as the greener lizards are; the complexion is similar, and in the urine there appears something like red sediment, and he has fever and a sudden shudder; sometimes also he does not endure wearing clothing, but is bitten and scratched internally, being fasting in the mornings; then he wastes away the viscera as if excessively. And whenever someone raises him up or speaks with him, he does not endure it. This man will die, as if excessively, within fourteen days; but having escaped these, he recovers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Peripneumonia, however, produces the following: he has a strong fever, and thick breath, and breathes warmly; and he has distress and weakness, and a cough, and pains around the shoulder blade and the collarbone and the chest, and heaviness in the breasts, and delusions. There are times when it is also painless, until he begins to cough, and it is more long-lasting and more severe than that one. The saliva he spits out at first is white and frothy. The tongue is yellow, and as time progresses it becomes black; if indeed it becomes black at the beginning, the recoveries are rapid; if later, they are slower; and finally the tongue is exhausted and cracked; and if you apply the finger, it is sticky; the tongue indicates the recovery from the disease, just as it is similarly in pleurisy. These things he suffers for fourteen days at the least, and at the most twenty-one, and during this time he coughs severely, and together with the cough he clears out first a large amount of frothy saliva, and on the seventh and eighth, when the fever is at its peak and the peripneumonia is moist, thicker saliva; if not, then not; on the ninth and tenth it is yellowish and blood-stained; and from the twelfth until the fourteenth it is abundant and purulent. Those whose natures and dispositions of the body are moist, and whose disease is strong, are such; but those whose nature and the state of the disease are dry, these are less so.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg053.kit-eng1">
+<p>Concerning critical days, it has already been said to me before; and fevers are decided on the fourth, seventh, eleventh, fourteenth, seventeenth, and twenty-first days; and from among these acute ones on the thirtieth, then the fortieth, then the sixtieth; but when he exceeds these numbers, the condition of the fevers becomes already chronic.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

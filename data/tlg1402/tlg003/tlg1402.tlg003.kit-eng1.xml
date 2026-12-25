@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Hephaestion</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1402.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,946 source words in 44 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9946"/><measure type="passages" quantity="44"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+					<monogr>
+						<title xml:lang="lat">Hephaestionis Enchiridion cum commentariis veteribus</title>
+						<author>Hephaestion</author>
+						<editor>Maximilian Consbruch</editor>
+						<imprint>
+							<pubPlace>Leipzig</pubPlace>
+							<publisher>Teubner</publisher>
+							<date>1906</date>
+						</imprint>
+					</monogr>
+					<ref target="https://archive.org/details/hephaestionisenc00heph/page/n97/mode/2up">The
+						Internet Archive</ref>
+				</biblStruct>
+			
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1402.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1402.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f7d0811216e1be2967218001eddde3a22b9cdd2d8b5f733c731ad117fd826749, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+				<cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+					<p>This pointer pattern extracts chapter and section.</p>
+				</cRefPattern>
+
+				<cRefPattern matchPattern="(\w+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+					<p>This pointer pattern extracts chapters.</p>
+				</cRefPattern>
+			</refsDecl>
+		
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 30aff0f8508ea378, chunks 3a9005fd5f042280, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg1402.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:1">
+<p>A verse is a certain magnitude of meter, which is neither smaller than three pairs nor larger than four. That which is smaller than three pairs, if indeed it has full pairs, is complete and is called a colon; but if something is lacking, a comma.</p>
+<p>A system, however, is a collection of meters, either two or more, either similar or dissimilar; dissimilar, for instance, as the elegiacs and the epodes; but that from similar ones, as the second of Sappho, as we shall show when we produce them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:1">
+<p>Since these highest genera exist, according to the mixture of these there arise both those called generally mixed and those common.</p>
+<p>And generally mixed, for instance, as the tragedies and the old comedies; for a part of these has been written according to verse, and a part according to system.</p>
+<p>Common, however, are those where he who claims they were written according to verse would also say so healthily according to system, as the second and third of Sappho. For because in the old copies each song is seen to be written down by twos, and further because no odd number is found, we consider them to have been written according to systems; on the other hand, because each of the verses in the dyad is similar, and because the poetess could by some chance have composed everything in an even number, someone might say they were written according to verse.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:1">
+<p>Having been shown by us what a verse is, and what a comma and what a colon and what a system, nevertheless, omitting such precision, we say that these, although written according to comma, were written according to verse: "the girl the locked-up one, she whom they say having begotten noble offspring to cast away is equal to destruction."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:2">
+<p>Of those according to verse, some are mixed, and some are not.</p>
+<p>And mixed, for instance, as the comedies of Menander; for in the same poem tetrameters are found in some places, and trimeters in others; but the unmixed, for instance, as the rhapsodies of Homer.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>Of those written according to systems, some are according to proportion, some are loose, some are metrically disordered, some are from like elements, some are mixed systematical, and some are common systematical; concerning which we shall speak.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>According to proportion, therefore, are those which the poet writes serving, returning, and cycling back.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>Loose, however, are those which have been written roughly and without a defined meter, such as are the citharodic laws of Timotheus.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>Metrically disordered are those which have indeed been written in some meter, but have neither similarity to one another nor cycling back, such as is the epigram of Simonides "Twice at Isthmia, twice at Nemea, at Olympia I was crowned, not winning by breadth of body, but by skill, Aristodamos the Thracian Aleian of old." Such also is the Margites of Homer; for the iambic is not brought on in an ordered number.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>From like elements are those which are measured by foot or couplet or period without some defined number; for if there be an ordered number, it is not from like elements, but according to proportion, as in the song by Alcaeus, of which the beginning is "me weak, me entirely receiving the worst of blows." For someone being inexperienced would say that it is from like elements, being measured from a lesser Ionic couplet; we, however, since we see it being measured by ten couplets, say that it is written according to proportion. Wherefore also we believe that the monostrophic songs, being ten couplets, are made thus. There are also some made from like elements, such as those of Hermeiou, being paionic, "twice thirty seven for me the king almost" and the following.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:3">
+<p>Common systematical are those fallen under the two kinds, as has happened in the case of "me weak, me entirely receiving the worst of blows"; for someone being inexperienced of the poet's intention would say that the song is from like elements, but the experienced person, according to proportion, as also in the preceding.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Of those according to proportion, some are monostrophic, some are epodic, some are unequal-parted according to section, some are antithetical, some are mixed according to proportion, and some are common according to proportion.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Monostrophic, therefore, are as many as are measured by one strophe, just as those of Alcaeus and those of Sappho and further those of Anycredontes.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Epodic are those in which something dissimilar is added to similar systems. Clearly, on a smaller scale than the number of the three, nothing such as this would happen; but on a larger scale, nothing prevents it from extending; for there occurs, just as an epodic triad, so also a tetrad and a pentad and more.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Of the epodic kind, some are those called epodic homonymously with it, some are proodic, some are mesodic, some are periodic, and some are palinodic.</p>
+<p>Epodic, therefore, are those in which something dissimilar is added to similar ones, as most of the works of Pindar and Simonides have been composed.</p>
+<p>Proodic are those in which the dissimilar is placed before the similar ones.</p>
+<p>Mesodic are those in which the similar ones surround, and the dissimilar is placed in the middle.</p>
+<p>Palinodic are those in which those surrounding each other are similar, but dissimilar to those being surrounded; and those being surrounded are similar to each other, but dissimilar to those surrounding.</p>
+<p>Periodic are those in which those being surrounded are similar to each other, but those surrounding are neither to each other nor to those being surrounded.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>According to section it is unequal-parted when the poet, having set forth however many different systems, brings in a section composed of the same systems, so that the systems in either or each section are dissimilar to each other, but the two sections are similar to each other or all of them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Antithetical are those when the poet writes however many cola dissimilar and as he wishes, then renders back these by giving to the last the first, to the second from the end the second, and so all according to the same ratio. This kind is very rarest among the ancients, but for Simias of Rhodes it is so composed in the inscribed Ode.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>A poem is mixed according to proportion in which there are certain parts which we have said to be the kinds according to proportion, for the sake of explanation the epodic and the mesodic.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:4">
+<p>Common according to proportion is the double hypopiptic, just as the first song of Anakreon "I court you, deer-shooter, yellow daughter of Zeus, Artemis mistress of wild beasts" and the following. For according to the current edition the strophe is octacolon, and the song is monostrophic. But it can also be divided otherwise into a triad and a pentad in the strophe, so that the last part of the system consisting of the three cola and the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:5">
+<p>Having shown to us what the omitted ones are, we say that the kinds of these are the astrophs and the anomoiostrophs and the atmeta.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:5">
+<p>Astrophs, therefore, are those being of such a size that they are not suggestive of a whole strophe.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:5">
+<p>Anomoiostrophs are those which are divided in any way either according to an alternating person or the response of a chorus to a performer or according to an ephymnion or according to an epode or according to some other anaphonema. And it is divided either into two or into more; for if it be divided into two, it is called heterostrophon, but if into more, alloiostrophon.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:5">
+<p>Atmeta are those of such a size that they can indeed be cut, yet there exists no sign that the poet has cut them, neither a brachycatalexis nor anything else of those which delimit poems, such as an ephymnion or an anaphonema.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:6">
+<p>Of those from similar ones, some are unlimited, and some are according to unequal delimitations.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:6">
+<p>Unlimited are those which, being measured by the same foot or the same syzygy, have no description of a period between them, but are similar until the last.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:6">
+<p>According to unequal delimitations are those which, consisting of similar ones, have a catalexis or a brachycatalexis between them, yet not always joined to this by equal sizes, such as are most liked to happen in the parodoi of the choruses; for there after ten anapaests, for the sake of the sense, they bring immediately a catalexis which is similar and anapaestic, but not of the equals</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:7">
+<p>There are also in the poems those called ephymnia, which have happened to receive this name because the poets are accustomed to bring some ephymnion to the strophes, such as these are: "Send forth a paean" and "O dithyramb." When however the ephymnion is not said to be included after a strophe but after a line by another line, it is called a mesymnion, such as is that from Sappho: "lift indeed the instrument, craftsmen men, Hymenaion, the reveler comes equal to Ares."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:7">
+<p>There are also in the poems those called in this masculine way epodoi, when something extra is brought after a large line, such as "father Lycambas, what is this that I have told; who has carried away your senses?" and further "well did the people gather toward the prizes, but there was Batousiades."</p>
+<p>When however the order is reversed, it is called a proode, as from Anacreon: "having departed indeed from the rock of Leucas, into the grey wave I dive drunken with love."</p>
+<p>Just as these are found, so some would be mesodoi, when they are enclosed by the larger ones, but the smaller one is placed between.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:7">
+<p>There are also some called epiphthegmatika, which differ from the ephymnia in this: that while the latter complete something toward the sense, these are attached as an extra to what is spoken in the strophe; such as that of Bacchylides "indeed beautiful is Theokritos, you do not see alone of men," and again from the same Bacchylides "you in a single tunic flee beside the dear woman."</p>
+<p>When therefore the epiphthegmatika are short, this is a name added to them; but if they are also so great as to complete a strophe, and the strophe of the poet is first set forth, and that of the epiphthegmatika is joined to it, then again the equals according to the same ratio, such a system will be according to perikope.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:8">
+<p>There is also in the comedies that which is called the parabasis, which if it is written completely, has seven types. It is called a parabasis because, having entered into the theater and standing facing one another, the chorus-dancers stepped aside and, looking into the theater, spoke something.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1402.tlg003.kit-eng1:8">
+<p>And the types of the parabasis are these: the kommation, which was also so named among the ancient poets; for Eupolis says "this kommation is customary"; and a second type is the parabasis called homonymously to the genus; and a third is that which is termed the long, which we also say is more extended; however, because it was spoken without breath, it seemed to be longer. — These then are the ones that have been left out. Others are those written according to proportion, both the melos and the epirrema, which for the most part was eleven lines, and the antistrophe to the melos and that which is called the antepirrema, which was of equal cola to the epirrema.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

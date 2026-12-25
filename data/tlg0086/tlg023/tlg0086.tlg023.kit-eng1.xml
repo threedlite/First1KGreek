@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>22 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg023.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 370,071 source words in 1,476 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="370071"/><measure type="passages" quantity="1476"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Aristotelis Opera</title>
+                        <author>Aristotle</author>
+                        <editor>Immanuel Bekker</editor>
+                        <imprint>
+                            <publisher>Oxford University Press</publisher>
+                            <pubPlace>Oxford</pubPlace>
+                            <biblScope unit="volume">6</biblScope>
+                            <date>1837</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/144/mode/2up">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg023.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg023.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 6e091698defd9b7d27546f4b3e578321ede2f51db1eabe39062b56aac3c18439, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts chapter and section.</p></cRefPattern>
+        <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"> 
+            <p>This pointer pattern extracts chapter.</p></cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4b7a1be108eea71a, chunks 323452a570369fab, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg023.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="0" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Things happening according to nature are wondered at, as many as those whose cause is unknown; and those contrary to nature, as many as come about through art for the benefit of human beings. For in many cases nature produces the opposite of what is useful to us; for nature always has the same manner and simply, whereas the useful changes in many ways.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>When therefore it is necessary to do something contrary to nature, because of the difficulty it provides a perplexity and requires art. Therefore we also call that part of art which assists with such perplexities a machine. For just as Antiphon the poet did, so it is; for by art we prevail over those things by which we are conquered by nature.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Such things are those in which the lesser prevail over the greater, and those where small things having a slope move great weights, and almost all those of the problems which we call mechanical. And these are neither entirely the same nor very separate from the physical problems, but common to both mathematical theorems and physical ones; for the how is clear through the mathematical, and the that about which is through the physical.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Included among those who are perplexed in this genus are the things concerning the lever. For it seems absurd that a great weight should be moved by small force, and these with a greater weight; for that which no one is able to move without a lever, this same weight, having taken on further the weight of the lever, he moves more quickly.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Of all such things, the circle has the beginning of the cause. And this has happened reasonably; for from something more wonderful it happens that something wonderful, nothing absurd, comes about, and most wonderful is that opposites should come to be with one another. The circle, however, is composed of such things; for it has come to be from both that which is moving and that which is remaining, which by nature are opposite to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Thus here it is a matter of observing and wondering more at the coincidences occurring around it. For first, in the line enclosing the circle, which has no breadth, opposites somehow appear together: the concave and the convex. And these are separated from one another in the way that the large and the small are; for between those is the equal, and between these is the straight.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Therefore, when they change into one another, it is necessary for them to become equal before either of the extremes does, and for the line to become straight, whenever it becomes concave from convex or again convex and circumferential from the former. One of the absurd things thus exists concerning the circle; second is that it moves opposite motions simultaneously; for it moves simultaneously toward the place in front and toward the place behind.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>The line drawing the circle has it likewise; for from the place where it begins, its own end comes back to this same place; for while it is moving continuously, the last part has gone again to the first, so that it is also evident that it has changed from here.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Therefore, as has been said before, there is nothing absurd in that it is the beginning of all the wonders. For those things happening concerning the balance are referred back to the circle, and those concerning the lever to the balance, and all other things almost concerning mechanical motions to the lever.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Furthermore, because there is one line from the center, nothing of the points in it is carried toward another with equal speed, but that which is further from the remaining end is always faster; many of the wondered-at things happen concerning the motions of circles; concerning which it will be clear in the following problems.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>Because opposite motions move the circle simultaneously, and while one end of the diameter, where A is, moves forward, the other, where B is, moves backward, some construct them so that from one motion many opposite circles move simultaneously, just like those which they set up in the shrines having made small wheels of bronze and of iron.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>For if there were another circle touching the circle AB on which are Γ Δ, when the diameter of the circle on which are AB moves forward, Γ Δ will be moved backward in the circle on which is A, while the diameter moves about the same point. Therefore the circle on which are Γ Δ will be moved in the opposite direction by that on which are AB, and again that one the next one, on which are Ε Ζ, in the opposite direction by its own motion for the same reason.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:0">
+<p>And in the same way, even if there were more, they will make this happen by the movement of only one. Taking this nature existing in the circle, the craftsmen construct an instrument hiding the beginning, so that only the wonderful part of the machine is apparent, and the cause is hidden.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>First then, the things happening concerning the lever are questioned, for what reason the larger levers are more accurate than the smaller ones. The beginning of this is: why is it that in the circle the line further removed from the center is carried faster than the shorter one, while moving with the same angle near to it? For "faster" is said in two ways: for if it passes through an equal space in a shorter time, we say it is faster, and if in an equal time it passes through a greater space.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>And this one describes a larger circle in an equal time; for the outer is larger than the inner. The cause of these things is that the line describing the circle is carried twice. For when it is carried in some ratio, it is necessary for the thing being carried to be carried in a straight line, and the lines put together in this ratio become the diameter itself of the figure they make.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>For let the ratio in which the thing being carried is carried be that which AB has to AG; and let AG be carried toward B, and let AB be carried under toward HG; and let A be brought toward D, and that which is on AB toward E. If therefore during the carrying the ratio was that which AB has to AG, it is necessary that AD toward AE also has this ratio.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Therefore the small quadrilateral is similar in ratio to the larger one, so that both the same diameter of them, and A will be toward Z. In the same way indeed it will be shown even if the carrying is taken anywhere; for it will always be on the diameter. It is evident therefore that that which is carried according to the diameter is necessarily carried in two carryings the ratio of the sides.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>For if it were some other, it would not be possible according to the diameter. But if it is carried in no ratio two carryings in no time, it is impossible for the carrying to be a straight line. For let it be a straight line. Having then this diameter been posited, and the sides having been filled out, it is necessary for the thing being carried to be carried the ratio of the sides; for this has been demonstrated previously.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Therefore that which is carried in no ratio no time will not make a straight line. For if some ratio is brought in some time, it is necessary for this time the carrying to be a straight line because of the things mentioned before. So it becomes circular, two carryings being carried in no ratio no time.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>That therefore the thing describing the circle is carried two carryings together is evident from these things, and that the thing being carried according to a straight line reaches the perpendicular, so as to be again a perpendicular from the center. Let the circle be ABG, and let the end which is on B be carried toward D; and it reaches at some point toward G. If indeed it were carried in the ratio which BD has to DG, it would carry the diameter which is on BG.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Now, however, since it is carried in no ratio, it is carried toward the circumference on which is BEG. But if, of two things being carried by the same power, one were to be pushed out more and the other less, it is reasonable that the one being pushed out more should be moved more slowly than the one being pushed out less; which seems to happen in the case of the greater and the lesser of those which describe circles from the center.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>For because the end of the lesser is closer to that which remains than that of the greater, as if being pulled toward the opposite, the end of the lesser is carried more slowly toward the middle. Therefore, this happens in every circle being described, and it is carried naturally according to the circumference, and unnaturally toward the side and the center.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>The lesser is always carried more greatly unnaturally; for because it is closer to the center, it is held more by that which pulls opposite. That the lesser of those describing circles from the center is moved more greatly unnaturally than the greater is evident from these things.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Let there be a circle on which is BGDE, and another smaller one within this, on which is XNMΞ, about the same center A; and let the diameters be drawn, in the larger, those on which are GD and BE, and in the smaller those on which are XNΞ; and let the rectangle be completed, DΨRG.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>If indeed AB describing a circle shall come to the same place from where it began toward AE, it is evident that it is carried toward itself. Similarly also AX shall come toward AX. But AX is carried more slowly than AB, as has been said, because the pushing out is greater and AX is pulled opposite more.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Let ATΗ be drawn, and from T the perpendicular onto AB, namely TZ in the circle, and again from T let TW be drawn parallel to AB, and let ΩΥ onto AB be a perpendicular, and also HK. Now those [lines] on which ΩΥ and TZ are are equal. Therefore BY is smaller than XZ; for equal straight lines, having been inserted into unequal circles perpendicularly to the diameter, cut off a smaller segment of the diameter in the larger circles, and ΩΥ is equal to TZ.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>In as much time as AT was brought to XT, in such time in the larger circle the end of BA has reached a distance greater than BW. For indeed the motion according to nature is equal, but that contrary to nature is smaller; namely BY [is smaller] than ZX. It is necessary for it to be proportional, as that according to nature is to that according to nature, so that contrary to nature is to that contrary to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Therefore HB has traversed a greater circumference than ΩB. But it is necessary for HB to have been traversed in this time; for it will be there, when the contrary to nature is proportional to that according to nature on both sides. If indeed that according to nature is greater in the larger [circle], and the contrary to nature would happen more so there alone, so that B would have been brought to BH at the point where X is.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>For here, according to nature, the center is made for point B (for it is itself perpendicular from HK), but contrary to nature toward KB. And it is as HK is to KB, so TZ is to ZX. This is evident if they are joined from BX onto HT. If however it shall be smaller or greater than HB, when B is brought [there], it will not be similarly nor proportionally in both the according to nature to the contrary to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>For for this reason, from the same force, the point further distant from the center is carried faster, as is evident from the things said; and that the larger balances are more accurate than the smaller ones is apparent from these things. For the pivot becomes the center (for this remains), while those on either side of the beam are from the center.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>Therefore, from the same weight, it is necessary for the end of the beam to be moved faster by as much as it is further distant from the pivot; and some things are not evident in small balances when weights are added relative to sensation, but in large ones they are evident; for nothing prevents a magnitude smaller than that which is apparent to sight from being moved.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>And on the large beam, the same weight produces a visible magnitude. Some things are indeed evident on both, but much more so on the larger ones because the magnitude of the inclination becomes much greater under the same weight in the larger ones.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:1">
+<p>And for this reason, the sellers of threshed grain employ artifice to avoid being cheated, by not placing the pivot in the middle, and by casting lead into one side of the beam, or by making the part of the wood toward the root to lean toward where they wish, or if it has a knot; for it is heavier in the part where the root of the wood is, and the knot is a kind of root.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:2">
+<p>Why is it that, if the pivot is above, when the weight is removed after having leaned downward, the balance is carried up again, but if it is below, it is not carried up but remains? This is because, with the pivot being above, the part of the balance beyond the perpendicular becomes greater; for the pivot is the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:2">
+<p>So it is necessary for the greater part to lean downward, until the line dividing the balance in two comes upon the perpendicular itself, while the weight is placed on the raised part of the balance. Let there be a straight balance BC, and a pivot AD. When this is cast down, it will be perpendicular where ADM is.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:2">
+<p>If therefore the inclination is placed upon B, B will be O and G will be Z, so that the line dividing the balance in two was first DM of its perpendicular, but with the inclination leaning upon it, it will be DT; so that of the balance on which is EZ, the part beyond the perpendicular on which is AB, that on which is FP, is greater than the half.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:2">
+<p>If therefore the weight is removed from E, it is necessary for Z to be carried downward, for E is smaller. If therefore it has the pivot above, the balance will again be carried up because of this. But if the support is from below, it does the opposite; for the lower part of the balance becomes greater than the half of the balance as the perpendicular divides it, so that it is not carried up; for the suspended part is lighter.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:2">
+<p>Let the balance be that on which is NX, the straight one, and let the perpendicular be KLM. NX is divided in two. When a weight is placed upon N, N will be O and X will be R, and KL will be AT, so that KO is greater than LR by TKL. And when the weight is removed, it is necessary that it remains; for the excess of the half on which is K leans as if it were a weight.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:3">
+<p>Why do small forces move great weights by means of the lever, as was mentioned at the beginning, when the weight of the lever is not yet taken into account? For it is easier for the lesser to move a weight, and it is lesser without the lever; or is it because the lever is the cause, being a yoke having the fulcrum below and divided into unequal parts? For the support becomes instead of a fulcrum; for both of these remain, just as the center.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:3">
+<p>Since the greater of those from the center is moved more quickly by the equal weight, and there are three things concerning the lever, namely the support, the fulcrum, and the center, and two weights, both that which moves and that which is moved; therefore the weight that is moved stands in relation to that which moves as the length stands to the length on the opposite side. And always, by however much it stands further from the support, it is easier in movement.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:3">
+<p>The cause is that which was mentioned before, namely that the one standing further from the center describes a greater circle. So that from the same strength they move more; the mover will be placed further from the support. Let there be a lever on which is AB. Let the weight be that on which is Γ, and that which moves be that on which is Δ, the support be that on which is Ε, and let that on which is Δ have moved that on which is Η, and the weight being moved be that on which is Γ, the weight being on which is Κ.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:4">
+<p>Why do the midshipmen most of all move the ship? Is it because the oar is a lever? For the thole-pin becomes the support (for this indeed remains), and the weight is the sea, if the oar pushes it away; and the one moving the lever is the sailor.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:4">
+<p>And always he moves a greater weight by however much more the mover of the weight stands further from the support; for thus the one from the center becomes greater, and the thole-pin, being a support, is a center. In the middle of the ship the greatest part of the oar is inside; for the ship is widest at this point, so that it is possible for a greater part of the oar on both sides to be inside the hull of the ship from each wall.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:4">
+<p>The ship is moved, then, because as the end of the oar that is outside is pushed into the sea, the end of the oar that is inside moves forward, and the ship, being fastened to the thole-pin, moves forward with it.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:4">
+<p>For the oar that divides the greatest amount of sea must necessarily push forward the most; and it divides the greatest amount if the greatest part of the oar is from the thole-pin. For this reason the midshipmen move it the most; for in the middle of the ship the part of the oar from the thole-pin that is inside is greatest.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>Why does the rudder, although it is small and at the rear of the ship, have such power that by a small handle and the power of one man, and this being gentle, ships of great size are moved? Is it because the rudder is also a lever, and the steersman levers? For where it is attached to the ship, it becomes a support, and the whole rudder is the lever, and the weight is the sea, and the steersman is the mover.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>But the rudder does not take the sea according to width, as the oar does. For it does not move the ship forward, but it inclines it as it moves, receiving the sea obliquely. For since the weight is the sea, it inclines the ship by being pushed in the opposite direction. For the support is turned toward the opposite side, and the sea is on the inside; and that is toward the outside.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>The ship follows this because it is bound. The oar, therefore, pushing the weight according to width and being pushed back by it, leads forward in a straight line; but the rudder, as it is positioned obliquely, produces motion toward the side, either here or there.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>And it is placed at the end and not in the middle, because it is easiest to move that which is moved by moving from the end. For the first part is carried most quickly because, as in things being carried the motion ends at the extremity, so also in a continuous thing the motion is weakest at the end.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>And if it is weakest, it is easiest to displace. For these reasons the rudder is in the stern, and also because there, a small motion becoming occurs, the distance at the extremity becomes much greater, because the same angle falls upon a greater [distance], and by as much as the surrounding [lines] are greater.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>It is evident from this also for what reason the ship moves forward more toward the opposite direction than the blade of the oar; for the same size, being moved with the same force, proceeds more in air than in water. Let A B be the oar, and C the fulcrum, and A the beginning of the oar in the ship, and B that in the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>If indeed A is where D has been moved, B will not be where E is; for B E is equal to A Δ. It will therefore have moved an equal amount. But it was less. It will therefore be where Z or Θ is. Thus then A B, and not C, and from below. For B Ζ is less than A Δ, so that also Θ Ζ is less than Δ Θ; for the triangles are similar.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>And the middle, upon which C is, will be stationary; for the extremity B in the sea moves toward the opposite direction, just as the extremity A in the ship did not move to D. Thus the ship will be moved, and there where the beginning of the oar is transferred.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>The rudder does the same thing, except that nothing is imparted to the ship toward the front, as was said above, but it only pushes the stern to the side, either here or there; for the prow thus nods toward the opposite direction.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:5">
+<p>Now if the rudder is attached, it is necessary to conceive of some kind of moving middle, just as the fulcrum is with the oar; and the middle gives way, if the axle is moved. If it is led inward, then the stern has moved hither; but the prow nods toward the opposite direction; for while the prow is in the same place, the ship has moved entirely.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:6">
+<p>Why is it that, by however much the mast-head is higher, ships sail faster with the same sail and the same wind? Is it because the mast becomes a lever, and the socket in which it is fixed is the fulcrum, and that which must be moved as a weight is the ship, and that which moves it is the wind in the sail? For if the fulcrum is further away by however much, the same power moves the same weight more easily and faster; therefore the mast-head being led higher makes the sail further away from the socket being the fulcrum.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:7">
+<p>Why is it that, when they wish to run before the wind while the wind is not following, the part of the sail toward the steersman is hauled in, and the part toward the prow they let go, having made it slack? Is it because the rudder cannot oppose the wind when it is much, but can when it is little, which is why they haul it in?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:7">
+<p>Thus the wind leads, and the rudder sets it to a following course, opposing and levering the sea. At the same time the sailors also fight the wind; for they lean themselves toward the opposite direction. Why are the round and circular of shapes more easily moved? And it is possible for the circle to roll in three ways: either along the arc, with the center changing, as the wheel of a cart rolls; or about the center alone, as the pulleys, with the center remaining; or across the plane, with the center remaining, as the potter's wheel rolls.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>If indeed such things move most swiftly, both because they touch the plane at a small point, as the circle does at a point, and because they do not collide; for the angle is distant from the earth. And furthermore, whatever body it meets, it again touches that according to a small part. If however it were straight-lined, it would touch the plane over a great extent by the straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>Furthermore, if it leans toward the weight, the mover moves it by this. For when the diameter of the circle is perpendicular to the plane, the circle touching the plane at a point, the diameter takes the weight equally on both sides; but when it is moved, it immediately takes more on that side on which it is moved, as if leaning.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>From this it is more easily movable for the one pushing toward the front; for that toward which each thing leans is easily movable, whereas that toward the opposite of the lean is difficult to move. Still some say that also the line of the circle is always in a state of carrying, as those things which remain, because of the opposing-lean, as it is also for the larger circles toward the smaller ones.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>For under the same force the larger ones are moved more quickly and move greater weights, because the angle of the larger circle has a certain lean toward that of the smaller, and is what the diameter is toward the diameter. But indeed every circle is larger toward a smaller; for the smaller ones are infinite.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>If however the circle also has a lean toward another, and is similarly easily movable, and if the circle and the things moved by the circle should have another lean, even if it does not touch the plane by the circumference, but either along the plane, or as wheels do; for having this condition they are most easily moved and move the weight. This is not because of touching and colliding according to a small part, but because of another cause.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:8">
+<p>And this is that which was mentioned previously, that the circle has been produced from two times, so that one of them always has a lean, and those who move it always move it as if it were being carried, whenever they move it according to the circumference in any way; for they move it while it is being carried; for the mover pushes its motion toward the side, but it moves itself upon the diameter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:9">
+<p>Why are things lifted and dragged by means of larger circles moved more easily and more quickly? For example, larger wheels than smaller ones, and similarly rollers. Or is it because by however much it is larger, that which is from the center moves a greater space in equal time, so that it will do the same even with an equal weight resting upon it, just as we said that larger balances are more accurate than smaller ones. For the pivot is the center, and in the balance those things on this side of the pivot are from the center.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:10">
+<p>Why is it easier, when it is without weight, for the balance to be moved, or having weight? And similarly a wheel or other such thing, the heavier one being larger than the smaller and lighter one; since not only toward the opposite side is the heavy thing difficult to move, but also toward the side. For it is difficult to move opposite to the lean, but easily toward that which it leans; and toward the side it does not lean.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:11">
+<p>Why are loads carried more easily upon rollers than upon wagons, some of which have large wheels and some small? Or is it because upon the rollers it has no obstruction, whereas upon the wagons it has the axle, and it strikes against it; for it presses it both from above and from the sides.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:11">
+<p>But that which is upon the rollers moves upon these two things, with the lower surface lying beneath and the weight lying upon it; for the circle rolls upon both of these places and, while being carried, is pushed.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:12">
+<p>Why are arrows carried further from a sling than from the hand? And the one who throws with the hand certainly exerts more power than the one who has suspended the weight. And furthermore, in the former case he moves two weights, both that of the sling and the arrow, whereas in the latter case the arrow alone.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:12">
+<p>Is it because in the sling the thrower casts the arrow while it is moving (for having swung it in a circle many times he lets it go), whereas from the hand the beginning is from stillness; and all things are more easily moved when moving than when at rest?</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:12">
+<p>Or is it both because of this, and because in the act of slinging the hand becomes the center, and the sling is that which is from the center; by however much that which is from the center is greater, it moves faster. The throw from the hand is short compared to the sling.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:13">
+<p>Why are larger loads more easily moved about the same yoke than smaller ones, and thinner donkeys more easily than thicker ones under the same force? Is it because the donkey and the yoke are the center, and the differing magnitudes are those from the center?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:13">
+<p>And those of larger circles move faster and more from the same force than those of smaller ones; for under the same force the extremity further from the center is moved faster. Therefore, with regard to the yoke, the loads are made into instruments by which they turn more easily; and in thin donkeys the outer part of the wood is made larger, and this becomes that which is from the center.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:14">
+<p>Why is a piece of wood of the same size more easily broken about the knee, if one breaks it while holding it at an equal distance from the ends, than when being near the knee; and if having leaned it against the ground and striking it with the foot, he breaks it with the hand from afar, than from nearby? Is it because in the one case the knee is the center, and in the other the foot is? By however much it is further from the center, it is more easily moved in every respect. For that which is broken must be moved.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:15">
+<p>Why are the things called pebbles along the shores round, since they are from long stones and shells from the beginning? Is it because those which are further from the center are carried more quickly in motions? For the center becomes the center of rotation, and the interval is that from the center. And always the greater [part], from an equal motion, describes a greater circle.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:15">
+<p>And that which traverses a greater distance in an equal time is carried more quickly. And those being carried more quickly strike more violently from an equal distance. And those striking are more often struck and themselves are struck more, so that it is necessary for those further from the center to always be broken. And undergoing this, it is necessary for them to become peripheral.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:15">
+<p>For the pebbles, because of the motion of the sea, because of being moved with the sea, it happens that they are always in motion and collide while rolling. And it is necessary that this happens most of all to the extremities.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:16">
+<p>Why is it that the longer the pieces of wood are, by that much they become weaker, and they bend more when lifted, even if the one which is short, say one cubit, is thin, and the one which is one hundred cubits is thick? Is it because a lever is made, and both a weight and a fulcrum, in the lifting of the length of the wood? For the first part of it, which the hand lifts, becomes like a fulcrum, and that at the end is the weight.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:16">
+<p>So by how much the distance from the fulcrum is longer, by that much it is necessary to bend more; for by how much it is further from the fulcrum, by that much it is necessary to bend more greatly. It is therefore necessary for the ends of the lever to be lifted. If then the lever is bendable, it is necessary for it to bend more when lifted. Which happens in the case of long pieces of wood; but in the short ones, the end is close to the fulcrum of the one lifting.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:17">
+<p>Why is it that, the wedge being small, great weights are separated and magnitudes of bodies, and a strong pressure is produced? Is it because the wedge consists of two levers opposite to one another, and each has both the weight and the fulcrum, which either pulls away or presses? Furthermore, the momentum of the blow makes the weight, which strikes and moves, great; and because it moves the moved thing with speed, it is still more powerful.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:17">
+<p>And being small, great forces follow; therefore it moves unnoticed beyond the value of its size. Let there be a wedge on which is ABG, and that which is being wedged is DEHZ. Indeed, AB becomes a lever, and the weight is that below B, and the fulcrum is ZD. Opposite to this is the lever BG; and AG, being cut, uses each of these as a lever; for it pulls away B.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:18">
+<p>Why is it that, if someone, having made two pulleys on two pieces of wood which meet one another oppositely, winds a cord around them in a circle, having the attachment from one of the woods, and the other being pre-threaded or pre-added according to the pulleys, if someone pulls by the beginning of the cord, he brings great weights, even if the pulling force is small?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:18">
+<p>Or why is it that the same weight is raised from a lesser force if it is levered than from the hand? And the pulley does the same thing as the lever, so that one pulls more easily, and from one pull of that which is at hand it pulls much heavier. This is done by two pulleys lifting with more than double speed.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:18">
+<p>For the other pulls even less than if it pulled by itself, when the cord is thrown over the other; for that one made the weight even lesser. And thus if the cable is thrown over more, in a few pulleys there becomes a great difference, so that while four minae are pulled by the first of the weight pulling, it is pulled by much less by the last.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:18">
+<p>And in building works they easily move great weights; for they transfer from the same pulley to another, and again from that one to donkeys and levers; and this is the same as making many pulleys.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:19">
+<p>Why is it that, if someone places a large axe upon the wood and a large load upon it, he does not divide the wood, which is a thing worthy of mention; but if someone strikes it with the axe, he splits it, although the one striking has a lesser weight much more so than the one lying upon it and pressing? Or is it that all things work by motion, and the heavy thing takes the motion of weight more while moving than while remaining at rest?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:19">
+<p>Lying upon it, therefore, it does not move with the motion of weight, but being carried it takes both this and the motion of the one striking. Furthermore, the axe becomes a wedge; and the wedge, being small, separates great things because of being from two levers composed oppositely.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:20">
+<p>Why is it that the phalanges suspend great weights from a small attachment of the flesh, the whole being a semi-balance? For where its weight is placed, only the nail is suspended, and on the other side the phalanx is alone. Or is it that the phalanx happens to be both a balance and a lever? For it is a balance, since each of the joints becomes the center of the phalanx.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:20">
+<p>Now, on the one side it has a lever, and on the other side instead of the lever the joint, which are suspended from the balance, as if someone were to place the other lever and the weight upon the end of the lever; for it is evident that it pulls so much weight lying upon the other lever.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:20">
+<p>And just as one balance may be many balances, so many cords are suspended in such a balance, each of which on this side is the half of the phalanx upon the joint, and the weight by means of equal distances of the cords moving from one another, so that it may be measured how much weight it pulls lying upon the lever; so as to know, when the phalanx is straight, from what cord it has how much weight or lever, as has been said.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:20">
+<p>Overall this is a balance, having one lever in which the weight stands, and the other in which the counterweight is in the phalanx. Therefore the phalanx is a joint on the other side. Being such, it is many-balanced, and as many as there are cords.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:20">
+<p>But the cord nearest to the lever always pulls a weight greater than that of the standing weight, because the whole phalanx becomes a lever turned over; for each cord from above is a fulcrum, and the weight is that which is in the lever; and by however much the length of the lever is longer from the fulcrum, by that much it moves more easily there, and here it creates a lifting force, and sets the weight of the phalanx toward the joint.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:21">
+<p>Why is it that physicians extract teeth more easily taking a weight with the tooth-forceps than with the bare hand alone? Whether because the tooth slips more by means of the hand than from the tooth-forceps? Or rather the iron of the hand slips, and does not encompass it in a circle; for the flesh of the fingers being soft, it yields more and conforms.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:21">
+<p>But it is because the tooth-forceps are two levers placed opposite one another, having for their fulcrum the joint of the hinge; therefore they use the instrument for extraction in order to move it more easily.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:21">
+<p>For let one end of the tooth-forceps be on that which is A, and the other, B, which extracts; and let one lever be on that which is ADZ, and the other lever on that which is BGE, and the fulcrum be CGD; and let the tooth be on that which is the joint; and let that be the weight. Thus, taking hold of both BZ and simultaneously he moves. And when there is motion, it extracts more easily by the instrument than by the hand.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:22">
+<p>Why is it that they crush nuts easily without a blow in the instruments that they use for crushing them? For much power of the strike and force is removed; and furthermore, by pressing with something hard and heavy one would break them faster than with a wooden and hollow instrument.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:22">
+<p>Or is it because the nut is thus pressed on both sides by two levers, and by the lever the weights are easily divided? For the instrument consists of two levers having the same fulcrum, the connection being on that which is A.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:22">
+<p>Just as if they were extended, so that while being moved toward the ends of GD, the EZ would come together easily from a small power; therefore, if the weight were made in the blow, this [instrument] makes it better than that, the EG and ZD being levers; for by the lifting they are raised toward the opposite side, and by pressing they crush that which is on K.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:22">
+<p>Because of this, also, by however much K is closer to A, it is crushed faster; for by however much the lever is further from the fulcrum, it moves more easily and more from the same power. Thus, A is the fulcrum, and DAZ is a lever, and GAE.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:22">
+<p>By however much therefore K is closer to the angle of A, by that much it becomes closer to the connection of A; and this is the fulcrum. It is necessary then that from the same power bringing together Z and E, more be raised. So since the lifting is from the opposite side, it is necessary that it be pressed more; and that which is pressed more is broken faster.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>Why is it that when two turns are carried in the rhombus at the end points of both, a straight line does not pass through each of them equally, but rather a multiple [amount] through one of them? And the same reason applies as to why that which is carried on the side passes through the side less. For the diameter is the lesser, and the side the greater, and one is carried one turn, and the other two turns.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>For let A be carried toward B on AB, and B toward D at the same speed; and let AB also be carried on AG parallel to GD at the same speed as these. It is necessary then that A be carried on the diameter AD, and B on BG, and that each have been traversed together, and AB the side AG.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>For let A be drawn to AE, and AB to AZ, and let ZH be projected parallel to AB, and let it be filled from E. Therefore that which is filled becomes similar to the whole. Then AZ is equal to AE, so that A on the side is drawn to AE. And AB would have been drawn to AZ. It will therefore be on the diameter according to Θ.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>And it is always necessary for it to be carried according to the diameter. And at the same time the side AB traverses the side AG, and A traverses the diameter AD. Similarly it will be shown that B also is carried as a diameter on AG. For BE is equal to BH. Therefore, having been filled from H, the interior is similar to the whole.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>And B on the diameter will be according to the joining of the sides, and at the same time both the side traverses the side and B traverses the diameter BC. Therefore, at the same time, both B traverses the multiple of AB and the side traverses the lesser side, being carried with the same speed, and the side greater than A has traversed one turn being carried.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>For by however much the rhombus becomes more acute, the lesser diameter becomes smaller, and BC becomes greater, and the side of BC becomes smaller. For it is absurd, as was said, that that which is carried two turns should sometimes be carried more slowly than that which is carried one, and given two points of equal speed, one of them to have traversed a greater distance.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>The cause is that of that which is carried from the obtuse angle, both become almost opposite, both that which it is carried by itself and that which it is carried under by the side; but of that which is carried from the acute angle, it happens to be carried toward the same thing. For the one of the side was following the one on the diameter; and by however much he makes the one more acute and the other more obtuse, the one will be slower, the other faster.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>For they become more opposite because the angle becomes more obtuse, and they are more toward the same things because the lines are brought together. For B is carried almost toward the same thing in both turns; therefore the other follows, and by however much the angle becomes more acute, by that much more.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:23">
+<p>But A is toward the opposite; for it is carried toward B, but the side carries it under toward D. And by however much the angle is more obtuse, the turns become more opposite; for the line becomes straighter. If indeed it were entirely straight, they would be completely opposite. And the side is hindered by nothing being carried one turn. Therefore, logically, it traverses the greater.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>It is questioned why the greater circle rolls out a line equal to that of the lesser circle, when they are placed about the same center; whereas, rolling out separately, just as their size has a ratio to size, so also their lines become in ratio to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>Yet, while there is one and the same center for both, sometimes the line becomes such as the lesser circle rolls out according to it, and sometimes such as the greater. That the greater rolls out more is evident.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>For the circumference of each appears according to sensation to be an angle relative to its own diameter, that of the greater circle being greater, and that of the lesser being lesser, so that they have this same ratio according to which the lines were rolled out relative to one another according to sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>But it is also evident that they roll out the same when they are lying about the same center; and thus it happens that sometimes it is equal to the line which the greater circle rolls out, and sometimes lesser.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>For let there be a circle, the greater one on which are D Z G, and the lesser one on which are E H B, and the center of both be A; and the line which the great one rolls out according to it let it be that on which is Z I, and that which the lesser rolls out according to it, the one on which is H K, equal to A Z.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>If indeed I move the lesser, I move the same center, that which is A; and let the great one be fixed. When therefore A B becomes right to H K, at the same time A G becomes right to Z L, so that it will have always traversed an equal line, namely H K on the circumference H B, and Z L on that on which is Z G.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>But if the fourth part rolls out an equal [line], it is evident that the whole circle will also have rolled out an equal [line] to the whole circle, so that when the line BH comes upon K, the ZG will be a circumference upon the ZA and the whole circle will have been rolled out. Similarly, if I move the great one, having fixed the lesser, the center being of the same, at the same time as AG, AB will be perpendicular and right, the one toward the ZI, and the other toward the HΘ.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>So that when the one will have traversed an equal [line] to the HΘ, and the other to the ZI, ZA will again become right toward the ZL, and AG will again be right, as they were from the beginning upon the ΘI. And this occurs without the greater coming to a standstill relative to the lesser, so as to remain for some time upon the same point; for both are moved continuously both ways.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>Provided that the lesser does not leap over any point, for it would be absurd for the greater to traverse an equal [line] to the lesser, and the lesser to the greater. Furthermore, it is marvelous that while there is always one motion, the moving center rolls out now the great and now the lesser.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>For that which is carried at the same speed is by nature to traverse an equal [line]; and it is to move an equal [line] both ways at the same speed. A principle must be taken here concerning their cause, namely that the same power moves an equal magnitude, both the slower and the faster.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>If indeed there were something which is not by nature to be moved by itself, if this, while also moving that which is by nature to be moved, it would be moved more slowly than if it moved itself by itself. And if it be by nature to be moved, but is not moved together with anything, it will be likewise. And it is indeed impossible to be moved more than the mover; for it is not moved by its own motion, but by that of the mover.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>Let there be a circle, the one larger A, and the other smaller B. If the smaller should push the larger, while the latter is not rolling, it is evident that the larger traverses as much of the straight line as it was pushed by the smaller. And it was pushed exactly as much as the small one was moved; therefore they have traversed an equal amount of the straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>It is therefore necessary, even if the smaller while rolling should push the larger, for it to be rolled along with the pushing, as much as the smaller was rolled, if it is not moved by the same motion itself. For as and how much it moves, the thing moved by it must necessarily be moved that much. But since the circle moved the same thing that much, both in a circle and linearly (for let that which was moved be that much), the large one therefore was moved that much.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>Similarly, even if the large one moves the small one, the small one will have been moved as the larger one. Having been moved by it, whichever of the two, whether quickly or slowly; and at the same speed immediately as much of a line as the larger is by nature to have unrolled. Which is what creates the difficulty, that they no longer do the same when they are fitted together.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>What it is, is that if the one is moved by the other, it is not moved as it is by nature, nor by its own motion. For it makes no difference to wrap around and fit together or to add whichever to whichever; for similarly, when the one moves and the other is moved by this, however much the one moves, the other will be moved that much.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>When indeed it moves while lying against or while hanging from, one does not always roll; but when they are placed about the same center, it is necessary for the one to be rolled always by the other. But no less does the one not be moved by its own motion, but as if it had no motion. And even if it has one, if it does not make use of it, the same thing happens.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>Therefore, when the large one moves the small one while it is fastened, the small one is moved as much as this one; but when the small one moves, again the large one is moved as much as this one. When separated, each moves itself by its own motion. That they traverse an unequal line while being of the same center and moving at the same speed is what the perplexed person reasons sophistically.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:24">
+<p>For the center is indeed the same for both, but according to accident, as musical and white; for the being of the center of the circles for each does not make use of it in the same way. For when the one moving is the small one, it is as the center and beginning of that one; but when it is the large one, as the center of that one. Consequently, it does not move the same thing simply, but it is as if it did.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>Why do they make the beds double-sided, one of six feet and with the larger side being the greater, and the other of three? And why do they stretch not according to the diameter? Or is the size such so that they may be symmetrical to the bodies? For they become thus double-sided, four cubits in length and two cubits in width.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>They stretch not according to the diameter but from opposite sides, so that the woods are less strained; for it is split most quickly according to nature when divided in this way, and when pulled it suffers most. Furthermore, since a weight must be able to carry the cords, thus it will suffer less with the weight applied to oblique cords than to transverse ones. Furthermore, a cord is thus less worn out.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>Let there be, for instance, bed AZEI, and let ZE be divided in two according to B. The holes are therefore equal in ZB and in ZA. For the sides are equal; for the whole ZE is double. They stretch as it is written, from A to B, then to G, then to D, then to Th, then to E.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>And thus always, until they turn into another corner; for two corners have the beginnings of the cord. The cords are equal according to the bendings, both AB and BG to GD and DTh. And the others are such things, because the same proof holds thus: for AB is equal to Eth; for the sides of the BHEK A area are equal, and the holes are spaced equally.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>And BH is equal to KA; for the B angle is equal to H. For the outer and the inner are in equals; and B is half of a right angle; for ZB is equal to ZA; and the angle according to Z is right. And the B angle is equal to that according to H; for that according to Z is right, since the rectangle is double-sided and is broken in the middle.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>So that AG is equal to EH. And to this is equal KTh, for it is parallel. So that BG is equal to KTh. And GE to DTh. Similarly also the others are shown to be such that those according to the bendings two by two are equal. So that it is clear that of such-sized spans as AB, four such are within the bed; and as is the number of holes in the ZH side, so are the halves in the half-width ZB.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:25">
+<p>So that in the half-bed there are such magnitudes of spans as are in BA, and the number is as many as there are holes in BH. To say this differs in nothing from saying as many as are in AZ and BZ together. But if the spans are placed according to the diameter, as it is in the ABGD bed, the halves are not as many as the sides both, AZ and ZH; but the equals are as many as there are holes in ZBZA. But AZ and BZ being two are greater than AB. So that also the span is greater by as much as the sides both are greater than the diameter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:26">
+<p>Why is it more difficult to carry long timbers from an end upon the shoulder than according to the middle, the weight being equal? Is it because when the timber is shaking the end prevents carrying, pulling back the motion more against the shaking? Or even if it does not bend at all nor have much length, is it nonetheless more difficult to carry from an end? But rather that it is also more easily lifted from an end than from the middle, for the same reason it is thus easier to carry.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:26">
+<p>The cause is that when being lifted from the middle the ends always lighten each other, and one part the one above lifts well. For the middle becomes like a center, whether the one lifting or carrying holds it. Toward the top therefore each of the ends is lightened in order to flow toward the bottom.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:26">
+<p>But when being lifted or carried from an end, it does not do this, but all the weight flows toward one middle, toward which it is lifted or carried. Let the middle be A, and the ends B and C. When therefore being lifted or carried according to A, B flowing downward is lifted upward by C, and C flowing downward is lifted upward by B; and while being lifted, it makes these things upward.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:27">
+<p>Why is it that, if the same weight is very long, it is more difficult to carry on the shoulder, even if someone carries it from the middle, than if it were shorter? It was long ago said that shaking is not the cause; but now shaking is the cause. For when it is longer, the ends shake, so that it would be more difficult for the one carrying to carry it further.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:27">
+<p>The cause of the shaking more is that, while the same motion exists, the ends are displaced by as much as the timber is longer. For the shoulder is a center, upon which A is (for this remains), and AB and AC are from the center. By however much the part from the center, either AB or AC, is greater, it is displaced by a greater magnitude. And this has been demonstrated previously.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:28">
+<p>Why, at the wells, do they make the draw-buckets in this manner? For they add weight to the timber, the lead, while the bucket itself has weight, and being both empty and full. Is it because, when the work is divided into two times (for it is necessary to dip, and also to pull this upward), it happens that sending it down empty is easy, but lifting it full is difficult?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:28">
+<p>Therefore, it is profitable for the sending down to be slightly slower in order to lighten the weight much for the one bringing it up. This therefore is done by the lead or the stone lying on the end of the draw-beam. For to the one sending it down, it becomes a greater weight than if the bucket alone empty were to be sent down; but when it is full, the lead, or whatever the lying weight may be, brings it up. Thus it is easier for him in both cases than for the other.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:29">
+<p>Why is it that, when two men carry an equal weight upon a piece of wood or something of that sort, they are not pressed equally, unless the weight be in the middle, but rather in proportion to how much closer it is to those carrying? This is because, being thus, the wood becomes a lever, and the weight the fulcrum, and the one of those carrying who is closer to the weight is the one moving the moving weight, and the other of those carrying is the one moving the weight.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:29">
+<p>For by how much more he is distant from the weight, by that much it is easier for him to move it, and he presses the other more toward the bottom, as if the weight lying there and becoming the fulcrum were opposing him. But when the weight is placed in the middle, neither one becomes more of a weight to the other, nor does he move him, but rather each becomes equally a weight to the other.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:30">
+<p>Why is it that all those rising up, having made the leg an acute angle to the thigh, rise up, and the chest to the thigh? And if they did not, they would not be able to rise. Whether it is because equality is everywhere the cause of stability, and the right angle is the equality, and produces a standing position; which is why it is also applied to angles similar to the circumference of the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:30">
+<p>For it is not because it will also be at a right angle to the flat surface. Or because one rising up becomes upright, and it is necessary for the one standing to be perpendicular to the earth. If therefore he is to be at a right angle, this is to have the head according to the feet, and this happens indeed when he rises. When indeed he is sitting, he has the head and the feet parallel, and not on one straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:30">
+<p>Let the head be A, the chest AB, the thigh BC, the leg CD. To a right angle, however, both the chest [being AB] to the thigh and the thigh to the leg become so while sitting. So that having it thus, it is impossible to rise. It is necessary to bend the leg and to place the feet under the head.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:30">
+<p>This will be so, if the G D becomes on the basis of the G Z, and at the same time it will happen to rise, and to have both the head and the feet upon the same straight line. And the G Z makes an acute angle toward the B G.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:31">
+<p>Why is that which is moving moved more easily than that which remains, as for example wagons go faster when moving than when starting? Or is it that it is most difficult to move a weight moving in the opposite direction? For something is taken away from the power of the mover, even if it be much faster; for it is necessary for the speed of that which is being pushed to become slower.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:31">
+<p>Secondly, if it remains at rest; for that which remains at rest also opposes. But that which is moving makes it similar for the pusher, as if someone were to increase the power and speed of the mover; for that which it would suffer from him, this very thing it does for itself while moving forward on the path.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:32">
+<p>Why do things that have been thrown cease while being carried? Whether whenever the power that released them fails, or because of being pulled back, or because of the slope, if it be greater than the power of the thrower? Or is it absurd to wonder at this, having released the beginning.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:33">
+<p>Why is something carried not in its own direction, without the one who released it following and pushing? Or it is clear that the first thing did this as to push one thing, and this another thing; and it ceases when the thing pushing the carried object is no longer able to do so as to push, and when the weight of the carried object slopes more than the power of the pusher toward the front.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:34">
+<p>Why are neither the smaller nor the larger things carried far when thrown, but it is necessary to have a certain symmetry toward the thrower? Whether because it is necessary for that which is thrown and pushed to resist from where it is pushed? And that which is not yielding because of size or nothing resisting because of weakness does not produce a throw nor speed.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:34">
+<p>For that which greatly exceeds the power of the pushing thing yields nothing, and that which is much weaker resists nothing; or is it that the carried object is carried only as much as it moves air into depth? And that which moves nothing would not move anything. It happens indeed for both of these to have this. For both the very large and the very small are as if moving nothing; for the one moves itself as one, and the other is not moved at all.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:35">
+<p>Why are all things carried in whirling water such that they end up in the center? Whether because the carried object has size, such that it is in two circles, the smaller and the larger, each of its ends. So that the larger pulls away because of being carried faster, and pushes it obliquely toward the smaller.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:35">
+<p>And since the carried object has breadth, this again does the same, and pushes toward the interior, until it comes to the center. And then it remains because the carried object is similarly situated toward all the circles, because of the center; for the center is equally distant in each of the circles.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:35">
+<p>Or whether because those things which the force of the whirling water does not master because of size, but which exceed the speed of the circle by weight, must be left behind and be carried more slowly. And the smaller circle is carried more slowly; for the large circle turns in equal time to the small circle, when they are about the same center.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:35">
+<p>So it is necessary to be left behind into the smaller circle, until it comes to the center. Those things which the force masters beforehand will do the same when it ceases. For one side must master the other by the speed of the weight, so that everything is always left behind into the inner circle. For it is necessary for that which is not mastered to be moved either inward or outward.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg023.kit-eng1:35">
+<p>In the very place where it is, it is impossible for that which is not mastered to be carried. And even less in the exterior; for the force of the outer circle is faster. Thus it is left for that which is not mastered to be shifted toward the interior. And each thing always contributes to not being mastered. Since coming to the center makes a limit to not being moved, and only the center remains, it is necessary for all things indeed to be gathered into this.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

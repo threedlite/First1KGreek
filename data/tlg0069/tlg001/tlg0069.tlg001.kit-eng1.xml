@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Descriptio Graeciae (development)</title>
+<author>Dionysius, Calliphontis</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0069.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 913 source words in 3 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="913"/><measure type="passages" quantity="3"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Carolus Müllerus</name>
+                                    <addName xml:lang="deu">Karl Müller</addName>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0069">Dionysius Calliphontis</author>
+
+
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>
+                            
+                            <biblScope unit="volume">1</biblScope>
+                            
+                        </monogr>
+                        <ref target="https://archive.org/details/geographigraeci00philgoog">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0069.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0069.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ceae5f4752baac1caf2841a6c68a3c63b4342ec783689a473f01fa2becd96430, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+                <cRefPattern n="line" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:lg/tei:l[@n='$2'])">
+                    <p>This pointer pattern extracts lines</p>
+                </cRefPattern> 
+
+                <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts sections</p>
+
+                </cRefPattern>
+                
+         
+        
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units b6dbbe956d25ac56, chunks 305b09bedd38b3f8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0069.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0069.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0069.tlg001.kit-eng1">
+<head>DESCRIPTION OF GREECE BY DIONYSIUS CALLIPHONTIS.</head>
+<lg>
+<l n="1">In every way, O Theophrastus, as you yourself know,</l>
+<l n="2">fashioning something of one's own, and not the labor of others,</l>
+<l n="3">which some do; for my part, intending this,</l>
+<l n="4">I have now recorded the whole of Greece,</l>
+<l n="5">arranging in this work the following cities,</l>
+<l n="6">a Greek element not devoid of the Muses,</l>
+<l n="7">providing a sufficient diversion for those able</l>
+<l n="8">to correctly perceive each thing. For those things which in greater number</l>
+<l n="9">were spoken by the ancient writers,</l>
+<l n="10">these shall be spoken moderately in a short time,</l>
+<l n="11">which is sufficiently possessing a strong power;</l>
+<l n="12">for I assume that we safely have</l>
+<l n="13">the most distinguished cities to lie here,</l>
+<l n="14">and groves, rivers, islands, and the crossings, and</l>
+<l n="15">harbors, those things which in the Peloponnese are called races</l>
+<l n="16">distributing themselves according to places,</l>
+<l n="17">so that not one thing of the whole may escape you,</l>
+<l n="18">clearly each lying in accordance with the other,</l>
+<l n="19">so that having taken them up, you may also hold them through memory;</l>
+<l n="20">for you would not find the treatise to be sluggish, but expedited;</l>
+<l n="21">therefore do not be slow yourself,</l>
+<l n="22">giving yourself entirely to these things and having hastened,</l>
+<l n="23">love learning together with me, as you are accustomed to do.</l>
+<l n="24">The first city of Hellas is Ambracia.</l>
+<l n="25">This is said to be a colony of the Corinthians.</l>
+<l n="26">According to the gulf called</l>
+<l n="27">Ambracian, it is situated in the middle, and it has</l>
+<l n="28">from the sea eighty-four stadia. A conspicuous</l>
+<l n="29">sanctuary of Athena is in it and a closed</l>
+<l n="30">harbor. The whole region is called Dryopis.</l>
+<l n="31">Hellas seems to be from Ambracia</l>
+<l n="32">most continuous; its boundary comes</l>
+<l n="33">to the river Peneius, as Phileas writes,</l>
+<l n="34">and the mountain of the Magnetes called Homolos.</l>
+<l n="35">But some say that Magnesia is of Hellas,</l>
+<l n="36">and that Phileas is ignorant,</l>
+<l n="37">having separated it; this is evident</l>
+<l n="38">most especially to those who are honored for loving learning.</l>
+<l n="39">Nevertheless I shall proceed to the remaining parts of the discourse.</l>
+<l n="40">From Ambracia to Thessaly there is a road of three</l>
+<l n="41">days. And it has a river called</l>
+<l n="42">Aratthos flowing out into the sea, and</l>
+<l n="43">there is a nearby mountain called sacred.</l>
+<l n="44">The sailing distance is one hundred and twenty stadia.</l>
+<l n="45">Then after this are those called Orestae;</l>
+<l n="46">then Amphilochia, and here is the land</l>
+<l n="47">called Amphilochian. After this the Acarnanians;</l>
+<l n="48">these have more cities, and Leucas,</l>
+<l n="49">from which there is a great gulf leading to the Isthmus.</l>
+<l n="50">The islands of the Cephalonians lie in it;</l>
+<l n="51">Ithaca is about eighty stadia, narrow,</l>
+<l n="52">and having height and three harbors; it is held […]</l>
+<l n="53">and on the opposite side they inhabit Aetolia […]</l>
+<l n="54">There is a sanctuary below called that of Heracles,</l>
+<l n="55">and another of Aphrodite. The land has a river</l>
+<l n="56">called Achelous. The sailing distance of it is two days and two nights.</l>
+<l n="57">Aetolia is held,</l>
+<l n="58">in which the city of Pleuron lies, where there is a sanctuary</l>
+<l n="59">named the holy of Athena.</l>
+<l n="60">Then Calydon, and there are the Echinades</l>
+<l n="61">islands and the river Euenos flowing from Pindus.</l>
+<l n="62">These Dolopians inhabit toward the south;</l>
+<l n="63">and the sailing distance of this is one day.</l>
+<l n="64">After this comes that which is called Locris,</l>
+<l n="65">in which is the city of Naupactus; there lies</l>
+<l n="66">a great harbor and the city of Tolophon. After</l>
+<l n="67">Tolophon there is a river called Hylaitos;</l>
+<l n="68">they say that this flows from Aetolia.</l>
+<l n="69">The whole sailing distance is not even a whole day.</l>
+<l n="70">These inhabit toward the south</l>
+<l n="71">of Aetolia, having been called Leleges previously.</l>
+<l n="72">Then are the Phocians, being held by the Locrians,</l>
+<l n="73">with whom is the Crisaean plain. From Cirrha, going upward,</l>
+<l n="74">there is a sanctuary of the city of Delphi,</l>
+<l n="75">in which is the oracle, and Parnassus, a great</l>
+<l n="76">and shaded mountain, then the Corycian</l>
+<l n="77">cave held by nymphs; there is the city of Anticyra</l>
+<l n="78">and the river Cephissus flowing from Phocis.</l>
+<l n="79">The sailing distance of this is not a whole day.</l>
+<l n="80">In the inland region is the city of Cyparissus</l>
+<l n="81">and Crisa, and after it Daulis. The</l>
+<l n="82">land of Boeotia lies after the Phocians, lying</l>
+<l n="83">to the east of the land of Phocis; and there are two</l>
+<l n="84">distinguished mountains, one called Helicon,</l>
+<l n="85">the other Cithaeron. There is the city of Oropos,</l>
+<l n="86">and not far from the sea there is a sanctuary</l>
+<l n="87">of Amphiaraus, both the temple and the precinct,</l>
+<l n="88">and Aulis, a city of the Boeotians, by which is a harbor</l>
+<l n="89">and a holy sanctuary of Artemis, which is said to have been built by</l>
+<l n="90">Agamemnon, then that called Eresion</l>
+<l n="91">the highest, then Euripus. Anthedon has</l>
+<l n="92">the harbor of Anthedonium; and not far after</l>
+<l n="93">Tanagra. There lies in the inland region a very beautiful</l>
+<l n="94">city, great Thebes, having a perimeter of</l>
+<l n="95">forty stadia and three more,</l>
+<l n="96">Copae a city of the Copaeans; then not far after</l>
+<l n="97">the city Lebadeia and the sanctuary of Trophonius,</l>
+<l n="98">where they say the oracle came to be.</l>
+<l n="99">Then there is the city Okalea and Medeon. After</l>
+<l n="100">this lies Thespiae, and then having</l>
+<l n="101">it, the one called Plataeae; after which some</l>
+<l n="102">city lies, Nisa. The length of</l>
+<l n="103">Boeotia is, as it is said, five hundred stadia,</l>
+<l n="104">and two hundred and seventy is the</l>
+<l n="105">width. As for rivers, it has the one called</l>
+<l n="106">Ismenos and Asopos, and well-watered plains</l>
+<l n="107">lie beside them; then is the territory of the Megarians.</l>
+<l n="108">From here is the beginning of the Peloponnese […]</l>
+<l n="109">[…] A harbor</l>
+<l n="110">lies there and a city called Lechaion […]</l>
+<l n="111">city […]</l>
+</lg>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0069.tlg001.kit-eng1">
+<lg>
+<l n="110">Crete is a surrounding island lying opposite Cythera;</l>
+<l n="111">and its size is</l>
+<l n="112">almost two thousand and five hundred</l>
+<l n="113">stadia; of all, it is the most maritime,</l>
+<l n="114">and entirely narrow; and in this three kinds</l>
+<l n="115">of Greeks have had a settlement; one</l>
+<l n="116">of the Lacedaemonians, then of the Argives, and the other</l>
+<l n="117">from the Athenians; and it has native</l>
+<l n="118">barbarian kinds. They say that in Crete there is a city</l>
+<l n="119">Phalasarna lying toward the setting</l>
+<l n="120">sun, having a closed harbor and a holy</l>
+<l n="121">sanctuary of Artemis, and the goddess is called</l>
+<l n="122">Dictynna; then one called Apteraia</l>
+<l n="123">in the inland region; and here having Knossos</l>
+<l n="124">and toward the south Gortyna; there are other</l>
+<l n="125">cities in Crete, which are difficult to describe.</l>
+<l n="126">As for rivers, it has Lethaios, then those called</l>
+<l n="127">Didymoi, then Mainomenos, then having</l>
+<l n="128">Kedrisos and Amphimelas and Messapolis,</l>
+<l n="129">and the mountain Dictynnaion they carry toward the west.</l>
+<l n="130">The Cyclades islands we see lying</l>
+<l n="131">beyond Geraistos, being toward the south</l>
+<l n="132">of Euboea, surrounding the</l>
+<l n="133">sea called the Myrtoian, and furthermore</l>
+<l n="134">participating entirely in the territory of Attica.</l>
+<l n="135">Near Keos, the first tetrapolis of Sounion,</l>
+<l n="136">an island lies and a harbor; Cythnos is held,</l>
+<l n="137">the island and the city, then Seriphos and a harbor,</l>
+<l n="138">then Sifnos and Kimolos being held […]</l>
+<l n="139">having two harbors; with it is the</l>
+<l n="140">sacred island called Delos, and a harbor</l>
+<l n="141">and the temple of Apollo, then having</l>
+<l n="142">Mykonos; after this is Tinos and a harbor,</l>
+<l n="143">and the island of Andros and a harbor toward Geraistos.</l>
+<l n="144">These are the Cyclades, others being called</l>
+<l n="145">Sporades, from among which is Melos, then not far</l>
+<l n="146">distant the island Thera, then not far</l>
+<l n="147">Ios, then Naxos; and after this is the maritime</l>
+<l n="148">Skyros; toward Euboea we see it lying;</l>
+<l n="149">from this is not far distant</l>
+<l n="150">the island Peparethos called the tripolis […]</l>
+</lg>
+<p>THE RECORD OF GREECE BY DICAIARCHUS.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

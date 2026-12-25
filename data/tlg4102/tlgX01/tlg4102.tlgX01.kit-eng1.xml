@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Catenae (Novum Testamentum)</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4102.tlgX01.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 352,721 source words in 1,553 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="352721"/><measure type="passages" quantity="1553"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+          <biblStruct>
+            <monogr>
+              <title type="m" xml:lang="lat">Catenae Graecorum Patrum in Novum Testamentum</title>
+              <title type="s" xml:lang="lat">In Epistolas Catholicas et Apocalypsin</title>
+              <editor>
+                <persName>
+                  <name>J. A. Cramer</name>
+                </persName>
+              </editor>
+              <imprint>
+                <publisher>Oxford University Press</publisher>
+                <pubPlace>Oxford</pubPlace>
+                <date>1840</date>
+              </imprint>
+              <biblScope unit="volume">8</biblScope>
+            </monogr>
+            <ref target="https://archive.org/details/catenaegraecorum08cramuoft/page/170/mode/2up">Internet Archive</ref>
+          </biblStruct>
+        </listBibl>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4102.tlgX01.1st1K-grc1.xml, edition urn:cts:greekLit:tlg4102.tlgX01.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 aa1ec15f4583b1980b40072881d04f53828d0b9b87b588eb939c5cbe2ca11cc1, fetched 2026-11-14; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units eb544251b2d16900, chunks 5d9b6216dccbde70, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4102.tlgX01.kit-eng1">
+<div n="urn:cts:greekLit:tlg4102.tlgX01.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg4102.tlgX01.kit-eng1">
+<head>OIKOUMENIOS BISHOP OF TRICCA IN THESSALY AND ARETHA OF CAESAREA IN CAPPADOCIA COLLECTION OF EXPLANATIONS FROM HOLY MEN CONCERNING THE REVELATION OF THE EVANGELIST.</head>
+<p>From those things composed by Oikoumenios the Blessed of Thessaly, God-beloved, concerning John the Theologian, a Scholarly Synopsis, a Synopsis of Instruction; as much as according to the Synopsis, Christ the God, work together with us.</p>
+<p>For this writing also is a weaving of initiation, from the reclining upon the breast of the super-divine wisdom of the beloved, as being divinely inspired, which he has undoubtedly grasped as beneficial; but not of the spurious, as some, being cut asunder by a wandering spirit, have raved, unless it be also genuine, and worthy of the son of the thunder. If Athanasius the most great is to be believed, in the exposition of those things being canonized of the old and new books, he approves this among the genuine; but also Basil the divine showed this in the brief discussion concerning the Son, and Gregory the divine the matter in his arranged discourse; and Methodius the wisest Bishop of Patara in that concerning the resurrection; and Cyril the great, in his labors concerning worship and service in spirit; along with these also Hippolytus the president of Rome, in the interpretation of the discourse concerning Daniel; and many others, lest we be long-winded, to whom it did not seem right for this to be cast away as spurious and rejectable, unless it be judged genuine; such and so many precise men would not consider this so, unless they knew the moderate being studied in it; for if not this, then even the threefold cord according to Solomon the Ecclesiastes remaining unbroken will not quickly be snapped, much more the sixfold.</p>
+<p>Through this apocalypse therefore the disciple of Christ demonstrates how even the prophetic grace is enriched, since the writing at hand treasures knowledge of those who are present and those who have passed away and those who are to come; which is also every pregnant prophecy, as is [said] by the wise men among us who are experts in word. Since however some have been so rash as to consider this divine oracle useless, as has already been said, on a charge of spuriousness; whereas this God-seized father of the word is accustomed to glorify with theology the divine-befitting offspring of his [mind], their procession from the womb, as one might say. He does not do this now; but concerning the acceptance of us also, through the unspeakable philanthropy concerning us, he timely provides the preface. It is necessary to say that, knowing it to be indifferent whether one uses the one or the other regarding the fact of being one and the same by the secret union of those who have come together in whatever way; whether beginning from the more divine things of the Savior Christ, or from the human-befitting things in his first letters, beginning from the more divine-befitting he did not refrain from proceeding to the human things; from which he claims "and the Word became flesh," in the writing again at hand beginning from the human-befitting things, lest it should seem that he knows him from the more divine things alone, yet he did not refrain from pausing the discourse again upon the human-befitting things from the human things, but he does not fear to add even to these the more divine-befitting things. Through which also he wishes that the human [nature] of the Lord be contemplated as beyond human; which was also the aim of the divine Paul in the [epistle] to the Colossians, speaking concerning Christ, "in him all things were created," both in heaven and those on earth; "all things were created through him, and he is before all; and all things in him have held together," and he is the head of the body of the Church; who is the firstfruit, firstborn from the dead, so that he himself may be first in all.</p>
+<p>For the flesh assumed by him was animated intellectually, so that Emmanuel might be understood as being from two natures without confusion, having been joined in divinity and humanity, each possessing fully according to its own proper logic, and the natural peculiarity and difference according to quality. Not having been confused, not having been altered those which had run together, nor again being divided in the integrity of the natures after the incomprehensible union. So that both Nestorius might be put to shame, and Eutyches might perish together. But so that the dogma concerning the Savior might be precise and clearly defined among the other divine [writings], having dwelt among us, as it is said, he used human words here; however, neither have the divine things been destroyed by the human things, nor again the human things by the divine, but rather the use proceeds according to the more and the less.</p>
+<p>FROM those of Andrew to the Most Blessed Archbishop of Caesarea in Cappadocia, for the contemplation of the Apocalypse, a scholarly synopsis, set forth by Aretha, Bishop of Caesarea in Cappadocia.</p>
+<p>It should be known that the entire treatise of the present book is divided into twenty-four discourses by this blessed and God-cooperating man, and into seventy-two chapters; for the number twenty-four, not being divided blindly, generates seventy-two. And the twenty-four were taken because of the twenty-four who here the Apocalypse has designated; who are a symbolic sign of those who have been pleasing to God from eternity and until the consummation. And this number was tripled, not without purpose, but because those pleasing to God have a threefold hypostasis, of soul, body, and spirit, in order to make an appropriation of the omnipotent triad. Concerning the divine-inspiration of the book, Basil among the saints, and Gregory the Divine, and Cyril, and Papias, and Irenaeus, and Methodius, and Hippolytus, the ecclesiastical fathers, are guarantors to be believed.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

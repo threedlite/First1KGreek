@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Descriptio Graeciae (development)</title>
+<author>Heraclides, Criticus</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0066.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,702 source words in 11 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2702"/><measure type="passages" quantity="11"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name>Karl Müller</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0066">Pseudo Dicaearchus Messenius</author>
+                            <author>Hercalides Criticus</author>
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/details/geographigraeci00philgoog/page/96/mode/2up">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0066.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0066.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 eec507631530333e187064c034ae6888957cdf8b192dd6497aa74f0214732933, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                
+                <cRefPattern n="paragraph" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    <p>This pointer pattern extracts paragraphs</p>
+                </cRefPattern>
+                <cRefPattern n="fragment" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts fragments</p>
+
+                </cRefPattern>
+
+               
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 9336a4191efd98b5, chunks d7ee2436d8331e53, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0066.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="fragment" n="1" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<head>THREE EXCERPTS FROM THE DESCRIPTION OF GREECE BY DICAEARCHUS, AS IT IS CARRIED, BUT RATHER BY AN ATHENIAN GUIDE. FRAGMENTS AND ROADS AND PROMENADES OF THE ATHENIANS.</head>
+<head>I.</head>
+<p>From here one enters into the city […] of the Athenians; the road is pleasant, all of it cultivated, having something in appearance philanthropic. The city however is all dry, not well-watered, badly channeled because of its antiquity. Many of the houses are wretched, and few are useful. It would be disbelieved if suddenly viewed by strangers, whether it is indeed the city of the Athenians that is spoken of; but after a short while one would believe. The Odeion is the most beautiful in the inhabited world; the theater is worthy of mention, great and marvelous; the sanctuary of Athena is luxurious, striking, worthy of being seen, that which is called the Parthenon, situated above the theater; it produces great astonishment for those who view it; the Olympieion, although unfinished, has the signature of its construction as an astonishment, and would have become the best, if indeed it had been completed; three gymnasia, the Academy, the Lyceum, the Cynosarges, all of them shaded by trees and grassy on the ground, gardens flourishing everywhere for philosophers of every kind, deceits and relaxations of the soul; many schools, continuous spectacles.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>2. All things produced from the earth are cheap and first in taste, but rarer in small quantity. […] But the pastime of the strangers, adapted to the desires of each, drawing away the mind toward that which pleases, works a forgetfulness of servitude. For to some, through the spectacles and the public schools, hunger is imperceptible, these producing a forgetfulness of the provision of foods; they have no such provisions for pleasure […] And the city has other pleasant things and many. For indeed the cities near it are suburbs of the Athenians […] .</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>3. Those inhabiting it are good in procuring great glory for every craftsman, casting their fortunes upon those things well-crafted, teaching that the city is a marvelous school of stone animals.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>4. Of those inhabiting it, some are Attics and some are Athenians. The Attics are overly industrious in their talk, suspicious, prone to sycophancy, and observers of the lives of strangers; the Athenians, however, are great-souled, simple in their ways, and genuine guardians of friendship. Some run about in the city, speechwriters, shaking the residents and the wealthy among the strangers; whom, whenever the people seize, they surround with harsh penalties. The sincere Athenians are keen listeners of the arts and constant spectators.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(5) In general, as much as the other cities differ regarding pleasure and the arrangement of life in the countryside, so much does that of the Athenians deviate from the other cities. One must be cautious especially regarding the hetairai, lest anyone perish pleasantly without noticing. The verse of Lysippus: "If you have not seen Athens, you are a trunk; if you have seen it, but not guarded yourself, a donkey; if you flee from those who please, a wretched man. This city is a Greek one, having a fragrance equal to roses here, unlike the nightingale. For the great maritime things lead to leisure, and the maritime year makes me go mad. When someone says that the white crown of their forehead is maritime, I am so choked by them that I would rather choose to perish than to endure hearing these things." Such a darkness falls upon some of the strangers.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>6. From here to Oropus, through Aphidnae and the temple of Amphiaraus Zeus, the road for one walking freely takes almost a day; all other things aside, however, the multitude of the inns, having abundant provisions for life and providing rests, prevents toil from coming upon the travelers.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(7) The city of the Oropians is a settlement of laborers, a trade of transients, an unrestrained greed of customs-collectors, having been knit together over many years with an unremitting wickedness; for they collect customs even on things that are to be imported in the future. Most of them are rough in their conversations, mocking the intelligent. Denying that they are Boeotians, they are Athenians who are Boeotians. The verses of Xenon: "All are customs-collectors, all are plunderers. May a bad end come to the Oropians."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>8. From here to Tanagra the road is 310 stadia through a land of olive trees and mixed forests, entirely clear of the fear from robbers. The city, however, is rugged and elevated, but white in appearance and clayey; it is most beautifully constructed with the thresholds of the houses and votive burnings. In the grain fruits from the land it is not very abundant, but it is foremost in the wine that is produced according to Boeotia.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(9) Those who dwell there are splendid in their houses, but frugal in their livelihoods; all are farmers, not laborers; they are good at preserving justice, faith, and hospitality; from what they possess, they are both contributing and freely giving to the citizens who are in need and to the wandering ranks of those away from home, being strangers to all unjust greed. And for strangers to spend time in, the city is the safest among those in Boeotia; for there exists an independent and preventative hatred of wickedness because of the self-sufficiency and love of work of the inhabitants.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(10) For I perceived that a longing for some kind of intemperance is least present in this city, because of which, for the most part, the greatest crimes occur among men. For whoever's livelihood is sufficient, a longing for profit does not grow; therefore it is difficult for these to become wicked.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>11. From here to Plataea are 200 stadia. The road is quiet, deserted and stony, ascending toward Cithaeron, and not very dangerous. The city, according to the comic poet Poseidippus, has two temples and a portico and the town hall, and the bathhouse and the fame of Sprambos; it is largely a coast, but for the Eleutherians it is a city. The citizens have nothing else to say, except that they are colonists of the Athenians and that the battle of the Greeks and Persians took place with them. They are Athenians who are Boeotians.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>12. From here to Thebes are 80 stadia. The road is entirely smooth and level. The city, however, lies in the middle of the territory of the Boeotians, having a perimeter of 100 stadia, all of which is level; it is circular in shape, and as for its color it is blackish, being ancient, but recently re-cut because it has already been dug through three times, as the histories say, because of the weight and the arrogance of the inhabitants.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(13) And it is a good place for breeding horses, entirely well-watered, and lush and hilly, having more gardens than the cities in Greece. For two rivers flow through it, irrigating all the plain underlying the city. Moreover, water is carried from the Cadmea, invisible, brought through pipes constructed by Cadmus of old, as they say.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(14) Such, then, is the city. The inhabitants are high-spirited and marvelous in their expectations regarding life; they are bold and insolent and arrogant, and stubborn and indifferent toward every stranger and commoner, and they are completely oblivious to every law;</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(15) regarding disputed matters of transactions, not agreeing by word, but bringing force from their boldness and their hands, they violently transfer the things happening in the gymnic games toward themselves, the athletes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(16) Therefore also the lawsuits among them are introduced after at least thirty years. For he who is reminded in the assembly about something of this sort and does not immediately depart from Boeotia, but remains in the city for the shortest time, having been observed shortly thereafter by night by those not wishing the lawsuits to be completed, is penalized by violent death. Murders among them occur because of chance causes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(17) The men, then, happen to be such. Some among them, however, are distinguished, high-spirited, and worthy of all friendship. The women of them are the most graceful and most fitting in size, gait, and rhythm of the women in Greece. Sophocles bears witness: "You speak to me of the seven-gated portals of Thebes; indeed, not only do mortal women give birth to gods."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(18) The covering of the garments upon the head is such that the whole face seems to be seized by a veil; for only the eyes shine through, and all the remaining parts of the face are entirely held by the garments. They all wear them white.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(19) The hair is blond, tied up to the crown; this indeed is called a lampadion by the locals. The sandal is simple, not deep, and purple in color and low, and laced, so that the feet appear almost naked.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(20) As for their conversations, they are not very Boeotian, but rather Sicyonian. And their voice is pleasing; that of the men is unpleasant and heavy.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(21) The city is as a most excellent place to dwell; for the water is plentiful and cold, and there are gardens; furthermore it is well-winded and has a green appearance. It is also rich in fodder and abundant in summer sheep; but it is treeless and as a worst place to winter because of the rivers and the winds; for indeed it snows and has much mud.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(22) The verses of Laon are: "Love a Boeotian man, do not flee from Boeotian womanhood; for the man is useful, and the woman is a companion."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>23. From here to Anthedona it is 169 stadia; the road is indirect; a journey without wagons through fields. The city is not great in size, lying upon the Euboean sea; having the marketplace entirely under trees, supported by double stoas. This city is rich in wine, beautiful in appearance, but lacking in grains because the land is difficult.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(24) Those residing there are almost all fishermen, having their livelihood from hooks and fish, and furthermore from purple and sponges, having grown old on shores and among seaweed and huts; all red in the eyes and thin, and having the tips of the nails worn away, having suffered from the labors along the sea, most of them being ferrymen and shipbuilders, not working the land as one might, but nor possessing it, claiming themselves to be descendants of Glaucus the marine, who was admittedly a fisherman.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="25" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(25) Boeotia is therefore such; for the Thespians possess only a love of honor among men and well-made statues, nothing else. And the Boeotians relate the things existing among themselves, calling these things allotments: that greed resides in Oropus, and envy in Tanagra, contentious spirit in Thespiae, insolence in Thebes, avarice in Anthedon, curiosity in Coronia, in Plataea boastfulness, fever in Onchestus, insensibility in Haliartus. These allotments from all of Greece have flowed down into the cities of Boeotia. The line of Phlerocrates is: "If you think well of yourself, flee Boeotia." The land of the Boeotians is therefore such.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="26" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>26. From Anthedon to Chalcis are 150 stadia; the road to Salganeus along the shore is all smooth and soft; on the one side it is appropriate toward the sea, and on the other it has a mountain not high, but wooded and flowing with spring waters.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="27" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(27) The city of the Chalcidians is 150 stadia, larger than the road leading from Anthedon to it; it is all hilly and shaded, having many waters that are salty, but one that is calm and wide, and for use healthy and cold, that which flows from the spring called Arethusa, being sufficient, as it is able to provide the stream from the spring to all those inhabiting the city.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="28" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(28) And for the public use the city is constructed in various ways with gymnasia, stoas, shrines, theaters, inscriptions, statues, with the marketplace lying beyond compare for the needs of the trades.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="29" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(29) For the current from the Salganeus of Boeotia and the sea of the Euboeans, flowing together into the same place according to the Euripus, is carried by the walls of the harbor itself, according to which it happens that the gate is situated by the emporium, and the marketplace, being wide and joined by three stoas, is held by this. Since therefore the marketplace lies near the harbor and the removal of cargoes from the ships is rapid, many are those sailing into the emporium. For the Euripus, having a double entrance, draws the merchant into the city.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="30" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:1">
+<p>(30) And the whole territory of them is planted with olives, and the sea is also good. The Greeks inhabiting there are so not only in race, but also in speech; they are within the learned arts; hospitable; grammatical; bearing nobly the things falling upon them from the fatherland. For since they have already served for a long time, and are free in their ways, they have acquired a great habit of bearing easily the things falling upon them. The line of Philiscus: "Chalcis is a very useful city of Greeks."</p>
+</div>
+</div>
+<div type="textpart" subtype="fragment" n="2" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<head>B.</head>
+<p>Since the mountain called Pelion is great and wooded, having as many fruit-bearing trees as there are in the cultivated lands. The greatest and most forested root of the mountain is distant from the city by stadia according to a voyage, and by twenty on foot.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(2) The whole mountain is soft, and hilly and very fertile; every kind of timber grows in it; it has the most fir and spruce, and pine and cedar, and further cypress and cedar; there are also flowers in it, those called wild lilies and lamps.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(3) There also grows a herb, especially in the arid places, and a root of a tree, which seems to keep away the bites of snakes as dangerous; it drives far away those from the land in which it grew by its scent, it makes useless those who approach, pouring out bile, and it destroys those who have touched it by the scent;</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(4) it has such power, but to humans it appears pleasant; for it is similar to the scent of the blooming spirit, and when given in wine, it heals those who have been bitten by any snake.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(5) There also grows on the mountain the fruit of a thorn, similar to white myrtles; which whenever anyone, having rubbed it with oil, anoints the body, he does not receive the sensation of the greatest winter or only a very short one, nor in the summer of the heat, the medicine preventing the outer air from penetrating the body by its thickening.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(6) This fruit is rare and growing in ravines and in precipitous places, so that it is barely found, and if anyone finds it, he is not able to take it easily, and if he attempts to take it, he risks being destroyed having rolled down from the rocks. The power remains until a year, and having aged, it destroys its own efficacy.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>7. Two rivers flow through the mountain, one called Krausindon and the other Brychon; the one irrigates the fields lying under Pelion [...], and the other flows past the fortress of Pelaia, emptying into the sea.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(8) Upon a peak of the mountain there is a cave called Cheironion, and a sanctuary of Zeus Akraios; and in the east during the most intense heat, the most distinguished of the citizens who are in the prime of their ages ascend, having been selected by the priest, having put on new three-legged sandals; such is the cold that happens to be upon the mountain.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(9) One side of the mountain borders both Magnesia and Thessaly, being turned toward the west and the setting of the sun; but the side facing Athos and the gulf called Macedonian has all the land turned toward Thessaly oblique and rugged.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(10) The mountain is also rich in medicines and has many and diverse powers, which those able to use them recognize by their appearances; one of these has other and further powers. The tree grows in size not more than a cubit of that which appears above ground, and in color it is black; but the root is grown underground to another such extent.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(11) Of this, the root, having been crushed, smooth and applied as a poultice, removes the pains of those suffering from gout and prevents the nerves from becoming phlegmatic; and the bark, having been smoothed and placed with wine, heals the abdominal ailments; and the leaves, having been crushed and rubbed into a linen cloth, for those of the eyes who are stretched by the flux and are in danger of the sight being ruptured, gently stops the onset of the flux and as if diverting it so that the flux is no longer carried to the eyes.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>(12) This power one lineage of the citizens knows; which is said to be a descendant of Cheiron; and father hands it down and shows it to son, and thus the power is preserved, so that no other of the citizens knows it; for it is not pious for those who know the medicines to help those who suffer for hire, but as a gift. Thus Pelion and the Demetriada have happened to be such.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:2">
+<p>13. Since Greece takes its beginning from the Peloponnese, which I mark off as a boundary as far as the Magnesians. Perhaps etc.</p>
+</div>
+</div>
+<div type="textpart" subtype="fragment" n="3" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<head>3.</head>
+<p>I therefore mark off Greece, taking the beginning from the Peloponnese, as far as the boundary of the Magnesians, Homolios and the Thessalians. Perhaps some will say that we are ignorant in counting Thessaly among Greece, being inexperienced in the truth of matters.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(2) For Greece, having once been a city in ancient times, was both named and founded from Hellen of Aeolus, being a territory of the Thessalians, lying between Pharsalus and the city of the Melitaeans. For they are Greeks by race, but those who inhabit Attica are Attics by race, yet they speak Attic in their dialects, just as the Dorians from Dorus speak Dorian; those from Aeolus speak Aeolic, and those descended from Ion of Xuthus speak Ionic.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2a" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(2) Thus Greece was in Thessaly, when it once was, not in Attica. Therefore the poet says: "And they were called Myrmidons and Greeks and Achaians," saying that the Myrmidons are those inhabiting Phthia in Thessaly, the Greeks those mentioned a little before, and the Achaians those who even now still inhabit Melitaea and Larissa called the Hanging and Thebes of the Achaians previously called Phylake, from where also was Protesilaus who campaigned against Ilium. Thus Greece is both a city and a territory founded by Hellen.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(3) And Euripides also bears witness: "For Hellen, as they say, is born of Zeus, and Aeolus is his son; and Sisyphus of Aeolus, and Athamas and Cretheus, and Salmoneus who cast a flame upon the streams of Alpheius as if to a god."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(4) Greece therefore is, as we have mentioned a little before, that which Hellen of Zeus founded, from which the term "to speak Greek" has taken its name; and Greeks are those from Hellen. These are Aeolus and Sisyphus, and further Athamas and Salmoneus and the descendants born of these.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(5) That which is now called Greece is said to be, yet it is not; for I say that to speak Greek is not in the speaking correctly, but in the lineage of the voice, this being from Hellen; but Greece lies in Thessaly. Therefore we shall say that those inhabit Greece and speak Greek with their voices.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(6) If, according to the particularity of the lineage of Thessaly, Greece is, it is just and according to the common view, as they are now named Greeks, for it to be of Greece.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(7) That all which we have enumerated is Greece is witnessed to us by the poet of comedies Poseidippus, complaining against the Athenians, that they say their own voice and their city are of Greece, saying thus: "Greece indeed is one, but cities are many. You speak Attic, whenever you speak a certain voice of your own; but we Greeks speak Greek. Why, by spending your time on syllables and letters, do you lead witryness to be unpleasant?"</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0066.tlg001.kit-eng1:3">
+<p>(8) For those who do not assume Thessaly to be of Greece nor the Thessalians to be descendants of Hellen speaking Greek, let it be said to this extent. Having delimited Greece as far as the mouth of the Thessalians […] and the Homolios of the Magnetes, having made the narrative, we cease the discourse.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

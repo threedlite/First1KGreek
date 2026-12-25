@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>17 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg047.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 322,702 source words in 1,360 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="322702"/><measure type="passages" quantity="1360"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                <monogr>
+                    <title xml:lang="lat">Aristotelis Opera</title>
+                    <author>Aristotle</author>
+                    <editor>Immanuel Bekker</editor>
+                    <imprint>
+                        <publisher>Oxford University Press</publisher>
+                        <pubPlace>Oxford</pubPlace>
+                        <biblScope unit="volume">6</biblScope>
+                        <date>1837</date>
+                    </imprint>
+                </monogr>
+                <ref target="https://archive.org/details/operaexrecension06arisuoft/page/188/mode/2up">Internet Archive</ref>
+            </biblStruct>
+        
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg047.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg047.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 6a8ce88399d63299c1465425e3c16fcaad69f6129667af7e94a8e051ab1ec0d0, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+<p>This pointer pattern extracts part, chapter, and section.</p></cRefPattern>
+<cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+<p>This pointer pattern extracts part and chapter.</p></cRefPattern>
+<cRefPattern n="part" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p>This pointer pattern extracts part.</p></cRefPattern>
+</refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units db53c5c9e263b3d0, chunks 267182a15797203e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg047.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="part" n="Xenoph" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<head>CONCERNING XENOPHANES, CONCERNING ZENO, CONCERNING GORGIAS.</head>
+<head>CONCERNING XENOPHANES</head>
+<p>He says that it is eternal if it is, since it is not possible for anything to come to be out of nothing. For whether all things have come to be or not all things, it is in both cases eternal. For they would not be coming to be out of none of them. For while all things are coming to be, nothing pre-exists; for if some things being always others were added to them, the one having come to be would be more and greater.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>Now that which is more and greater could not come to be out of nothing; for the more does not exist in the less, nor the greater in the smaller. And being eternal, it is infinite, because it has no beginning from where it came to be, nor an end toward which coming to be it would ever end; and everything being so is also infinite. For if it were more than two, these would be limited toward one another.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>Moreover, all things are to be similar; for if they were more being dissimilar, one would no longer be posited but many. And being eternal, the one is both moderate and similar in every way and motionless. For it would not be moved unless it yielded to something. To yield, however, is necessarily either into a full space or a void. Of these, it would not accept the full, and the void is not nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>Being such, the one is painless and without suffering, healthy and without disease, neither being rearranged in position, nor altered in form, nor mixed with another. For according to all these things, the one would necessarily become many and the non-being be produced and the being be destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>These things are impossible. For even if that which is mixed were said to be one out of more, and if there were many things moving toward one another, and the mixing as in one were a composition of the more, or by change it were like an addition of those mixed, the mixed things would be separated from one another through each other, and since there is no addition, each would become apparent in the rubbing, the first of the mixed things placed under others being removed; neither of which happens.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>For through this way, even if there were many for us, it would be as appearing only. Thus, since it is not possible in this way, nor is it possible for the beings to be many, but these seem so not correctly. For many other things also seem so according to the whole of sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>No argument cancels that the same things come to be, nor that the being is not many, but is both eternal and infinite and in every way similar to itself. Therefore it is necessary first not to begin having taken every opinion, but always most especially that which is stable.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>Thus, if indeed all things that seem are not correctly apprehended, perhaps nothing is appropriate nor should one make use of this dogma, lest nothing ever come to be out of nothing; for there is a certain opinion, and this one among those not correct, if we have somehow apprehended it from sensation being among many.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>If however not all things appearing to us are false, but some are, and of these there are correct apprehensions, or if one is to demonstrate those qualities seeming most correctly, these are to be taken, which must always be more stable than those which are about to be shown from those arguments. For if there were two opinions opposite to one another, as he thinks, if he says that many do not come to be, it is necessary for them to be out of non-beings.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>If however this is not possible, that the beings are not many. For it would happen that it is one, because it is infinite. If thus, then also one. Similarly indeed for us the one of both is nothing more one, than that it is shown that there are many.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>If however the other is more stable, having been inferred from this, it is more demonstrated. But things happen, having both these apprehensions, and the beings are moving. And for both, this is more trustworthy, and all would more quickly prefer this opinion over that one.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>For if it happens that the assertions are opposite, and it is impossible both to come to be from what is not and for things not to be many, these would indeed refute one another, but why would it be so? Perhaps someone might say the opposite of these things. For he has conversed neither having shown that right opinion is correct from where it begins, nor that it is more stable or about where he shows it having taken it.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>For it is rather taken to be probable that it is possible to come to be from what is not than that things are not many. And it is said very strongly in favor of them that non-beings come to be, and that many things have not come to be from non-beings, and not only those who happen to, but even some of those thought to be wise have said this.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>Immediately Hesiod says "first of all (he says) chaos came to be, then wide-bosomed earth, the ever secure seat of all, and eros, who is appropriate to all immortals."</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.1">
+<p>He says that other things came to be, but these from nothing. And many others say that nothing is, but all things come to be, saying that the things that come to be come to be from non-beings. So this much is clear, that it seems to some at least that it could come to be even from non-beings.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But therefore if what he says is possible or impossible, it must be examined. And whether it concludes this from what it takes as beings, or nothing prevents it and it is otherwise, is sufficiently to be considered; for some other thing would perhaps be different from that one.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>And having first posited that which he first takes, that nothing could come to be from what is not, is it necessary that all things are unborn, or does nothing prevent other things having come to be from others, and this being to infinity? Or does it turn back in a circle, so that the one has come to be from the other, with something always being thus, and each having been born from the others infinitely often.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>So that nothing would prevent all things from having come to be, while it is posited that nothing could come to be from what is not, and nothing prevents the names following the one from referring to infinite things. For he attaches to the infinite both the being and the being called of all things. Nor does anything prevent, even if they are not infinite, their coming to be from being in a circle.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Further, if all things come to be, and there is nothing, as some say, how could one thing be eternal? For he discusses the being of one thing as being and as being posited. For if, he says, it did not come to be, let it be eternal, as it is necessary for being to exist for things.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Further, even if, most of all, neither does it befall the non-being to come to be nor the non-being to perish, yet what prevents some of them from having come to be and others from being eternal, as Empedocles also says?</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For he also, having admitted these same things, that "from what is not it is impossible to come to be, and for that which is to perish is unfeasible and impossible, for one would always have to set down where one would always strive," yet he says that of the beings some are eternal, fire and water and earth and air, and the others come to be and have come to be from these.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For there is no other, as he thinks, coming to be for those that exist, "but only mixing and the exchanging of things mixed is; and nature is so called among men." He does not attribute coming to be to the eternal things and to that which he says comes to be, since he thought this very thing impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For how, he will say, could there be an emergence, having come from everywhere and from somewhere? But rather, while fire and those after fire are being mixed and composed, the many things come to be, and while they are being exchanged and separated they perish again; and there are many by mixing and by separation, but by nature four without the causes, or one; or if these were immediately infinite, from which when composed things come to be, and when separated they perish, as some also say Anaxagoras says that the things that come to be come to be from things always existing and infinite.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Even if so, not everything would be eternal, but some things would be coming to be and some having come to be from existing things and perishing into some other substances. Furthermore, nothing prevents a certain single substance from being the whole in form, as both Anaximandros and Anaximenes say, the one saying that the whole is water, and the other, Anaximenes, air, and whoever others have deemed the whole to be one in this way.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>This, already by shape and quantity and smallness, and by becoming thin or dense, produces the whole, while being many and infinite things and coming to be. And Demokritos also says that water and air, each of the many, differs in rhythm from this one.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>What then prevents the many from coming to be and perishing in this way, from that which is always changing from being into being by the mentioned differences of the one, and nothing of the whole becoming either more or less? Furthermore, what prevents bodies sometimes coming to be and perishing again from others?</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But if someone were to concede these things also, and if something were also ungrown, why is it shown to be rather infinite? For he says that it is infinite if, provided it exists, it has not come to be. For the beginning and the end of generation are limits.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>And yet what prevents a thing being ungrown from having a limit from the things mentioned? For if it came to be, we would deem it to have this beginning from which it would come to be, if it were coming to be. What then prevents it, even if it did not come to be, from having a beginning? Not indeed one from which it came to be, but another, and from being limited toward other eternal beings.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Furthermore, what prevents the whole being ungrown from being infinite, while the things coming to be within it are limited, having a beginning and an end of generation? Furthermore, as Parmenides says, what prevents the whole being one and ungrown nevertheless from being limited, and being "everywhere equal in volume to a circular sphere, equally balanced throughout in the middle"; for that which is neither something greater nor something smaller is up to the point where it is one or the other.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>And having a middle and ends, the ungrown being has a limit, since if it is indeed one, as he himself says, and this is a body, it has other parts of itself, if these are all similar. For similarly he says that the whole is not [...] to any other thing which you see to be limited, refuting whether the infinite is in any way similar.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For that which is similar to another is similar, so that being two or more, it would be neither one nor infinite. But perhaps he speaks of the similar in relation to itself, and says that the whole is similar to itself, because it is homogeneous, being entirely water or earth or something else of this sort.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For it is clear that this person, claiming each of the two parts to be a body, is not infinite. For the whole is infinite, so that these limit one another while being ungrown. Furthermore, if it is both eternal and infinite, how could it be one single body? For if it were of dissimilar parts, it would be many, and he himself claims it to be thus.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But if it is entirely water or entirely earth or whatever this being is, it would have many parts, as Zeno also attempts while demonstrating that that which is thus is one. It would therefore have more parts of itself, both lesser and smaller, but it would in every way be different from any body being added or being removed.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But if it has neither body nor breadth nor length, how could it be infinite? What prevents many and innumerable such things from existing? What prevents those being more than one in size from being infinite? As Xenophanes also says that both the depth of the earth and of the air is infinite.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Empedocles also makes this clear; for he censures some as saying that such things are impossible, while they happen to be thus, "since the depths of the earth are infinite and the aether is vast, which has been poured out in vain through the mouths of many mortals who have seen little of the whole." Furthermore, being one is not absurd unless it is similar in every way.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For if all is water or fire or anything else of this sort, nothing prevents one from saying that that which is one is greater, if indeed through each it is similar to itself. And also, for the thin to be, while there is not in the thin a void,</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For nothing prevents, since for the thin it is not the case that in some part the void is separated, as is the case for the whole, for it to be dense, and for the whole to be thin in this way; but likewise all being full, it is likewise less full than the dense,</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But if it also is, it is unborn, and for this reason it might be granted to be infinite, and it would not be possible for another and another infinite to be. For this reason also in this it must already be called impossible; for how could the infinite, as much as the void, be capable of being the whole? He says that it is motionless if there is no void; for all things are moved by changing place.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>First, then, this does not seem probable to many, but rather that there is something void, though this specifically is not a body, but as Hesiod also says in the origin that first chaos came to be, and that there existed first a space for those things that are. Such a thing as this also the void we seek to be like some vessel in the midst.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>But indeed even if there is no void, nothing less would be moved, since Anaxagoras, having dealt with this, and not only using it to declare that it is not, nevertheless says that existing things are moved, even though there is no void. Likewise also Empedocles says that things brought together are always moved in actual time, saying that there is nothing as the whole, nor a void.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>From where then would something come? When however it is compared to one form, as being one, he says that neither the void exists nor any excess. For what prevents things from being carried into one another and surrounding one another at the same time, wherever one into another, and this into another, and into the first, with another always changing.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Furthermore, regarding the change of form of a thing remaining in the same place, which both others and he calls alteration, [nothing] from the things said by him prevents things from being moved, when from white it becomes black or from bitter it becomes sweet.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>For neither the fact that there is no void nor the fact that the full does not receive prevents alteration. Thus it is not necessary that either all things be eternal, or one, or infinite, but rather many infinite things. Nor is there one thing similar, nor unmoved, nor is it necessary whether it be one or many.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>And while these things are so, nothing from the things said by him prevents existing things from being rearranged and from becoming different, and while the whole is one and motion is occurring, and while differing in multitude and smallness, and while being altered and being added to. If indeed it be of something, not of the body, and even if many things are mixed together and separated from one another. For it is not likely that the mixing be such an addition or such a composition as he says.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Xenoph.2">
+<p>Thus, either they are immediately separate, or even having been turned away, other things are carried upon others separately from one another, but are rather placed together having been arranged so that whatever is mixed with whatever part it is to be mixed with, they are not taken as being placed together, but as having been mixed, nor any part of whatever with itself. For since there is no smallest body, everything is mixed with everything as a part, and likewise the whole.</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="part" n="Zenon" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1">
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<head>ON ZENON.</head>
+<p>He says that it is impossible, if anything is, to have come into being, saying this concerning the god, for it is necessary for the thing that has come into being to have come into being either from like things or from unlike things. But neither is possible. For it is not fitting for a like thing to have been begotten by a like thing rather than to have begotten (for all these things are equal or like toward one another), nor would the unlike come into being from the unlike.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>For if the stronger were to come into being from the weaker, or the greater from the lesser, or the better from the worse, or conversely the worse from the better, the non-existent would come into being from the existent; which is impossible. Therefore, for these reasons, the god is eternal. And if the god is the strongest of all, he says it is fitting for him to be one.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>For if there were two or still more, he would no longer be the strongest and best of all. For each god of the many, being like this, would be such. For it is this to be a god and the power of a god: to rule, but not to be ruled, and to be such that all things are ruled, so that according to how he is not better, by that much he is not a god.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>Therefore, if there were more, if some were better than others and some inferior, they would not be gods; for it is the nature of a god not to be ruled. And if they were equal, they would not have a divine nature, since it is necessary to be strongest; and the equal is neither better nor worse than the equal. Thus, if there were indeed a god and he were such, the god would be only one. Nor would he be able to do all things he wished.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>For nor would it be possible, if there were more, to be only one. But being one, he must be similar in every way, and to see and to hear, and to have the other senses in every way. For if not, the parts of god, being such, would rule and be ruled by one another; which is impossible. Being similar in every way, he must be spherical; for he must not be such in one part and not in another, but in every way. Being eternal and one and spherical, he must be neither infinite nor finite. That which is not being is infinite; for this has neither a middle nor a beginning and an end nor any other part, and the infinite is such. But that which is not being, as the non-being, the being would not be; and they would extend toward one another, if they were more.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>But the one is similar neither to the non-being nor to the many; for the one has nothing toward which it extends. And such a being one, which he says is the god, must neither be moved nor be movable. For the non-being is indeed motionless. For neither would another come into it nor that into another,</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>But those being more than one are moved. For it is necessary to be moved from one into another. Therefore, into the non-being nothing would be moved; for the non-being is in no way. But if he were to change into others, he would be more than one. Because of these things, then, two or more than one would be moved, but the nothing would be at rest and motionless.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.3">
+<p>But the one must neither be trembling nor be moved; for it is similar neither to the non-being nor to the many. In every respect the god is thus, being eternal and one, similar and spherical, neither infinite nor finite, neither at rest nor motionless.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>First, then, this man also takes that which comes into being to come into being from being, just as Melissus. Yet what prevents the thing that comes into being from coming into being not from the like, but from non-being? Furthermore, the god is no more unborn than all other things are, if all things have come into being from the like or the unlike; which is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>So either there is nothing besides the god, or all other things also are eternal. Furthermore, he takes the god to be most powerful, saying this to be most possible and best. But it does not seem according to the law, but rather that the gods are many and more powerful than one another. Therefore, he has not taken this from what seems, according to the agreement concerning the god.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>He who does not suppose the god to be most powerful in this way is said to mean that the nature of the god is such not in relation to something else, but in relation to his own disposition, since for those in relation to another, nothing would prevent him from excelling not by his own equity and strength, but because of the weakness of the others.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>No one would wish to say the god to be most powerful in such a way, but rather that he himself possesses as best as possible, and nothing is lacking and he fares well and beautifully; for if he were equal, the same thing would happen to him. But that they differ in this way, even being more than one, nothing prevents, with all of them differing as best as possible, and being most powerful among others, not among themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>There are, as it seems, other things as well. For he says the god to be most powerful, and this for some is a necessity: that it is not fitting to see and hear all things as one; for if he does not also see in this way, he sees worse in this way, but does not see. But perhaps he intends this sensing in every way, because in this way he would fare best, being like in every way.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Furthermore, being such as this, why should he be spherical, but not rather have some other form, because he hears in every way and rules in every way? For just as when we say that the mustard seed is entirely white, we signify nothing else than that whiteness has been infused into all its parts; why then does it prevent that seeing, hearing, and ruling in every way be said of him in this manner, that whatever part one may take of him, this will have undergone it? But just as the mustard seed, so also the god is not necessarily spherical because of this,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Furthermore, being a body and having magnitude, how is it possible for him to be neither infinite nor finite, if that which is infinite is that which does not have a limit, while being receptive of a limit? A limit comes to be in magnitude and in number, and in all quantity, so that if it is a magnitude that does not have a limit, it is infinite. Furthermore, being spherical, it is necessary for it to have a limit.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>For it has extremities, if it has a center from which the furthest point is distant. And it has a center, being spherical, for this is spherical which is equally from the center toward the extremities. Whether a body has extremities or limits is a different matter. For even if that which is not is not simple, that which is would not likewise be infinite.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>For what prevents some of these things from being said according to that which is and that which is not? For no one now perceives that which is as not being, and that which is would not now be perceived as not being; yet both are speakable, in order that they may be thinkable.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>But that which is not is not white; if therefore all existing things are white because of this, so that we might not signify the same thing according to that which is and that which is not, or does nothing prevent some of existing things from not being white? In this way also would the infinite accept another predication? Unless it is rather as was said previously, that to not have or to not have is everything.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>So that also that which is is either infinite or has a limit. Perhaps it is also absurd to attribute infinity to that which is not. For we do not call everything infinite if it does not have a limit, just as we would not say that that which is not is unequal. Furthermore, God would not have a limit being one, but not in relation to a god. If however there is only one, God would be alone and the parts of God.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Since this also is absurd, if it has happened to the many to be limited in relation to one another, because of this the one does not have a limit. For many things are the same for the many and for the one, since being is also common to them. It would therefore perhaps be absurd if because of this we were to say that God is not, if there are many things, so that he would not be similar to them in this way,</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Furthermore what prevents one being, God, from being limited and having limits? As Parmenides also says that one being is "equal in bulk to a well-rounded sphere on every side, smooth through the middle," For the limit of something is perhaps a necessity, though not in relation to anything at all, nor is it a necessity that that which has a limit has a limit in relation to something, as being limited in relation to that which is not immediately infinite, but to be limited is to have extremities, and that which has extremities does not necessarily have them in relation to something.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>For some it does not happen to be both all and limited. Again, concerning the one and the whole being unmoved, that also the being is moved, is perhaps similarly absurd to those things mentioned previously.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>And further, would someone not suppose that to not be moved and to be unmoved are the same, but rather that the former is a negation of being moved, like the not-equal, which also occurs according to that which is not, if it is true, while the unmoved is said to be as having some quality, like the unequal, and upon the opposite of being moved, to be at rest, as also almost the negations from the alpha are said upon opposites.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Now the not being moved is true of that which is not, but to be at rest does not exist for that which is not. Similarly, to be unmoved does not signify the same thing. But this man uses it for the same thing as being at rest, and says that that which is not is at rest, because it has no transition.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Which is what we also said above: it is perhaps absurd, if we attribute anything to that which is not, for this not to be true according to that which is, even if what was said is a negation, as are the not being moved and not participating. For many things, as has also been said, would be taken away from those things about which he predicates.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Nor would it be possible to say many true things unless there is one, if even that which is not is not one, whether it seems that opposites occur for some according to so many negations; for it is necessary to be either equal or unequal, if there is any plurality, and not otherwise, or even either even or odd, if there is a number. Similarly, as also to be at rest or to be moved is necessary, if there is a body.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>Furthermore, if for this reason god and the one are not moved, because the many are moved by going into one another, what prevents god also from being moved into another? Nothing merely, but because god is one alone. But if he is himself [the whole], what prevents god from being moved in a circle among the parts of the [...] which are moving into one another? For such a thing is not one, as Zeno says, but is by nature many.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Zenon.4">
+<p>For he says that god is a body, whether this whole, or whatever it is that he says. For being incorporeal, how could he be spherical in a consistent manner, when in such a way he would neither be moved nor be at rest, not being anywhere? Since however he is a body, what would prevent him himself from being moved as was said?</p>
+</div>
+</div>
+</div>
+<div type="textpart" subtype="part" n="Georg" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1">
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.5">
+<head>ON GORGIAS.</head>
+<p>He says that nothing is; if it is, it is unknowable; if it is both and is knowable, it is nevertheless not communicable to others. And that it is not, having combined the things said by others—since those who speak concerning beings appear to contradict one another, some saying that it is one and not many, others that it is many and not one, and some that they are ungenerated, and others demonstrating these as having been generated—he reasons against both.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.5">
+<p>For it is necessary, he says, if anything is, that it be neither one nor many, neither ungenerated nor having been generated, or else it would be nothing. For if something were not, it would be one of these. That it is neither one nor many, nor ungenerated nor having been generated, the former as Melissus, the latter as Zeno attempts to demonstrate after his own first proof, in which he says that it is neither to be nor not to be.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.5">
+<p>For if the not being is to be not being, the non-being would be no less than the being. For the non-being is non-being, and the being is being, so that things are no more either to be or not to be.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.5">
+<p>But if nevertheless the not being is, the being, he says, is not the opposite. For if the not being is, it would be appropriate for it to be [or] not to be. So that in this way, he says, nothing would be, unless to be and not to be are the same. If they are the same, then also nothing would be; for the non-being is not, and neither is the being, since it is the same as the non-being. This, therefore, is the same argument as that of the other.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But it does not happen, he has said, that from beings there is nothing. For as he also demonstrates, he reasons thus: If the not being is, or if it is, to speak simply, then it is similar to the not being. This however neither seems to be so nor is it necessary, but rather as if dividing, while there is being and there is not being, the one is, and the other is not true, that the not being is.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>Because therefore it is not, neither are both to be and not to be, nor is the other not. For nothing, he says, would be the not being of the being, if the not being were something. He says that the not being is in no way anyone. And if the not being is as a not being, not even thus would the not being be similar to the being; for the one is not being, while the other is still being.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if it is true, to speak simply, as indeed it would be marvelous that the not being is. But if it is so, whether it happens more that all things are or are not? For the opposite seems to happen in this way. For if both the not being is and the being is being, all things are. For both the beings and the not beings are. For it is not necessary, if the not being is, that the being should not be.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>If indeed someone concedes also thus, that both the not being should be and the being should not be, still it would be no less nothing; for the not beings would be according to his definition. And if the being and the not being are the same, not even thus more would it be that nothing should be. For as he also says, that if the not being and the being are the same, both the being is not and the not being.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>So that nothing is, having reversed the argument it is likewise to say that all things are. For both the not being is and the being, so that all things are. After this argument he says: if indeed it is, it must be either unborn or having come to be. And if it is unborn, it takes it to be infinite according to the axioms of Melissus; but the infinite could never be.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>For it could be neither in itself nor in another; for there would thus be two or more, both that which is in and that in which it is, and according to the argument of Zeno concerning place, it cannot be existing nowhere. Unborn therefore it is not to be for these reasons, but it is not either having come to be. For nothing could come to be either from being or from not being.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>For if the being were to pass over, the being would no longer be, just as if the not being were to come to be, it would no longer be not being. Nor indeed could it come to be from being. For if the not being is not, nothing could come to be from nothing; but if the not being is, for the reasons why it cannot be from the being, for these reasons it cannot be from the not being.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>If therefore it is necessary, if something is, to be either unborn or having come to be, and these things are impossible, then something cannot be. Yet if it is, he says, it is one or more; if it were neither one nor many, it would be nothing. And one [...] and that the one would be incorporeal, we would be constrained by the argument of Zeno. If one is, it could not [...] be nor not [...] neither many.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>For if it is neither one nor many, he says it could not be moved. For it would be moved by nothing, or it would no longer be, or having the same state, but the one would not be, and the other not being would have come to be. Yet it either moves or is moved, and if it is transferred not being continuous, the being is divided, nor is anything [added] to this; so that in every way it is moved, in every way it is divided.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if so, all things are not. For he says that it is omitted from that which is divided, the being, saying that to be divided is instead of the void, just as it has been written in the discourses called those of Leucippus. If indeed nothing is, he says, it is to state the proofs of all things. For the things thought must be, and that which is not, if it is not, must not even be thought.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if so, no one says that anything would be a falsehood, even if he were to say that chariots clash in the open sea. For all these things would be. For the things seen and heard are also because each of them is thought; but if not because of this, but as if what we see is no more so than nothing, then what we see is no more so than what we think.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>And just as there many would see these things there, so here many of us would think these things. Whether then it is indeed more so that it is such, and what the true things are, is unclear. So that even if it is, the things themselves are unknown to us at least.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if they are also known, how, he says, would anyone make them clear to another? For that which he saw, how, he says, would anyone speak of this by word? Or how would it become clear to the one hearing it, without having seen it? For just as sight does not recognize sounds, so neither does hearing hear colors, but sounds; and the speaker speaks, but not color nor thing.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>Therefore, that which someone does not conceive, how does he request from another that he conceive it by word or by some sign of another thing, unless if he sees color, or if he hears a sound. For he does not say the beginning is color, but a word, so that it is not even to think color, but to see, nor a sound, but to hear.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if it is also possible, he says, he both knows and recognizes. But how will the one hearing conceive the same thing? For it is not possible for the same thing to be at once in more than one and apart; for the one would be two.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>But if it were also the case, he says, that the same thing were in more than one, nothing prevents it from appearing similar to them, without being entirely similar to those and in the same thing, if they were in such a thing, but they would not be two. And he himself does not appear similar to himself when sensing in the same time, but other things by hearing and by sight, and now and formerly differently.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg047.kit-eng1:Georg.6">
+<p>So it would be difficult for someone to sense all the same thing as another. Thus it is not the case; one thing is known, no one would declare it to another, both because things are not speakable, and because no one conceives the same thing as another. And in this way all these are more ancient perplexities, so that in the investigation concerning those, these also must be examined.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

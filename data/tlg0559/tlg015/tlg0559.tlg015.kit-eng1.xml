@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>10 works (development)</title>
+<author>Hero of Alexandria</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0559.tlg015.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 102,577 source words in 424 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="102577"/><measure type="passages" quantity="424"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Heronis quae feruntur sterometrica et de mensuris</title>
+       <editor>
+        <persName>
+         <name>Johan Ludvig Heiberg</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg0559">Hero of Alexandria</author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1914</date>
+       </imprint>
+      </monogr>
+      <series>  
+       <title xml:lang="lat">Heronis Alexandrini opera quae supersunt omnia</title>
+       <biblScope unit="volume">5</biblScope> 
+      </series>
+      <ref target="https://hdl.handle.net/2027/mdp.39015017390389?urlappend=%3Bseq=74">Hathi Trust</ref>
+      
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0559.tlg015.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0559.tlg015.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ae9a9197048115524a1921a1d7d3ae9fdc88ae39ee81f93f52285badeb7e28f3, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8473bb7197f28745, chunks e17fadbcbe73eb35, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<div n="urn:cts:greekLit:tlg0559.tlg015.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<head>GEOMETRICS WITH THE DEMONSTRATION OF THE PROPORTION OF FIGURES AND ALL THE PARTS THEREOF BY HERO</head>
+<p>A point is that of which there is no part.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A line is breadthless length. The ends of a line are points.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A straight line is that which lies equally with the points on itself.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A surface is that which has length and width only. The ends of a surface are lines.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A plane surface is that which lies equally with the straight lines on itself.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A plane angle is the inclination of two lines touching one another in a plane and not lying straight toward one another. When the lines containing the angle are straight, the angle is called rectilinear. When a straight line, having been placed upon a straight line, makes the adjacent angles equal to one another, each of the equal angles is right, and the standing straight line is called perpendicular to that upon which it stands.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>An obtuse angle is that which is greater than a right angle, and an acute angle that which is less than a right angle.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A boundary is that which is the end of something.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A figure is that which is contained under some boundary or boundaries.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A circle is a plane figure contained under one line, which is called a circumference, toward which all the incident straight lines from one point of those lying inside the figure are equal to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>The point of a circle is called the center.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A diameter of the circle is a certain straight line drawn through the center and terminated on both sides by the circumference of the circle, which also cuts the circle in two.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A semicircle is the figure contained both under the diameter and under the circumference of the circle taken by it.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>A segment of a circle is the figure contained both under a straight line and a circumference of a circle, either greater than or less than a semicircle.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>Rectilinear figures are those contained under straight lines; those under three are trilateral, those under four are quadrilateral, and those contained under more than four straight lines are multilateral.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>Of the trilateral figures, an equilateral triangle is that which has the three sides equal, an isosceles one that which has only two sides equal, and a scalene one that which has the three sides unequal.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>Furthermore, of the trilateral figures, a right-angled triangle is that which has one right angle, an obtuse-angled one that which has one obtuse angle, and an acute-angled one that which has the three angles acute.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>Of the quadrilateral figures, a square is that which is both equilateral and right-angled, a rectangle that which is right-angled but not equilateral, a rhombus that which is equilateral but not right-angled, and a rhomboid that which has the opposite sides and angles equal to one another, which is neither equilateral nor right-angled; those quadrilaterals beyond these are called trapezia.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:1">
+<p>Parallel are those which, being in the same plane and extended to infinity on both sides, in no way coincide with one another.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>How the invention of measurement was discovered.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:2">
+<p>As the old account teaches us, most people were occupied with measures concerning the earth, whence also it was called geometry. But the invention of measurement was discovered by the Egyptians; for because of the rising of the Nile, many areas that were apparent became invisible by the rising, and many also after the receding, and it was no longer possible to distinguish the properties of each; for this reason the Egyptians devised this measurement, sometimes with that which is called a cord, sometimes with a reed, and sometimes also with other measures. Since measurement is therefore necessary, the need for it extended to every man who is fond of learning.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>Hero's introduction to the things measured by geometry.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Plane geometry consists of climates, points, lines, and angles, and it admits genera, species, and theorems.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>The climates are therefore four: east, west, north, and south.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A point is one, which is the taken mark.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>The lines are ten: straight, parallel, base, vertex, legs, diagonal, perpendicular—which is also called "to the rights"—hypotenuse, perimeter, and diameter.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A straight line is therefore the line that is according to a straight.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A parallel is a straight line lying beside another straight line having at the ends distances toward right angles equal to each other.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A base is a straight line placed receiving another straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>The vertex is the straight line placed upon the base.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Legs are the straight lines stretched from the end of the vertex to the ends of the base.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A diagonal is the straight line led in squares, trapeziums, and such things from angles to an angle.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A perpendicular, which is also called "to the rights," is the straight line descending from the vertex to the vertex having the two angles equal to each other.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A hypotenuse is the straight line stretching under the right angle.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A perimeter is the line carried around a given center and distance having the straight lines led from the center onto it equal.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A diameter is the straight line cutting through the center the perimeter into two equal parts.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Angles are three: right, obtuse, and acute.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>A right angle is therefore such that if a straight line having been placed upon a straight line makes the adjacent angles equal to each other; then the two are equal and are right.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>When however one is greater and the other smaller, then the one that is greater, namely the broader, is called obtuse, and the one that is smaller, that is narrower, acute.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Genera of measurements are three: linear, areal, and stereometric.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Linear is therefore that which is measured according to a straight line, which has length alone, which indeed is also called beginning and number.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Areal is that having length and width, from which also the area is known, which is also called power.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Stereometric is that having length and width and thickness, from which also a solid is known, which indeed is also called cube.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>Species of measurement are these: triangles, squares, rhombi, trapeziums, circles.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>And they have also eighteen theorems thus: theorems of squares 2, the equilateral right-angled square and the parallelogram right-angled square. Theorems of triangles 6, the equilateral triangle, the isosceles triangle, the scalene triangle, the right-angled triangle, the acute-angled triangle, the obtuse-angled triangle. Theorems of rhombi 2, the rhombus and the rhomboid. Theorems of trapeziums 4, the right-angled trapezium, the isosceles trapezium, the acute-angled trapezium and the obtuse-angled trapezium. Theorems of circles 4, the circle, the apsis, that is the semicircle, a segment greater than a semicircle and a segment less than a semicircle.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>And these then are the species and the theorems as far as those concerning areal measurements; but concerning the solids, by adding to each measurement the thickness, you will find theorems concerning the solids; they are ten thus: sphere, cone, obelisk, cylinder, cube, wedge, prism, column, brick, pyramid.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:3">
+<p>And there are also these established terms of measurement: the two sides of every triangle are always greater than the remaining one taken together, and the two sides about the right angle of every right-angled triangle are equal to the remaining hypotenuse when multiplied by themselves, and the perimeter of every circle is three and a seventh times the diameter, and the area measured from the diameter and the perimeter of the circle is equal to the areas of four circles.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:4">
+<p>And there are also these measures: digit, knuckle, palm, span, cubit, pace, fathom, sokarion, plethron, iougeron, diaulos, stadion, akene, mile, schoenos and parasanges. The plethron is 80 sokaria, the iougeron 33, the diaulos 2 stadia, the stadion 15 ½, the akene 16 spans, the mile 7 ½ stadia, the schoenos 4 miles and the parasanges 4.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The measures are discovered from human limbs, digit, palm, span, foot, cubit, pace, fathom and others.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>Of all, the smallest is the digit, which is also called the unit; it is divided sometimes into a half and into a third and into a fourth and into other parts.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>After the digit, which is the smallest part of all, is the knuckle, which some also call the fourth because it has four digits; for the span has three fourths, and the foot 4.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The two-knuckle [measure] has 2, namely digits, and is called a half-span. And the opening of 2 digits is called "two-fold," I speak of the thumb and the index finger; some also call this the dog-mouth.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>A span has 3 knuckles, namely 12 digits.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The foot has one and 3/4 spans, namely 4 knuckles, that is 15 digits.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The cubit has 2 feet, namely 2 1/2 spans or 7 knuckles or 32 digits.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The single pace has 3 3/4 spans, namely 2 1/2 feet or 11 knuckles or 40 digits.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The double pace has 5 feet, namely 6 1/4 spans or 20 knuckles or 80 digits.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The stone-cubit has 2 spans or 1 1/2 feet or 6 knuckles or 24 digits; likewise also of the sawed wood.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>The orguia, with which the sown land is measured, has 9 1/4 royal spans, namely 6 feet and 1 1/4 spans or knuckles, that is 27 gronthoi and a thumb, that is to say 26 when the hand is clenched, and the last or first of the finger of the hand itself being extended, which indeed is also called the fourth of a span, and has 3 digits. With this you shall make an orguia in a reed or in some wood. After this you ought to make a cord, namely a sokarion, of 11 orguiae and thus to measure the place which you intend to measure; for the sokarion of the sown land ought to have 11 orguiae, and that of the meadow 12.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>And after the ten-orguia cord, the place of the modios has two hundred and one orguiae, and after the twelve-orguia [cord] it has 100 orguiae.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:5">
+<p>However, the shortest and flat places ought to be measured with the ten-orguia cord, and the boundaries of the suburban lands being measured in full with the twelve-orguia cord, because there are often found within their boundaries dry torrents and streams and ravines and useless places. If indeed they are measured with the ten-orguia [cord], they ought to be subtracted either from the addition of the sokaria by 1 sokarion or from the modism by 1 modios for the reasons mentioned.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:6">
+<p>It is necessary to know that the sowing modios has 20 litrai; and each single litra sows land of 5 orguiae.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:6">
+<p>For width and length of 5 orguiae make 1 litra, and successively</p>
+<p>Width and length of 10 orguiae make two litrai.</p>
+<p>Width and length of 15 orguiae make 3 litrai.</p>
+<p>Width and length of 20 orguiae make 4 litrai.</p>
+<p>Width and length of 25 orguiae make 5 litrai.</p>
+<p>Width and length of 30 orguiae make 6 litrai.</p>
+<p>Width and length of 35 orguiae make 7 litrai.</p>
+<p>Width and length of 40 orguiae make 8 litrai.</p>
+<p>Width and length of 45 orguiae make 9 litrai.</p>
+<p>Width and length of 50 orguiae make 10 litrai.</p>
+<p>Width and length of 55 orguiae make 11 litrai.</p>
+<p>Width and length of 60 orguiae make 12 litrai.</p>
+<p>Width and length of 65 orguiae make 13 litrai.</p>
+<p>Width and length of 70 orguiae make 14 litrai.</p>
+<p>Width and length of 75 orguiae make 15 litrai.</p>
+<p>Width and length of 80 orguiae make 16 litrai.</p>
+<p>Width and length of 85 orguiae make 17 litrai.</p>
+<p>Width and length of 90 orguiae make 18 litrai.</p>
+<p>Width and length of 95 orguiae make 19 litrai.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:6">
+<p>Width and length of 100 orguiae make 20 litrai, that is, 1/2 modios.</p>
+<p>Width and length of 200 orguiae make 40 litrai, that is, 1 modios.</p>
+<p>Width and length of 300 orguiae make 60 litrai, that is, 1 1/2 modioi.</p>
+<p>Width and length of 400 orguiae make 80 litrai, that is, 2 modioi.</p>
+<p>Width and length of 500 orguiae make 100 litrai, that is, 2 1/2 modioi.</p>
+<p>Width and length of 600 orguiae make 120 litrai, that is, 3 modioi.</p>
+<p>Width and length of 700 orguiae make 140 litrai, that is, 3 1/2 modioi.</p>
+<p>Width and length of 800 orguiae make 160 litrai, that is, 4 modioi.</p>
+<p>Width and length of 900 orguiae make 180 litrai, that is, 4 1/2 modioi.</p>
+<p>Width and length of 1000 orguiae make 200 litrai, that is, 5 modioi.</p>
+<p>Width and length of 1100 orguiae make 220 litrai, that is, 5 1/2 modioi.</p>
+<p>Width and length of 1200 orguiae make 240 litrai, that is, 6 modioi.</p>
+<p>Width and length of 1300 orguiae make 260 litrai, that is, 6 1/2 modioi.</p>
+<p>Width and length of 1400 orguiae make 280 litrai, that is, 7 modioi.</p>
+<p>Width and length of 1500 orguiae make 300 litrai, that is, 7 1/2 modioi.</p>
+<p>Width and length of 1600 orguiae make 320 litrai, that is, 8 modioi.</p>
+<p>Width and length of 1700 orguiae make 340 litrai, that is, 8 1/2 modioi.</p>
+<p>Width and length of 1800 orguiae make 360 litrai, that is, 9 modioi.</p>
+<p>Width and length of 1900 orguiae make 380 litrai, that is, 9 1/2 modioi.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>Beginning of the figures of geometry.</p>
+<p>Concerning equilateral and right-angled squares.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>These being thus, we shall make the measurement of the theorems thus. Let there be a square both equilateral and equiangular, of which each side is 19 orguiae; to find its area. Do thus: the 19 upon the 19; they become 361; of so many orguiae is the area. The 5th of this becomes 20; and it is 20 litrai, namely 1/2 modios.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>An equilateral and right-angled square, of which the area is 361 orguiae; to find of how many orguiae each side is. Do thus: take the square root of the 361; and it is 19; of so many orguiae is each of the sides.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>Another square figure, both equilateral and right-angled, of which each side is 19 orguiae; to find its area. Do thus: multiply one of the bases by one of the perpendiculars, namely the 19 by the 19, and they become 361; and its area is 361 orguiae. The 60th part of these becomes 6 1/2 and 5; and it is land of 6 1/2 modioi and 5 1/2 litrai, for the measure of the modios, when 60 orguiae are taken, namely 100 litrai, they impose 5 orguiae upon each single litra, and each orguia is 5 litrai.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>Another square, equilateral and right-angled, of which each side is 16 orguiae. These, being multiplied by themselves, become 256; of so many orguiae is the area of such a square. The 60th part of these becomes 4 1/4 1/8 1/10 1/60; and it is land of 4 modioi and 19 1/2 litrai, for the 240 orguiae, being subtracted and applied to the 60, amount to land of 4 modioi, and the remaining 16, being subtracted and applied to the 5, amount to land of 19 litrai and 1 orguia.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>And thus concerning the measure of the orguiae; but concerning the measure of the schoinia do thus: multiply one of the sides by itself; the 1/2 of these; and this is the modismos. For example, let there be a square, equilateral and right-angled, of which each of the sides is 6 schoinia; to find the area. Do thus: the 6 by the 6; they become 36; and the area is 36 schoinia. The 1/2 of these becomes 18; and it is land of 18 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>Another square, equilateral and right-angled, of which each side is 16 schoinia. These, being multiplied by themselves, become 256; and the area is so many schoinia. The 1/2 of these is 128; and it is land of so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>Another square, equilateral and right-angled, of which each side is 25 schoinia. These, being multiplied by themselves, make 625; such is its area. The 1/2 of these is 312 1/2; and it is land of so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:7">
+<p>Another square, equilateral and right-angled, of which each of the sides is 12 schoinia and 6 ourgyiai; to find its area. Do thus: resolve also the schoinia into ourgyiai, and they become 246 by the schoinia and ourgyiai; which, being multiplied by themselves, become 61,516; the area is therefore of so many ourgyiai. The 40th part of these becomes 1,537 and 3/4; and it is land of 1,537 modioi and 15 and 1/4 litrai. For the 61,500 ourgyiai, being subtracted, make upon the 40 land of 1,537 modioi, and the remaining 16, being subtracted upon the 5, make 15 litrai and 1 ourgyia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>On parallelograms.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:8">
+<p>A parallelogram and right-angled, which is also called oblong, is measured thus. Let there be a parallelogram and right-angled, of which the width is 3 schoinia, and the length 7; to find its area. Do thus: multiply the width by the length; they become 21; and the area is of so many schoinia. Of which the 1/2 is 10 1/2; and it is land of so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:8">
+<p>Another parallelogram and right-angled, which is also called oblong, of which the width is 25 ourgyiai, and the length 20; to find its area. Do thus: multiply the 20 by the 25; they become 500; the area is of so many ourgyiai. Of which the 5th part; they become 100; and it is 100 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:8">
+<p>A parallelogram right-angled, of which the lengths are 80 ourgyiai, and the width 60; to find its area. Do thus: multiply those of the length by the 60 of the width; and its area becomes 4,800. Of which the 4th part; they become 1,200; and it is 1,200 modioi of land.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:8">
+<p>Another parallelogram right-angled, which is also called oblong, of which the length is 7 schoinia, and the area 35; to find its width. Do thus: take from the 35 the 7th part; it becomes 5; and the width is of so many schoinia. To find the modism: thus: multiply the 5 of the width by the 7 of the length; they become 35; of which the 1/2 is 17 1/2; and it is land of so many modioi.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>On right-angled triangles.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Let there be a right-angled triangle, of which the base is 4 schoinia, that is 80 ourgyiai, and the perpendicular that is at right angles 3 schoinia, that is 60 ourgyiai, and the hypotenuse 5 schoinia, that is 100 ourgyiai; to find its area. Regarding the schoinia, do thus: take the 1/2 of the base, that is the 2 schoinia, and multiply by the 3 of the perpendicular thus: twice the 3 is 6; and the area of the right-angled triangle is 6. Of which the 1/2 is 3; and it is land of 3 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>And regarding the ourgyiai, take likewise the 1/2 of the base, that is the 20, and multiply by the 30 thus: 20 times 30 is 600; and the area of the right-angled triangle is 600 ourgyiai. Of which the part 1/20 becomes 30; and it is land of 30 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>For in every measure, if indeed the measurement is made with a schoinion, those of the multiplication being halved constitute the modism, but if with ourgyiai, those of the multiplication being subtracted by the 20 constitute the modism; for since there are 48 litrai in one modios, they impose 5 ourgyiai upon each single litra of ourgyiai 20.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Another right-angled triangle, of which the base is 7 schoinia, that is 140 ourgyiai, and the perpendicular that is at right angles is 6 schoinia, that is 120 ourgyiai, and the hypotenuse is 10 schoinia, that is 200 ourgyiai; to find its area. Do thus: regarding the schoinia, having taken the 1/2 of the base, that is the 3.5 schoinia, multiply by the 6 of the perpendicular thus: 3.5 times 6 is 21; and the area of the right-angled triangle is 21 schoinia. Of which the 1/2 is 10.5; and it is land of 10.5 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>And regarding the ourgyiai thus: having taken the 1/2 of the base, that is the 70 ourgyiai, multiply by the 120 of the perpendicular; they become 8400; of these the part 1/20 becomes 420; and it is land of so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>It must be known that in every right-angled triangle the multiplications of the two sides of the right angle are equal together with the multiplication of the remaining hypotenuse. For example, as in the illustration, let the two sides of the right angle of a right-angled triangle be 7 schoinia, namely that on the base, and 6 schoinia, namely that which is perpendicular; to find from these the number of the hypotenuse. Do thus: multiply those of the base by themselves; they become 49; and the 6 of the perpendicular by themselves; they become 36. Add these together with the 49 of the base; they become 85. Of these take the square side; and it is 9, and this is the square side which is also the hypotenuse.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Another right-angled triangle, of which the base is 16 schoinia, and the perpendicular is 12; to find the area. Do thus: the 16 of the base multiplied by the 12 of the perpendicular; they become 192. The 1/2 of these; they become 96; the area is of so many schoinia. To find the modion-measure: take the 1/2 of the area; and it is 48, and it is land of so many modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>If however you wish to find the hypotenuse, do thus: the 16 of the base multiplied by themselves; they become 256; and the 12 of the perpendicular multiplied by themselves; they become 144; together 400. Of which the square side is 20; the hypotenuse is of so many schoinia.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>If however you wish to find the perpendicular, do thus: the 20 of the hypotenuse multiplied by themselves; they become 400; from them take the 16 of the base, which multiplied by themselves become 256; the remainder is 144. Of which the square side becomes 12; the perpendicular shall be of so many.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>If however you wish to find the base, similarly take from the 400 those of the perpendicular 12, which become 144 multiplied by themselves; the remainder is 256. Of which the square side becomes 16; the base shall be of so many schoinia.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>And in another way to find the perpendicular. Do thus: three times the 20 of the hypotenuse; they become 60; the 1/5 of these; they become 12; and the perpendicular is of so many schoinia.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>A right-angled triangle, of which the area is 100 square-schoinia, and the perpendicular is 10 square-schoinia; to find both the base and the hypotenuse of this. Do thus: double the 100 of the area; they become 200; divide these by the 10, and the resulting 20 you shall have as the base.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Similarly to find the hypotenuse. Multiply the perpendicular by itself, and they become 100. And the base by itself, and they become 400; together 500. Of which the square side becomes 22; of so many square-schoinia shall be the hypotenuse.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Method of Pythagoras concerning right-angled triangles.</p>
+<p>If you are commanded to construct a right-angled triangle according to the method of Pythagoras from an odd number, do thus: let there be given to the perpendicular the number of 5. These by themselves; they become 25; from these subtract unit 1; the remainder is 24. Of which the 1/2 is 12; this is the base. Add to the base one unit, and they become 13; of so many is the hypotenuse.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>If however you are commanded to construct a right-angled triangle according to Plato from an even number, do thus: let there be given to the perpendicular the number of 8. Of these the 1/2 is 4; these by themselves; they become 16. Subtract from these unit 1; the remainder is 15; of so many is the base. Add to the base a dyad; they become 17; give these to the hypotenuse, and it is constructed.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>And to find the area. Thus: always multiply the 1/2 of the base by the perpendicular, that is, the one at right angles, or the 1/2 of the one at right angles by the base, and know that that which is brought together from this is the area of the right-angled triangle. For example, let there be a right-angled triangle, of which the base is 20 schoinia, the perpendicular, that is, the one at right angles, is 15 schoinia, and the hypotenuse is 25; to find therefore the area. Do thus: the 1/2 of the base, that is, the 10, by the 15 of the perpendicular; they become 150; of so many schoinia is the area. Of which the 1/2; they become 75; and it is land of 75 modioi.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Two joined right-angled triangles, of which the bases are 15 schoinia and the hypotenuses are 13 schoinia each, and the perpendicular is common to the two triangles being 12 schoinia; to find their area. Do thus: the 15 of the base by the 12 of the perpendicular; they become 180; of which the 1/2 is 90; of so many schoinia is the area.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:9">
+<p>Of which the 1/2 is 45; and it is land of 45 modioi. But if you wish to find the perpendicular from the base, do thus: the 1/2 of the 15 of the base; they become 7.5; these upon themselves are 56.25. And the 13 of the hypotenuse upon itself is 169. From which take the 56.25; the remainder is 112.75; of which the side of the square is 10.6; of so many schoinia shall be the perpendicular.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>Concerning equilateral triangles.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>To find the area of every equilateral triangle. Do thus: always multiply one of the sides by itself and from the resulting number from such a multiplication take the 3rd and 10th part; and so great is the area of the equilateral triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>For example, as in a demonstration, let there be an equilateral triangle with each of the sides being 15 schoinia. The 15 therefore of one side upon itself; they become 225; of which the 3rd part; they become 75; and the 10th part; they become 15; together 90; of so many schoinia is the area of the equilateral triangle.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>To find the perpendicular of an equilateral triangle. Do thus: always subtract the 10th and the 30th of one of the sides and know the remainder to be the number of the perpendicular. Then multiply the 1/2 of the base by the perpendicular, and that which is brought together from the multiplication is the area.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>For example, as in a demonstration, let there be an equilateral triangle with each of the equal sides being 15 schoinia, and of each single side the 10th is 1.5 and the 30th is 0.5. These, namely the 1.5 and the 0.5, subtract from the 15; the remainder is 13; of so great a number is the perpendicular.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>And to find the area. Do thus: multiply the 1/2 of the base, namely the 7.5 schoinia, by the 13.5 of the perpendicular; and there result 101.25; of which the 1/2 is 50.625; and it is land of 50 modioi and 6.25 litrai.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>Another equilateral triangle, of which each of the sides is 12 schoinia: to find its area. Do thus: the 12 of one upon itself; there result 144; of these the 3rd becomes 48, and the 10th 14.4 and 0.5; together 62.4 and 0.5; and the area is of so many schoinia.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>And to find its perpendicular. Do thus: subtract similarly the 10th and the 30th of one of the sides, and the remainder shall be the number of the perpendicular. For example, let each of the sides, as we have said, be 12 schoinia, and of one side the 10th is 1.2, and the 30th becomes 0.4 and 0.5. Having combined these, you will find 1.6; subtract these from the 12; the remainder is 10.4 and 0.5; of so many schoinia is the perpendicular. Then multiply the 1/2 of the base by the perpendicular, namely the 6 by the 10.4 and 0.5; there result and thus 62.4 and 0.5; and the area is of so many schoinia. Of which the 1/2; there result 31.2; and it is land of 31 modioi and 7 litrai.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>Another equilateral triangle, of which each of the sides is 30 schoinia: and to find its area. Do thus: the 30 upon itself; there result 900; multiply these by the 13, and there result 11700; of which the 30th; there result 390; of so many schoinia is the area. And according to the above method thus: the 30 upon itself; there result 900; of which the 3rd and the 10th; there result 390; of so many schoinia is the area.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>But if you wish to find the area also in another way, do thus: take of the 30 the 3rd and the 10th; and they become 13. These upon the 30; they become 390; of so many schoinia shall be the area.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>And there is also another way to find the area. Take the 30 of one of the sides and multiply it by the 26 of the perpendicular; and they become 780; of which the 1/2; they become 390; of so many schoinia shall be the area.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:10">
+<p>But if you wish to find the perpendicular of an equilateral triangle, of which each side is 30 schoinia, do thus: the one side upon itself; they become 900; of which the 4th is 225; the remainder is 675. Of which the side of a square is approximately 26; and the perpendicular shall be 26 schoinia. Multiply these by the base, that is to say by the 30; they become 780; of which the 1/2 becomes 390. And of these the 1/2 becomes 195; and it is land of so many modioi.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>Method for every scalene triangle.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Given every scalene triangle, however not a right-angled one, to find the perpendicular. Do thus: it is necessary first to find the unequal segments produced upon the base by the perpendicular, the one being the greater and the other the lesser; and do thus: multiply the number of each side, recording them separately and having arranged first the base of the sides, then the greater hypotenuse, then the lesser hypotenuse; this shall be clear to you, since the number from the multiplication of one side is greater than that from the multiplication of the remaining 2 sides.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Arrange the greatest of the sides as the base, and if you wish to find the greater segment, add together that which results from the multiplication of the base with that which results from the multiplication of the greater hypotenuse, and from those resulting subtract that which results from the multiplication of the lesser hypotenuse; and divide the half of those remaining by the number of the base, and know the one resulting from the division to be the greater segment of the base.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>But if you wish to find the lesser segment, do the opposite: add together that which results from the multiplication of the base with that which results from the multiplication of the lesser hypotenuse, and from those resulting subtract that which results from the multiplication of the greater hypotenuse; and take the half of those remaining and divide these by the number of the base, and know the one resulting from the division to be the lesser segment.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Therefore, for you finding such segments, it will be easy for you also to hunt out the perpendicular: for either by subtracting that which results from the multiplication of the greater segment from the multiplication of the greater hypotenuse you will have the perpendicular, or by subtracting that which results from the multiplication of the lesser segment from that of the lesser hypotenuse.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Now let there be also, for the sake of clarity by example, a scalene triangle, whose sides are 7, 6, 11. Of these I arrange the 11 as the base because such a triangle is obtuse; for the multiplication from this side, namely that which has 11, is greater than that from the multiplication of the remaining two sides: the 6 as the lesser hypotenuse and the 7 as the greater. Each of these sides I multiply by itself, and there result for the base 121, for the lesser hypotenuse 36, and for the greater 49.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Now I wish to find the greater segment. I add together the multiplication of the base with the multiplication of the greater hypotenuse: they become together 170. From these I subtract the multiplication of the lesser hypotenuse, namely the 36: the remaining are 134; the half of these is 67. These I divide by the number of the base, namely the 11, and there result 6 and 1/11, and the greater segment is 6 1/11. The remaining lesser segment will therefore be 4 and 10/11.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>But if I wish to find the lesser segment first, I add together the multiplication of the base with the multiplication of the lesser hypotenuse; they become together 175. From these I subtract the multiplication of the greater hypotenuse, namely the 49; the remaining are 126; the half of these is 63. These I divide by the number of the base, namely the 11, and there result 5 and 8/11; and this is the lesser segment. The remaining greater segment will therefore be 6 and 3/11, and the discovery of the segments from both sides is consistent.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:11">
+<p>Then, taking the multiplication of one of the segments and subtracting this from the multiplication of one of the hypotenuses corresponding to the segment, and taking the side of the remaining square, I have the perpendicular.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1">
+<p>Method for finding the area of any triangle.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:12">
+<p>Given any triangle, to find the area. Do it thus: add together the number of the three sides; and of those which are brought together take the 1/2; and from these again subtract the number of each side; and of those remaining multiply that of one side by the 1/2 from the composition of the sides, and that of the other by that which resulted from the former multiplication, and again that of the remaining side by that which resulted from the second multiplication; and of that which has resulted take the square side; and this will be the area.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0559.tlg015.kit-eng1:12">
+<p>For example, as in a demonstration let there be a triangle whose sides are 3, 4, 5, which is also a right-angled triangle. The number composed from the three sides becomes 12; for 3 and 4 are 7, and 7 and 5 are 12; the 1/2 of these is 6; from which, subtracting each side, there remain of each side 3, and 2, and 1. Of these, the 3 multiplied by the 6 makes 18, and the 2 by the 18 makes 36, and the unit by the 36 makes again the same 36. The square side of these is 6; and the area of such a triangle is 6. And this is clear also from the other method concerning right-angled triangles; for the 3 of the perpendicular multiplied by the half of the base, that is the 2, make 6. And this method has been tested also in all other triangles and is most certain.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

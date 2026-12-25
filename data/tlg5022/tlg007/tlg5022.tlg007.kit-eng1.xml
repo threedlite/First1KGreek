@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>6 works (development)</title>
+<author>Scholia in Euclidem</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5022.tlg007.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 29,166 source words in 123 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="29166"/><measure type="passages" quantity="123"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Henricus Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg5022" xml:lang="lat">Scholia in Euclidem</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/190/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5022.tlg007.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5022.tlg007.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 e5bbdde427d6686db58bfc80632958decf5574ff7a86ce60a8cb92b45d1779dd, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="work" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 95af334d318704b2, chunks f2742c23a2f4ef76, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5022.tlg007.kit-eng1">
+<div n="urn:cts:greekLit:tlg5022.tlg007.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="work" n="1" xml:base="urn:cts:greekLit:tlg5022.tlg007.kit-eng1">
+<p>a a a a a a a a a a</p>
+<p>a b g d e s z h th i</p>
+<p>dyadic conjunctions a g s i ie ka ke l s me</p>
+<p>triadic conjunctions a d i k le ns pd rk</p>
+<p>a e ie le o rks si</p>
+<p>a s ka ns rks snb</p>
+<p>a z ke pd si</p>
+<p>a h l s rk</p>
+<p>a th me</p>
+<p>ai</p>
+<p>a</p>
+<p>Given any number of terms, to find dyadic conjunctions. We find them thus: we take from the given terms a number less by one unit and we multiply it by the one greater than it by one unit, and from the resulting quantity we take the half; and we have this discovery of dyadic conjunctions of the given terms. And the triadic ones thus: we take the number less by two from the quantity of the terms given from the start and we multiply it by the quantity resulting from the dyadic conjunctions; from the quantity of the terms given from the start and the resulting multiplication we take the third part; and we have triadic conjunctions. And following similarly.</p>
+<p>Method for triangular numbers.</p>
+<p>Given a side, to find the number of units of the area. Let the side be 7 degrees; the half of this becomes 3 and a half. Add the half in general; it becomes 4. Four times 7 becomes 28. Again let the side be 8 degrees; of which the half is 4. Add a half; it becomes 4??. Upon the 8 it becomes 36. Similarly for all.</p>
+<p>another more useful method.</p>
+<p>Any number, having been divided into two numbers such that the parts differ from each other by a unit, if it is multiplied by whichever of them, the whole will be triangular; and the side of the greater triangle will be the number from the start, and of the lesser the one smaller than it by a unit; for example, 9 is divided into 4 and 5; thus there becomes 36, 45; and the side of the one is 8, and of the other 9. Again, 12 into 5 and a half and 6 and a half; it becomes 66, 78; and the side of the one is 11, and of the other 12.</p>
+<p>Scholium of codex Vaticani Gr. 204 fol. 134v to Euclid's Catoptrica prop. I.</p>
+<p>This is most evident from the solar rays. For if, at a fixed noon while the sun is blazing, someone having put water in a small plate places it near some wall, clearly at that part where the sun sends forth the rays, there will immediately be certain flickers upon the wall from the water, as the rays of the sun are seen to flicker upon the wall and as if trembling, which is the so-called reflection. And if it were more perceptible to see the ray, as a piece of wood or stone or some other such body, you would see the line joined from this one onto the reflected straight line being toward equal angles on both sides and dividing these in half. Since therefore that which is the sun in the cosmos is the eye in a body, the same will happen with respect to this as it does with respect to the sun, when it observes through some most pure and transparent body, such as that of crystal. For the ray flowing from the eye onto the crystal will sustain a certain flicker and will make the same angle toward the mirror as that from the eye toward it. It is evident that if the one from the eye is toward right angles, it will be reflected by itself; but if toward obtuse angles, the reflected one will likewise be isogonal to it, that is, having the angle toward the contact at the mirror equal to that of the ray from the eye toward the same point, and this is what Euclid says, that from the surfaces of mirrors, both convex and concave, the sights are reflected in equal angles.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>34 works (development)</title>
+<author>Libanius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2200.tlg008.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 139,530 source words in 555 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="139530"/><measure type="passages" quantity="555"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <editor>
+        <persName>
+         <name>Eberhard Richsteig</name>
+        </persName>
+       </editor> 
+       <author ref="urn:cts:greekLit:tlg2200">Libanius</author>  
+       <title xml:lang="lat">Libanii Qui Feruntur Characteres Epistolici Prolegomena ad Epistulas</title>
+      <edition>Editio Stereotypa</edition>
+       <imprint>
+        <publisher>Georg Olms Verlagsbuchhandlung</publisher>
+        <pubPlace>Hildesheim</pubPlace>
+        <date type="printing">1963</date>
+       </imprint>
+        <imprint>
+          <publisher>Teubner</publisher>
+          <pubPlace>Leipzig</pubPlace>
+          <date type="printing">1927</date>
+        </imprint>
+       <biblScope unit="volume">9</biblScope>
+      </monogr>
+       <ref target="https://archive.org/details/operarecensuitri09libauoft/page/27/mode/1up">Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2200.tlg008.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2200.tlg008.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4f95f772540fd347718dc8080f65659700d083da5a6b7a055894553be5819bf6, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dc494e549a2a242c, chunks 4e74bd2a6e4f6239, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<div n="urn:cts:greekLit:tlg2200.tlg008.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>epistolary characters.</p>
+<p>The epistolary character is varied and manifold, whence it is fitting for the one wishing to write not to send simply nor as happens to occur, but with much precision and art; best would one be able to send if he were to know what a letter is and what it is permissible in general to say in it and into how many designations it is divided.</p>
+<p>A letter, therefore, is a certain conversation of a written document taking place from an absent person to an absent person and fulfilling a useful purpose; he will speak in it as one present speaks to one present.</p>
+<p>And it is divided into frequent and very many designations. For not because a letter is called by a single name, is there already one character and one designation for all letters sent according to life, but they are diverse, as I have said.</p>
+<p>And all the designations under which the epistolary character is submitted are these: 1 the exhortatory, 2 the reproving, 3 the supplicatory, 4 the requesting, 5 the ironic, 6 the thanking, 7 the friendly, 8 the praying, 9 the threatening, 10 the denying, 11 the commanding, 12 the regretting, 13 the shaming, 14 the sympathizing, 15 the curative, 16 the conciliatory, 17 the argumentative, 18 the counter-charging, 19 the counter-sending, 20 the aggravating, 21 the storytelling, 22 the insulting, 23 the reporting, 24 the mocking, 25 the ambassadorial, 26 the praising, 27 the instructional, 28 the refuting, 29 the slandering, 30 the reprimanding, 31 the questioning, 32 the encouraging, 33 the dedicating, 34 the revealing, 35 the scrutinizing, 36 the moderating, 37 the enigmatic, 38 the reminding, 39 the grieving, 40 the erotic, 41 the mixed.</p>
+<p>The encouraging is that by which we encourage someone, urging him to set out for something or even to abstain from something. Encouragement is divided into two, both for urging on and for turning away. Some have called this also the advisory, but not correctly, for encouragement differs from advice. For encouragement is an encouraging discourse that does not admit contradiction, such as if someone were to say that it is necessary to honor the divine; for no one opposes this encouragement unless he is first insane. Advice, however, is an advisory discourse that admits contradiction, such as if someone were to say that it is necessary to make war, for the gains from war are many, while another might reply that it is not necessary to make war, for the things happening from war are many, such as defeat, captivity, wounds, and often the destruction of the city.</p>
+<p>The reprimanding is that by which we reprimand someone.</p>
+<p>The questioning is that by which we request someone for some matter.</p>
+<p>The dedicating is that by which we recommend someone to someone. This is also called the presenting.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The ironic is that by which we praise someone in pretense at the beginning, but at the end we reveal our own aim, as if the things said were spoken in pretense.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The thanking is that by which we acknowledge gratitude to someone for something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The friendly is that by which we reveal simple friendship alone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The praying is that by which we pray to obtain something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The threatening is that by which we threaten someone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The denying is that by which we appear as denying something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The commanding is that by which we give a command to someone about something. This is also called the testifying.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The regretting is that by which we seem to regret those things upon which we promised someone or even those things upon which we thought we had erred.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The shaming is that by which we shame someone for those things upon which he has suffered well from us, if he forgets.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The sympathizing is that by which we seem to suffer with someone for those evils he has undergone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The curative is that by which we treat someone who has been grieved toward us about something. Some call this also the apologetic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The conciliatory is that by which we rejoice with someone succeeding well.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>The argumentative is that by which we look down upon someone as being insignificant.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the counter-accusatory, by which, being accused, we counter-accuse someone, turning back the accusation brought against us upon the accuser.</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the reminder, by which we send a reminder regarding things written to us.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the provocative, by which, inciting someone, we provoke him toward a fight against someone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the consolatory, by which we console someone regarding the sad events that have happened to him.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the insulting, by which we insult someone because of something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the reporting, by which we report some of the events that have occurred.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the lamenting, by which, wailing and mourning, we seem to be.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the ambassadorial, by which we act as ambassadors concerning something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the praising, by which we praise someone for being distinguished by some virtue. It is necessary, however, to know how praise differs from a panegyric. For praise is a praising speech praising one action, but a panegyric is a panegyric speech encompassing many actions within itself. Therefore, the letter praising one action of someone is called praising, and that praising many is panegyric.</p>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the instructional, by which we instruct someone about something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the refuting, by which we refute someone denying some action performed by him or a word spoken.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the slandering, by which we slander someone for things he has done.</p>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the reprimanding, by which we reprimand someone for things he does unseemly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the inquiring, by which we ask someone about something we are ignorant of, hoping to succeed in obtaining the sought knowledge from him.</p>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the encouraging, by which we encourage someone and make him fearless.</p>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the consultative, by which we submit our own opinion to some of our friends, needing counsel from them.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the declarative, by which we declare and bring forth a decisive judgment against someone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the mocking, by which we mock someone about something.</p>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the moderating, by which we moderate something and show humility.</p>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the enigmatic, by which some things are said, but others are meant.</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the reminding, by which we seem to have someone remind us of the sought matter, engraving our purpose in it.</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the grieving, by which we present ourselves as grieving.</p>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>the amorous, by which we address amorous words toward those who are loved.</p>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>and the mixed, if we compose it from different characters.</p>
+<p>46. These, then, are all the designations into which the letter is divided. But he who wishes to write accurately must not only use the method of the situation, but also adorn the letter with the virtue of phrase, and employ Atticism moderately, yet not use bombast beyond what is appropriate.</p>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>For excessive loftiness and the overblown nature of this, and over-Atticizing, are different from the character of letters, as all the ancients testify, and Philostratus of Lemnos says most of all: "the phrase of the letter must be more Attic than common usage, and more common than Atticism, and neither too high nor too low, but a certain middle."</p>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>And the letter must be adorned most of all with clarity and measured brevity and the archaism of words. For good clarity is the leader of every discourse, and most especially of a letter.</p>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>One must, however, neither destroy clarity through brevity nor, while caring for clarity, babble immoderately, but aim for the symmetrical, imitating accurate archers. For just as it is the mark of a man both intelligent and skillful neither to pass beyond the target set before the archers nor to shoot inside the target and fall far short of what is appropriate, but only of him who aims symmetrically at the target and hits it, so it is the mark of a learned man neither to babble beyond what is appropriate nor to embrace brevity through perplexity and conceal the clear in his letters, but only of him who aims for symmetry with fluency and clarifies what is said well.</p>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>As for the size of the letter in relation to the matters, it is not always good to dishonor wickedness by abundance, but one must also lengthen some letters at the proper time according to the requiring need; and the filling out for the sake of letters shall be the mention of histories and myths and the use of old writings and apt proverbs and philosophical dogmas, though this is certainly not to be added dialectically.</p>
+<p>These things I have said concerning the character of a letter; and judging that the intelligent will be satisfied with what has been said, I shall write below the letters, having fitted to each one its appropriate designation. It is, however, fitting for him who wishes to write, in accordance with the character of the epistle, neither to babble nor indeed to use superimposed names, lest some flattery and lack of breeding be added to the letter, but to proceed thus: let the formidable rejoice in the formidable. For thus all the ancients who excelled both in wisdom and in discourse appear to have done; and he who is a zealous admirer of those, wishing to become like them, must follow in their footsteps. And these are the proposed letters.</p>
+<p>Exhortatory. Be always, best man, a zealous admirer of virtuous men. For it is a beautiful thing to be heard as one who admires the good, rather than to be most shameful to all as one following the base.</p>
+<p>Reproachful. You have not acted well in having wronged those who did well. For by insulting the benefactors, you have given an example of wickedness to others.</p>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Petitionary. Long ago I requested your sacred disposition and now I request to obtain this matter, and I well know that I shall obtain it. For it is just for genuine friends to obtain their requests, especially when these are not by nature evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Recommendatory. Do not hesitate to receive and entertain this most honored and most esteemed man, doing what is fitting for yourself and a favor to me.</p>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Ironic. I greatly admire your forbearance, since it changes so quickly from law-abidingness to the opposite; I hesitate to say to wickedness. For as it seems, you have not prepared to make enemies into friends, but friends into enemies. For the deed has shown that it is unworthy even of friends and worthy of your madness.</p>
+<p>Thankful. For many other good things I acknowledge thanks to your nobility, but most of all for this matter, by which you have benefited me more than all others.</p>
+<p>Friendly. Lacking genuine letter-bearers, I have endeavored to address your near-mindedness. For it is pious to honor genuine friends when they are present, and to address them when they are absent.</p>
+<p>Prayerful. Would that the divine might grant me to behold your sacred form, the enjoyment of which I have long hoped for, continuously making prayers for this to the superior one.</p>
+<p>[on] arriving. You would wish with all your soul and all your strength that I not arrive. For if I arrive, it will be said of many evils, which you never hoped to experience.</p>
+<p>Denying. I have done nothing, best of men, of the terrible things which, having heard, you accuse me of. Therefore think nothing base concerning me. For it is not lawful to believe a slander and a vain rumor that says nothing healthy. For slander is the mother of war.</p>
+<p>Admonishing. Many times you have wronged our farmer, as if not knowing that the insolence turns back upon us. But cease from the remainder, lest we collect the penalty for your former injustice also.</p>
+</div>
+<div type="textpart" subtype="chapter" n="63" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Repentant. I know that, having stumbled, I have acted badly. Therefore, having recognized the error, I ask for forgiveness. Which you will not hesitate to grant to me. For it is just to forgive friends who stumble, especially when they also deserve to obtain forgiveness.</p>
+</div>
+<div type="textpart" subtype="chapter" n="64" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Reproaching. You have experienced many good things from us and I marvel beyond measure how you make mention of none of these, but speak badly of us, which is the mind of an ungrateful person. For the ungrateful forget the good things and dispose themselves toward their benefactors as if they were enemies because of these things.</p>
+<p>Sympathetic. I was very strongly distressed in soul having heard about certain terrible things that happened to you and I prayed to the divine to set you free from these. For it is the nature of friends to pray to see their friends always free from evils.</p>
+<p>Remedying. I, concerning the words I spoke, have followed through in deed, for I did not think overall that you would ever be grieved; but if you were distressed by the things said or done, know, most noble of men, that I shall never again make any mention of the things spoken. For my aim is always to remedy friends rather than to grieve them.</p>
+<p>Congratulatory. I rejoice for you very much concerning the things for which, having strove, you have been so well-proven as to be honored even with an inscription. For it is necessary to rejoice with friends who fare well, just as it is to suffer with those who are grieved.</p>
+</div>
+<div type="textpart" subtype="chapter" n="68" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Irrationally argumentative. Even if you were some great man and one of those who shout in power, I would not have enveloped you at all in any measure. Much more so now I do not attribute anything to you because of your weakness. For you do not grieve me through the virtue of not wishing to do wrong, but through lacking power.</p>
+<p>69. Counter-accusatory. Why do you accuse us as having become causes of misfortune to you, and do you not accuse yourself, who harmed the things concerning us? For you have become a cause of countless evils to us, you who also grieved many others, and not we to you, who never did the slightest wrong.</p>
+<p>70. Counter-reminding. Having received the letters of your sincerity and having known through them that you are spending your time in prosperity, I was very glad. For by prayer I wish friends to fare well always.</p>
+</div>
+<div type="textpart" subtype="chapter" n="71" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Exasperating. If I, being far off, am very burdened by the unlucky Diocles, as he is badly reported everywhere in the land, much more so you ought to have defended yourself for the sake of the slander against you. For it is a fine thing to surround with evils those wicked people who are greater than those they wrong and to silence many senseless talkings.</p>
+<p>Consoling […]</p>
+<p>Insulting. If you were noble, you would have had many sincere friends; but now, since you were born worthless, it is reasonable that you have acquired no friend. For each of the sensible men makes an effort to avoid the absurd person always.</p>
+<p>Reporting. Many terrible things have happened to the city in the inhabited world now by us. For because civil war seized it, the greatest part of it disappeared as if it differed nothing from the wilderness of the Scythians.</p>
+</div>
+<div type="textpart" subtype="chapter" n="75" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Lamenting. Oh, the cause of how many evils has the luck of the unlucky Hermogenes become, oh with how many misfortunes and terrible things he surrounded us. For it is better for us to meet Pluto than to meet him who is hateful to the gods.</p>
+<p>Petitionary. Always we enjoy the gifts of your guardianship. Whence also now, good men, through these embassies we request to obtain this matter, which customarily you grant as a favor. In this, therefore, you were requested to demonstrate the magnanimity of your virtue.</p>
+<p>Encomiastic. Being exceptionally courageous and very prudent, I praise and honor you. For it is fitting not only to praise the divine men, but also to honor them.</p>
+<p>Didactic. Do not believe that the divine has become the cause of the terrible things that have happened to you; for everywhere the divine exists free from evils. For that which is exhorted to flee evils for others would never become the cause of wickedness for anyone.</p>
+<p>Refutative. You have not escaped having performed this deed. For you have many proofs against you even if you deny, and especially those who have become your witnesses and have shared in the same deed as you. Therefore, do not even hope to escape the punishment.</p>
+<p>Defamatory. That terrible man, being exceedingly base in his manner, has become the cause of many evils for me. For he approached me as if a friend, and having received many kind things from me and not being able to reciprocate with equals because he lacked kind things, he surrounded me with the greatest evils. Therefore, guard yourself against this man, lest you too be tried by him with terrible things of the same kind.</p>
+<p>Reprimanding. Be ashamed henceforth of the things in which you err, and cease to commit faults, and do not make your life a practice of sins. For because of you we are ashamed.</p>
+<p>Interrogative. Having brought forward a long inquiry concerning this subject and not having grasped its discovery, I judged it right, through this interrogative speech addressed to you, to be fortunate in the knowledge of that which is sought from you. Therefore, do not in any way refuse one who requests to be granted the favor and to know that which is sought.</p>
+<p>Encouraging. You shall be fearless henceforth, and possess a dignified way of life because you have the divine as favorable. For everywhere the divine stands by the one who lives rightly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="84" xml:base="urn:cts:greekLit:tlg2200.tlg008.kit-eng1">
+<p>Votive. I have decided to carry out this matter; therefore I entrust my will to you. From which, having considered what is advantageous, write to me what must be done. For I always desire to receive opinions from the prudent, for the counsels of friends are the best and have the most beautiful benefits.</p>
+<p>Declarative. I have decided to punish my servant because he prepared a plot against me. Therefore, do not attempt to bring pleas to me concerning him. For it is impossible not to bring my will to an end and to punish this man in every way and entirely.</p>
+<p>Observational. I hear that you happen to be Cilician by race regarding all, but observing you as an Indian I find, since his skin, the darkest of body, has been cracked.</p>
+<p>Moderating […]</p>
+<p>Enigmatic […]</p>
+<p>Reminding. Having come to this place and having sought out the most honored man, say this or that from me to him.</p>
+<p>Sorrowful. You have grieved this matter excessively beyond measure by carrying it out. Therefore I am strongly distressed toward you and I suffer a certain difficult sorrow. For the sorrows that happen from friends toward friends turn out to be very hard to cure and have greater effects than those of enemies.</p>
+<p>Erotic. I shall love, I shall love, by the gods, your graceful and erotic form, and I shall love and I am not ashamed. For to love gracefully is not shameful. And if indeed someone should entirely suspect him as loving, he would again praise him for having fallen upon one so beautiful.</p>
+<p>Mixed. I know indeed that you live piously and conduct yourself with dignity and that you adorn the renowned name of philosophy itself with the virtue of an irreproachable and pure conduct; but in one thing alone you err, in that you speak badly regarding friends, which it is necessary for you to cast aside. For slander does not befit philosophers.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

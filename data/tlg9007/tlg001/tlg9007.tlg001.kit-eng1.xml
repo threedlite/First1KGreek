@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Appendix Proverbiorum (development)</title>
+<author>Appendix Proverbiorum</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg9007.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 7,822 source words in 29 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="7822"/><measure type="passages" quantity="29"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Corpus paroemiographorum Graecorum</title>
+                        <editor>Ernst von Leutsch</editor>
+                        <editor>Friedrich Wilhelm Schneidewin</editor>
+                        <imprint>
+                            <pubPlace>Göttingen</pubPlace>
+                            <publisher>Vandenhoeck and Ruprecht</publisher>
+                            <date type="range">1839</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/corpusparoemiogr01leutuoft/page/379">Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg9007.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg9007.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4dfc9598aee223acd7322bf034a004918c3d7edb2ac4f28ed1ee05329ae6f0e0, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+<cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                    
+<p>This pointer pattern extracts centuria and section.</p>
+</cRefPattern>
+<cRefPattern n="centuria" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">                
+<p>This pointer pattern extracts centuria.</p>
+                </cRefPattern>
+            </refsDecl>
+            
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dbf37caf9e55e169, chunks 6c95701a712f961e, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg9007.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="centuria" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Statues of Hecate.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A spider is ignorant of her child until she educates it, for having nourished it, she has died": concerning those who are preoccupied with their own affairs.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Unwritten justice: it was said concerning matters that had been rejected by the public and had not been entered into the records out of favor.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>The rump of a field: the proverb is concerning those who lie down luxuriously; metaphorically from the birds. For the parts near the rump of birds are softest.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Shame toward the nose: the custom that he who is unable to sneeze at a symposium, having taken a branch of laurel or of myrrh, should sneeze toward this.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Always a fool in the country, rich in the city.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>An Aegean landing: concerning insignificant cargoes.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Names of goats: such as useless things; for goats are similar.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Is shame not good for a man who has used it to let it go?"; concerning those who are harmed through leniency.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Shame in the eyes: either that those whose eyes have been cut out do not feel shame, or that men feel shame more toward those present than toward those absent.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Aesopic jests: thus they spoke of the fables of Aesop in the courts.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>A prickly dog: quickly, nominally. And some concerning those who act precipitously, just as a dog gives birth to blind young.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Unjoined lips will not bite a fig": the saying enjoins that one should use things vigorously.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Listen then to a bad story": concerning those who relate fables.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The sea is oak-bearing": concerning speeches that begin many times and do not reach an end.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"But for disheartened men have not yet set up a trophy": concerning those who, through disheartening, do nothing noble.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Witness three other things and you will take three others": concerning those who do everything for the sake of profit.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"But the wolf calls the goats, saying 'come'": concerning those who are deceived by hypocrisy.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Another is an enemy as a warrior and another is a woman as an enemy.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"But follow the ways of the country": because he who spends time in each country must imitate the customs of each.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"But there is no [escape from] the sting of a sycophant."</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Brine of fish, and broth of meat.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Unreasoned justice: that which rulers flee, not giving an account of their rule.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Both darkness and both dawn.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"If you did not put it down, do not take it up": it enjoins to keep away from the things of others.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The trap defends, as it seems": just as craftiness also helps.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>A hammer-beaten man: concerning those who are insensitive.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Let the die be cast": concerning those who throw themselves upon the unexpected or are pushed by some force.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Climbing onto the roof with unwashed feet": concerning those who approach some works ignorantly.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Unwashed hands": [it is applied to the mockers. For Tellin became a flute-player and a composer of melodies, having left behind most rhythmic plays and most elegant mockeries. But because he was a composer of melodies, they were unsubmissive. Dicaearchus the Mesenius mentions him.]</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Annan is a baking-pan": they say that Annan the Egyptian invented the baking-pan for the baking of breads. From her is the proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Instead of a salt-fish": concerning those who are worth nothing, since the salt-fish is most worthless.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Worth a small fish and from a small fish": from the small fish. And "worth everything", concerning those who are highly valued.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Soft in the baths": instead of luxurious and wasting away the flesh.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"All things are [the result] of boldness and shamelessness": because shamelessness conquers many things.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"To hunt the owl": concerning those who seek something trivial, since the owl is a small and slippery quarry.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"He opens a simple bag": concerning those who are easily despised.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"From horses to donkeys": concerning those who pass from honorable things to trivial things, such as from grammar to coppersmithing.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A silver famine": to those who disobey, Apollo often threatened to send a silver famine, as they will be about to buy grain with silver.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A rural prophetess": it is a locust that is slow-moving. By its movements the peasants divine. It is therefore applied to those who are sluggish and slow-moving. Others [apply it] to those who babble with random divinations.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The beginning, indeed, of every work is the most difficult."</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"To remove saffron threads": concerning those who do everything for the sake of flattery; or "This one is removed and [even] saffron threads", concerning those who, through flattery, stoop to asking even for the smallest things.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"From the hearth": concerning those who do something from the beginning.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The tip of fire": smoke. And "the tip of sleep". And Hippocrates [says] "the tip of hunger". It also denotes a thin scraping. "The tip of a Lydian spindle": the end; from having the work at the end; or from the tip of the sea-shell.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"He deceives until the circle": or rather, he becomes insensible.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A Babylonian chorus": concerning those who use music in a more disorderly and unharmonious manner.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Bactria and appearance and tribonion: written also as triobolon. With this they were mocking the Athenian judges, because in this manner they judged.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>He throws into destruction: concerning those worthy of ruin.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Royal eye: they called in this way the one being sent over some authority.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Bata Karas: this is said concerning thick people. Some, therefore, thought this to be one name and used the proverb concerning thick people. But Karas is the son of Bata, as it is inscribed in the Heraion of Samos.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>The silphium of Battus: concerning great and luxurious things. For the Cyrenaeans, having silphium as something great and exceptional, gave it to Battus, and did not allow anyone else to possess it; and they were engraving on one side of the coin Ammon, and on the other the silphium, as something great; and silphium is a medicinal plant, sweet-smelling and very valuable.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>I loathe the leper from Melanthius: Melanthius had leprosy. Thus, seeing what a bad thing Melanthius is, he says, "I loathe the leper." One applies the saying to similar evils.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>The trial of a bembikos: the manner of a rhombus; from the fact that the one fleeing does not make the flight in a straight line, but winds.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>You stand terrified: as if breathless. This one has stood breathless, flapping and mindless.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>A book is the wine of the mind: for those who corrupt certain works; or concerning philologists.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Blityrus and skindapsos: these are fillers of speech, but they are also proverbial. Job says that the skindapsos is a musical instrument, and the blityrus an imitation of a string.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>A Molottic calf: concerning the most beautiful, since the oxen in Epirus are distinguished.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>The trial of a bolitos: for those worthy to undergo punishment for small things. For in the laws of Solon, the law provides and punishes those who steal bolitos.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>They feed those who are exhausted: concerning those looking at the luxuries of others. According to "Hopes feed the empty mortals."</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Cluster against cluster is drunk: concerning those who strive to be equal.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Bouzygēs: concerning those who curse much. For Bouzygēs in Athens, he who performs the unplowed sacred land, also curses many other things and to those who do not share in the life of water or fire he does not show the way to those wandering.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Ships of Boumykos: concerning those who reason absurdly. For they say that the Cyrenaeans, being ships, pretended to have their own.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>A sea-ox: concerning those who are of no use.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>An ox at a manger: concerning those who arrive at the customary and most pleasant things.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Byas: a kind of nocturnal bird; and "Byas appeared" and "Byai appeared" instead of "misfortunes occurred"; for the bird foretells evils.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Byblos: an island. "The wine is papyrus": a proverb for those who have ruined certain works.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>To cut in the Gallic manner: concerning those wishing to make a disposal of affairs carelessly. For those who have been cut off are called Galli, either from the river Gallos [flowing quietly] or because they have fallen away into another nature.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>It is more ridiculous than those attempting to carve the husks: or as the case of Myrmekides acting against the art of Phidias. For Phidias is the best painter, and Myrmekides the worst.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Feast yourself": in a manner of speaking, instead of "rejoice yourself."</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Cranes carry stones: concerning those who do something prudently. For cranes, because they fly at a height and by the straight momentum are hindered from the view of what is below, carry stones, so that when they are weary from flight they might throw them and perceive whether they are carried over land or sea. And if the stone has reached the sea, they change their way; but if over land, they rest. This Aristophanes says: "Cranes have dropped stones."</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Old men having descended into a haystack: concerning those securing themselves. For when the Persian was descending, the Athenians stationed the old men in a fortified place. And they say that the proverb has been corrupted from "The donkey into the hay" which is said regarding what is useful and pleasant to each.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>Naxian gerrha: the Siceli call gerrha the male and female modesty-garments. And in Naxian Sicily there was a seaside precinct of Aphrodite, in which large modesty-garments lay.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>An old man of the erinon feasts his neighbors: for those not able to use their own goods; and the saying is concerning a married old man.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"They mix earth and sea": concerning those who are extremely angry.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Owls of Laureion": concerning those having much money. For in Laureion of Attica there were gold mines. And they were engraving owls on the coins.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"An owl in the city": by Phaedrus an owl was set up in the acropolis.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Sweet is the honey, and let him choke": for Terpander, while eating figs, choked; or it was sweet.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"For the tongue dwells where the youth is": concerning those able to make their neighbors prudent.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"And there is a sound in the tongue even with flute-players": because even those who happen to say something are able to act.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Know yourself": concerning those boasting beyond their power. And it is an aphorism of one of the seven wise men, either Solon or Thales.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Know yourself and Counterfeit the coin": Pythian commands, that is, overlook the opinion of the many and counterfeit not the truth, but</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Old women's reeds having touched fire": concerning those becoming useless and sharp. For the reed is a wild plant which, becoming dry, is easily ignited.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Writing and Leucaeus are not the same": concerning those who write inconsistently. For someone who made Leucaeus inconsistent by writing did make him so. But it can also be heard otherwise, that the nature of writing and that of the written body itself are not the same.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The plowshare was not in this": concerning those in some useless things; by metaphor from the plow.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"With the naked head": concerning those who go shamelessly toward whatever happens.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"More naked than Ialemus": a phrase of lamentation. And it is applied to those who are pitiful.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A woman's buttock": concerning the slow; or that women ought to remain at home.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A woman does not go to Heracles": toward those unworthy of certain actions, just as Heracles served Omphale.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"You blow a bellows": concerning those laboring in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A vulture guarantees a crow": concerning those agreeing in wickedness.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Daedalian works": concerning marvelous things.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The dog gives birth to ten and all are white": concerning those who succeed.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Ten of the obol": concerning those worth nothing, since those things sold for ten of the obol are very cheap.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Delphic sword": concerning the greedy and those choosing to take from everyone, just as the Delphians took some things from the priests, and some things they did for the sword.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"He who sacrifices to the Delphians shall not eat the meat himself": concerning those who spend much but enjoy nothing. For it happened to those sacrificing at Delphi that, because of the multitude of those being fed, they themselves were not served.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Tyrrhenian bonds": which they used according to that and for the tortures of prisoners. And it is said concerning those bound inescapably.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Dogs through the phratries": concerning those who are found where they ought not to be and for this reason are punished, just as a dog found in the phratries was scourged.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"A Diolygon evil": concerning those undergoing some great evil.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"The shadow of Doidykos": concerning those who are nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:1">
+<p>"Slave, listen to your masters and to just and unjust things." Concerning disobedient slaves. And they say it thus: "For it is better to listen to just and unjust things."</p>
+</div>
+</div>
+<div type="textpart" subtype="centuria" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"When an oak falls, every man gets wood": written also as "and he is furnished with wood in the Doric manner."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To whitewash two walls": concerning those who hedge their bets and move through the middle in battles or friendships.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He needs spring, since he has an old tunic": concerning those who want things that are available.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He proclaims a holiday for himself": concerning those who wish some good thing to happen to them without effort, or concerning those who provide leisure for themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"For the surety there is ruin": he says that ruin and harm are present for the surety.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Friends became enemies": concerning those who change quickly or concerning those for whom it is likely to happen.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He Cilicianizes": he behaves badly, he does evil. The Cilicians are maligned for wickedness. From this also it is said, "Cilician destruction."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"External lawsuits": those said to be against a foreigner and not within the city.</p>
+</div>
+<div type="textpart" subtype="section" n="9a" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I shall do everything according to Nikostratos": Nikostratos the tragic actor appearing to have spoken most beautifully.</p>
+</div>
+<div type="textpart" subtype="section" n="9b" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I shall do everything for you in summer": concerning those promising to give good things.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Have you sacrificed? You shall sacrifice in return": this the Cyclops says to Odysseus.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Even if you had a stone: leave it, you have thrown it." Concerning those who insult readily.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If he suffers what he did, and the justice be equal": concerning those giving back punishment according to what they did.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If you were not a father: leave it; I would have said that you do not think well."</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If we perish quickly, we would not be saved": concerning those who, because of fear of small things, voluntarily fall into greater evils, like those who are thrown from cliffs.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>For I am already coming to the peak of the discourse: concerning great and irrefutable things and those possessing great power; for it is recounted, as when the cities in Asia hold assemblies and cast votes, nothing at all is effective for them, unless also that which was cast by Colophon gave validity to the things voted.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If from pine and I also from woods was fashioned: if clearly from men and I am a man." But partiality is as from small ships toward large ones.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Having said what you wish, listen in return to what you do not wish": concerning those who hear evil things, having said such things.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into the field of Manes": a parable concerning those who are useful.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To come into a cast": concerning those arriving at something at the right time; from the metaphor of fish.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"There are also Erinyes of dogs": it warns not to despise even small things.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into the tracks of dogs": it is placed upon a curse.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"You incense the dung": concerning those attempting to transfer evil things.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into a Corybantion": concerning those who are observers and outside the cause, since those entering into the Corybants are all naked.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into Cynosarges": it is said concerning insolence and a curse. And it is named thus from a white dog, that is, white. For it is said that while Heracles was sacrificing, a white or swift dog snatched meat from the things being sacrificed and ate it, and because of this, being punished and not permitted, Heracles went to the oracle; and he, the oracle, gave the answer to go into Cynosarges and build a temple, either where that white and bright dog or the one who swiftly snatched the meat was placed; upon this Heracles suffered many things to find the place and for the proverb to be set forth. From this also he performed the rites for the foundlings there, because Heracles himself was a foundling, having been honored as equals to the gods.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He looks into the rump of a dog and of three foxes": concerning those who observe shameful things.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into the quarries": a proverb concerning those preferring to dwell in worse places than in good ones, in order to escape evils; because Philoxenus the dithyramb-poet, not tolerating the poems of Dionysius the tyrant as worthless, went into the quarries, the most worthless place.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He slept among the bees": concerning those who are suddenly afflicted.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If it is sweeter for you to call him Muson": a certain Musos wished to be called musos; from this is the proverb, concerning those who prefer things that are superimposed rather than those that are natural.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To the steps of a donkey": concerning those who throw themselves upon impossible things, since steps are not made from a donkey; but some say this as a curse: "go away to the steps of donkeys," meaning there where donkeys rot and their own wools become like steps.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"The wolf to the watering-places": concerning those who seize, but are then captured.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To be in distress in the midst of plenty": concerning those who insult those who are worthy.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Wisdom has flowed out through the rump": concerning those who say or think nothing useful.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"If someone carries grain into Egypt and saffron into Cilicia: he is missing it, he does not understand," or something else of this sort; for it is said concerning those who carry to certain people things which they already possess, and it is similar to "Glaucus to Athens."</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He looks out toward the field": concerning those who seek leisure and are negligent. For those who are fighting and besieged look out toward the field, desiring to be in it.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Into the shadow of Herodotus": concerning those who do not accomplish what they have purposed. For they say that Herodotus the chronicler, wishing to show his history at the Olympic Games, kept postponing day after day, saying that if he could catch the shadow in the precinct of Olympus, he would show the history; for the place is terribly exposed to the sun; thus the festival passed him by, and he did not exhibit the histories.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"You must walk to Troezen": it is said concerning those of bad birth and sparse beards. For the Troezenian harbor is called Pogon. Observing therefore those of bad birth, they used to say: "Walk to Troezen."</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Each one feeds his own obelisk": concerning those who take care of their own kin.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"You converse from filth": concerning those who attempt to obtain advantage not from righteous means.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From a common source the greatest grace and the least expense": concerning those who are in love.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Flutes from the mother": concerning those who err against their mother, or against some kinsman, or concerning one who does something out of rivalry.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From everything a pretext": concerning those who are not lacking for a pretext.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Rolling dust from the sea": either concerning the impossible, or concerning that which is strong and possible.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"One must also dig out the hole": concerning those who take even the things that are not useful; Pherecrates.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"One must dig out the [hole] of this one": concerning those who, out of ignorance, endure the evils of others.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From a good lineage and a father's acre it brings forth": it is said from the Aethiopian, who did not wish to sleep with the wife of his master, but however, having been compelled, he did so, and the woman gave birth to one like the Aethiopian; therefore, the man being indignant at what happened, he exclaimed the preceding, and it passed into a proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Sixth day": concerning good days. For on this day it is told that the gods overcame the Giants.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Having come from the same reed": concerning those who are similar and alike.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From the fullest to the emptiest": it is necessary for those not having to receive from those having. Plato.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From the ox comes the whip": concerning those who deal with their own affairs.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From the superfluous even horses are equipped."</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Willingly, though with an unwilling spirit": concerning those who do something out of necessity.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"A deer-like man": the cowardly one.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I shall be a garlic-seller for myself": instead of "I shall serve."</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I am Embaros": concerning those who deceive and have been caught. For when famine once seized the Athenians, the god told them that this would be the solution, if someone should give his own daughter for slaughter to Artemis Munychia. Embaros therefore, having requested for himself and his descendants the priesthood of the goddess in exchange, promised to give the daughter. And after the Athenians had voted this, having adorned a goat instead of the daughter for this sacrifice, he led it to the altar. Thus the Athenians used the proverb concerning those who deceive.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"These things shall be my care and fair maidens": when some barbarians marching against Delphi questioned the god, the god said these things. Later it appeared that Athena and Artemis, whose shrines are also in Delphi, having passed by, encountered the enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"After my death let the earth be mixed with fire": because one must not care or be afraid about things that are to come.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"One thing for another": concerning those who do evil in exchange for what they suffered.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"In the wind are the important things": concerning those who are ruined in advance because they are slack toward their affairs. For they say that while the Daedamones were guarding Thebes, and someone brought a letter to Archias announcing some plot, he was said to have deferred reading the letter, it being night; and to have said, "In the wind are the important things," instead of [saying] that one should take hold of important things during the day. And after the plot was carried out by night, he was overthrown.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Wherever the feet carry, there we shall drink": concerning those who have despaired and do something as chance dictates.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"In the lot of the Kares": meaning in the rank of a slave. For the Kares are a lowly nation, always being taken captive and enslaved, from which also slaves were called Kares.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"In Keos what day is it?": concerning those who are ignorant. For no one knows in Keos what the day is, because the days do not stand [fixed], but they lead them as each wishes. From this it is said, "You proclaim a notice to yourself."</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"One candle": concerning many who speak with one voice.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"You were written in white": it was the custom for lands or bodies being sold to be publicly written on white tablets or boxes treated with white earth, and the names of the properties and the slaves and those buying them, so that if anyone should wish to bring a charge, he might have proof upon encountering the white writing.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I shall hold the sword in a branch of myrtle": because of the inconspicuous and † the swearing. For Harmodius and Aristogeiton, wishing to kill Hipparchus the tyrant, having thrown the sword into myrtles, performed the murder.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"In every story also the leg of Perdix": concerning those who, when at a loss for words, use a pretext to divert. For there was a certain Perdix in Athens, a lame merchant, about whom Hegemon the Thasian, whenever he was passing by and found himself at a loss, would add, "And the leg of Perdix."</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"It was better to defecate at Pytho": Peisistratos was building the temple at Pytho; and the Athenians, being envious and hating him on account of the tenth contribution, (for everyone was contributing a tenth of those things produced in the countryside,) having nothing else to do, would gather and defecate near the enclosure, so as to annoy those who were working. Consequently Peisistratos wrote that if anyone should defecate while idling in the precinct of Apollo, he would bring blame upon himself. For those who did not stop but rather mocked the matter and more people did these things, he appointed guards. When a certain person was caught, not of the citizens but of the resident aliens, he ordered them, having bound him, to scourge him, proclaiming, "He who mocks the decree shall die." The Athenians, therefore, said of those suffering for some blunder, "It was better for them to defecate at Pytho."</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To hang oneself even from a worthy tree": it is necessary to suffer terrible things either from something good or from something bad.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"From one lump of clay": from the same and similar, similar to "From the same pottery."</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To see all things from one": concerning those who grasp many things from one.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Exhekestides on the road": a proverb. This man, being resourceful, finds ways and does not let travelers go astray, whence the proverb concerning those who know the roads precisely.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"The stake deceived the vine": when that which is being saved is deceived by the one saving it.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Outside it is grey-green": a proverb concerning spring weather; for the grey-green ones among the sea-creatures signify winter.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I seem like an ox going to slaughter."</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"They are like the Laconians caught at Pylos": a proverb concerning those who are pale and thin. Pylos is a place in Laconia, where Cleon, having commanded, took the captives from Sphacteria, who from the fear of captivity and the many-day siege and the deprivation of the available things for food were thin and pale and unsightly.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I am like one who buys salt-lands and the marsh": concerning those who possess two things that are incompatible and are harmed through one of them. For the properties are opposed to one another, and neither of the things acquired is useful for the other; for if indeed someone should harvest from the marsh, the salt-lands would be ruined; but if on the contrary the place should be given over to the sun, he would harvest much from the salt-lands, but would be harmed by the other, the marsh, becoming parched.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"A festival having many things": concerning burdens that are many and being offered. Since those hastening toward the festivals bring many burdens.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"A festival having feet": concerning those who carry everything toward the festival; for so that nothing, he says, should be lacking, they were walking while carrying bundles, utensils, sacred objects, garments, wine, breads, wood, so that those seeing them would exclaim, "A festival having feet."</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"The ears sleep on both sides": concerning the lack of attention to external things.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Follow the sow, pigs": concerning those who follow some in a flattering manner for the sake of food.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He was sitting on a hide": this was done among the Scythians; for whenever someone had wronged another, the one wishing to seek redress, not considering himself alone worthy of fighting, therefore, having sacrificed an ox and cut the meats and roasted them, and having spread out the hide on the ground, he sat upon it having put his hands behind him. And this is for the Scythians the greatest supplication. And of the meats of the ox, the one wishing to take a portion and stepping with the right foot upon the hide, promised to provide military aid according to his ability. And for them this was the most binding of oaths.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Dragging on a brush": perishing. For formerly those who brushed clothes, having gathered a pile of thorns, brushed the garments. It was said: and the pile is a brush; where Croesus scorched the flesh of his enemies and thus destroyed them.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"On Charixene": some say that she was slandered on account of folly; others say she is an erotic poetess. Thus it is proverbial, "On Charixene."</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Word against word we are contending": that is to say, we are countering one another, we are striving for victory.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"There is also a city of slaves": concerning those who govern wickedly. For Menas writes that there is a city of slaves in Libya.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To sail to the furthest of the Mysians": concerning those who dwell somewhere very far away. For Telephus, having killed the brothers of his mother while he was young, fled from Tegea, and after some time, not knowing whose he was, came to ask the god from whom he had been born. And the Pythia ordered him to sail to the furthest of the Mysians, and having come to Teuthrania, he found his mother, and he reigned over the land. It is therefore said concerning those who have used some people haughtily. And they are accustomed to say, "I have been used as the furthest of the Mysians."</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"They sleep like hares": concerning those who seem to be slothful, but in their works are active.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Well indeed, but it is nothing compared to the dove of Parmenon": concerning those who attempt to imitate something, but are not able. For Parmenon the painter, having painted a dove, dedicated it, which the beholders seemed to say that it emitted a sound.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"More faithful in oaths than Teneatus, or Geneatus": concerning those who are faithful in oaths.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"To speak well to the sea": concerning those who benefit others in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Fare well; but the things of friends are nothing, if you are unfortunate": concerning those who are not helped by friends.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"An Euripidean oath": perhaps the one by a dog or a goose.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"He drew the lot for water": concerning those who have drawn worthless and lowly offices; for in the courts the most worthless task was to measure water for the litigants, whence they did this by lot.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Echeneis": she who holds the ship's anchor. And there is also a kind of fish, which has the power to hold ships. It is also called a ship-steerer; whence the proverb: "he is held by the law of the echeneis," concerning someone who is held.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"And even if he does beautiful things for an enemy, they are evil."</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"A sea urchin in winter": concerning those who appear or act out of season.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"I have the appearance of a dead man": concerning those who have despaired of themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"Let it live, let fire burn": concerning things that barely happen.</p>
+</div>
+<div type="textpart" subtype="section" n="98a" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"More self-controlled than Zenon": for he had a precise and frugal diet. And, "healthier than Zenon": for he, living ninety-eight years, did not fall ill.</p>
+</div>
+<div type="textpart" subtype="section" n="98b" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"The dry grass is fire": concerning those who take hold quickly, just as dry grass is quickly burned.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"For tyranny was born the mother of injustice."</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:2">
+<p>"The tongue has read, but the mind does not learn": concerning the ignorant.</p>
+</div>
+</div>
+<div type="textpart" subtype="centuria" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The tongue is cut for the herald": that is, the tongue of those being sacrificed is given to Hermes. And Kallistratos says that the tongues of those being sacrificed are distributed to the heralds. "The tongue is for the herald" happens in this case: as a penalty upon those who speak blasphemies.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The old woman drinking the agathidai": these are called agathidai upon those who are excessively drunk. And again: "The old woman drinking the plow," he says, as to what evils she turns over the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Whether who": the word is placed concerning a multitude and concerning women; not only instead of "he said," but also instead of "they said"; but Krates says that the "who" is not to be made plural.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Know the habits of friends, but do not imitate them": because one must not follow a friend in everything.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The Thracian woman upon the salted fish": concerning those who hide their own passions, or concerning those who make excuses so that they may obtain something from someone. For the Thracian woman, being greedy, claimed to be thirsty in order to eat salted fish.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The Caunian cow": concerning those who destroy as much as they will labor for; for from this one much milk was milked, but having kicked, she overturned it.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Either say something better than silence, or keep silence": concerning those who speak things not worthy.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Tears of the Heliades": concerning those who have much money, just as the Greeks told a story that the Heliades, the daughters of the sun, Phaethon and the daughters being children of the sun, mourning their brother Phaethon, shed tears that drip amber.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Sun-trodden": the high mountain, which is trodden by the sun alone. And a proverb, "a sun-trodden evil," concerning those who are extremely terrible.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"More sun-dazed than Leukolophos": this man, having been evicted from his house, was fighting for the well.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"A tame dove": concerning the most simple; according to a cross-examination concerning the wrestling-doves, which are led forward having been trained to deceive others. For they say that to deceive is to wrestle.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Foolishness was born most of all as the sister of wickedness."</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The sycamore is pruned by the sycamore": concerning those who take the useful things for themselves from themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"The tenth of the Syracusans": concerning those who are extremely wealthy.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Either" is a connective equal in power to "but"; "Either as if having said." Homer did not use it disjunctively. And some also instead of "on the one hand."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A bond of Hephaestus or a Hephaestean bond: concerning bonds that are unbreakable and unsolvable. For Hephaestus bound Prometheus strongly.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"I do not trust the stammerer": concerning those who attempt to hide the defects of their own households.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Molottic gods: dogs; or because there is a ferryman of souls in Molottia. Concerning those who fear things worthy of fear.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A Thersitean glance, and, a Thersitean appearance: a proverb concerning those who are very ugly, since Thersites was also such.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A Thessalian sophism: concerning cunning and resourceful works. It is also said concerning those who always postpone what they have promised, for personal gain. For Aratios from Thessaly had vowed to give to Apollo, if he should survive his enemies, a hecatomb of men, and having survived he did not do it, saying that such a sacrifice was not fitting for a priest.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A Thracian discovery: concerning those who devise something deceitfully and find fair-sounding words for difficult works; for the Thracians, having been defeated by Boeotians near Chaeronea, and having made a treaty, attacked the Boeotians at night while they were sacrificing the victory offerings; and they killed many of them, and some they also captured alive. When the Boeotians were indignant that the treaty had been betrayed, the Thracians said that they had agreed to the days, but not to the nights.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Thymosophos: they called those who are by nature quick-learning and intelligent thus.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>From the door: from the door and instead of "near," and instead of "outside," as we say "from those at the door" or "from those outside." It is taken from the poor who ask and stand outside the door.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Ialemos: a type of lament, the grief over those who have perished, and the son of Calliope, and the orphan; and some also the evil spirit and the lowly. Ialemoid are things cold and worthy of no one, or things mournful.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A priestess's dream: concerning those who suffered evils from dreams; and it is also said "a dream of Imeraia." For a certain priestess Imeraia seemed in sleep to be in heaven, and to see someone bound with a chain at the throne of Zeus, about whom they asked to know if he were the ruler of Sicily, and later having seen Dionysius tyrannizing, she said that he was the one whom she had seen in sleep. And Dionysius, having become angry, killed her.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Go straight": concerning those who deviate from the just.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Lest you eat garlic, or broad beans"; concerning those who live quietly. For it was a custom for those who were sent on missions in war to eat garlic, and for the judges broad beans, lest they should sleep. Therefore those who were judging and those in war departed when violence called.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Horsemen in Thessaly and Thrace: a proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Old age of a horse: concerning those who are unfortunate in their old age.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Equal votes: concerning those who are judged in a court and where no one has been condemned. Aeschines against Ctesiphon.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"Perhaps it is an Erinys" from a tragedy: for the warding-off of phantoms is more fitting for tragedians,</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A fish into the Hellespont.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Kabos: a type of measure. And a proverb, "the kabos of the kabos."</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>He rolls in his own dust.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"And you see Argives too": this is Sophoclean; for Eriphyle has been made to say to Alcmaeon, "And I see Argives too." And it is said concerning those who look intently at something and seem to see something astonishing. And others [use it] concerning those suspected of theft. For Argives are mocked concerning theft, just as Sophocles also used it.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>And a potter mocks a potter: concerning those of the same craft who are envious of one another.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>And having these waves in their arms: instead of being in many dangers.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>And by hands and by hair and by the gait of feet: instead of by every means, and clearly by deeds, which is indicated through "by hands," and by nodding, for this is signified by "by hair," and by walking, which is indicated through "the feet" and "the gait."</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Evils of evils: excessive evils.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Kallios: a monkey. For the Athenians have been accustomed to pronounce the difficult names in a more auspicious manner, and therefore they called the monkey Kallios; likewise they call the Erinyes the Eumenides.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Black-bellied of the kantharos: concerning those who are spoken of with exaggeration.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>"And even if the votes should be equal": from the votes in the courts. The judged were released when the votes became equal.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A smoky poet: one who writes nothing brilliant. And wine is smoky when it has been scorched, and Kapnios is the black vine.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Shadow of smoke: concerning those who are very thin, and concerning those who are unstable and insignificant.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>The gait of a crab: that which is slow and difficult to correct.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A waxen death: Cleinias, having established a tyranny in Crotone, asked the god concerning his rule; and he replied that a waxen death awaits him. And from Thuria two youths set up a small tablet for reading, and in the time it took to unravel this, he was removed by them.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>To pierce a shell: concerning those who do something easily; and you pierced a shell, instead of having made it equal.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>To sail with a pole: concerning living as is proper.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Not worthy of a cordyly: a cordyly is everything twisted and protruding; it is also said concerning the bond around the shoulder, a cordyly.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A Corinthian stranger.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Healthier than a croton: a croton is an animal occurring in the bladders and oxen.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>The cliff of Cyllus: the Athenians say cyllous both concerning the feet and likewise concerning the hands. And those who say cyllou speak heavily, concerning those who force their nature by artifice. And there is a place in Attica, the cliff of Cyllus, in which there is also a spring; and the sterile women drinking from it conceive.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A dog at the threshold: concerning those who are bold in the courts.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A dog among roses: concerning those who do not perceive that they are among great things; or concerning those who are greater or are by themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A dog does not touch a dog: concerning those who avoid their equals.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A cone of bread-wood: concerning those who reciprocate.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Miletian labracas: when they appear in the marketplace in a crowd; for in Miletus they are most numerous and greatest.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Blinder than a leberis: they call the skin of the snake a leberis; others call it the scale of the bean.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>To weave thin: this is said concerning the impoverished; such as precise, narrow, weak.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A white day: the good one, and concerning cheerfulness, and white is good, concerning that which is pleasant.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>White people reproach the cowardly: concerning those who bring upon others the evils appropriate to themselves, as if the white ones are cowardly.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>White-buttocked: concerning the cowardly and unmanly. For such are those who do not toil in works. To this is opposite white-buttocked, concerning the brave. For those who toil have a hairy buttock.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A weak lioness and a bad dog frighten: toward those who have been frightened by things not worthy of fear, as if the lioness having given birth also fears the small things.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A lion having a sword: concerning those who are by nature brave, but take another help from without.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A lethargic dog: the one who snaps, but bites secretly.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>He looks at Lemnian: fiery, since the fire is Lemnian.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>You will boil a stone: concerning those attempting to accomplish something impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>You speak to a stone: concerning the insensate.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Casts of stones: silver and gold. For Euripides also says,</p>
+<p>"Having white stones they boast greatly."</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Like a lynx: this one has become most sharp-sighted, so as to see even the things under the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>He sees more sharply than a lynx: concerning those who look sharply. For this lynx found the underground minerals of gold and tin and the others; and some say that the lynx is a most sharp-sighted beast.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Lykeios: an epithet of Apollo; and a place, in which springs were given, one of wine and the other of honey, in which it happened that the animals would fight and shoot each other with arrows.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A wolf calling a goat: concerning those who feign the friendship of enemies.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A wolf is in fault, whether he carries or whether he does not carry: concerning the one who in every way is in fault.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A wolf distributes meat: concerning the one who wishes to gain more and to give.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A wolf clashes with a lion who is fenced in: concerning the weak who clash with those more powerful.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Words of a wolf: concerning the one who wrongs both in words and in deeds.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A wolf's roof: concerning the one who is entirely destitute and has nothing laid up.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Mais and Thimbis: these are Phrygian names, which is why it is also exclaimed, one Mais in Phrygia. And Thimbis, Menander constantly calls Tibion; and all of Phrygia is called Tibia.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A prophetic soul: concerning those who foresee the things of the future. Plato in Phaedrus.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>For you a great messenger is good: concerning those promising good things.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A medimnos measure of choenikes.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Measuring by the medimnos silver from a father: concerning those expecting a great and heaped-up profit.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Blacker than darkness and blacker than pitch: concerning those who are excessively blackened.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Melipekton: a type of cake; and a proverb, "Melipekton dogs": concerning those who enjoy the finest things beyond their worth.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>A leavened loaf: concerning good things that are ready.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>They say it is good to be mad along with those who are sick: because one must conform.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Meton's year: Meton the Athenian astronomer, who arranged the nineteen-year cycle and named it a year; those therefore who make long postponements, observing them, were saying, "They are postponed into Meton's year."</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Up to the amphotides: concerning those who are excessively full, instead of "up to the ears."</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Nothing beyond the kalopoda: instead of, "nothing beyond measure." For the kalopodon is that of the bucket. For they say this is spoken because the bucket is made of myrrh-wood.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>There is no city of slaves: there is a city in Libya called the city of Dulones, as the Patreus relates from Mnaseas; **and he says that the one crying out for freedom** is mentioned. There is neither a city of slaves nor of free men; **in which the priest of Artemis alone is free**. And Artemidorus says that Philip founded a city called the city of Wicked Men, in which he was executing them all, punishing the wicked.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>I care not for the Medes: concerning those who are despised.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Apple Heracles: concerning those who are insignificant; for there was a statue of Heracles to which they sacrificed only apples, fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Metichus' precinct: it would be the Meticheion, a large court, in which a thousand judges were selected by lot.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Not as from a wolf's door: concerning the worthless man.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>One day does not make one wise.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Stain of an oak: in Euripides' Erechtheus, the lawlessness of the Thebans toward the oracle at Dodona is alluded to, from which also the proverb "to divine like a Boeotian" comes. **For they acted impiously by throwing the priestess into the boiling cauldron at Dodona, because she was disposed erotically toward one of the envoys**.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Midas the most skillful at dice: Midas is the name of a die-player, of whom also Eubulus remembers in the Kybeutai.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Friends from afar are a hardship: a proverb; and, "Friends dwelling afar are not friends."</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:3">
+<p>Yes, yes, by the grass of the meadow: the oath is for the purpose of mockery.</p>
+</div>
+</div>
+<div type="textpart" subtype="centuria" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Nauson of Neukrates: concerning those who return in kind to one another; they formed the name Nauson from "ship" and "it holds." There are many such things, such as Leukoterous of Leukon and Agathides of the good.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He sees a shipwreck: concerning those who approach angrily and belligerently.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Neate: the last one; and the Nete, a string according to the musicians, for the opposite interval of both the hypate and the mese.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A new swallow: concerning those who deceive some.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Nemeas of the flute-player: concerning the one who plays the flute well, and Nemeas of the celery: the beautiful things.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Works for the young, but counsels for the elders.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Infants do not even know by how much more a half is than the whole: there is a time when someone desiring more throws away even what he possesses. Therefore it exhorts not to desire more.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Conquer the donkey-driver: concerning the one who is unwilling to depart from his possession, but instead lets himself go to ruin. Thus those fleeing the corrective word, we mock them by saying, "Conquer the donkey-driver."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A winter night: the wintry one.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Now I have come into the chorus: concerning those who deny.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Parnytes found an obol: Callistratus, having become a citizen in Athens and calling himself Parnytes, appointed a fee for the jurors and the assembly-members; whence, from the comic poets mocking him, the ridiculous thing came into a proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>While the road is present, do not seek the path: concerning things that are obvious.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The altar in Paros: concerning things constructed with great luxury.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>May I be at home: concerning those praying to escape terrible things.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A friendly house is the best house: some, interpreting the proverb toward the more ridiculous, say this concerning the tortoise.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The sheep the sword: concerning those who use things without utility. For it is said that Medea killed her own children and, having buried the sword beside the sanctuary of Hera, departed for Athens; and after some time, while a sacrifice was about to be performed, by carving the sword into some sheep she revealed it, after which she was also slain.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The reed exceeds the luck: concerning those who have acquired things not necessary as greater and more than the necessary. For the chest is the bed, into which they throw the valuables, and the reed is the cover of the bed.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The Lydian drives the donkey: concerning the one doing something not according to his status, since the Lydians are most equestrian. Similar to this is also "The Aphrodite of horses on donkeys."</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Olympic portico: concerning the talkative person, either when it is likely that the portico has a counter-echo, or because of the shouts of those gathered there.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Ombnios fruit: the grain and the Demetrian fruits. For Demeter is Ombnia.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He looks at unripe grapes: concerning those who look sharply and are angry.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A donkey into Athens: concerning the uneducated.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A donkey in perfumes: concerning those spending their time in luxuries unworthily.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A donkey among monkeys: concerning the shameful among the shameful.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A donkey of the Melitan type: concerning those who, in their zeal, produce nothing similar, but rather experience more evils. For they say that a donkey, having seen a small dog playing with its master, wished to imitate it, and having raised its legs to jump, smashed the household utensils, and because of this received many blows.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A donkey's shadow: a youth from Athens hired a donkey for a journey to Delphi, and when midday arrived, and the sun was burning more intensely, they stopped from the journey; and since the place was devoid of shade, the youth went under the shadow of the donkey. The donkey-driver however prevented him, saying that he had hired the donkey, not the shadow. And the proverb is said concerning non-existent and vain contention.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A sharp vessel ought not to be honeyed: concerning that which is unworthy. Sophocles in Iphigenia.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Vinegar that has been concentrated: concerning those who are angry and most pungent.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Sphettian vinegar: perhaps the Sphettians were sharp. And they are a deme of Attica.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He looks more sharply than Lynceus: concerning those who see accurately from afar.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The neighbors look more sharply than the foxes: concerning those who are not able to remain unnoticed.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Artemon the carried-around: concerning those who are very much desired. For they say that Artemon was a youth who became highly contested by women; others say that he became a most wise mechanician in the times of Pericles; and being lame, he was carried around to see the machines.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>An Aphrodisian oath is easily sworn: since those in love swear easily.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>When the water drowns, what is there to over-drown: it cautions against falling upon those who are unfortunate.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>There is no benefit of white men except to cut leather straps: concerning those who are useful for nothing, since the black ones are more useful than the white ones.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He makes nothing ancient: concerning those who accomplish nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>There is no benefit of a Muse who is secret and invisible: concerning those who practice silence.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Not even among the celery: concerning those who are far from the end; for the proverb wishes to say that you do not even have the beginning of the matter, just as those entering the gardens are not yet among the celery.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Not even among the iworou: thus the Athenians called the guards; and the law among them ordered the murderers to be outside the iworou, that is, from the places in which the guard-houses were. The proverb is applied to those who threaten and make loud noises.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Nor did I hear those who tell myths about Pythagoras: applied to those of all foreign education.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Not as much as nightingales sleep: applied to those who stay awake; for the nightingale, being clear, stays awake.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>An old woman does not love what she has received, but she orders it to be increased: applied to those who are not content with what they have received, but seek more.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Not all tortoises sail for one: applied to those who are benefited through someone. For they say that when one tortoise drinks, the others drink from its tail. Thus "to sail" is instead of "to be filled."</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The matter is not worth the wakefulness: applied to those who toil greatly for something trivial.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>You did not approach an inexperienced person: applied to those who think they are deceiving, but have been deceived.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Not shadowless: it is said of those who fear empty things; Krates Herosin: "They do not frighten the shadowless."</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He touches neither earth nor sky: applied to those who are superfluous and contribute nothing to the matter.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Late the mills of the gods grind, but they grind finely: applied to those who provide justice for their offenses most late and slowly.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>You have come late, but you shall be sent to Kolonos: applied to those who delay and come slowly, since the employers sent back those who came late to the hiring-place; and that was at Kolonos.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Sight is the appearance of things unknown: a proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>All are similar, and Rhodopis the beautiful: Rhodopis was a courtesan around Naukratis in Egypt, of whom both Sappho and Herodotus make mention. Thus those who have lost much silver because of the difference of the union, comparing her to other women, exclaim the said thing.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>All under one Mykonos: applied to those who are condemned by a single judgment.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>I am paralyzed: since the poor are paralyzed by the rich.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Parasanges: a measure of road of 10 stadia, and a schoinos is 6, or as some say, fifty.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>While present you depart.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Perdix's shop: Perdix the shopkeeper was lame. From this some say the proverb is handed down, and "the leg of Perdix."</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Peleus's sword: the sword given to Peleus, being made by Hephaestus, is a token of temperance.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>You wash a brick, you draw water from the ground, you cut a lentil, you draw water from the sea: concerning those who are unable.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Wicked by toil: either the worthless one by nature, or the over-toiling one in action because of the toil.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>With a leaf of leek the purse of lovers is tied: concerning those who spend much and are wasteful because of love. For the leaf of the leek is weak and does not hold.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The backside of a bath is produced: when someone is unable to wipe himself, but the belly brings it forth for him; concerning the useless.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The baskets of a poor man are always empty.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The swallow's cry: because the animal is mournful.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The Boeotians have surpassed the Oneion or something easier: concerning those who exceed the boundaries and the measure; for Oneion is a mountain, against which the boundaries of the Boeotians are defined.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Rhea's sea: the Ionian gulf around Adria, where the Bosporus is honored.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Rags instead of forms: concerning someone who over-enjoys himself, because of the things he does.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Saul among the prophets: this man was anointed by Samuel as king and prophet; and someone seeing him said, "And Saul among the prophets?" And it is a proverb; it is applied to those who are not worthy.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>More luxurious than Sardanapalus. Deeper than Tithonus having grown old. Richer than Kinyras. Old men are children twice: for Tithonus, having cast off old age according to a prayer, was thrown into a grasshopper; and Kinyras was a descendant of Pharma, king of the Cyprians, excelling in wealth. Sardanapalus, however, was king of the Assyrians, who through intemperance and luxury destroyed his own dominion. He was the son of Anakyndarax, king of Nineveh, in the Persian region, adorning himself shamefully and not being seen by his own people, except by eunuchs and maidens. When the house had been burned, having been found inside, he perished; and there is an inscription on his tomb in Assyrian letters: "Sardanapalus, son of Anakyndarax, we saw Tarsus and Anchiale in one day; eat, drink, enjoy, as the other things are not worthy of this; that is, of the clipping of the fingers"; for the statue present at the monument is made having the hands above the head, as if he were weary of the fingers. The same thing is also inscribed in Anchiale which is toward Tarsus, which now is called Zephyrium.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A cuttlefish-old man: concerning those who are weak.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Meadows of silphium: a certain kind of silphium of Cyrenaica; and "the silphium of Battus" is a proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>To sindaronyx. Pherecrates remembers this. It is from the act of men being "sines".</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>To sinopize: concerning the act of behaving indecently; from a certain courtesan from Sinope.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>To siphnyze: as to cretize and to lesbyze, from the island called Siphnos. It is the touching of the buttocks with a finger; but to lesbyze is to transgress with the mouth.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>A Scythian the donkey: concerning those who are strict in word, but lax in deed. For someone, having seen a dead donkey, said [to a Scythian present], "It is left for you, O Scythian." And he was first disgusted; then, having become meddlesome about it, he was distressed.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The wilderness of the Scythians: concerning those who are deserted by some. And they say that the most deserted places are the wilderness of Scythia.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Tyrants are wise through the company of the wise.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Having combined: this also is by ellipsis. For it lacks "into love". Alexander remembers this.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Time is the counselor of affairs.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Things from of old: it omits Tyre; for Alexander the Macedonian, having come against ancient Tyre with a great force, arranged the most difficult things, so as to undermine the city, and as for the citizens, some to impale and others to burn. From this, therefore, is the proverb concerning those who [are treated] badly</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Things from the wagons: they apply this to those who mock in a more licentious manner. For in Athens, having become drunk during the Dionysia, they revel, and after daybreak they mock those they meet while sitting on wagons.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The things of Kinesios he does: concerning the soft.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Things that have nothing to do with Dionysos: concerning those who bring the households of some into question.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>To do many things is not in a safe life: concerning those who fall into danger because of doing many things.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The suspicions of the Samians: concerning those who have feared irremediable betrayals of some.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The third of those leading to death: concerning those to whom death was recognized by [the following]: sword, noose, poison.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Oaths of the fast-walkers: Aristarchus hears this by antiphrasis concerning the slow; but it is better to understand it as referring to those who have become in some other [state].</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Tenella: this signifies victory in the games; for it is an imitation of the flute-player's internal rhythm.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The tenth of the Syracusans: Demon says that the Syracusans, having become prosperous, decreed that a tenth of their possessions be given for the repair of temples and votive offerings and embassies; and when a great amount of money had been collected, it came to be a proverb, as also the tenth of the Prienians.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>He looks Titan-like: terrible, astonishing.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Who is this one: those who were performing libations said this instead of "who is present." And those present, responding with shouts of joy, answered, "Good and noble men." This they did [the ones performing libations], so that those who were conscious of some absurdity in themselves would withdraw from the libations.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The crane of Dion: this Dion was an Alexandrian, but renowned for philosophy; and having a brother who was a wrestler called T! ψ’, while being insulted by one of his opponents following him and a great crowd, he himself uttered nothing. Before he had entered his own courtyard and suffered nothing of anger, he said: "Not even a crane." And the other, having become disheartened, hanged himself.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The old age of Hesiod: Aristotle says that in the government of the Orchomenians Hesiod was buried twice, and that he has this epigram: “Farewell, having reached manhood twice, and having opposed the grave twice, Hesiod, possessing a measure of wisdom for men.” For he passed away in old age, and was buried twice.</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The Thessalian cunning: concerning those who are cunning and act wickedly. From Menon, who went up with Cyrus the Younger, who betrayed the Greeks to Artaxerxes.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>For the flute-player to play the flute: there was a flute-player who did not adhere entirely to the laws of the flute-players, but was inciting others; whence the proverb.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>But your fame will be: concerning those whose future is indicated by some rumor to be demonic.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>But the Corycian was listening: certain people from Corycus were collaborating with certain pirates, meddling with the cargoes of those sailing, and on the day they would sail they would report these things to the pirates. Having learned this, the merchants hid the majority; but since even thus some things were being reported to the pirates, the proverb prevailed concerning those who seem to be acting secretly, but are coming to knowledge.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The words of Cossa: Cossa was a just man, of the Pellene race; and these Pelleneans, having war against the Salaminians, called upon their neighbors as allies, having agreed with them to grant part of the land. Having won, therefore, they did not grant it, despite Cossa advising them to abide by the agreements; instead, having been struck by a plague, they praised the words of Cossa.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>That which is brought from God ought to be borne well.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>Three sixes: a winning throw; concerning the one who hits the mark. From those playing dice; for the full die was six; and in the past three dice were thrown.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:4">
+<p>The wheel of human affairs: or rather, highly changeable.</p>
+</div>
+</div>
+<div type="textpart" subtype="centuria" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Typhogerōn: concerning old men who are delirious.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Those at the chessboard: clearly those who are divining. And, those from the tripod, and, those from the laurel.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>The dearest of the dearest: God granted the inhabitants of Melos to love the dearest of the dearest; for until the age of ten years they carried their children naked and kissed them in Olympia.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>"You decorate the upper part": similar to, "You paint the cooking pot."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Rotation of the upper part? concerning those who do the same things.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Above the catalog: concerning those who have grown old.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>"May sweet-tempered sleep be far from the eyes": concerning those who wish to philosophize.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>The gold is copper-plated: concerning those who are counterfeit.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>"As one runs with excessive equipment": concerning those who throw themselves into destruction.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A woven saying: concerning secret things.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A shining offspring: a striking and astonishing appearance.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A bald man a comb, a eunuch a concubine, a deaf man a flute-player, a blind man a mirror, an inland dweller an oar, the steersman a plow: all these are similar. It is said concerning those who trade for things useless to themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>This one is Philepsios: concerning those fond of joking; this man used to tell stories in the midst of the public assemblies; he has been ridiculed for his cunning.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Philip's Rooster: the name of a general; concerning those who boast about small achievements.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>More skilled with the bow than Philoctetes.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>"He has attained the word of Philoxenus": the proverb is against those who stubbornly deny. For Philoxenus of Cythera, having escaped the quarries at Syracuse into which he had fallen because he did not praise the tragedies of Dionysius the tyrant, spent his time in Tarentum in Italy. When Dionysius sent for him and requested by letters [that he come], Philoxenus did not think to write back, but having taken a book, he only traced the letter om which occurred many times in it. Having placed the character of the letter in small and large sizes, and thereby indicating that he is being pursued by the summons.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Love of money is the mother of all wickedness.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A wing of murder and a wing of death: an arrow.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>You shall keep guard in Naupactus: because a small wage was given to those guarding Naupactus, while the opportunistic ones were selling for much. ** because Philip, having captured Naupactus by the decision of the Achaeans, killed all its guards.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Greetings: they added "greetings" to their letters, as both Aristophanes and Sophocles did. It is also a greeting of those departing.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Chaires is a singing man standing upright: concerning those who are melodious. For Chaires the flute-player was a Theban, and the law of flute-playing called "upright" is thus harmonious and having an ascent.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Beautiful things are difficult: [they say] that Pittacus, laying aside power, said to those who were wondering, that it is difficult to be virtuous; and that Solon, recognizing his softness, said: beautiful things are difficult. And they say that Periander the Corinthian was at first democratic, but later, having changed his intention, became tyrannical. From this comes the proverb. And those who put "the difficult things" instead of "the impossible things," as if even that man were unable to keep his own opinion.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Charadrios [another]: concerning those who are hidden; since this [bird] is useful to those who have jaundice when it appears; for this reason those who sell them hide them. Others say it is useful to those who have eaten them.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Promises of Chares: concerning those who make promises too easily. For Chares the general of the Athenians became too easy and most effortless regarding promises.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Winter of birds: the severe one, in which the birds are destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A Cheironian ulcer: namely, an incurable one.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A tortoise of flies: concerning those who are unconcerned about something; for Agamemnon cared less for the boldness of Thersites than for a tortoise of flies.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Chios standing by does not allow a Coan to speak: the proverb was composed from knucklebones; and concerning Theramenes, since he seemed to be a Chian.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Six choes will fit: that is, his brain.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>I give a chorus: concerning those who win by jokes.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>For if time should produce a word for you at the right moment: concerning those who say many things.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>[To pour gold] ** But I bought to pour gold: Plato has used the proverb; Eubulus: "We once persuaded Kepropidas to go out to Hymettus with weapons to encounter the Labontes."</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>To paint a pot: concerning those who are unable.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Pot-like **: made of earthenware, insignificant.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Apart from the streams of Merrah and Siloam.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Apart from saying many things and the timely things.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A ship of pseudatraphaxys: instead of full of lies; for atraphaxys is a kind of vegetable which quickly increases in size; it is said concerning those who are puffed up and exalted.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>An empty [vessel] of psylli.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Psyra the Dionysus: instead of insignificant. For Psyra is a small island, not able to bring wine. It is said concerning those who are reclining at a symposium and not drinking.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>A soul as a prophet: concerning those who foresee things in the future.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>You must become a thin-stemmed plant until the myrrh-tree: Aristophanes mentions this in the Knights, and it was spoken concerning those who have delayed for a long time.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>Ogygian evils: concerning those who are troublesome; since it happened that Cadmus the Ogygian fell into evils because of his daughters. But it is better to say the old things are Ogygian evils. For this is what the word indicates.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg9007.tlg001.kit-eng1:5">
+<p>O Lakiadae: concerning adulterers. For the Lakiadae are a district of Attica, in which there are many wild radishes, which they used against captured adulterers while insulting them; and they used stakes when these were not present and † unhewn ones.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

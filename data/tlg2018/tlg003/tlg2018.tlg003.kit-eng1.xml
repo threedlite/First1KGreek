@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Eusebius of Caesarea</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2018.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 394,302 source words in 1,532 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="394302"/><measure type="passages" quantity="1532"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+          <biblStruct>
+            <monogr>
+              <title xml:lang="lat">Eusebii Caesariensis Opera</title>
+              <editor>
+                <persName>
+                  <name>Wilhelm Dindorf</name>
+                </persName>
+              </editor>
+              <author ref="urn:cts:greekLit:tlg2018">Eusebius</author>
+              <imprint>
+                <publisher>Teubner</publisher>
+                <pubPlace>Leipzig</pubPlace>
+                <date>1871</date>
+              </imprint>
+              <biblScope unit="volume">4</biblScope>
+            </monogr>
+            <ref target="https://archive.org/details/opera00callgoog">Internet Archive</ref>
+          </biblStruct>
+        </listBibl>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2018.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2018.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 45b9f9365f15cc3854a8643ada9f25c55ba418613605826dc1194f1f30e36057, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 69639f4328fab6db, chunks ebcdd1d369edb4aa, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg2018.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="praef" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:praef">
+<head>EUSEBIUS</head>
+<head>[And these we found in a certain copy in the eighth volume]</head>
+<head>[Preface]</head>
+<p>This year was the nineteenth of the reign of Diocletian, Xanthikos indeed, which some would call April according to the Romans, in which, while the feast of the saving passion was being observed, Flavian was leading the nation of the Palestinians, and he was spreading letters everywhere in haste, commanding that the churches be brought to the ground, and that the scriptures become invisible by fire, and announcing that those who had been attained with honor should be dishonored, and those in domestic service, if they should persist in the purpose of Christianity, should be deprived of liberty.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:praef">
+<p>And such was the power of the first writing against us. But after not much time, with other letters having arrived, he was ordering that all the presidents of the churches everywhere should first be delivered to bonds, and if later be compelled by every means to sacrifice.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:1">
+<p>First therefore among the martyrs in Palestine was Procopius, who, before having experienced prison, standing immediately from the first entry before the gubernatorial courts, having been commanded to sacrifice to the so-called gods, said that he knew only one to whom it was fitting as he himself wished to sacrifice; and although he was ordered to pour libations even to the four kings, having uttered a certain word not appropriate to them, he had his head cut off immediately, saying that poetic thing "not good is poly-lordship, let there be one lord, one king."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:1">
+<p>On the seventh of the month of Desios, which some would say before seven days of June according to the Romans, on the fourth day of the Sabbath, this sign was first accomplished at Caesarea of Palestine.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:1">
+<p>After this, in the same city, most of those who were leaders of the local churches, having willingly endured terrible abuses, demonstrated the history of great contests to those who were present; but others, having pre-numbed the soul through cowardice, were thus easily weakened from the first assault; and of the remaining, each underwent various kinds of tortures, at times by countless lashings, and at times by twistings and tearings of the flanks with unbearable bonds, under which it happened that for some the hands were dislocated.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:1">
+<p>Nevertheless, they were bringing the outcome of the sacrifice to a conclusion, following in succession the inscrutable judgments of God. For while some, being held by two hands and brought to the altar, had the foul and impious sacrifice thrown upon their right side, so that as if having sacrificed they were released; but another, not having touched it at all, after others had said that he had sacrificed, departed in silence; yet another, half-dead, being lifted as if already dead, was thrown away and was released from his bonds, having been reckoned among those who had sacrificed; and he who was crying out and testifying that he did not assent, being beaten in the mouth and being silenced by the many hands of those appointed for this task, was cast out by force, even if he had not sacrificed.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:1">
+<p>Thus, from every side, it was sufficient for them to appear to have succeeded in much. Out of these many, only Alpheus and Zacchaeus were deemed worthy of the crown of the holy martyrs; they, after lashings and scrapings, and difficult bonds and the pains accompanying them, and other various examinations, having their feet pierced by four spikes of the torture-wood night and day, on the seventeenth of the month of Dios (this according to the Romans is fifteen days before the Calends of December), solely because they had confessed one God and Christ Jesus as King, having spoken as if something blaspemous, their heads were cut off in the same manner as the former martyr.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:2">
+<p>The events concerning Romanus in Antioch on the same day also happen to be worthy of memory. For this man, being a Palestinian, and a deacon and an oath-helper of the community in Caesarea, having gone there at the same time as the destruction of the churches, saw many men together with women and children in crowds approaching the idols and sacrificing. Considering the sight intolerable, he approached with zeal for piety, and crying out to those people with a loud voice, he rebuked them.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:2">
+<p>He himself, having been seized because of this boldness, proved himself a most noble witness of the truth, if indeed any other has been shown to be so. For after the judge had pronounced against him death by fire, having received the decision gladly with a bright countenance and a very ready disposition, he was led away; then he was bound to the stake, the fuel having been piled upon him, and while those who were about to kindle the fire were awaiting the verdict of the king who was presiding over it, he cried out, "Where is my fire?"</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:2">
+<p>And saying these things, he becomes an appellant before the king, about to be subjected to a newer punishment of the tongue; having endured the cutting off of it most courageously, he demonstrated to all by his deeds that indeed a divine power, for those who endure severe pain everywhere on account of piety, makes the pains light and, strengthening the readiness, remains present. For having learned the novelty of the punishment and not being struck with terror, the noble man stepped forward smilingly, providing his tongue most readily and compliant to those cutting it off.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:2">
+<p>After which punishment, having been thrown into bonds and having suffered there for a very long time, when the end of the original twenty years had arrived, according to a supposed gift of the liberation of all everywhere in bonds having been proclaimed, he alone, having been placed with five spikes through both feet, lying on that same wood and having been encircled by a noose, as he also had desired, was adorned by martyrdom.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:2">
+<p>But this man, even if he were beyond the border, yet being a Palestinian, would be worthy to be numbered among the martyrs in Palestine. These things were completed in this manner in the first year, while the persecution was directed against the leaders of the church alone.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>After the second year had passed, and indeed the war against us having been imposed more severely, with Urban being governor of the province here, royal letters having first come to him, in which by a general command he was ordered that all people collectively in the city should both sacrifice and pour libations to the idols, Timothy in Gaza, a city of Palestine, having undergone myriad tortures, and having been delivered on all parts to slow and mild fire, providing the most genuine proof of the most genuine piety concerning the divine through his endurance toward all things, carried away the crown of the athletes of godliness among the victors. And at the same time, having demonstrated a most noble steadfastness, Agapius and Thecla, who is with us, were condemned to be food for wild beasts.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>Who, having seen the things concerning these, did not marvel, or having learned by hearing, was not amazed? For you would have encountered a public festival of the nations bringing spectacles, and along with those who were otherwise zealous for them, there was much talk of demonstrating the contest of those who had just been condemned to wild beasts.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>While the report was increasing and spreading among all, six youths in number—one of whom was of Pontic race, named Timolaus, and another from Tripolis of Phoenicia, who was called Dionysius, and another of them was a subdeacon of the residence in Diospolis, Romulus was his name and appellation, and two besides these were Egyptians, Paesis and Alexander, and another namesake Alexander of those from Gaza—approaching as runners to Urban, who was about to send them for the hunt, having first bound their own hands, so that they might signal an extreme eagerness concerning the martyrdom, confessing that they are Christians like us, and by their arraying themselves against all terrible things, demonstrating that not even the attacks of the wild beasts had broken their piety toward the God of all.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>Immediately, causing no small astonishment to the governor himself and those stationed around him, they are cast into prison; but after not many days, two others having been selected with them—one who had already previously competed with terrible and varied tortures in other confessions, Agapius was his name, and the other who was serving the needs of the body for them, and Dionysius was also the name of this one—all eight of them in number, on one day, their heads are again cut off in this Caesarea, on the twenty-fourth day of the month of Dustros, which was nine days before the April Calends and was itself that day.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>In this, a certain change of those ruling occurs, specifically of him who is highest above all and of the second after him, as they pass into private status, and the public affairs begin to be sick for them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>A little later, the authority of the Romans having been divided within itself, an undeclared war is raised against them; nor did the settlement of the division and of the disturbances occurring because of it take place before the peace concerning us had been proclaimed throughout the whole of the inhabited world under the authority of the Romans.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:3">
+<p>For while this had risen for all as a judgment of light from a gloomy and darkest night, the public affairs of the Roman hegemony were again stable and friendly and peaceful, enjoying the goodwill toward one another from the ancestors. But concerning these things, at the appropriate time, we shall give a more complete account. Now however, let us proceed to the sequence of those who follow.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>Maximinus Caesar, having come to power from there, as he was demonstrating the symbols of his innate hatred of God and impiety to all, he intensified the persecution against us more violently than those before him.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>With a not small confusion having been spread among all, and others being scattered here and there, and people making it their care to escape the terrible thing, and a difficult movement gripping everything, what account will suffice for us for the worthy narration of the divine love and the bold confession toward God of the blessed and as truly an innocent lamb, the martyr Apphianus, I say, who was placed before the gates for observation as a marvelous example of piety toward the only God for all those in Caesarea?</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>He was not yet twenty-three years of age in the years of his body. First, therefore, for the sake of the education of the Greeks (for he happened to be worldly and was very well flowed over with wealth according to the world), having spent the greater part of his time at Berytus, he became—which is paradoxical and, one might say, as if in such a city he had risen above youthful desires—and having been corrupted neither by the peak of the body nor by the company of the young, he embraced sobriety of manner, conducting and guiding his own life decently and gravely and piously according to the word of him who chooses Christianity.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>But if it is necessary, having made a remembrance, to adorn also his fatherland and to do this through the athlete of noble godliness who had preceded from it, we shall reasonably do this also.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>If therefore anyone knows Patara of Lycia, not an insignificant city, the youth, starting from there, after the return from the education according to Berytus, while his father was bringing him the first fruits of the fatherland, not being able to bear the companionship fitting both to the father and to his kin, because it seemed to them that he did not even live according to the laws of piety, but having been formed as if by a divine spirit, and according to a certain natural, or rather inspired and true philosophy, having considered something greater than the customary glory of life, and having spurned the sweet passions of bodies, having secretly fled his own people, and not having turned back even for ephemeral expenses, but in hope and faith in God, he was led, being guided by the hand of the divine spirit, to the city of Caesarea, where the crown of the martyrdom of piety was prepared for him.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>And having become among us together with them, and having gathered for a short time as if most intensely the divine words, and having most zealously prepared himself for the fitting exercises, when an end such as has been demonstrated was shown, who again, seeing it, was not amazed?</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>And who again, having received it by hearing, would not rightly marvel at the courage, the boldness, the steadfastness, and before these things the daring and the undertaking itself, providing proofs of a zeal for piety and a spirit truly beyond man?</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>For when a second uprising against us occurred under Maximinus, in the third year of persecution against us, after the letters of the tyrant had first circulated, so that all people everywhere should sacrifice with diligence and haste according to the magistrates of the cities, and while heralds throughout the whole city of Caesarea were shouting men together with women and children to the houses of the idols by the governor's command, and in addition to these, chiliarchs were calling back each person by name from a written list, and amidst an unspeakable surge of evils gathered from everywhere, the one who has been demonstrated, without fear, being conscious of nothing regarding what he was about to do, having observed both us, who were with him at home, and still the entire military troop around the governor, approached Urban who was pouring a libation, and having taken him by the right hand without hesitation, he stopped him immediately from sacrificing, and very well in an advisory manner, with some divine presence standing by, he exhorted him "to cease from error; for they should not have left the one and only true God to sacrifice to idols and demons."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>This, as it seems, was being handled by the youth, solely through the power of the deity leading him toward this, shouting through what happened as if Christians—those who are truly such—should lack so much, they who once were deemed worthy to change toward piety for the God of all, so as not only to be placed above threats and the tortures accompanying them, but still more to speak openly, and with a noble and fearless tongue to speak freely, and, if possible, to exhort those persecuting them, having changed from ignorance, to recognize the God who alone is.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>After these things, the one about whom the discourse is, immediately, as was likely for him, as if upon such a daring act being torn apart like the prey of wild beasts by those around the governor, and having most manfully endured ten thousand wounds over his whole body, he is at once handed over to the prison.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>There, having been placed day and night with both feet upon the torture-wood, on the following day he is brought before the judge; then, while being forced to sacrifice, he demonstrates toward all pains and terrible torments a fortitude, his sides having been torn—not once nor twice, but many times—down to the bones and the viscera themselves, and having received such wounds upon his face and neck that his face was no longer to be recognized, even by those who had known him well and accurately long ago.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>But since he did not yield even to these things, the torturers, by command, having covered his two feet with linens soaked in oil, applied fire beneath them, upon which the blessed man bore such torments that it seems to me to exceed all description. For it sat there melting his flesh, and the fire, down to the bones, was leaving and dripping away the melted marrow of the body like wax.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>But since he did not yield even to these things, the opponents already having been defeated and only not having ceased from his superhuman fortitude, he is bound with chains, and having been brought again on the third day before the judge and having confessed the same purpose, although now being half-dead, he is handed over to the sea as a submarine.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>And the things that happened immediately after these, while it is unlikely they would be believed by those who did not receive them by sight, for us, however, since we know this accurately, reason does not choose but to hand over the history entirely to the account, which is witnessed to what happened, simply speaking, by all those dwelling in Caesarea. For no one of the age of this paradoxical event was left without seeing it.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:4">
+<p>For immediately, when it seemed best to throw that truly sacred and thrice-blessed man into the boundless depths in the midst of the sea, a sudden shaking, not a random one, and a boiling spread through the sea itself and all that surrounds it, so that even the land and the entire city were shaken by what happened. And at the same time as this paradoxical and sudden earthquake, the sea, as if it were not of such a kind as to carry him, cast out the dead body of the divine martyr before the gates of the city. And such were the things according to the venerable Appian, on the second day of the month of Xanthicus, which would be four Nones of April before, having been completed on a day of preparation.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:5">
+<head>5.1</head>
+<p>Now about the same time and in those same days, in the city of the Tyrians, a youth named Ulpian, after terrible and his own outrages, and most severe lashings, both with dog and shield, and having been wrapped in a raw-flesh-eating spear by the venom-shooting reptile, is handed over to the sea. For this reason it seems to me that this man also should be remembered for us among the martyrdoms of Appian.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:5">
+<p>But a brother to Appian, shortly after in time, Aidesios, who was not only his brother according to God, but also a compatriot brother in body, after as many as ten thousand confessions and long-term injuries of bonds and gubernatorial decisions, in which he would be bound in the mines according to Palestine, and after a philosophical conduct in the form of a trifid cloak in all these things (for indeed he himself had acquired more than the education of the brother and had been trained from philosophical studies),</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:5">
+<p>ended his life in the city of the Alexandrians, having seen there the judge judging Christians and inciting them beyond what was proper, and at times outraging venerable men in various ways, and at other times handing over women of the highest sobriety and self-virgin ascetics to shameful outrages by pornographers; having presented this to the brother, because indeed the things happening seemed unbearable to him, he approached with a bold presence, and by words and deeds enveloped the judge in shame and dishonor, and after these things, having endured very well and steadfastly manifold outrages, he departed in the fraternal manner, having been handed over to the sea for his end. But the things concerning this man, as I have said, happened in this way shortly after in time.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<head>6.1</head>
+<p>Indeed in the fourth year of the persecution according to us, before the twelfth Kalends of December, which would be the twentieth day of the month of Dio, on a day of preparation, in the same Caesarea, as is truly worthy of a record, while the tyrant Maximinus himself was present and was being honored by the crowds as a spectacle on his so-called birthday, such a thing was completed.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>It was the custom previously under kings, even if at other times, to provide more ambitious spectacles for the spectators, altering the usual shows with novel and foreign diversions, whether animals brought in from India or Ethiopia or elsewhere, or men demonstrating paradoxical entertainments to the observers through certain skillful bodily arts; in any case, then, since a king was providing the spectacles, it was necessary for the honors to be something more and more paradoxical.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>What then was this? A martyr according to our dogma was brought into the midst, striving excessively for the sole and true piety. This was Agapius, who had been revealed a little before as the second, together with Thecla, to be given to beasts in the north; he who indeed at another time had entered the stadium a third time and often together with criminals as a spectacle, always however, according to the times of the judge after the threats, either out of pity or out of hope that the intention would be changed, being deferred to other contests; then indeed, with the king present, he was brought, as if intentionally preserved for that time, so that even that saving word, which he had foretold to the disciples by divine knowledge, how they would also be brought before kings for the sake of the testimony to him, might be fulfilled upon him.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>He is brought therefore into the midst of the stadium together with a certain criminal. They were saying that this man was involved in the murder of the master.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>Would that the murderer of the master, having been thrown to the beasts, had attained mercy and philanthropy, only as that Barabbas was upon the Savior. With shouts over this and with acclamations the whole theater resounded, as if the single-murderer had been philanthropically saved by the king, and had attained honor and freedom.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>But the athlete of piety is first called forward by the tyrant, then, having been asked for a denial of his intention on the promise of freedom, he testifies with a loud voice that he will bravely maintain, not for the sake of a vile cause, but for the piety of the Creator of all things, willingly and with pleasure, whatever might be brought upon him.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:6">
+<p>And having said this, he immediately brings the deed to pass, meeting a bear released against him as an opponent in a race; and having most willingly given himself up to it for prey, after which he is carried alive to the prison. Having survived one day there, on the next day, with stones attached to him, he is cast into the midst of the sea. Such is also the martyrdom of Agapius.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>Now already, when the persecution had been extended into a fifth year, on the second of the month Xanthikos, which is four Nones before the April Nones, on that very Lord's day of the resurrection of our Savior, again at Caesarea, Theodosia, a virgin from Tyre, a faithful and most venerable vessel, not even eighteen years of age, while sitting with certain prisoners who were themselves confessing the kingdom of Christ before the court, approaches them together, being friendly, and urging them in a manner fitting for her to remember her toward the Lord.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>Having done this, as if she had performed something profane and impious, soldiers seize her and lead her to the governor. Immediately he, as one possessed by madness and with a temperament most beastly, having tormented her with terrible and most gruesome tortures upon her sides and breasts even down to their bones, while she is still alive, yet since she had remained steadfast against all things and stood with a bright countenance, he orders her to be thrown into the waves of the sea. Then, having passed from her to the others, he orders that all those at the copper mines of Phaino in Palestine be handed over.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>After these things, on the fifth of the month Dios, which according to the Romans is on the Nones, in the same city, those around Silvanus—who was then still a presbyter, whom not long afterward it happened that he was honored with the episcopate and completed by martyrdom—having demonstrated the most noble steadfastness for the sake of piety, he himself condemns them to the labors of the same copper mine, having first ordered that the hooks of their feet be seared with cauteries.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>But together with the sentence against these, a man having excelled through ten thousand other confessions—this was Domninos, who was most well known to all those in Palestine because of an extraordinary freedom—was [sentenced] to the punishment of delivery through fire; after which the same judge, being a terrible inventor of wickedness and a novelty-maker of the arguments against the teaching of Christ, was devising punishments against the pious that had never before been heard of, and he condemns three to fight in boxing, and Auxentios, a venerable and sacred presbyter, he delivers as food for wild beasts, and others again of perfect men bearing [mature] age, having cut them into eunuchs, he condemns to the same mines, and others again after harsh tortures he casts into prison, among whom was also Pampilous, for me indeed the most longed-for of all companions, a man most distinguished for every virtue among the martyrs in our region.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>Urban, having previously experienced this man's proficiency in rhetorical speeches and philosophical studies, having later compelled him to sacrifice, as he saw him shaking his head and not at all placing the threats in words, he commands that he be maltreated with more severe tortures, having provoked the utmost fury.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>And indeed, having been suddenly scraped on his sides by persistent and contentious scrapers, this most beastly man, while pouring out shame upon everyone, speaks against those in the prison and himself as confessors.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>As for what recompense he will find from divine justice for the cruelty against the saints, having committed so many things against the martyrs of Christ, it is easy to discern from these preliminary signs, through which divine justice immediately and not long after those things dared against Pampilous came upon him while he was still in possession of the governorship, thus suddenly bringing him, who yesterday was judging from a high tribunal, to the stake while being escorted by a soldier. Having been the head of the whole military nation, and having stood as a table-companion and most dear associate to the tyrant himself, through one night she stripped him, and having rendered him desolate of such great honors, she poured out dishonor and shame upon him who previously had been regarded as a ruler, making him cowardly and without courage, and bringing forth womanly cries and entreaties to the whole nation over which he had indeed ruled; and as for Maximinus himself, over whom he previously had boasted and puffed himself up, as if he loved him far more than those things being done to him on our account, she appointed him a wicked and most cruel judge over Caesarea itself, so as to bring about the vote for death against him, after much shame from the absurdities by which he was exposed.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:7">
+<p>But let this be spoken to us as a side-matter by the way; but should a fitting time come, the account will take up for us at leisure the ends and the reversals of the lives of the impious who most of all campaigned against us, both of Maximinus himself and of those around him.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>And when the winter against us had blown persistently into a sixth year, before this, the mine of porphyry stone, which is called by name in the Thebaid where it is produced, had held the greatest multitude of those confessing piety, of whom three are lacking from the number, one hundred men together with women and tender children are sent to the governor of Palestine; and after these had confessed the God of all and Christ, Firmillianus, the governor sent as successor to Urban, as he was commanding by royal nod, caused the shackles of the left feet to be cut off for them with glowing cauteries, and again first the right eyes to be cut out for the men and maidens with swords, and then to be completely seared to their roots by fire through cauteries; and afterwards they deliver them to the mines according to the province to be wretched for the sake of toil and suffering.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>But it was not enough, therefore, to receive those who had suffered such things with eyes, but also those Palestinians who had been condemned to combat in boxing, having been denounced a little before, since they endured neither the rations from the royal treasury nor indeed the exercises appropriate to boxing.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Now those being denounced were not only appearing before the deputies, but having stood before Maximinus himself for this very reason, having shown the most noble steadfastness of confession through endurance of hunger and patience of scourges, they suffered things similar to those who were denounced, with other confessors of Caesarea itself having been added to them.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Others, having captured them by the feet during the assembly of the divine readings in the city of the Gazans, some endured the same sufferings as these both regarding the feet and the eyes, and others even greater, were tried by most terrible tortures regarding the sides.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Of whom one, a woman in body but a man in mind, not bearing the threat of fornication, having spoken some word against the tyrant, as if the authority had been entrusted to such cruel judges, she is first scourged, and then having become suspended upon the wood, her sides are violated.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>But as they who were appointed to this woman brought on the tortures continuously and violently by order of the judge, over those fighters for liberty who were celebrated among the Greeks, not bearing the pitiless and raw and inhuman nature of the things being done, another woman similarly to the former having raised again the goal of virginity, while her body indeed seemed very humble and her appearance contemptible, yet having within her otherwise a strong soul and a reason greater than the body, cried out from the midst of the crowd to the judge, "And until when do you thus rawly torture my sister?"; and he, being incited more bitterly, immediately orders the woman to be seized.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Then she is dragged into the middle, and having inscribed the venerable name of the Savior, she first refused to sacrifice it with words; and as she did not be persuaded, she was dragged by force toward the altar. But the sister, acting for herself and possessing the eagerness of the former, stands firm, and with a bold foot she strikes the altar, and overturns the pyre together with those lying upon it.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>On account of which the judge, his anger sharpened like the nature of a wild beast, first inflicts upon her so many lacerations against the sides as no one ever before had suffered, desiring only to tear rawly the flesh of her body. And as he was already taking the fullness of madness, having bound both, this woman together with her sister who had been called forward, he sentences them to death through fire. Of these, the former was said to be of the land of the Gazans, but the other is to be understood to have come from Caesarea, she whose name Valentina is known to many.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>How may I pass over in a worthy manner the martyrdom concerning this, which the thrice-blessed Paul deemed her worthy of, having been judged to death by one decision at the same hour as these, and regarding the completion, he cuts off his own [member], having cast against it that which was not yet about to be given to him for a short space of hours;</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>He, having attained this, with a bright and noble voice first prayed to God on behalf of his compatriots for reconciliations, desiring that liberty might quickly be granted to them; then he deemed himself worthy of access to God through Christ on behalf of the Jews; then he proceeded further in word, praying for the same things for the Samaritans, and he exhorted those of the nations who were in error and ignorance of God to come to full knowledge and to receive true piety, not leaving the people of all kinds standing around then neglected.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>With all these, oh the great and unspeakable patience, and also on behalf of the judge who had preferred death for him, and of the rulers over all, and even of the one who was not yet cutting off his head, he exhorted them, to the hearing of that man and of all those present, that they should by no means become partners in number in the sin committed against him, as the God of all was needed.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Having prayed for these and such things with a loud voice, and not at all lamenting as one being unjustly put to death, but drawing them to pity and tears, in which way having shaped himself according to the law and having surrendered his naked neck to the chopping of the sword, he was adorned with divine martyrdom, on the twenty-fifth day of the month Panemos, which one would say is eight days before the Kalends of August. And as for this man, he had such an end.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:8">
+<p>Not a long time having elapsed, again from the land of the Egyptians, the wonderful athletes of the confession in Christ, thirty towards a hundred, by order of Maximinus, having undergone the same misfortunes to their eyes and feet in Egypt as the former ones, are sent—some to the known mines in Palestine, and some to those condemned in Cilicia.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Now, after the [authority] had been crowned with the deeds of so many magnificent martyrs of Christ, and as if by their sacred blood the fire of the persecution had been extinguished, and since release and liberty had already been granted to those being labored in the mines there in Thebaid because of Christ, and we were about to breathe a little air from the clear [sky], I do not know how, from some agitation, the authority to persecute against Christians was again seized from the beginning.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Now, Maximinus again rashly sends letters everywhere against us according to each province; and the governors and also he who had been appointed to rule the camps, by proclamations and letters and public decrees, were urging the accountants in all the cities, together with the strategists and the tabularii, to bring the royal command to its conclusion, ordering that they should rebuild the fallen idols with all haste, and that all men generally, together with women and servants and their own subordinate children, should sacrifice and pour libations, and that they should take care to taste the sacrifices of those who were present precisely, and that the things bought in the market should be sprinkled with the libations from the sacrifices, and furthermore that basins should be arranged at the baths, so that those being cleansed in these might be polluted with the most foul sacrifices.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>While these things were thus being fulfilled, and since the majority of our people from the beginning were constrained by anxiety, as is likely, and were blaming the absurdity of the things happening as already excessive (for these things appeared to be burdensome and oppressive even to them), and since a great winter had fallen upon all people everywhere, again the divine power of our Savior breathed so much courage into its athletes that they did not fear the threat of being trampled by so many, nor were they deterred by anyone pulling them back.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Therefore, three of the faithful, having come together, cried out to the ruler who was sacrificing to the idols, urging him to cease from the error; for there does not exist any other than the God who is the maker and creator of all things. When they were asked who they were, they boldly confessed that they were Christians.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Upon which Firmillianus, being more quickly provoked, without tormenting them with tortures, delivers them to capital punishment. Of these, one was the elder, named Antoninus, and the other was called Zebinas, originating from Eleutheropolis, and Germanus was the name of the third. On the thirteenth day of the month of Dios, according to the November dates and those corresponding to them, this was done.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>And there happens to be a fellow-traveler with them on the same day, a certain woman named Ennathas from Scythopolis, she herself being adorned with a crown; not having acted in the same way as they did, but having been dragged by force and brought before the judge.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Therefore, after lashings and terrible outrages, which he brought upon her, and even without the opinion of the superior authority, one of the chiliarchs stationed in the vicinity dared—a man named Maxus, a man worse than his name suggests, vile in all other things but excessively strong in character, and truly formidable in every way and notorious among all who knew him—this man, having stripped her of all her modesty, so that she was covered only from her loins to her feet and had the rest of her body naked, having led her in a circle around the entire city of Caesarea, she was dragged by ropes through all the marketplaces and beaten, which he made a matter of great importance.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>And indeed after so many things, since she showed a most courageous steadfastness even upon the gubernatorial tribunals, the judge delivers her alive to the fire, he who, having added the inhuman cruelty against the pious beyond the laws of nature, did not even respect burial, fearing to envy the bodies of the holy men with lifeless things.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>And therefore he commands that the dead be guarded carefully by night and by day in the open air as food for wild beasts. And it was possible to see over many days not a small number of men serving this beastly and barbarian design. But they watched, as if for some purpose worthy of diligence, lest the dead be stolen; meanwhile wild beasts and dogs, and the flesh-eating birds, tore the mortal limbs here and there.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>And indeed the entire city in a circle was strewn with human entrails and bones, so that nothing more terrible nor more gruesome ever appeared, not even to those who previously held us in hatred, than the misfortune of those upon whom these things were practiced, as they were destroyed by their own and by the common outrage of nature.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>For it lay nearest the gates, a spectacle greater than any word or tragic account, not being consumed in one place, but the human flesh being scattered throughout every place. Indeed, some have said to have seen limbs and all the flesh, and certain parts of entrails, inside the gates.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>Upon which, while the most numerous days were being completed, something such as this and paradoxical happens. The sky was clear and the air bright, and the state of the surrounding atmosphere was most serene. Then suddenly, from the columns in the city, those which overlooked the public porticoes, the majority were dripping drops in a manner like tears; and the marketplaces and the streets, without any drizzle having been produced from the air, I do not know from where, being sprinkled with water, were becoming moist, as if the earth were immediately to be pierced through to weep for all with an unspeakable word, not bearing the impiety of the things then practiced, in order to prove that the stones and the lifeless matter, unlike nature which is unbending and unsympathetic humans, should lament for the things that had happened.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:9">
+<p>I well know that the statement might seem to those after us to be perhaps nonsense and a myth, but it is not so, as the time itself attested the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:10">
+<p>Upon the arrival of the month of Apellaios on the twenty-fourth, which one might say was nineteen days before the Kalends of January, again some of those from Egypt, having been caught while being interrogated by those stationed at the gates (these had set out for the sake of the healing of those confessing in Cilicia), some, having been served by the same [officials] as they happened to encounter, accepted a sentence, becoming deprived of eyes and feet; but three of them in Ascalon, where they were detained, having displayed a marvelous exhibition of courage, departed with a different end of martyrdom: one of them, named Ares, having been delivered to fire, and the others, Promos and Elias being their names, having their heads cut off.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:10">
+<p>On the first and tenth day of the month of Audynaios, which would be three days before the Ides of January, in the same Caesarea, Peter the ascetic, who is also called Apselemos, from the village of Anea within the borders of Eleutheropolis, through fire, like purest gold, has proven the trial of the noble thought of faith in Christ the God, while ten thousand were flattering both the judge and those around him, so that he might pity him and take care of his own youth and prime, but he overlooking this, preferred the hope in the God of all above all things and his own life.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:10">
+<p>To this man, Asklepios, a certain bishop appearing to be according to the error concerning Marcion, out of zeal, as he thought, of piety, but certainly not that according to knowledge, yet nevertheless on one [day], and on the same pyre, he had joined him in life. But these things belong to this [matter].</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>The time now calls for the recounting of the great and renowned theater of those who were completed around the tripod, a name to me being Pamphilus; twelve were they all, having been graced with some prophetic or even apostolic charisma and number.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Of these, Pamphilus alone happened to be the foremost and adorned with the honor of the elder according to Caesarea, a man who throughout his entire life excelled in every virtue, by the renunciation and contempt of life, by the fellowship of his substance toward those in need, by the insignificance of worldly hopes, by a philosophical way of life and discipline; but most of all he excelled among all those with us by the most genuine zeal concerning divine things, by an untiring diligence concerning the things he had purposed, and by the benefit to those who were appropriate and all those approaching him;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>the remaining achievements of his virtue, being of a longer narration, we have already previously handed over in three separate memoranda of the writing of the account of his life. But since we have sent those who are eager for honor to know those things, let us now hold to the sequence according to the martyrs.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Second after Pamphilus he comes to the contest, honored by a priestly dignity, Oualles, a deacon of those from Aelia, in appearance a most grave elder, if indeed anyone else was as knowledgeable of the divine scriptures; for he had implanted so many memories of them within himself as not to need the encounter from letters, so that if ever he should take up a writing, he might recall whatever passages.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Third, the most fervent and living in spirit, Paul from the city of Jamniton was recognized among them, who before the martyrdom had completed the contest of confession through the endurance of cauteries. For these, while they were spending a total time of two years upon the scaffold, the occasion of the martyrdom becomes the arrival of Egyptian brothers again, who were completed together with them.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>These, having sent forward the confessors in Cilicia as far as the mines there, were returning to their homes; likewise they themselves, at the entrances of the gates according to Caesarea, having been asked by certain guards—who were barbarians—who they were and from where they were arriving (this was their manner), and having hidden nothing of the truth, they related how they had been caught in the act as criminals; five were these.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>And these, having been brought before the tyrant, and having spoken boldly even before him, were immediately cast into prison; but on the sixteenth day of the month of Peritios according to the Romans (the fourteenth day before the Kalends), by command, they themselves were brought together with those who had been made known to the judge around Pamphilus.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>He, first, took a trial of the unconquerable resistance of the Egyptians by various forms of torture, and by the inventions of strange and diverse machines. Having subjected all these to these contests, he asked the leader of them first who he might be, then, instead of the master's name, having heard something prophetic—and this happened among them because, if it happened that the names given to them from their fathers had been changed for themselves, you would have heard them inscribed as Elias and Jeremiah and Isaiah and Samuel and Daniel, and the one in secret being shown to be a genuine Jew and sincerely of the Israel of God not only by works, but by voices explicitly uttered—having heard such a name from the martyr, Firmillianus, not however perceiving the power of the word, asked second what his fatherland might be.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>But he, letting out a second voice consistent with the first, said his own fatherland to be Jerusalem, thinking of that one about which it has been said to Paul "but the upper Jerusalem is free, which is our mother" and "you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>And while he thought of this one, the other, casting his mind upon the earth and ground, inquired precisely what this might be and in what land it lay, then he applied tortures, so that he might confess the truth; but he, being subsequently twisted in the two hands, and being disjointed in the feet by certain strange engines, refused to speak the truth.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Then, being asked again many times who he might be and in what place the city he was indicating lay, he said this fatherland to be of the God-fearing alone; for he said that it does not belong to others than these alone, but lies toward the easts and toward the rising sun.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>The one, on the other hand, through these things according to his own mind was philosophizing, in no way making a turning toward those who were torturing him in a circle, and appearing not even to groan from the painful things, as if he were incorporeal and without body. The other, being perplexed, was agitated, thinking that a city of Christians must be situated somewhere entirely hostile and warring against the Romans, and he was searching for this one much, and examining the indicated region toward the easts.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>But as he had scourged the youth further with the whip and had punished him with all kinds of tortures, he recognized that the steadiness of the things previously spoken by him was unchangeable, and he brought forth the capital vote against him for death. Thus, he encountered such a drama concerning this one. And having exercised the others in similar contests, he applied the same method.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Then, having become exhausted, and having discerned that he was punishing the men in vain, having had his fill of desires, he departed toward those around Pamphilus; and having been taught as he already had previously that they had shown through tortures their unchangeable readiness on behalf of the faith, having asked whether they would still even now obey, and having received from each one alone only the last voice of their confession according to the martyrdom, he brought the same punishment upon them as upon the former ones.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>When these had been brought to the end of this, a portion of the domestic service of Pamphilus being present, such as had been associated with the upbringing and education of so great a man in a genuine way, as he knew the vote concerning the master, he cries out from the midst of the crowd, claiming that the bodies ought to be delivered to the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>But he, who was not a man but a beast, and if anything, wilder than a beast, neither granting forgiveness to the youth of that age, having learned only as he asked that he was a confessing Christian, as if having been wounded by some arrow, having felt the anger, he commands the torturers to use all their power against him.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>But as he was being commanded to sacrifice and was shaking his head, he no longer ordered that he be tortured as if he were the flesh of a human being, but rather as if he were stones or wood or any other inanimate things, commanding that he be tortured incessantly down to his bones and to the depths and recesses of his viscera. When he recognized that this was becoming a long and vain attempt, because the body, being worn down by the tortures, was voiceless and insensitive, and far from small and entirely inanimate.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Having possessed this inhuman and pitiless nature, he immediately declares that he should be delivered to a great fire. And this man, having gone last to the contest before the completion of the master according to the flesh, anticipated the release from the body, while those who had been striving for the former ones were still in distress.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Now it was a sight to see Porphyrius, having conquered every struggle with a priestly disposition, his body bruised but his face bright, walking toward death after so many things with a courageous spirit and pride, and as if truly full of the divine spirit, being clothed in his philosopher's attire only in a loose and careless manner around him, commanding and distributing to his acquaintances with a sober mind concerning the things he wished, maintaining his face still bright upon himself, but even when the pyre had been lit outside in a circle around him from a distance, snatching the flame with his mouth from here and there, persisting in silence most nobly until the last breath, and after one breath, which he drew in and immediately expelled from the flame, calling out the Son of God, Jesus, as his helper. Such was the contest of Porphyrius.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Seleukos, a certain confessor from the military, having become a messenger to Pamphilus concerning the completion of Porphyrius, is deemed worthy of a lot among those with them as a servant of such a great announcement. For immediately after announcing the end of Porphyrius and having greeted one of the martyrs with a kiss, certain soldiers seize him and lead him to the governor. And he, as if bringing him to be a fellow-traveler with the former on the journey into the heavens, immediately orders him to be punished by capital penalty.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>This man was indeed from the land of the Cappadocians, and among the military he was of the chosen youth, and had attained no small honor in the Roman ranks; for he was such both in age and in strength of body, and in stature and in power; he surpassed his fellow-soldiers by the greatest amount, so that even his countenance was renowned to all, and his entire form was admirable, because of his stature and beauty.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>In the beginnings of the persecution, indeed, having excelled those who were led away for the confession by his endurance under scourges, after his release from the military he established himself as a zealot of those practicing piety, as an overseer and as a helper of desert orphans and destitute widows, and of those cast aside in poverty and sickness, acting in the manner of a father and guardian; whence it is fitting that he was deemed worthy of the paradoxical calling according to the martyrdom, since God rejoices more in such people than in sacrifices by smoke and blood.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>This athlete was the tenth among those who were completed in one and the same day, on which, as it seems, the gate having been worthily opened for the man because of the greatest martyrdom to Pamphilus, the passage of the entrance into the kingdom of the heavens became fortunate for him together with others.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Theodulus followed in the footsteps of Seleukos, a certain venerable and pious elder, who happened to be of the governor's household, and was honored by Firmillianus more than all those in the house; this on account of his age, and because he stood as a father to the third generation, and also because he preserved toward them goodwill and most faithful conscience; having acted similarly to Seleukos, and having been brought before the master, and having provoked him more than before, he accepted the same saving martyrdom of suffering, having been delivered to a cross.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>After these things, with one still remaining, who would complete the number of the mentioned martyrs to twelve, Julian arrived, completing this, having come from abroad; and not yet having entered into the city, as soon as he had learned from the road and having rushed to the sight of the martyrs, when he saw the tents of the saints upon the ground, having become full of joy, having entwined himself around each one, he embraced them all.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>While he was doing this, the ministers of the killings, having seized him again, bring him before Firmillian. And he, having inflicted upon him a long torture, delivers also this one to the fire. Thus then Julian, leaping and jumping about, with a loud voice giving over-thanks to the Lord who had deemed him worthy of such things, was deemed worthy of the crown of the martyrs.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Now this man was in his flesh of Cappadocian descent, but in his manner most pious and most faithful and most genuine, and zealous in all other things, and the Holy Spirit was breathing in him. Such was the company of the journey of those who were deemed worthy to enter upon the martyrdom together with Pamphilus.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>For four days after these things and for so many nights, by the order of the impious governor, the sacred and truly holy bodies were kept for food for the flesh-eaters. But as nothing happened to them paradoxically, neither beast, nor bird, nor dog approached them, they were again received unharmed by the economy of the providence of God, and having obtained the appropriate burial, they were delivered to the burial to which they were accustomed.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>While still the movement concerning these was being spoken of by everyone from mouth to mouth, Adrian and Eubulus, arriving at Caesarea from a country so called Magganaea like the other confessors, were being examined at the gate through which they had come for the cause. Then, having confessed the truth, they are brought before Firmillian. And he, as he was, again having put nothing aside, after most numerous tortures which he had applied to them upon their sides, condemns them to be eaten by beasts.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>Now between two days having passed, Adrian on the fifth of Dustros, three days before the Nones of March, on the day of the birthday of Tyche as is reckoned at Caesarea, having been thrown to a lion and after this having been slaughtered by the sword, was completed; but Eubulus on another middle day, on the Nones of March themselves, which would have been the seventh of Dustros, after the judge had greatly enticed him, that by sacrificing he might obtain the freedom reckoned among them, having preferred the illustrious death for piety over the temporary life, having become similarly to the former a victim after the beasts, he sealed the contests of the martyrs at Caesarea as the last.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:11">
+<p>It is further worthy to remember here in the discourse how, not long after, the impious rulers became tyrants to themselves by the heavenly providence. For he who had committed so many things against the martyrs of Christ, Firmillianus himself, having remained last among the others, turns his life by the punishment of the sword. And such were the martyrdoms completed at Caesarea throughout all the times of the persecution.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:12">
+<p>As for those things which happened to be completed during the middle time against the leaders of the churches, how, instead of being shepherds of the rational sheep of Christ, whom they did not lead piously, the divine justice, having judged them worthy of these things, appointed them as caretakers of the irrational camel and of an animal most crooked by the nature of the body, just as she condemned them to be attendants in the stable of royal horses; and as for those things concerning the sacred vessels, the ecclesiastical treasures, which they themselves had extracted through insolence, insults, and tortures from the royal procurators and rulers according to the times; and the ambitions of the many over these things, and the unjudged and unlawful ordinations, and the schisms among the confessors themselves, and as many as those who were newly seditious devised with diligence against the remains of the church, making newer things more new, and greedily rubbing against the misfortunes of the persecution and piling evils upon evils—all these things, I think, it is right for me to pass over, judging them alien to myself, while avoiding and escaping, as it has been said to me at the beginning, the narrative concerning these things; but as for as many things as are venerable and well-spoken according to the sacred word, and if there be any virtue and praise, to speak and write these and provide them to faithful hearings, I consider this most appropriate to the history of the wonderful martyrs. And with the peace that will appear to us from heaven after this, I think I shall adorn the description of the whole discourse.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<head>13.1</head>
+<p>The seventh year of the contest against us was spent, and in a way there was a calming of the peace of those of us who had taken up the struggle, but having come to an eighth year, because a not small multitude of confessors had gathered around the copper mines in Palestine, and were using great boldness, as if turning houses into churches, the governor of the province, being a certain formidable and wicked man, and as if he himself had devised the things done against the martyrs, having visited there and having learned of the conduct of those there, wrote to the king, as it seemed, for the purpose of slander.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>Then, the one appointed over the mines, having separated the multitude of confessors as if by a royal signal, commanded some to dwell in Cyprus and others in Lebanon, and scattering others in other regions throughout Palestine, he ordered them all to toil at various works for certain people.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>Then, having selected four of them who seemed most prominent as leaders, he sent them to the one in charge of the armies there; they were Phelus and Neilos, bishops of Egyptians, and another presbyter, and over these Patermothius, who was most well-known to all because of his zeal for everyone; whom the camp commander, having asked for a denial of piety and not succeeding, delivered to completion through fire.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>Others again happened to obtain their own land to dwell in there, those of the confessors who, either through old age or through ulcers, or other weaknesses of the bodies, had been released from the service in the works, whom Silvanus, the bishop of the Gazans, was leading, carrying a pious thing and a genuine example of Christianity.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>This man, so to speak, from the first day of the persecution and throughout the whole time having excelled in various contests of confession, was preserved until that time, so that he might become the final seal of the whole contest in Palestine.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>To this man also more of those from Egypt were joined, among whom was also John, who in the virtue concerning memory surpassed all those among us. For he had been deprived of his sight previously; however, even though he excelled in confessions, likewise to the others having his foot destroyed by cauteries, according to his non-functioning vision he had taken the same cautery of the fire, while the executioners were intensifying the raw and inhumanity of the method, being pitiless and unsympathetic.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>Being therefore of such character and of a philosophical life, what would anyone marvel at, not so much as his appearing paradoxical, but as that virtue in memory, by which all the books of the divine scriptures were inscribed not on stone tablets, as the divine apostle says, nor even on skins of animals or papers, being destroyed by moths and time, but on tablets as it were of fleshly hearts, with a lucid soul and the purest eye of the mind, so as to utter, whenever he wished, through the mouth as from some treasury of words, now a legal and prophetic scripture, and now a historical and evangelical one, and at another time an apostolic one.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>I myself confess to have been once struck with amazement, first having seen the man standing in the midst of a considerable multitude of the church and explaining certain parts of the divine scripture. For as long as it was possible for me to listen only to his voice, I thought he was reading, as is the custom in assemblies; but when having come closest I perceived what was being done, that while all the others were standing around in a circle with healthy eyes, this man alone was using those of the mind, and speaking as if some prophet, surpassing by far those who were strong in body, and not at all failing to glorify God and to marvel at what he was able to do, it seemed clear and certain to me to see from his works that indeed the man who is truly human is not he who is counted as such in the apparent body, but he who is so according to soul and mind, who, even with the body having been maimed, demonstrated a virtue greater than his own power.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>For as for those who were spending their time in the place that had been designated, performing both the customary fasts and prayers and the remaining exercises, God himself deemed them worthy to attain the saving perfection, extending his right hand to them; but the enemy foe, because they were arming themselves against him most leisurely through prayers toward God, was no longer able to carry away, kill, and remove from the earth as he had thought they were disturbing him;</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>and God permitted him to do even this while he was attempting it, so that both he himself might not work wickedness according to his own will and those of the manifold contests might already at some point receive the prizes. Therefore, lacking by the number of one, forty were beheaded in a single day by the signal of the most arrogant Maximinus.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>These, then, are the martyrdoms that were concluded in Palestine over a total of eight years; and such was the persecution in our region, having begun from the removal of the churches, and having progressed greatly in the uprisings during the times of the governors, in which a countless multitude of martyrs who had contested for piety, their contests being manifold and diverse, stood throughout every province, including those from Libya and throughout all Egypt, Syria, and those from the east and in a circle reaching as far as the Illyrian climate.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>For indeed those beyond the ones mentioned—all Italy and Sicily, Gaul, and whatever is toward the setting sun, namely Spain, Mauritania, and Africa—having endured the war during the first two total years of the persecution, were most quickly deemed worthy of both the oversight of God and of peace, the care of heavenly providence being exercised for the simplicity and faith of the men.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>Therefore, that which has not even been recorded in the former times of the Roman rule, this now for the first time has happened in our region beyond all expectation; for the territories of the empire are divided in two during the persecution in our region, and the brothers dwelling in the one part already mentioned enjoy peace, while those in the other part of the inhabited world endured ten thousand upon ten thousand contests.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2018.tlg003.kit-eng1:13">
+<p>But when the divine grace had shown itself favorable and merciful toward the oversight of our region, then it happened that the governors of our region themselves, through whom long ago the wars of our region were being activated, changing to a most paradoxical opinion, saw a recantation, extinguishing the fire in our region by beneficial letters concerning us and benevolent decrees; the recantation is indeed to be inscribed.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

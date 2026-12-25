@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>23 works (development)</title>
+<author>Origen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2042.tlg075.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 382,993 source words in 1,661 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="382993"/><measure type="passages" quantity="1661"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Origenis Opera Omnia</title>
+       <editor>Charles de La Rue</editor>
+       <editor>Charles Vincent de La Rue</editor>
+       <author ref="urn:cts:greekLit:tlg2042">Origen</author>
+       <imprint>
+        <publisher>J. P. Migne</publisher>
+        <pubPlace>Paris</pubPlace>
+        <date>1857</date>
+       </imprint>
+       <biblScope unit="volume">7</biblScope>
+      </monogr>
+        <series>
+          <title level="s" xml:lang="lat">Patrologiae cursus completus (series
+          Graeca)</title>
+         <biblScope unit="volume">17</biblScope>
+        </series>
+      <ref target="https://archive.org/details/patrologiae_cursus_completus_gr_vol_017/page/n83/mode/2up">The Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2042.tlg075.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2042.tlg075.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 7b065c76fda7d7daf958a8b24783c9fef970e9bf69ff2dcc41bd40448636777f, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern n="paragraph" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl> 
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dee6e2f85de2fb6f, chunks f2a4ac34bdaa379d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div n="urn:cts:greekLit:tlg2042.tlg075.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<head>FROM THE EXEGESES OF ORIGEN ON THE PROVERBS OF SOLOMON.</head>
+<p>A proverb is a hidden word signified through another that is manifest.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>For this reason he reigned in Israel, the one who knew wisdom and instruction; wisdom is spiritual knowledge, containing discourses concerning God, and incorporeal things, and judgment, and providence, the contemplation revealing the ethical and physical and theological. Or wisdom is the knowledge of bodies and incorporeal things, and of the judgment and providence contemplated in this; instruction is moderation of passion, regarding the passive or irrational part of the soul being contemplated; and someone having extended himself in theologizing, knew wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>That is to say, for the criterion to be straight and undistorted; for if someone were unskillful in righteousness, he would not resolve disputes correctly; for neither did Solomon judge correctly regarding the harlots, not preserving the words of the just with precision; but we judge correctly and undistortedly, if indeed we are persuaded by virtue, and recognize wickedness. And there are three criteria in us: sensation, reason, and mind; and sensation is of the sensible things; and reason is of the utterances and the thoughts; and the mind is the contemplation of the intelligible things.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Just as through the sensations the mind applies itself to the sensible things, so also through the virtues it oversees the intelligible things, which is why the wise Solomon teaches us that he holds a reason beyond sensation.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Those who acquire wickedness, by being evil, nullify wisdom; and not having the fear that makes the beginning of sensation, they are insensitive and nullify wisdom; how? By not practicing nor striving; for everyone who practices vile things hates the light; but he is not dishonored according to his own nature, but according to the ignorance of those; but the pious choose instruction, so that having purified the soul, they may receive the wisdom not entering into a soul poorly constructed; but those not having the fear of God, which makes the beginning of sensation, are insensitive to wisdom and instruction, and nullify both; as those who do not accept the Old [Testament], and slander the Demiurge as crude.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Just as the crown and the neck indicate here the mind, so indeed the wreath and the helmet here signify knowledge; for this is the habit of the Holy Spirit, that it has named God and his angels, and the mind, and virtue, and knowledge, and ignorance, and wickedness, and the devil himself and his angels, by many names; and it does not place the names simply, as some think; they are marks of different operations; of God operating for us through the angels, and of us in him, and of demons toward us.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>These are joint-heirs with those who oppose them, those who partake of the same wickedness as they; and it is a common thing, not the thing of the one God; but see a wicked harmony and destruction.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>A net is eternal punishment, and a manifold penalty brought upon the impure souls by the righteous judge, to the destruction of those who poorly develop their wings; and we humans are winged, if we wish to have the power to unfold them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Now he calls an exodus the soul having gone out from wickedness and ignorance; and such is the exodus of the sons of Israel, that which occurred after the genesis from the judgment of God and instruction; and he calls the same soul a broad way; for "Widen," he says, "your mouth, and I will fill it," and "be widened, he says, you also," in the letter to the Corinthians by Paul; and by the soul going out thus, wisdom is praised; and in a land being widened through the virtues, it leads boldness. And by the highest walls of it, he speaks of the highest apatheia; since those who love the law build for themselves a wall; above which wall David also prays, saying: "Let the walls of Jerusalem be built," that is, the fallen things of such a soul, certainly from the pretext of the Lord.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>How then does Solomon say beforehand: "And he who rejoices at the ruin of another shall not be acquitted"? Or perhaps wisdom rejoices thus, as she rejoiced at the ruin of Matthew the tax collector, and at the ruin of the robber believing in Christ? For in the case of the former, wisdom ruined the robber; and in the case of the latter, she ruined the tax collector.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Siege is ethical instruction, destroying the soul that has been badly built up by means of the siege of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>Just as infants are between the righteous and the unrighteous, so also all human beings are between angels and demons, being neither demons nor becoming angels, until the consummation of the age; "they were doing wrong to infants," he said, concerning whom Christ spoke: "Do not cause one of these little ones to stumble."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:1">
+<p>The apathes person rests without fear from every evil thought, and after a short time will dwell in the kingdom of God; as one having heard and kept his commandments, because he hoped in him.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:2">
+<p>Thus the one who performs the commandment of God hides it, or the one who does not perform it out of vainglory; whence also the demons are said to snatch us away from not permitting us to perform it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:2">
+<p>Then you will understand how the fear of the Lord is the beginning of wisdom, and how it becomes a proxy for the knowledge of God, when you exist attached to it in faith and longing; but wisdom and understanding must pre-exist, in order that one may be able to understand the fear of the Lord; let us bring these things to those who despise wisdom and understanding; and to those wishing to flee from fearing God, as if it were an easy thing.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:2">
+<p>For if Christ does not rescue us, we shall travel the evil way as if it were good; for indeed they say all things are holy that are faithful; but they are not; and the devil is nothing faithful, instead of being worthy of faith; for now he speaks of the devil as a man, as in the Gospels: "if a wicked man sowed the tares"; and it resembles the greatest plot, to happen by an evil will, and by deceitful and treacherous and wicked men.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:2">
+<p>If the wicked will, having been crushed or rather darkened, is a movement of the mind, how did this leave behind the instruction of youth? And how also did it forget the divine covenant? For he speaks to us concerning the wicked will as if it were a rational living being. Or now he calls the devil a wicked will; for this one plotted wickedly, having said: "Above the stars I will set my throne, and I shall be like the Most High"; and he forgot the divine knowledge, having abandoned the instruction of youth; which youth denotes his former state, according to which he was also desirable. For if he is able to associate with the young where there is much difficulty, when it is not present; he is much more useful to an elder.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:2">
+<p>Those who are overtaken by years of life, through the works of the coming everlasting life, these overtake the straight paths of the undisturbed and undistracted life; they are not overtaken by his pitfalls into the paths of the straight everlasting life. For the Lord loves those pursuing righteousness, and the will of the evil one shall not overtake them; but they do not overtake the straight paths of life; nor shall those who have trusted in the devil turn back into the kingdom of God.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>This one forgets the law, the one not living lawfully; but this one remembers the law, the one living according to it; and this one keeps the words of God, the one not only doing them, but also counseling others. But this one destroys them, the one not willing to practice them, and hindering others; for the hearers of the law shall not be justified.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Healing is the health from virtue for your citizenship; and the grace and care of God are for your thoughts and deliberations; when the powers of the soul, that is, the virtues, encounter care, all my bones will say the thing that has conquered: "Lord, Lord, who is like you?" For the remembering power of the soul, encountering care, will in any case say: "I remembered God and was gladdened." Similarly also the optic [power] will say: "I perceived your works, and I was astonished." Likewise also the desiring [power]: "Lord, before you is all my desire"; and the logical [power] will also say: "I pondered days of old." According to these things it will happen also with the other powers.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>That is to say, for those willing, let there be nothing difficult, just as the desire for money; a pure mind approaches wisdom, since it knows the good; but the impure one will be distanced from it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Adam is forbidden from partaking of this tree after the transgression; since the tree of life is planted from fruits of righteousness; and the tree of life is the wisdom of God; but every lawless person has been rightly forbidden to touch this tree.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>God by wisdom also founded the earth; and through his perception abysses were burst open, and the clouds poured out dew; therefore, what is called here earth, holy Paul named breadth; and those called here heavens, that one in the letter to the Ephesians calls height; and the things called figuratively abysses, he names depth; the clouds that have been suspended, he calls length; all these however are symbols of logical natures, being divided into worlds and body according to the proportion of their state; this is fitting also now for the Son of God; but also the faithful soul is an earth bearing fruit a hundredfold; and this one is wise from the purity, which is wisdom, God founding it upon it; for he establishes for it the assembly of teaching, and making a fixation from wisdom; and always progressing, it works out a heaven, a most pure creation, a dwelling place both of angels and of the noetic essences, having received the perception of the being, and understanding the precision of things, as it were the manifoldness of the judgments of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Against wisdom alone the demons are unable to cast thoughts into the heart of the one who has been made wise, not being permitted; for the mind, opposing the contemplations of wisdom, becomes unacceptable to impure thoughts. — A pure mind approaches wisdom, since it knows the good; but the impure one will be distanced from it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>A stumbling block of logical nature is an impure thought, or false knowledge; but he who is ordered by the will of God does not stumble in these things.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Neither an assault, he says, of evil thoughts shall frighten the one who has become wise, nor shall the impious coming from without destroy his power, wishing to desolate the things that are by nature beautiful; for no one will be able to seize that which is inexhaustible; and yet, what is more arrogant in the impious? But he says also that you shall be surrounded by the every-kind-of-beast, being gentle and forbearing, while the Lord is with you; from this we learn that almsgiving removes terrible phantasms occurring to us by night, or even contemplatively; and not only this, but it also removes for those who think thus the evil accusations in the transition, and the harmful punishments in the judgment; and the same thing are done by gentleness and lack of anger, and long-suffering, and whatever is natured to suppress the agitated passion; since from the agitation of the passion the terrible phantasms are accustomed to come into being.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Do not refrain from doing good to the needy not only regarding edible things, but also regarding the knowledge of God and wisdom and commandments; and whatever is dear to God and pertaining to Him, do not refrain from doing good with it to the one who lacks it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>This hatred toward the neighbor works some evil, not only somatic, but also psychic. "Ignorance of the Lord is in the houses of the impious, but knowledge of God is in the souls of the righteous"; the ends of the righteous are blessed, when Christ distributes the rewards to each according to their works; but to the impious a curse and not a blessing.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>The extreme wickedness and that which has been raised to the end is called pride; and the Lord opposes himself to the unjust as righteousness; to the liars as truth; and to the proud as humility; therefore he is also dear to those who think humbly; for this is that which says, "He gives grace to the humble; but to the proud he opposes himself."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:3">
+<p>Heavenly glory shall be inherited by those who have both learned and taught the divine wisdom; but the impious have raised up for themselves dishonor before angels and men by Christ.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>By education he speaks of moral virtue; by notion, of divine knowledge; and a son of virtues is the one who is nourished by them, who does not act the things according to virtue for the sake of another, but because of virtue.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>"I give to you a good gift, the heavenly kingdom, if you do not abandon my law"; it is to be noted here that he calls the mind a good gift, because of the one who receives gifts in the lap unjustly, and is not prospered; for those are unjust gifts, he speaks of the things of the evil one, which the mind receiving, is not prospered in its ways.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>A crown of graces are the commandments of God, which provide the crown of the kingdom in return to those who do them; but a crown of luxury is the knowledge of God, which, shielding us, pushes away every passionate thought and every false knowledge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>These many ways lead to one way, that which says: "I am the way"; but he has spoken of many ways, the virtues which carry toward the knowledge of God. And the years of life of the one hearing through the prophets of the heavenly Father, and receiving through the only-begotten Son his words, shall be multiplied, so that he may be directed in the ways of the righteousness of life, so that he may be saved into the everlasting life.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>The place of this army is wickedness and false-named knowledge, and everything that is unacceptable to God; for the impious thoughts are enemies, killing souls.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>In his beloved the Lord gives sleep; but the impious are not his beloved; therefore the Lord does not give sleep to the impious; and from this it is also possible to show convincingly that demons are not by nature sleepers.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>Our virtues go before us, and they enlighten us in the present life, which, being a day toward the future one, is called night; until the day in which the sun of righteousness rises shall be established. Or instead, until they establish us in safety, they do not depart; for this is proper to day, to dissolve the darkness; which is also what Christ was saying: "He who walks in the day does not stumble"; on the contrary, the things of the impious; since therefore they neither knew nor understood, they wander in darkness; they stumble, but they do not have excuse as those stumbling through ignorance; for they worked the darkness for themselves; but see how virtue, even in darkness, made light; while wickedness, even in light, made darkness. Nor do the impious understand the manner in which they sin; nor do they know the cause, from where they stumble; but they do not even know this very thing, that they are transgressing; which is a mark of the ultimate wickedness.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>He calls the virtues springs, from which the living water of the divine utterances is born, which is the knowledge of Christ. For David says, "The springs of the waters appeared, and the foundations of the inhabited world were uncovered," clearly by the visitation of our Savior Jesus Christ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>"Your eyes," he said, "let them look straight," that is, those things pleasing to God alone, those which were made clear to us by the prophets concerning Christ alone and his disciples; and whatever may be spoken by someone belonging to Christ and only that.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:4">
+<p>This agrees with the [saying], "Unless the Lord builds the house, and guards the city"; that is, unless the Lord gives us strength to direct the steps toward him, we labor in vain, we who do not call upon him in supplication, but attempt in self-will.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>For they are spoken with seductive words, if they be obvious harlots, and the teachings of the heterodox, deceiving the hearts of the simple through fair speech; therefore the greatest safety is not to seize the beginning; for having seized, it is difficult to escape.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>Up to the hearing of them, it is good. But the fat signifies pleasure, from which impurity is born; and from that, the offspring, wickedness and ignorance; of which nothing more bitter is to be found among those who have come into being on the day of judgment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>From this we know that the spirited part prevails in the demons; for he says, "Unmerciful is the spirit, and sharp is their anger"; for they hunt for destruction those who obey them; for thus they honor those who honor them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>Through the wicked, the evil ones wear away the flesh of Christ, and consume the blood, having considered it common; for he says, "He who eats my flesh, and drinks my blood, has eternal life, and I will raise him up on the last day"; but he who unworthily eats the body and drinks the blood of the Lord, eats and drinks judgment to himself.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>There was a time when there was no evil, and there will be a time when there will not be; for the seeds of virtue are indelible; and this one also persuades me for a little while, and not having become completely in every evil, the rich man in Hades being judged for wickedness, and pitying his brothers; for the act of showing mercy happens to be the most beautiful seed of virtue.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>Knowledge is both a well and a spring; for to those who approach the virtues, it seems to be a deep well; but to those who are impassioned and pure, a spring; likewise the Savior was sitting by the spring, it was as if the sixth hour; but understand the spring to be the divine knowledge, and not the well of water; and just as the spring flows without toil, that is, the running water for those who thirst, so the well is with toil for those who wish to draw; and just as the spring is unceasing in its flowing, so the sensory scripture has its course, and it is easy for those who thirst to honor God; and just as the well provides toil for those drawing, so also the contemplative knowledge for those who wish through it to rectify the virtues, both of soul and body, to conceive the divine things, and to be made fit for the kingdom of the heavens.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>A woman here signifies the knowledge of God; and this was given to us from youth; which Solomon calls above the instruction of youth: "My son," he says, "let not a wicked counsel seize you" (speaking of the devil, as having counseled wickedly); the one having abandoned the instruction of youth, and having forgotten the divine covenant; and oblivion and erasure are a second acquisition of knowledge; just as disease is the last thing to health, and death a second thing to life; but also this regarding these things, that which is the same knowledge, it is called both mother and wife and sister; mother, because he who taught me has begotten me through it, as Paul through the Gospel to the Galatians; and wife, because being joined to me it gives birth to the virtues and right dogmas; if wisdom gives birth to prudence for a man; and sister, because both I and this have come from the one God and Father; for he says, "I have called wisdom your sister."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>Grace and friendship set free; but virtue and knowledge set free a rational soul; for grace and friendship are virtue and knowledge; if indeed the hind is from friendship, the fawn is born from the graces; therefore the hind is a symbol of contemplation; but the fawn, of apatheia; for the one is by nature from virtues; and the other is to be from knowledge. — The hind is a symbol of contemplation, of bodies and incorporeal things and the knowledge of God; but friendship, of the love toward God and the neighbor; and the fawn, of apatheia; and contemplation of the knowledge toward God is accustomed to come from psychic virtues; but love is by nature to come from wisdom; and apatheia, from the virtues of the body; and it exhorts us always to converse with such graces; and he who makes room for these as friends will not only converse with God, but will also become a co-dweller with him. — Virtue is proper to the rational nature, which is called friendship, and it brings into friendship with God those who follow it through the knowledge of God. — For in the friendship of virtue and that of knowledge, he who is carried along is among the many of those being benefited.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:5">
+<p>Some think this is spoken concerning external wisdom, toward which it is not good to linger because of the deceits in it; others interpret it concerning wickedness and the not being much toward it, thus: that it is impossible for a man to entirely abstain from evil thoughts; but it is possible not to linger in them, which he also calls embraces.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Everyone who guarantees the friend Christ, as righteousness and truth, hands over his own soul to the enemies, those accustomed to war against men, because of the friendship toward the Savior; for spiritual friendship is the knowledge of God, according to which also the saints become friends of God, as John the Baptist was a friend of the bridegroom, and so Moses and the apostles; for he says, "I no longer call you servants, but friends."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Do you see a struggle and sleeplessness? Sleep is the soul in action as sin; drowsiness is the first impure thought constituted in the soul; and further-drowsiness is the inclination toward worse things. Therefore, the law forbids sleep, but the Gospel forbids drowsiness; since the former cuts off sin in action, while the latter cuts off wickedness first constituted according to the mind. For it was said, he says, to the ancients, "You shall not kill"; but I say to you, "You shall not be angry."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>It is to be noted here that he calls the natural harmonious movement of the ant wisdom; for indeed the one who is wiser than the wise is called wiser. And how is it that it is not under a master, if all things are slaves of God? Or perhaps God is called master in two ways, as creator and as the one being known? Therefore Paul also writes: "Now having been set free from sin, and having been enslaved to God (evidently according to virtue and knowledge), you have your fruit unto holiness, and the end eternal life." But if the ant is a sharer of such an end and of knowledge, while being irrational, it is evident that it is also free from such slavery. Thus it is rightly said that the ant is not under a master, according to this mastery; but it is said again to be under mastery, under God, as under a creator.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Through the ant, Solomon seems to delineate for us the practical way; but through the bee, he signifies the contemplation of the things that have come to be and of the one who made them, toward which both the pure and the impure, and the wise and the senseless, are brought for the health of the soul; and it seems to me that the wax holds the account of those things; while the honey remaining in it is a symbol of their contemplation; and the wax will pass away; for he says, "The grass withers and the earth passes away"; but the honey will not pass away; nor will the words of our Savior Jesus Christ pass away; concerning which Solomon says: "Honeycomb of honey, beautiful words; and their sweetness, a healing of the soul"; and David says, "Sweeter than honey to my palate, your words are than honey to my mouth"; and the result of the labor of the virtues and of knowledge, he named labor; and kings and private persons, he speaks not of those having the diadem, or the poor in filth, but he calls kings those having the mind made wise toward God and strengthened by the virtues. This sleep is nature-made to happen only to a rational soul; for it signifies here even ignorance; from which the wakefulness makes one as a sparrow solitary upon a roof.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>It must be added here, lest perhaps through such movements of the body the opponents should perceive their own thoughts being turned within us; since we have believed God alone to be the knower of hearts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Everyone eating the flesh of Christ and drinking his blood acquires righteous blood; if a rational soul is deprived of this, it is said to die. For, he says, "the soul that sins, this one shall die"; but if there is righteous blood, there is clearly also unrighteous blood which those who eat the food given to the Ethiopian peoples, and are nourished by the bread of falsehood, gather within themselves; and those who sacrifice to alien gods consume their own righteous blood, while those who offer sacrifice for themselves to the only God destroy unrighteous blood; for it will follow in any case the corruption of the unrighteous blood; but this is now in any case nature-made to happen, whereas from the beginning it was not so; for the health of the children born with health from the beginning was not according to the corruption of disease.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Sowing falsehood among one another, he brings them into divisions and disputes; whether they are brothers having the grace of adoption, and being under the same father Christ; whom the witness of unrighteousness attempts to separate, casting disturbances and judgments among them; and the "burning," as I think, is added because of the passionate thoughts, igniting anger on one hand, toward wrath and hatred, and desire on the other toward shameful works; these thoughts also the holy Paul named as fiery darts of the evil one, wounding the soul, and working death.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>He commands to bring the mother, who is the wisdom that gives birth, indeed according to God; however, it would have been necessary for him to say the father; for this one is more suitable for the son to understand; but since it is not possible to know God before the contemplation of those things which have come into being, for this reason he commands to bring the mother and not the father; so that through the mother the son may see the father; for if she does not give birth, he does not see the light, which is the knowledge of him, God. For the command of the law is a lamp and a light; and perhaps the Old Testament is a lamp; for that was the lamp burning and shining; the New Testament is light; for "I am," he says, "the light of the world"; it is a conviction of the evil things, and an instruction of the good things; for through the law there is the knowledge of sin.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>For such is the pleasure of wickedness, as is that of a single loaf of bread.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>If he is sown by true knowledge, he will put away all false knowledge, he who previously stole, through a lack of knowledge, from the knowledge and wisdom having been made foolish by our Savior; and it is said that he will restore sevenfold, the praising of God seven times a day; and giving all the senses belonging to him to God, he will rescue himself from the punishments prepared for the devil and his angels.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:6">
+<p>Everyone who has participated in wickedness is an adulterer of the devil, the first one to sow wickedness, and who from the beginning became a murderer of men; and with him he procures destruction for his own soul.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>Wisdom is our sister, because the Father who made the incorporeal nature also made this one; and here he speaks of wisdom not as the Son of God, but as the contemplation of bodies and incorporeals, and the judgment and providence residing in it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>Now he calls the flesh of man a window; for through this the evil one works deceits upon men, those wishing to travel the broad road and spacious, and leading toward destruction; here, however, it must be observed what Solomon says concerning wickedness; that it is not she herself who leads the man in the beginning onto the broad way; nor does she compel him to travel through the passages of her houses, or to approach a corner, or to speak in the evening darkness; but if she sees someone surrendering himself to pleasures, immediately she meets him having a harlot's appearance, or makes the hearts of youths stumble.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>Those wandering in the broad ways receive thoughts of adultery and fornication and theft; but those wandering outside of these pursue pleasures contrary to nature, seeking to commit homosexuality, and receiving fantasies of other forbidden things; see that this may not be an accusation even of holy men; for someone not remaining quiet but wandering will participate in the accusations of the dishonored woman.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>Of thoughts, some are pure, and some are impure; and of lines, some are called straight, and some broken; a corner is a broken straight line; or a corner intellectually is the impure thought; therefore, that wickedness lies in wait at every corner indicates that through all impure thoughts she deceives the soul.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>By the perfumes and the saffron and the others, he signifies the deceptive contemplations, or the various passions. — See wickedness, not having a beginning from herself, but from those who are precursors of virtue; for to receive communal sacrifices is a good thing. But when she smeared them, then she put in the poison, speaking of those things desirable to lovers, all of which are capable of enchanting, not concerning their own nature, but concerning the foolishness of those listening; and according to the mind, wickedness seeks to shame our face, through the perfumes and the bed, and the linens, and the saffron, and the cinnamon; which signify evil and various passions of pleasures becoming among the inventors of evils.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:7">
+<p>That you would return to his house after many days, Paul, having strained very spiritually in the economy, says that the last enemy to be abolished is death; which he also wrote foreseeing to be a man of wickedness, Solomon; the one who having taken as a silver coin in his hand humanity, even if again in sinning it is not permitted to foresee the fear of God; because he cares for the race of men, enduring them; for if he did not foresee the fear of God, he would have destroyed all greedily. Of the cranes there are three kinds, that which is the kemphos, and the white one, and the one called asteriskos; of these the kemphos, possessing incontinence concerning the mixings, mates and is agitated with difficulty, and cries, and while being agitated lets out blood from the eyes, and gives birth poorly and painfully; and the scripture resembles, from the history of this animal, those who trusting in wickedness are kemphos-ed and made like birds through intemperance; and there is also another kind of kemphos in the sea flying in flocks hither and thither; which the sailors, having lured a multi-hooked rope, catch; and not only does it not flee seeing those that have been hunted, but also one hastens before another to be caught; so they resemble those who converse with wickedness, hastening that one may conquer another through pleasures, surrounding themselves with a destructive death.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>Here he has spoken of the heart as virtue, either that which happens to the heart or the spiritual one being created by God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>Here he took wisdom as a genus of instruction and of knowledge; for having placed instruction and knowledge first, he introduces it: "Wisdom is better than stones [are] weak," as instruction and knowledge are contained within wisdom, which is given through the Spirit, a word of wisdom; and this same thing is called a spirit of adoption.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>It should be noted that by injustice and insolence and pride, he means the unjust, insolent, and proud man, naming him from the worst disposition.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>That is to say, with me the well-willed and secure [is]; for where this is, there is also that; do you see everywhere the incorporeal things placing themselves above the somatic ones and prevailing? Having said this, and that the act of reigning itself happens through it, he introduced also that this is far greater—for to reign in this way, to be able to use authority justly, is better; but some [call] the saints kings and leaders; but those still warring against the flesh, and reigning over the passions, they [call] tyrants.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>Here he introduces love as greater than friendship, since it is not arranged according to the same [order]; regardless of the Savior saying to Peter, "Do you love me?"; knowing the one who is conversing, he gives to himself the lesser, that is, "That I love you"; but having heard the third, "Simon son of Jonah, do you love me?", he was grieved because the lesser had been attributed to him a third time.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>For only the wise man is rich and illustrious; for in him there is a possession of many things and the offspring of wisdom; which, sowing them into the spirit, he reaps life; and he seems to speak through wealth itself, to say something like this, that "You have no need of expense, nor of innovation, for the love toward me, but it suffices only to love, and you will be loved in return." But indeed, and what is marvelous, for righteousness to be in wealth, this also is with me, and all other good things.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>The wisdom of God being essence, it came into being before the aeons, and before creation it was eternal; but when it accepted a relationship toward the things begotten, then it became the beginning of the ways of God, those which are creative and providential; thus the beginning is a consort to the creatures of which it has become the beginning, that is, the relationship toward the things begotten; but wisdom is eternal, existing essentially before the aeons with God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:8">
+<p>Sin against God is impiety; and he also commits impiety against his own soul who heaps up punishment for his own soul, that which has been prepared for the impious; and it follows also that those who hate wisdom love death, since wisdom is life.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:9">
+<p>I say that wisdom is to be taken here in two ways: that which was given from the Holy Spirit in words and scripture to the god-minded, through which also the knowledge of God was made known to the world; and likewise also the hypostatic Son and Word of God, who brought all things from non-existence into existence by his wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:9">
+<p>He calls sacrifices here those prophets who, having been sealed and slaughtered by the exhortation of Christ, mix for the discerning the knowledge of him, which is sweet as wine, with the vessel of knowledge; saying, "Do not fear those who kill the body, but are not able to kill the soul"; for he himself slaughtered them, and slaughters, because he himself exhorts those believing in him on his behalf, as he himself dies for you.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:9">
+<p>If Paul the apostle is a servant of Christ, and the standing one is wisdom, for Paul the apostle is a servant of wisdom; likewise also we shall gather the account concerning the remaining apostles and prophets, proving them to be servants of his wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:9">
+<p>One must not rebuke the wicked while they are sinning, but rather remind them of divine fear, which will turn them away from wickedness; or those who are wicked but returning from sin, and wishing to come to repentance; but while they are still wicked and blinding, endure; and do not rebuke for a single mistake, lest they come to hatred from the beginning; but when they have become wise, and have been strengthened, rebuke. And Christ did not rebuke the disciples while they were still young, because the old skins are not compliant toward new wine. Either he calls those who are senseless and foolish wicked; or those who are entirely alien to the divine teaching, whom it is necessary not to rebuke, but to admonish and to teach; but if Ahab and Herod were indeed rebuked, it was because they already participated in the divine law, even if they transgressed; therefore these also must be rebuked. Or he seemed to say these things to those then who were more childlike; for for what reason did John and Paul rebuke? —One must not rebuke the wicked while they are sinning; for rebuke to the face makes the sinner more shameless; but it is necessary for us to do this toward the wise and the righteous; between the one being rebuked and the one rebuking, and not before many.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:9">
+<p>The one carried about by every wind of teaching, having been shipwrecked concerning the faith, as if by a wind he drove himself and others, perished; for he abandoned the ways of the commandments of him who said, "I am the vine, you are the branches, and my Father is the husbandman." —The one who does not bring together divine knowledge along with the virtues, this one does not bring together the immortal fruitfulness of the eternal kingdom; for wickedness and ignorance are fruitlessness. To touch gladly the divine words, which are as life-giving breads, and the divine thoughts in the hidden contemplation of the mind.— The virtues of the soul are breads, which were also commanded by our Savior to be among us; that is, fasting, self-control, prayer, and the like; and in secret, so that they might not be seen by men.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>Man, the one impoverished of the word; and hands, the works of wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>The one who is mindful and is not consumed by tribulations and misfortunes brings forth the fruits of righteousness; but the lawless one is destroyed even by those who are better.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>He calls "unexaminable discipline" the evil governance of the soul, which becomes a procurer of destruction and error for it; but the way of life protects the harmless not only from the eternal [fire], but also from every malice of the hardships of life; and he calls those harmless who endure something badly, and practice harmlessness in love. Or thus: Unexaminable, having the appearance of piety, but being unexercised and unexamined; for the one who is not examined, both in his thoughts and his reasonings, whether openly or to others, is led astray by his own opinion.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>"Those who cover," instead of "they do not allow to shake." Or he speaks of malice as hatred, through which we become enemies of God; but the hatred against God and men coming upon us in the heart by the evil one, the righteous will shake off this very thing, while with their lips they hymn God, when the evil one thus suggests to them; for Paul says, "if we, being enemies, were reconciled to God through the death of His Son"; but if hatred is malice, friendship is virtue and knowledge of God, through which we become friends of Him and of the holy powers; and upon this friendship, those who are His friends are also friends of one another.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>"Lord, all my desire is before you," says David; that is, whatever is pleasing to God and befits the righteous, it is necessary to desire, so that our prayer may become acceptable before God; but the impious is carried away to eternal destruction in desiring and practicing things not dear to God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>If the fear of the Lord adds days, and the beginning of wisdom is the fear of the Lord, these days are portions of wisdom, becoming so under the sun of righteousness; for one who progresses adds knowledges and illuminations; and for the sake of such days David also prays, saying: "Do not take me away in the midst of my days"; and having fulfilled these days Abraham also died, older and full of days; and the Lord adds divine visions as days to those who fear Him in faith; but the years of the impious, having been seen as unwise and without divine grace, were diminished.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>By age he speaks the life of man, as Paul does: "I shall not tear flesh for the age, lest I scandalize my brother"; for he named an age that which is stretched out alongside the constitution of his life; for, he says, the righteous will not yield to sin being troubled by the evil one. But the impious, sinning, will not only fall away from the kingdom, but they shall inhabit the fire and not the earth.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:10">
+<p>Instead of this, it is a restoration of grace; but the mouth of the pious he now speaks as the mind and the heart, as that which hymns God through the lips; but the mouth of the impious speaking evil is turned away from God to be for the evil one; see then what comes from that, and what from this.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>For having the goal toward the things to come, the righteous happens to end thus in those things which he expected. Or he sends us toward the resurrection; and upon this the things that are remain, and are not vanished; but upon that even the things that are are extinguished; for they boast only in the present age; concerning which it has been said: "Whose glory is in their shame."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>He does not say "An impious man is handed over instead of him" as if the pious man were subject to punishment, but because the snare is from the evil one against the righteous, while this one is being rescued, the impious man falls into it; the pious man is snatched away by God, but the impious man, having been abandoned, falls; according to "In the works of his hands was the sinner caught." Or because the righteous man is subject to certain sins as a man, the impious man having come and having wronged the righteous, he rescued himself from both the sins and the coming punishments, but accepted the penalties upon himself. And he is handed over by himself through his own wickedness, as one handing himself over to an unapproved mind.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>Either it is a discernment concerning things to be done, or not; or so as to manage their own life; for it is a great and irrational storm; for such people, being carried about by every wind, are shipwrecked concerning life or faith, and like leaves of a tree they fall away from God, to whom the wisdom of God does not belong; but if salvation is in counsel, and not simply in counsel, but also in much counsel, then it is not in bodies or possessions, nor is anyone saved according to nature; but according to those who lead the natures.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>Here the soul spoke opposite to the body; and Christ also in the Gospels calls the soul a body; saying, "The lamp of the body is the eye"; he called the mind a lamp; for it is the one receptive of knowledge; but the spirited and appetitive part of the soul is a body; which some call the irrational part, and others the passive part. But he from whom he makes and teaches good things, from this he acquires for himself and his disciples knowledge of bodies and incorporeal things, and in the future the kingdom of the heavens; but he destroys not only his own body, but also the soul, and together with those persuaded by him, they perish together with the fire.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>This one unjustly puts hands to hands, he who becomes a teacher of evil things and dogmas; but this one sows righteousness, he who puts forward discourses concerning virtues and the knowledge of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>Those who sow for their own [benefit], and make more, are opposed by those who gather and become diminished; for those who sow for their own are those who sow into the spirit, and reap life; but those who gather and become diminished are those who sow into the flesh, and gather corruption for themselves.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>The divine word is seed, which the Jews, having hidden it, left it to the nations. — Similar to this is also that which is said by our Savior in the Gospels: "No one having lit a lamp places it under a bushel, but under the lampstand, so that it may shine to all those in the house"; for just as seed is food for the body, so divine knowledge is for the soul; but he who possesses the food of both and does not provide it, but instead demands a reward for these from those unable to give, will leave it to the demons. And he writes also that he is publicly cursed, that under the demon of the eels and of all the righteous in the day of judgment he shall be over-cursed.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>The practice of the work of the good virtues is a masonry according to the spirit; but he who performs the things owed to God seeks men worthy of observation, receiving the debts owed to God, so that just as he himself, they too may trade; but those seeking not the beautiful things but the evil things, he will pass by.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:11">
+<p>This is the tree of life planted in the midst of paradise, which Adam was forbidden to touch after the sin, having cast away the seeds of righteousness, from which the tree of life grows.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:12">
+<p>"Lest you keep silence from me," says David, "and I shall be made like those descending into the pit." A lawless man shall be kept in silence by God, that is, he shall be hated, and shall not be shown mercy, when he distributes the old age to those who have received the grace of his incarnate economy, as it says in the Gospels, "And grace for grace."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:13">
+<p>The wealth of the impious is wickedness. But the righteous shall consume them, evidently through the good teaching; therefore also in the coming age, having become over fifteen cities; for the inheritance that was not a rental, which those who handed themselves over to impiety were about to enjoy, this the righteous shall inherit, as Paul also says: "According to your hardness and your unrepentant heart you hoard for yourself wrath in the day of wrath and of revelation and of the judgment of God." But the good man will make as sons those who obey him as a father, and to those he will adopt the kingdom of the heavens.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:14">
+<p>As they are unconquerable, just as armor procures security; for nothing evil shall stand against wisdom, because it is an invincible weapon; for only against this are the demons powerless; but to the foolish man all things, both visible and incorporeal, are opposed.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:14">
+<p>By houses he speaks here of the bodies; for they are houses of the souls; and it is necessary for the lawless, by those who have known piety and the contemplative knowledge, to learn not only the knowledge of the laws, but also all the life-giving commandments; so that having become pure, they may see God with the eyes of the mind; for this is the blessed end, which has been preserved for every rational nature; and the houses of the righteous are ready for the reception of all, as the Lord commands.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:14">
+<p>He has now called thoughts the divine visions and the dispositions of the virtues, just as he opposed them to the ways of a bold-hearted mind; for "out of the abundance of the heart the lips speak," the Lord said; for the good man does not conceive to do evil, but to do good; but the bold-hearted man, acting and speaking as a foolish person, shall be filled with scourges, and the removal of things, and in the end he shall lose his soul.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:15">
+<p>Now he has called the commandments reproofs; for these reprove us when we sin; but those who hate them, and perish along with the baseness of their sins, shall be consumed wickedly together with their evil inventor; but by those who reject wickedness, it is known that the Hesychia is the abstention from practiced wickedness and visions, if the good are keeping silence; but the eyes of the mind and body of the wicked are always conceiving evil things.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:15">
+<p>But the prudent man is not in the Hades of the sinners; paths of life, thoughts of divine words and works—the prudent man always does and teaches these, so that he may be saved, having turned away from Hades together with his disciples.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:15">
+<p>Those who do not practice his commandments are enemies of him; but they become friends of him as soon as they run toward the righteous, confessing their evil deeds; from which, having been reconciled, they shall travel the life-giving paths like those ones; as Paul proclaimed, "who once being enemies, were reconciled to God through the death of his Son." It must be added that all enemies become friends through the righteous; so that Christ may profit all; "I no longer call you servants, but friends."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>Again there is need of wisdom there, so that he may be propitiated—either the angel who knows the words concerning punishment, or the wrath of God, as it is called. But the wise man in divine works and words, being of one mind with him, shall not be terrified by him.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>The schools of wisdom are the Churches, or the tents in heaven; but wisdom is Jesus Christ, the Son of God. The schools of understanding more desirable than silver are the practical virtues: righteousness, knowledge, wisdom, temperance, courage, patience, forbearance, gentleness, almsgiving, faith together with hope and love; through which, as if by the steps of a ladder, it is unobstructed for those wishing to ascend and dwell to enter into the tents of wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>He calls the discipline of the fear of God, fasting, self-control, vigilance, hymn, and that discipline which comes upon us in sicknesss for the testing of God. He calls the corrections the commandments of God; for these correct us when we sin. Ways here he names the senses; and he who guards them preserves his own soul from death toward life; for life is the Holy Triad, all-living and bringing forth into being from non-beings; and he who loves life, and always desires to live by it, will spare his mouth from words and works not of God, and will attend to the knowledge of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>God is life; and the source of the threefold self-life is wisdom and knowledge and the virtues; from which source those who drink participate in immortality and everlasting life; and for those who have acquired such a source, there is the understanding of words of life; but the discipline of fools is wickedness; and the uncorrectable discipline is foolishness.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>He spoke of knowledge as full-knowledge, since it fully knows all things; and the heart of the wise understands from its own mouth both in the judgment of bodies and non-bodies, and those things which they teach to do and practice.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>The demons, learning words from the devil, assail the saints, and they devise to try to separate them from the knowledge, which is natured to bind them in friendship to the heavenly powers; this same thing, I think, Solomon has also declared through this proverb: calling Satan a crooked man; and he names the evil demons taught by him as glittering deceits passing by; and friends, the saints, who through knowledge are joined to God and to one another.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>The devil is a lawless man; and he attempts to deceive the friends of God, and leads them by the paths toward destruction and those which are not good; and when he deceives any one of the saints, he will fix thoughts before his eyes. And he considers them distorted, lest he who was hunted should be saved having repented; and with his lips he tickles in the ears of that person all evil thoughts, both ignorance and every pleasure of licentiousness; this is the furnace of all wickedness; and in it he burns the souls of those who are about to slip; but a divine Spirit extinguishes the flame of this furnace, dragging along the wisdom of dew; and many still of the wicked men according to it are accustomed to imitate the devil who is father to them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:16">
+<p>Here he has spoken of the hearts of the unjust as bosoms; but I think that everywhere the bosom signifies either the mind or knowledge; and the devil embraces the wicked, but the Lord embraces the righteous.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>If everyone who commits sin is a slave, everyone who has departed from wickedness through virtue has mastered the foolish demons who were masters; who will also become a house of mysteries of God. According to the proportion of the state, giving spiritual knowledge to each of the brothers; thus also Paul, while nursing those in Corinth and feeding those in Ephesus with firmer food, speaks concerning height and length and breadth and depth; and through these intervals he signifies the division of the rational nature, which contains the discourses concerning the judgment and providence of God, being entirely most deep, and escaping the human state.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Temptations are furnaces; for through temptations God chooses the hearts of the elect to be purified and stainless.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>The heretic obeys the tongue of the dogmas of the godless; but those of the Church do not even pay attention. Through obeying, he demonstrates his will, as if he had strayed from the wise administration of God. — This man obeys the tongues of the lawless, receiving unjust thoughts from them, and hastening to act according to them; to which the righteous one is said not to pay attention, whether visible or invisible, that is, not to nourish them further within himself.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>The faithful one, he says, shall see the words of this world, which he called money in a figurative sense of the mind; but the faithless one shall not even know the word of a chance matter, because of the impurity of his own soul; and that the knowledge of God is wealth of the soul, Paul teaches saying "In everything you were enriched, in all knowledge and all wisdom"; but if anyone wished to show that this is not the meaning of this proverb, let him say where those who went about in woolen garments, in goatskins, suffering, being afflicted, being in distress, were deficient in money? And how is it that the faithless one will not have an obol, when many faithless ones are clothed in much wealth, I speak of kings and rulers of this world?</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Faithful lips, he says, are the good thoughts; but to a foolish man evil thoughts will be acceptable; for what fellowship has righteousness with unrighteousness? Unless perhaps, having repented, he receive understanding and faith.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Through righteousness, we hide unrighteousness; through temperance, intemperance; and again through love, hatred; and through lack of love for money, greed; and we also hide through humility pride, and through gentleness, boldness; seeking the spiritual friendship, which signifies the holy knowledge; and with Paul also some are said to have become fellow-citizens of the saints, and inhabitants of the upper Jerusalem, having been built up on the foundation of the apostles and the prophets.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Here he says the body is the house of the soul; and again, the soul is the house of the mind; and the same mind is again said to be the eye of the soul; and he who having learned the divine knowledge and wisdom, delivered himself to wickedness, and bringing forth evil words instead of good ones, and not wishing to return and be saved, wickedness and malice will not depart from the bodily house; but they remain firmly in him, so that the complete evils may come upon him, remaining immovable in him on the day of the wrath of the Lord. — The body fashioned for us by the Lord from the earth, he says here is the house; and that which will not be moved, is instead of "wrath and affliction will not depart from his house," being sent by the Lord through men and demons, against him who rendered evils instead of goods to his benefactor man. — If he who renders evils for evils is a lawbreaker, how much more is he a greater lawbreaker who renders evils for goods? Such became Israel in the wilderness; toward whom Moses says in Deuteronomy: "A spoil-driven and perverted generation, these you render to the Lord?"</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Here he says knowledge is the beginning; and righteousness is to follow knowledge; for from knowledge righteousness is born; and poverty is ignorance; and sedition and battle are all wickedness; and wickedness precedes ignorance. Why again does he accuse the poor? "Take away from us the idle"; is not authority from appointment? so that if you wish to walk with boldness, you shall be righteous; but sedition and battle precede poverty, which for those who act unjustly is a poverty of virtue.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>He is like to this who says the bitter is sweet, and the sweet bitter; and calling light darkness, and darkness light.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Here he says that wisdom and knowledge are possessions; but for a foolish person, what was the purpose of the learning of wisdom and knowledge? For just as it is impossible for a vine to grow in the sea, so in foolish persons wisdom cannot bring forth virtue as a fruit; for it is the possession of a foolish person that the things concerning each of his affairs are foolishnesses; for because of these things, having become heartless, he is unable to acquire wisdom. — In every matter, everyone who exalts himself shall be humbled; for the Lord opposes the proud; and he who twists the learning of the matters of God will fall into evils concerning the judgment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Here he says that Christ is a friend, who because of his philanthropy became a man. For "I no longer call you servants," he said to the disciples, "but friends"; and at every time may Christ exist with you as a friend; and if the sons of Christ are, they are friends of one another; the angels and the righteous humans are brothers of one another, being born by the spirit of adoption; for this reason also they are born by wisdom, so that they might lead humans from wickedness to virtue, and from ignorance to the knowledge of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>This is the one who is fickle, who is easily changed from virtue to wickedness, having been carried away with evil thoughts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>He says that God is the father here; and his philanthropy is the mother; or he has even caused him to be incarnate, and to endure sufferings for us; but God and our Father does not rejoice over a son who has been adopted but has not been disciplined in the wisdom and knowledge of God, but instead delivers himself to wickedness and evil; but a prudent son rejoices his mother, the philanthropy of God; which also leads us to him, the God and Father, as sons who have been weaned, and who are moving toward spiritual solid food; so that just as his Son Jesus Christ, having become a brother to us according to likeness, so also we may conduct ourselves in deed and word. And the Church is also our mother, whom God and Father joined to himself as a wife by the Holy Spirit; for through her he always gives birth to sons and daughters for himself; and over those who have been disciplined in the knowledge and wisdom of God, both our Father God and the mother the Church rejoice; but over the undisciplined, he is very much concerned and grieved, as if we were not willing to return and be saved, but instead persist in wickedness.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>He says that the face here is contemplation; for the contemplation of the thoughts of a prudent man is wisdom and knowledge and righteousness; but the intellectual eyes of the foolish man are in a hole, in extreme wickedness and evil.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>Wrath from God and Father is sent forth against the foolish son on the day of judgment; but for the Church born by the Spirit, and for the choir of the saints, there will then certainly be pain over the destruction of the foolish son; and because the prudent son has both a mother and one who gave birth; but the foolish one has only one who gave birth; for the mother is also one who gave birth; but she who gave birth will not certainly be also a mother; for if the one born dies in wickedness and ignorance, she is indeed one who gave birth, but she is not a mother; because the one born did not even participate in the Spirit of adoption; likewise it will be understood concerning the sensible mothers, and concerning the death of the sensible; for we shall call her mother and one who gave birth; but no longer the mother of the child having died.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:17">
+<p>One sins if he neglects, taking away the righteous thing from the righteous, or if he perverts his disciples toward unrighteousness; for having them as a possession, he is harmed; for they do not seek our things, but us; and he calls rulers those who reign in Christ.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>He who is led by the foolishness of the demons has need of the wisdom of God, which is knowledge; because he loved the darkness rather than the light; and even if he rejoices in foolishness, he thinks that he has no need of wisdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Just as water gives life to plants, so a word spoken to a man of virtues refreshes, and wings those wishing to be made wise toward God; and he says leaping over a river, the unutterable wisdom of the most holy Spirit of the graces, the ever-flowing wisdom of the three-fold shining single Deity.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>He who accepts the wickedness existing in the devil, and works according to it in contemplation and word, this one admires the face of the impious; but concerning the righteous in judgment, in the word of bodies, it is not good for a holy man to deviate.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Boldness, separating the soul from the gentle, gives it over to death.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Not the fear of God will cast down those who are sluggish toward repentance, but that of the demons; for they awaken them to ignorance; or [the fear] of the Lord, separating them from the sluggish, and awakening them from wickedness through good works toward repentance; but you are an androgyne of soul and body, he who is poured out, the soft one, who is able neither to teach himself nor wishing to learn from others; or the fear of evil things casts forward those who hesitate toward virtue, not having the confidence toward the future; but he whose volition is female will not possess the nourishing virtue; and they will hunger when they see the kingdom from the opposite side, being tortured in the torture.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>He says that the wealth of the knowledge of the Lord, and the beneficial nature of the Word, is powerful; for he alone knows the things that were before, and the things that are present, and the things that are to come; he himself also commanded, saying, "let there be light"; heaven, and earth, and the things in them, passed from non-being into being; and these things show him to be Lord and God alone; and through the upright life the righteous hasten toward him, and through contemplation they are lifted up; or that from the creatures, or from their greatness, it is evident that God is almighty.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>This saying ought to be used toward those who have not received knowledge from God, yet attempt to teach others; for David says: "To hear the voice of praise to you, and then to relate your wonders to others"; and Solomon says: "What your eyes have seen, speak"; for many, while not possessing virtue, not only exhort others to set things right, but also force and urge them.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Here he says God is a man; for he who has healed him in his commandments calms his own passion which is in judgment; and likewise also regarding the things perceived; just as our Lord is said to become a leaping leopard toward those who neglect, and a stone of stumbling toward those who do not believe, so also is he small-souled toward those who sin; and it is possible to call the evil one small-souled as well, and all demons who have fallen away from virtue and knowledge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Therefore he said the upright life is the house of a man, whoever widens it and provides it as worthy of the fullness of God; which he calls a throne of rulers, namely of the holy powers; for a throne of the mind is a most excellent habit, maintaining the one who sits upon it as difficult to move or immovable.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Knowledge stops folly; for this is the lot of the rational nature; and among rulers it determines something to happen, and they do it; for toward him who has divine knowledge, all are inclined; or here he speaks of contradictions as the thoughts raised against us from the demons, those who are opponents to virtue, and who hasten to separate us from God; but the lot of knowledge stops these from us, and determines the ruling demons to withdraw, as one who has been allotted to God, and as one having divine knowledge from him and others.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>Or he speaks of the soul, receptive of life and death, from which the self-determination is shown of those who are now and those who are to be to enjoy its fruits, either good or evil.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:18">
+<p>"He who has found good wisdom, has found the graces of God"; — He who possesses wickedness, foolish and impious, as the devil is the inventor of it.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Wealth of knowledge and wisdom adds many angels to us; but the unclean one, whom he calls a poor man, is separated even from the angel given to him from childhood; for spiritual friendship is virtue and knowledge of God, through which we are joined in friendship to the holy powers; if indeed the humans who repent become causes of joy to the angels, so also the Savior calls friends those who were once servants, having deemed them worthy of a contemplation greater than they; likewise Abraham, having become rich in knowledge, sets that mystic table for his friends appearing at noon; but Saul is separated even from the friend he possessed because of wickedness; for it is written: "And the Spirit of the Lord departed from Saul; and an evil spirit from the Lord tormented Saul"; and the Spirit of the Lord says concerning the angel: "He who makes his ministers spirits, and his servants a flaming fire." That angels have been entrusted with humans, the Lord teaches in the Gospels, saying, "See, do not despise one of these little ones, for their angels always behold the face of my Father who is in the heavens"; and again Jacob: "Your angel who delivers me from all evils."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Those who, ignoring the things concerning judgment and providence, speak and blaspheme the creator, are false witnesses; nor do they remain unpunished on the day of judgment; and those who again, being imprisoned by their own passions, think that virtue is unattainable, these unjustly accuse him who gave the law.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>The vulgar, not honoring the dignity, give fear, but being flatterers they show partiality; but the true man will not flatter evil, but will refute it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Everyone who hates the poor brother, according to "Blessed are the poor in spirit, for theirs is the kingdom of the heavens," and [is far from] the love of God and of angels; or everyone who hates a brother being poor in virtue, and [is] distanced from the life [of] friendship toward the passions. — He named the knowledge of God as a good intention, and he was accustomed to [let] those who are pure in heart, who have seen it, approach this; and he who is persuaded by these things toward learning is prudent, and will find it. — He who does many evils through works and words, effects wickedness, which is all sin; and he who effects words against men toward destruction, and blasphemies against God, this one will not be saved.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Neither luxury according to the soul, nor according to the body, benefits the foolish man; for he will trample the former with drinks, being a pleasure-loving pig; but under the sensible luxury his flesh will be moved toward passions, and he will cast out blasphemies against God; even if he is free from slaves, he will do this.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>If he who boasts correctly boasts in the Lord, and our Lord is wisdom, he who boasts correctly boasts in wisdom; the boasting therefore of the long-suffering and merciful one is his wisdom and his knowledge; and he comes upon the lawless ones, turning them away from wickedness, now perhaps, but in the future age necessarily.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Our Lord is indeed a consuming fire and a raging lion; but toward those sinning [he is] a burner and a consumer, like reeds of grass-woods, of the flesh arrayed against the spirit; but light and dew toward those who rectify themselves, showing to them the accounts of things that have happened, and extinguishing the fired arrows of the evil one, and cooling the heat occurring from the action.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>The unclean soul he named a harlot; and the reward of this one, he has spoken of her condition, from which prayers do not become pure.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>To teach the sons concerning virtue and the knowledge of God is of the fathers; but to give wisdom to the children is of the Lord; for here he calls wisdom a woman; for "be in love," he says, "with wisdom, and she will preserve you; honor her, so that she may embrace you."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>The commandments, as toward the God who commanded, are called commandments; but as toward the mind journeying in them, they are called ways; and he who keeps them preserves his own soul from death toward life; but he who despises them will die the boundless death.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>Concerning the things perceived it is thus; but by as much as the sun is superior to the moon, so much is he who shows mercy to those in poverty of virtues and recovers them in the discipline and admonition of the Lord; and to give a gift to God, he named the purity of the heart; for according to the proportion of our apatheia we are granted knowledge by God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>He who speaks says such things concerning those in the life; but I think that great loss contains the deprivation of the contemplation of things that have happened; and the addition to the soul, the disappearance of natural conceptions concerning God, with it falling entirely into irrationality; and the Savior says in the Gospels: "What will it profit a man if he gains the whole world, but loses his soul and is harmed?" Here the loss indicates the ignorance of bodies and incorporeal things, and the harm represents the final irrationality.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>If the fear of the Lord is for life to a man, and the fear of the Lord is wisdom and discipline, then the life of the man is wisdom and discipline; therefore to know wisdom and discipline is to know Christ and his teaching; he who is without fear will therefore be in wickedness and ignorance, in which Christ is not; those therefore living in wickedness and ignorance do not visit within themselves the fear of God, nor hoping for mercy upon themselves; nor is Christ in them, because they are unwilling.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:19">
+<p>He who does not live uprightly hides the hands in his soul unjustly, not wishing to cultivate his own land, that is, the body; nor to be filled with psychic loaves; for the practical virtues have a reference to hands, those which bring the loaf to our mouth, the one having descended from the heavens and giving life to the world through divine wisdom and knowledge.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>If the wine of them is the rage of dragons, and wine is intemperate, then the rage is intemperate, making men intemperate; and the anger is insolent; for it comes from boiling rage; but if the Nazarenes abstain from wine according to the law, then it has been legislated for the Nazarenes to be outside of rage.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Here he has spoken of Christ as king in opposition; for he who provokes this one through sins sins against his own soul.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Just as the foolish one is not ashamed of the disgrace, so the one having borrowed grain for sowing in a barren year already knows that it will be paid back to the lender from his field, even if the borrower happens to die.—If it is to borrow grain in a barren year from those who have cultivated their own land in the six years, that is, from those who, before the presence of Christ, have imitated the virtues of the righteous and prophets who shone in the six ages, and who also feed widows and orphans in the seventh year, so that the reward for the demonstration of virtues may be repaid to them in the kingdom of the heavens, having become firstfruits of the virtues.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Clearly no one is born according to virtue; the blameless one will leave an image and a blessing to those who follow, and righteousness of upbringing until the end.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>For Christ also said elsewhere that the one who speaks evil comes to an end: "And he who speaks evil of the Church will be deprived of the faith," which was for him a light before the slander; and he might speak also concerning the darkness of those outside; therefore it is also said concerning the future. And Christ can be called both father and mother: father of those possessing the spirit of adoption; and mother of those needing milk and not solid food. For indeed Christ, speaking in Paul, became a father to the Ephesians, revealing to them the mysteries of wisdom; and a mother to the Corinthians, giving them milk to drink.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Concerning the pleasure discovered for us from the evil one, a portion says in the first things: "it indeed fattens your throat for a time, but later you will find it more bitter than gall."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Do not say, moving in pride: "I alone will war against the enemies," but endure the Lord and call upon Him, so that He may help you; do not trust in yourself as being able without the Lord; for without Him there is no helper, David says: "For I do not hope upon my bow."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Concerning the things of the senses, we say that a weight is great and small, in which are gold, silver, copper, silk, and whatever other things are weighed; but measures are those measured in vessels, wheat, wine, oil, and legumes. In another way, however, I consider that for the one called bold-faced by some, the weight is great and small; and generally every excess and deficiency: this is a great and small weight; for both are vices, and double measures. In another way also, the one who wishes to suffer well from others, but he himself does not choose to similarly refresh others, has double measures; not being persuaded by the commandment saying: "All things whatever you wish that men should do to you, you likewise do to them."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Is not the ear that hears poorly the work of the Lord, but that which attends to good things? And is not the eye that sees poorly the work of the Lord, but that which sees and perceives divine things? For he who hears the Lord, and sees his commandments, is a work of the Lord; and concerning the other parts of the body it is to be said likewise. And you shall use this saying toward those who accuse us regarding this body, and who insult God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>That is to say, do not sleep much, but be wakeful; so that you may not be cast down into Gehenna, do not speak maliciously; and through the virtues, open the eyes of your soul; and through wisdom, be filled with intelligible loaves.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>For someone to weigh himself upon the works of the Lord and of the devil is an abomination to the Lord; but he calls a deceitful balance the mind, which by nature is constituted to judge matters justly, but deviates by the inclination of self-will because of friends or money.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Do not move quickly, he says, toward the promise to God, so that you may not begin to change your mind, and insult God by preferring another to him, being seized many times by necessity or by the desire for more. But repentance concerning good things does not happen to just men, but to unjust men; and let unjust men promise nothing rashly to God; for after wishing, it happens to change one's mind. — To commit quickly to the Lord, which is to sanctify something of his, and to regret this more quickly, is a snare for the man.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>Christ is a snare for the impious; and he falls upon the impious like a lion of prey; and a wheel, a threshing floor separating the chaff from the wheat; or he casts the unrequited punishment as a wheel.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:20">
+<p>The storehouses of the belly are the mind, the heart, and the knowledge, where all teachings, both divine and impious, are deposited; just as if someone, having lit a lamp, wishes to find something of those things lying in the storehouses, so the Lord with the light of his knowledge searches the storehouses of those things in the words and deeds of men; but to the men who are acquainted with the knowledge of the Lord, it is light for them; if therefore the light of the Lord is the knowledge of the Lord, and the light of the Lord is the breath of men, then the knowledge of the Lord is the breath of men; and him who, in ignorance, seems to shine as the devil, he named a lamp emptying the mind of good knowledges, and transforming himself into an angel of light; but since they did not wish to know the light of the Lord nor to walk in it, the impious reckoned ignorance as light; and if they had ignorance as light, clearly they were also practicing the works of the devil discovered through ignorance; and those who have walked along with his ignorance will be with him for ages of ages; but those with the knowledge of the Lord, with the Lord.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>This spoken word casts out the sacrifice through irrational animals; for a sacrifice to God is a crushed spirit.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>If the works of the Lord are pure and upright, and one of his works is also the mind, then the mind was created upright and pure by God, and we owe it to keep it upright for him from the evils coming upon us from the evil one.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>The house that is defiled and common, he has opposed to the open corner; but if the house that is defiled and common is wickedness, the open corner is virtue; therefore the open corner is a practice touching upon contemplation, and being enlightened by the sun of righteousness; and well also did Paul say of the high priest of the Jews, that he was a defiled wall that would be blinded by God; and the Savior in the Gospels called the Pharisees defiled tombs; and well also did he speak concerning the corner, where the stone lies which was rejected by the builders, and having become the head of the corner, who is Christ; and that which is not of the one God is common.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>A secret gift is that which the right hand does, while the left does not know; he who spares gifts toward those in need raises up strong wrath against himself on the day of judgment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>The assembly of giants is wickedness and ignorance; but the giants are the demons; that is, he who is led astray from the way of righteousness will rest in great sins.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>To be childless is better than to be associated with such; and David says: "In a land desolate and impassable and waterless, thus in the holy place I appeared to you"; therefore the soul having virtue is a desolate land, and not having the old men dwelling in it, those being corrupted according to the old desires of deceit; wherefore the devil does not even find rest in it; for he seeks rest with difficulty through waterless places, and does not find it; for he himself is king of all those in the waters, that is, those in the rest and enjoyment of carnal pleasures. And again: "The dwellings of wisdom are dry"; but if this is so, then the woman who is contentious and talkative and angry is wickedness, who makes the man living with her contentious and talkative and angry.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>The wisdom of the Lord will rest in the heart of a righteous wise man; but foolish men slander it in order to destroy it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>"Wisdom is a strong city, in which the wise dwell, casting down thoughts, and every height that is exalted against the knowledge of God." — He calls strong cities those souls that have been fortified and dominated by impious demons and wicked men, those who are exalted against the knowledge of God; the wise man, having ascended the fortification of these, and their seeming security, has demolished it, having been enclosed by wisdom in this way.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>He who guards mouth and tongue and mind, passion and desire, preserves his soul from the affliction that is in judgment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>He is conceived of in various ways; for he is bold, he who accomplishes everything idle without fear; self-willed, he who wishes to make himself free without accountability; boastful, he who exalts himself above those who are greater; a plague, he who is disposed to harm himself and to impart it to others; for he is so harmful as to impart wickedness even to others; and he who remembers wrongs is lawless.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>For there is also a good desire; for it is of angels never to desire evil desires; of demons, to always desire evil things; of humans, to sometimes desire and sometimes not; and that which is "the whole day," instead of "throughout the whole of life"; such is also that which is, "Be in fear of the Lord the whole day," instead of "throughout the whole of life."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:21">
+<p>He calls the mind a horse, that which is fought against by the devil and fights back; for "You shall mount upon your horses," he says, "and your riding is salvation"; and concerning Paul the Lord says: "That you may bear my name."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Concerning the virtue being signified by its own name, he said "a good name"; for this is also a good name, that which has the signified thing as good; in this way we shall not praise the unjust woman called Justice, but the one possessing justice, even if she is considered unjust; and instead of silver and gold, "white wisdom."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Let them meet one another: the rich man, through alms, humbling his pride and acquiring love; and the other, through poverty, being taught humility; for the one wishes to be disciplined, and the other to impart; so that the one may be grateful and the other merciful.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Life and glory and heavenly wealth shall be inherited by the one having wisdom and fear of the Lord; for Noah possessed all the beginnings; so did Abraham; and so also those who were discipled by Peter.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>In the coming age, those who have been enriched in every way, in all knowledge and wisdom, shall rule over the unclean and those deprived of this wealth; and who are the servants and who are the masters, it is not necessary to make public, because the word concerning them is mysterious and deeper; and for a spoken matter he shows the instability of human life; but also in oligarchies the rich rule over the poor; and in another way those having knowledge rule over those not such; and the faithful from among the nations lend instruction to those from Israel, to whom they were commanded to go before; although previously those ones lent to many nations, and ruled over these; but now, the kingdom having been taken away from them, it has become again.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>The man who is cheerful in the commandments, and a giver in alms, God loves; just as also Paul says: "He who gives with cheerfulness"; and the vanity of works the Lord completes through virtue and knowledge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>He names the virtues of the soul as the gifts of the human being, through which, conquering the devil, he offers himself as precious to God, and rescues his own soul from the demons who had set it [as a snare].</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>He wishes the human being to be cast out from the worst disposition through spiritual instruction, with which he had contention; and the devil, being a plague, must be driven out of the soul; for if he settles in it, through impurity he dishonors all right reasonings; for the Apostle shows the soul to be a council, through which he introduces reasonings accusing or even defending themselves; for, he says, "between one another [there are] reasonings accusing or even defending"; and where there is accusation and defense, there is also a council; but the plague also dishonors all as an insulter; or as one wishing to establish his own things, he dishonorably casts out those of others; whom he cast out from a spiritual system; and not only he himself shall be cast out, but also the things accompanying him, strifes, contentions, battles, and whatever constitutes a plague.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>The Lord who preserves our souls, this one also shepherds our spiritual knowledge, descending and saying: "I am the good shepherd," whom the lawless one dishonors; but if Christ is king of those over whom he reigns, and shepherd of the sheep, he shall one day be only king of the sheep, having passed into the royal dignity.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Our enemy the devil prowls like a lion seeking whom he may devour; whom the slothful one, fearing, rises up toward the work of the virtues; but if a lion seeks in the ways of righteousness to catch someone, that is the devil; but in the broad ways leading toward destruction, together with the phalanx of his demons, he himself kills those who trust in him.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>The devil is a deep pit; but he who is hated by the Lord is the one not attending to himself securely; but Job, not being hated by the Lord, but for the sake of testing, fell into the mouth of the lawless one; but he who is hated by the Lord is left in the end in the pit, being a lover of pleasure in the knowledge of sin.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Far from the heart of the foolish one is the rod from the root of Jesse, Christ, who shall shepherd his people, the new Israel, in the pasture of his own sheep.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Just as the devil slanders us before God, taking from us the virtues which he has not given to us, so also we slander him, taking from him the vices which we have not given to him; and according to how we take the vices from him, we take as from one poor in virtues; but according to how we give our virtues to him to our own detriment, we give as to one rich in vice; lest, he says, as one giving few things to a ruler—before whom he slanders, gaining the greater part—he may also harm his soul more.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>He who attends to the all-wise words of God, and does the things commanded by him, this man has set his heart, and has known that they are good; this man hears the words of God, he who does the things commanded by them. For not the hearers of the law are righteous before God, but the doers of the law shall be justified. But if you set your heart to know and to do, he will make known to you his way which leads forth: "I am the way and the truth."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>He who widens his heart through purity will understand the words of God, both the practical, and the sophistical, and the theological; for all treatise according to the Scripture is divided threefold, into ethical and physical and theological; and the Proverbs follow the first; Ecclesiastes the second; and the Song of Songs the third; which, having been understood through purity, are inscribed on the heart, so that you may be able to answer, as being ready for a defense to anyone asking you a reason concerning the hope which is in you; whether for the purpose of learning or for the purpose of opposing; and you also question back those who are able to question; but do not force the one who is poor in knowledge; therefore bring forward: "And do not dishonor a weak person in the gates."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:22">
+<p>Let those who accept worthless thoughts, and in this honoring the wicked, be eager to see what power there is through good thoughts to repel the worse; for if they are not strong enough to do this, they will lose the mattress that is under the ribs of the soul, that is, virtue. He who shifts the boundaries of piety demonstrates either superstition or impiety itself; and he who shifts the boundaries of courage effects either rashness or cowardice itself; likewise it is to be understood concerning the other virtues, and concerning the dogmas, and concerning faith itself; and this most especially is to be observed concerning the holy Trinity; for he who does not theologize the Holy Spirit dissolves the baptism; and he who names certain others gods introduces a demon of gods; or even the paternal ordinances concerning each matter, which for this reason ought to remain, one must not move.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>He says the devil is a ruler here; and his tables are false testimonies, revilings, slanders, evil counsels, shameful desires, and whatever satanic practice there is; these things, being placed before you by the wicked one, perceive them intellectually, and apply your understanding, which is the hand; knowing that it is necessary for you to prepare such things as also ought to be present with you on the day of the Lord, when he shall allot to each according to his works; but if you are more aspiring, and reach for those things which are higher and more abundant and greater, which are divine and of God, do not desire the delicacies of the wicked one; for these possess a temporary life, which is false; it is necessary that the divine Scripture be perceived intellectually and spiritually; for the sensible knowledge according to history is not true.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>If you wish to draw the divine mind toward the spoken word according to the outer vision only, being unstable, he departs to his own house, which is his appropriate contemplation; having wings constructed for him by the holy Spirit who stands over him, which are the spiritual gifts; thus the ether, as it were, is immeasurably high above him; therefore, the not proceeding above the spoken word, but having an insatiable longing for these things, is of a false life.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>If the slanderer eats grain of impiety, and is intoxicated with unlawful bran, one must not dine with this person; therefore it is not necessary to be impious and unlawful; for these vices defile spiritual knowledge.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>"Say nothing prudent," he says, that is to say deep and secret; for you must not throw the pearls before the swine.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>Do not overstep the eternal boundaries of piety; and do not enter into the land of those who have orphaned themselves from God, possessing wickedness as the possession of demons, through which they were deprived of the heavenly Father; for the Lord who redeems them is powerful, from the super-radiant light out of darkness.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>An upright son will intertwine his lips with wisdom, and wisdom will speak together with him and remain; but the crooked one will fall away from it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>If someone turns away from evil by the fear of the Lord, he well exhorts us to turn away from every evil throughout the whole of life.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>Everyone who is a drunkard in wickedness, and he who from wisdom commits adultery toward ignorance, will become poor in divine grace; and everyone who is sleepy in the demonic night will not put on the garment of marriage, but will be tormented by the flame of Gehenna, having flesh wounded as if it were rags.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>One of the elders said that the soul is the mother of the mind, calling soul the passive part of the soul, namely anger and desire; for through the practical virtues he leads the mind toward light; for through courage and temperance we acquire wisdom and knowledge of God, which are the virtues of anger and desire; perhaps he says that the old Covenant, not to be despised, is also the mother.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>"People" here, he says, refers to the writings of the teachers; but those who have produced and taught, and have made their journey toward the heavens, he named "walks"; for many having taught did not make their journey toward heaven, because they did not keep watch; for he who speaks in walks, that is to say both doing and teaching, walks worthily of the calling by which he was called by God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>Sin according to the mind is like a bowl; but according to action, it is like a cup; and a pestle is that which is called by the cooks a *tribeus*; for this pestle strikes many times, and does not open the place which it strikes; but to the disciples the Lord says: "Knock, and it shall be opened to you."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>A mind having received an alien thought or learning will meditate evil calculations; but he who has guarded himself will inherit life.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:23">
+<p>Insensitivity is terrible; then you will say, being struck in the conscience, "I did not labor to care to obtain the elderly, but to be rescued from the torments; they played with me, that is to say, they mocked me; I, wishing, did not know either the dawn of the soul or the knowledge of sin."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>The house of the virtues is built together with divine wisdom, and together with understanding, fear of God, and knowledge it is raised up.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>He who, concerning faith or some one of the virtues, is shipwrecked, is without a pilot toward the war of the opposing powers, both in theology and in the virtues; but he who wars together with a pilot is like one having a mind upon the earth, but he is led forward by the help of God, a deliberating heart, which does all things together with deliberation; and it is possible to say this same thing concerning every virtue; for there is shipwreck concerning temperance, and concerning love, and avarice, and concerning each dogma likewise there happens a shipwreck of the catholic and apostolic Church; but if it is necessary to war against the opponents together with a pilot, life upon the earth is for us similar to a naval battle; for if we wish, we drive them into the sea in the prayer of the heart and in the mind stretched toward God; but if we do not wish, we are driven into the sea; and if we are also warred against by them, even if their war is great and violent, it is nothing; if only by fasting and self-control we fence ourselves in, and like a spider's web we shall cut them and their weapons; but if according to the voice of the Lord, where there are two or three—the heart, the mind, and the soul—and they agree to be contained in his commandments, the Lord is with us.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>For those who, understanding all that God does, and practicing all that he teaches, in no way transgress his word; the practical virtues are the gates of the wise, and the contemplation of the mind, through which the wisdom of God enters. They do not deviate, neither to the right nor to the left, because they consider themselves to be in councils of good and evil; and to the good they conform, while the evil they repel.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>To those who are not willing to be educated under the wisdom and knowledge of God, eternal death meets them through the present death. And foolish is he who has been sweetened in the wisdom of God, then having abandoned it, shall be joined with foolishness; therefore he also died together with the sins. But if virtue diminishes wickedness, and clearly virtue destroys wickedness; this shall happen in the coming age, as soon as wickedness departs. For that which shall be polluted, instead of that, shall be destroyed; and impurity is destroyed, either by practical [virtue], or by sharp punishment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>This saying should be used for those who have been deemed worthy of divine knowledge, so that they may not neglect the teaching, while many are led by wickedness into death. And those being stretched from innocence into death, let him not think to buy them back with his own blood; but let him ransom them, giving money or a profitable word. But if you say "I do not know this one," he will convict you of lying, and you shall be liable for two things, namely falsehood and murder. For he who fashioned the breath, he himself knows all that he renders to each according to the quality; good to the good, and evil to the evil. For it is evident that not according to quantity. For "the sufferings of the present time are not disproportionate to the glory to follow." But if someone wishes to grasp at how much, let him consider the recompense according to the proportion of each one's power; just as also the gifts of the Spirit are given according to the proportion of faith.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>He who benefits from the divine Scriptures eats honey; but he who, in making and teaching, casts out the words of things from them, from which holy prophets and the apostles have received, chews wax; and to eat the honey is for anyone who wishes; but the wax, for the pure one alone; or it is necessary to say that the honey is the allegory; and the wax, the explicit examination and history, in order to possess the hidden and deeper mind, for honey is contained in the wax; and the throat is the nourishing power of the soul, through which the foods are sent into the belly; if therefore you rectify these things, both those according to the mind and those according to history, the wise dogmas themselves will be to you in the perception of wisdom; for if you find the spiritual mind of the Scripture, your end will be good, as it is said: "Precious in the sight of the Lord is the death of his saints"; and you shall not cast away the hope for the future.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>Do not prefer the devil over the righteousness of God, if the righteous are considered; nor be deceived by deadly foolishnesses to sate your heart, which is the belly. — Do not betray God for the sake of pleasure; for he is the pasture of the righteous, and he will not abandon you.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>God turns away his anger from the one who has fallen, having had mercy on him; but he is angry with the one who exults over the corpse of his enemy; for everyone who rejoices over a perishing soul is like the devil who does not wish all human beings to be saved and to come to the knowledge of truth; for the Lord in the Gospels has ordained to pray for our enemies, that is, for human beings.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>The sword of the spirit, which is the word of God, is not fleshly, instead of being imperceptible; and whoever is delivered over to it having stumbled, his bones shall be crushed as if struck by a hammer; and bones shall vanish as if burned by fire; or whoever is delivered over to it for repentance, he shall be crushed by the word of his wisdom like grain, in order for him to become sweet bread. — The sword of God dissolves those human beings who are being corrupted and have grown old according to the desires of deception, toward total vanishing. Or those human beings who have come to the knowledge of God out of wickedness, it dissolves them along with their sinews from their evil deeds; so that, having put off the old man, they may put on the new one created according to God, who is also incorruptible to demons, having been purified by the Lord, and abstaining from all wickedness; for it brings [it about], so as to be incorruptible to the young of eagles; or even that, having been burned together and turned to ash, it subsequently becomes incorruptible to the eagles; "to be surrounded by my words, etc." — Who brought winds into a bosom? Faith has brought the mind, which is swifter than the wind, from the easts and wests and north and sea into the knowledge of God, and has given them spiritual contemplation to deposit upon the virtues; for the knowledge of God is the bosom of God, in which he embraces and holds fast all the god-minded, as if gold in a bosom. — The one who brought together all the earth-born nations from the easts and wests and north and sea, and condensed them by the virtues in the faith in him, is Christ the God, and having deposited the heavenly water; that which flows from the spring of life, that is, the knowledge and the wisdom, as Christ himself says: "Whoever drinks from this water shall not thirst forever"; and "Whoever believes in me, rivers of living water shall flow from his belly." — This one steals knowledge, not taking that of the one who has preceded, but that which is being unwoven from the pseudonymously named knowledge.</p>
+<p>For all those who have believed in Christ, receiving contemplations from the holy prophets and apostles, are not called thieves of another's contemplations; for someone steals another's contemplations so that he may fill a hungering mind; but this happened before the visitation of the Savior; now however Paul says: "The one who steals, let him steal no longer, but rather let him work righteousness, so that having flown to knowledge, he may give it also to the one in need"; for what is common and what is ours, that we who have believed in Christ should steal? For all things are ours; and we are of Christ, through whom all things came to be; and Christ is of God. — Mind, having fled wickedness, do not surrender yourself again to wickedness; since everyone who commits sin is a slave of sin; and sin is now called the devil who works the sin. — An evil offspring, and so on. Blasphemy curses the mind that brings it forth; and its mother, namely the soul, it does not bless. — Vainglory undermines and mocks the one who has it, to consider himself righteous, not thinking of the evils; but to do only good things many times. Arrogance makes the one who has acquired it overlook poor friends, likewise to shake off parents with wretched foods, to abhor the righteous and pious, to trip up those under his hand, and himself to climb over them. Anger forces the one who has it to do nothing else than to do evil and to punish, to talk nonsense and to insult, and he does not cease to slander.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>He who, observing his own mind or some other of the humans, finds it thinking and performing evil in practice and contemplation, shall be accursed among the peoples of the angels, and hateful among those who have been saved from among the nations, when all shall become one flock and there shall be one shepherd; but those who examine and make known through discourse their own actions, and the thoughts of the better mind, shall appear high before the Lord, being proclaimed above all; and upon them shall come, indeed in the present age, the good blessing of the actions of the works, and the intelligible contemplation of wisdom; and in the future, the distribution from the Lord. He who proceeds after the commands of God is built up toward righteousness and holiness; for with wisdom a house is built, that which is in soul and body for the dwelling of God; but into a badly-constructed soul wisdom shall not enter.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>For whether thorns or cattle destroy it, if there be not one who clears around it and guards it; likewise also foolishness is the evil that pricks him toward those things which provide a welcome to the kingdom.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:24">
+<p>A fence is the apathy of the rational soul, having been composed from the practical virtues; but it is dug under and vanished by the volition of the foolish.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30v" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:30v">
+<p>Corruption loves these things: Hades, eros, and a fornicating woman; for neither these have an end nor satiety. But there are three things which also shall be filled; and as for the fourth, it was not sufficient to say the measure of Hades and the eros of a woman, and earth not being filled with water; and water, and fire, I did not say it is enough. It always receives the seeds; whatever you cast down, it lets go. Thus also death and the fire, upon whatever it is let go, it destroys. Such a thing is also poverty; these things are consuming. Such a thing also is hesitation and idleness; for since perhaps someone wonders why Hades has no satiety, although it consumes man, because of this, he says, neither these have satiety, nor do they stand anywhere. But see whom he compared to fornication in relation to Hades.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:30v">
+<p>These ravens nourish the righteous mystically, but they punish the unrighteous, gouging out the eyes of unrighteousness because they mocked the Father and God of all, and they dishonored the ancient knowledge that gave birth to them; for the eye is the Father, the law given to us by Him in righteousness. And those who gouge out the eyes of the impious he called ravens, but those who devour him entirely he named eagles, because the former were entrusted with the partial and the latter with the general cleansing; for God wishes even the impious to be saved.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:30v">
+<p>The cock, the bird, is called among us *alekta*. It is well known with the females that are with it; and the flocks of birds commit fornication with it, because they all equally are enticed by the pleasure surrounding it; and he himself is eager for love toward all. Thus, to the God of all, the orders of the angels submit not only in fear, but also in love, when he wishes them to understand his command and to perform it; and likewise he is constituted regarding the souls of the righteous; for those who submit to his command are pleased to know not only the mysteries and depths lying hidden in the Scriptures, but also whatever is constituted to happen to men in life, both from men and demons, which he provides foreknowledge of either through a vision of the mind, by the grace of the divine Spirit, or through initiation by an angel, or through revelation by a vision.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31v" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31v">
+<p>He says here "the powerful," the righteous, who having power against the demons and those who have suffered the passions—which he called anger—let them not drink from the sour wine of the heretical, which intoxicates the mind and clouds the senses, having something against the knowledge of the wisdom of God; so that having drunk, they may not forget the wisdom of God, and no longer be able to judge rightly and understand the contemplation of knowledge, nor to benefit themselves and those who are weaker according to the soul.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31v">
+<p>To those suffering in sins and in ignorance, give them to drink from the vineyard of the Lord for intoxication, that is, fasting, prayer, continence, confession, and all things that lead to the joy of the soul; but to those in the beginnings, let them drink the pains of sin to satiety, so that having drunk they may forget the demonic poverty; for he who is intoxicated by the knowledge of the Lord forgets the practice of the pains.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31v">
+<p>He calls "poor" the one deprived of knowledge, and "weak" the one unclean through sins.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>He who by the spiritual word starves the old man, who is being corrupted according to the desires of deception, sets right in righteousness his own mind, which is said to be a throne of God; for it is not nature anywhere else for wisdom and knowledge, and righteousness, to sit, unless in a rational nature; and all these things are the Christ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>"As you are, so appear, and do not boast, but be silent before the wise, and listen before the elders; do not say, 'Above the stars I will set my throne, and I shall be like the Most High'; do not desire the first places of the presiding seat, but look toward the last place; for it is better that it be said to you, 'Come up to me,' than that you be given the last place with shame in the presence of a ruler; neither proclaim yourself prudent, nor consider yourself righteous; for it is better that it be said concerning you: 'Therefore also God exalted him, and bestowed upon him a name which is above every name.'"</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Afterward he speaks of the things that have happened: but God is our friend, who because of the love toward us became man; for he himself has spoken to the disciples: "I no longer call you servants, but friends." Whenever a friend reproaches you, the Christ says, because of sin, do not despise this, but withdraw and return to the first sobriety, that is, to the philanthropy of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>By grace, he says, are the commandments of God; but by friendship, the love toward God and neighbor. And he who loves God let him keep them within himself, lest he become reproached before him, when he distributes to each according to merit; and the Savior in the Gospels says to the Jews who had believed him: "If you remain in my word, you are truly my disciples"; and the truth has liberated from the curse of the law; if therefore friendship liberates, and the Savior liberates; Christ is the truth and the friendship, whence also all those having knowledge of Christ are friends of one another; likewise and on the basis of this friendship alone, those who are friends of him are also friends of others.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>He who has been taught concerning the virtues, and is practicing these, guards his own things harmoniously.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Place a precious sardius into a golden earring, and the wisdom of the Lord into a mind that is impassible and obedient to the Lord.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Just as water derived from snow benefits in a dry place during the heat, and refreshes the burning heat, so God [benefits] those who receive both knowledge and wisdom, and his precepts; and just as the heat melts snow, so the exhortation of a righteous man [melts] the wickedness of the soul.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Just as winds and clouds are most evident to sailors so that they may not be shipwrecked, so is false knowledge to those in the wisdom of God, so that they may not perish together with those who boast in it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Just as for the body the bones are strength and the security of power, so the virtues have been constituted for the soul; but sins crush these bones if they are not guarded; and some have called the irascible soul soft, which crushes its own spiritual bones toward God, which were constituted to say: "Lord, Lord, who is like you?"</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>The way of the wicked is wickedness; and the foot of the lawless. Lawlessness is it; and it will be destroyed on the day of judgment; habit through the way, and activity through the foot will be perceived.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Just as vinegar in a sore of one who has the beginning of putrefaction is disadvantageous, although it be a food for sweetness; so the sight and conversation of a woman will tear the heart of him who gives himself over to virtue and has the beginning of it. For the passion that falls upon the heart is wickedness; according to the deprivation of which some are called impassible.—Corruptible grief is the deprivation of corruptible pleasure; but praiseworthy grief is the deprivation of virtues and of the knowledge of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Bread, he says, is the firm food of the soul from the commandments; and water denotes the divine knowledge; and coals of fire are the gifts of the most holy Spirit, which inflame and cleanse away the wrinkles of men; for a coal of fire from the seraphim of Isaiah once touches the lips; and he who was cleansed cried out to all: "Learn righteousness." For through this kindness and goodness, cleansing his ruling faculty, you will make the fire-bearing graces of the holy Spirit compel him, not only to approach, but also to work him as a zealous one for you in every good work, as he has become your agent among all the friends of God.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>He called the devil a shameless face, inciting the soul toward wickedness, and raising up evil thoughts for the soul, like clouds of a north wind; but everywhere Solomon calls the tongue the mind; therefore this face to be ashamed in judgment is not unlikely.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>Here then a righteous mind falls before Satan, having received an unclean thought or a false dogma; and someone blocks the spring of wisdom, turning away from its knowledge, and cutting off the exit of the knowledge of God. But thoughts of the mind are called some corpses, and some risings, and some a seat, and some a standing, and others a walk; and some of them are called stumbling blocks, and others hard and soft, and fragrant and foul-smelling, and sweet and bitter, and smooth and straight, and crooked. And again, some of them are called thorns and thistles, and some light and darkness, and life and death; and some, sickness and health, and others again are called falsehood and truth, and he places many other names as a seam, according to the soul and its thoughts. It is to say few of these many. And these are: mind, soul, heart, man, husband, woman, slave, servant, father, son, spirit, eye, mouth, lips, tongue, larynx, belly, bosom, arm, finger, nostril, sheep, lamb, shepherd, and other more names of the soul, which it is not possible now to set forth according to kind.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:25">
+<p>He called here a leaning the inclination of the heart toward the better; whenever someone, not calling upon the help of God within himself, should make something good into a purpose after deliberation, but should begin willfully and boastfully; it will not be completed, but the one attempting it will suffer a mishap, because he did not surround himself with the help of God for the purpose.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>He says here a horse to be the man who is quick in the learning of wisdom and receptive of righteousness; but through riddles he scourges. And a spur for a donkey: to prick the one who is slow in these hard words, instilling fear. And to be beaten with a rod as a foolish nation defines the senseless servants or subordinates; for the rod is a symbol of correction.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>"From his feet," and so on. Feet here he calls the servants; but the master makes a disgrace for himself from them, he who sends a message by the messenger of a foolish person, whether of a counsel, or of wisdom, or of an embassy, or of an alliance, or of words of sympathy. For the foolish person is defeated in everything; for the Lord also says in the Gospels: "It is not necessary to give the holy things to dogs, nor to cast pearls before swine."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>"Avoid the evil way of a foolish person, and make a distance from his false knowledge."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>He who imparts knowledge to a foolish person is like one who has fixed a worthless stone in a golden sling; or one who has cast a precious stone in a stone-throwing sling.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>If the ecstasy of the foolish is crushed, from which they had stood apart from God, having again become pure they come to God; for how much flesh shall see the Savior of God. It must be added here that he named the souls thickened by wickedness as the flesh of foolish persons; thus also the Lord says: "My spirit shall not remain among men, because of their being flesh."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>He who, he says, casting away his wickedness, has returned to it again, is like a dog eating its own vomit; such was the wife of Lot, and toward whom the unclean spirit returned.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>This saying should be used for those certain unworthy persons being voted into the priesthood or into a lot; for no one among those according to us has made the judgment and freedom of the Church; it is not ours, but of Christ, through whom he judged, having justified himself, to be given by slaughter, and for his sheep to be shed for her; thus also everyone desiring to have handled the lots of the Church ought to surrender himself, and to seize the tail of the evil one, and to free those under his wickedness, and to lead them toward the knowledge of Christ.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>Just as fire is in woods, so in evil thoughts the anger of the mind toward the passions flourishes and burns; but where there is no double-mindedness, that is, a double soul. Either to God, or to Mammon, the thing belonging to the other will be quieted from him; either having conquered the commandment of God, the thing of the evil one will be burned away, and he will be reconciled from wickedness; but if he were to take both, he will fall away both from life and be deprived of the temporary things.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:26">
+<p>Here he calls thoughts "lips"; but he who does not open the lips of the mind against the evil one, confessing the evils to God, as many as might be sown in him against God, but hides them, covering his heart with grief, not thinking out of foolishness to have sin in these things; not knowing the compassion of God; for rather to those who thus endure and report these things to him, he grants crowns as if they strive for him according to each one.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>He mocks; instead of "he rejoices," receive it; for a pure soul, delighting in the knowledge of the Scriptures, rejoices being filled; but an unclean soul considers even the false-named knowledge to be entirely true.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>Or the place of the heart is virtue and knowledge, from which having become estranged a man falls into wickedness and ignorance, and becomes a slave of sin producing it; for since he is rational, his place is virtue.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>An impassible mind delights in varied wisdom and knowledge, and in hymnody; but a passionate mind is broken down in ignorance and wickedness, and comes to a fall that is difficult and wretched.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>Our friend to you is the God of the fathers of old, and of those with us; for he himself said: "They forsook me, the fountain of living waters, and hewed for themselves broken cisterns." — Here the Christ is a brother according to grace; but into the house of your brother, without the commandments which he has given to us, one shall not happen to enter the authority to enter into his house, namely into the kingdom of the heavens, having lacked these; for such was also the one who entered into the wedding, not having a wedding garment; and having been bound hands and feet, he was cast out of the wedding. — Our brother here is the choir of the angels; according to the nature of the angels before the transgression and fall, the devil was of the angels and of us; but God is our friend; and it is better to dwell near and more closely to our nearer and true God and friend, than to submit as a brother to the devil who made himself far from him, in order to perish together with him. — Better is the one joined to me through true knowledge, than the one joined to me only through nature.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>The house of man is virtue; if therefore he does not diligently care for this, in a time of temptations he falls away from it.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>The fig tree here is the righteousness of God; those who plant it within themselves, and giving grafts to others, shall eat its fruit from the hand of the Lord, the only righteous one and the one rewarding righteousness; and to those who keep his righteousness, arranging them with himself, he grants righteousness, that which also justifies angels, in the unwavering brilliance of righteousness; and he who keeps the word of the Lord, keeps the Lord in his heart to be inseparable from him; and he shall be honored not only from this by the angels, but also in the future by the creator of the angels.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:27">
+<p>Like a vine, not dishonoring the foolish one you shall separate him from foolishness, but teaching him of what dishonor foolishness becomes the procurer; for a rebuke to the face makes the sinner more shameless. Of the words of God, some are written for the life of sons, and some for servants.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>If one is courageous in impieties, he is courageous also in virtues; and if the one courageous in impieties slanders the poor, the one courageous in virtues exhorts the poor; therefore everyone who exhorts the poor to cooperate in impieties slanders them before God, that is, he speaks against them, so that they may perish with him.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>A storm rain not only destroys the fruits, but also erodes the surface of the earth which gives the fruits; but there is also a peaceful rain, making the surface of the earth flourishing, and nourishing and giving life to the fruits in it; and the storm rain, through the destruction of the fruits, kills humans, but the peaceful one, through the fruits, gives life.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>There is also an unlawful law, and a righteous law; and the unlawful one will destroy those who are persuaded by it; but the righteous one not only grants length of days, but also becomes a procurer of the kingdom of the heavens for those who submit to it, because it is of God; and everyone who loves God loves his law, and does the things of the law; and everyone who does the law acquires apathy and knowledge of God; and if those who love the law set up a wall for themselves, now the wall signifies apathy and the knowledge of God, which alone are natured to guard the rational nature.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>If the wealth of the impious is evil, and wise men will destroy it, it is evident that the righteous and wise destroy it as evil, bringing back the unclean toward virtue through spiritual teaching.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>The law does not abhor the prayer of anyone, but God, who gave the law, abhors the one who turns away his ear and does not make himself listen to the law; and Paul also says: "The seam having foreseen the things to come," instead of, "He who gave the seam foresaw the future."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>He who, not announcing to the Lord God or to a God-loving man the evil things being sown in his heart by the evil one, will not be prospered in the victory over the evil one; but he who announces them will be loved by God and His angels; and James says: "Confess your transgressions to one another, that you may be healed"; and the psalmist said: "I will declare my lawlessness to the Lord, and You have forgiven the impiety of my heart."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>The revenues of the evil king are the wickedness and the false dogmas; for these are brought as revenue to him by those who are ruled by him; and those obeying the evil one are slandered before God; because they submit not to God, but to His enemy, the devil; and since God hates the devil because of his evil works, he himself again, through his works, slanders men before God; but he who hates to wrong his soul will live the long time of the infinite age.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>Here he calls the devil a murderer man; and he who guarantees injustice guarantees Satan. The latter promising him that he will render the fruits of injustice. —. An unlawful nation is the dogmas of the demons, to which the disciplined son does not obey; and by son he means the mind; and he who makes a safeguard for the mind not to be cast away in the wickedness of the evil nation, procures for his own soul to receive an incorruptible ornament as a collar from the hand of the Lord.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>He who purifies himself from the passions, and works the commandments of God, will be filled with the soul-nourishing bread of wisdom and knowledge of God; but he who pursues leisure so as not to do the commandments of God will be filled with poverty.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>Those who are now merciful, having been shown mercy by God in the age to come, and having become angels, will rule over the envious and the impious rich; and the Lord promised to give such a dignity also to his disciples, that he would seat them upon twelve thrones, judging the twelve tribes of Israel; but a throne is that in which the mind sits, full of spiritual knowledge, gathering together those who have been led astray from piety; and judging here signifies teaching; just as "open your mouth with the word of God, and judge all things healthily" means teach; but at the same time this also must be known, that the merciful man, having seized the envious person, will not himself become envious, but will rather make the envious person merciful.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:28">
+<p>If the impious cease to be impious, they will become righteous; for destruction now signifies the removal of impiety; in this way also, the Lord, having destroyed the customs house of Matthew, granted righteousness to him; for the righteous are multiplied when the impious leave impiety, and together with the righteous they will become righteous; but the righteous also grieve and are pained, seeing the impious standing in the place of impiety, and not repenting.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>[He who is] reproving on behalf of the Lord, or he who exhorts the one with a hardened heart and promises to enjoy together with him the things in wickedness; for while he is burning in the desire of the passions, the death that is upon all, having come upon his fellow-workers, is not a healing for their souls; nor did he say that there would be healing after the flame has ceased, but that while he is burning there will be no healing, since clearly the fuel of the passions consists of wood, grass, and reeds; since it is the nature of health to approach those who are burning after the burner.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>When the righteous are praised by the Lord on the day of judgment, the peoples of their portion will rejoice; but those who are under the principalities and the authorities, and the world-rulers of this world, these will certainly grieve then.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>He says God here to be Father; and God and Father of our Lord Jesus Christ, observing those who are called according to Christ, who follow and imitate him in work and word and wisdom, rejoices over them; but a good shepherd is a mind having acquired impassible thoughts; for this is so, since a passionate thought is not a sheep; and an impassible thought is a sheep; therefore also the Lord places the goats on the left, and these sheep in positions of glory; calling goats those who have acquired passionate thoughts; in the same way also he designated as weeds those having the weeds, and as wheat those having the wheat, naming them according to the worst and best disposition; such is also that which is said by Paul: "Love does not boast," instead of [saying] the one who has love.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>Christ raises up the rational nature through his commandments; but the lawless Antichrist incites the race of men toward destruction.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>In every case, to judge is said to be to teach; for indeed he who, between two or even more, judging concerning one thing, teaches what is just and to abstain from injustice; likewise also concerning virtues, and concerning any good thing whatsoever, judging has been said to be teaching; but the man whom the nations judge here, he says, is Peter, who taught the inhabited world faith in Christ and piety, and Paul, and the remaining teachers thereafter; but a worthless man, those according to Theudan and Judan, and Samosatea (b), and those like-minded with them; and concerning the worthless one David says: "And he shall be laughed at, and they shall say: 'Behold a man who did not set God as his helper.'"</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>Men of blood are the demons, who kill those living in Christ by the shedding of blood; but the upright shall seek his soul; these are those wishing to do and to think the things that are to be acted and thought.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>Truly the foolish man has an unrestrained anger; but this one stores up by part, that is, becoming angry at the deeds of the righteous. And to the simpler ones this is to be said; but to the more advanced, he who through long-suffering consumes the anger by part.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>To those who have kept the law, the Lord will be an interpreter in the kingdom; but to those who have transgressed the law, he will not be an interpreter, but he will be a punisher.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>For no one is hard by nature; he presents the [idea], "For even if he understands, he will not obey"; for he who is hard by nature would never understand anything right; and I say this because of Pharaoh, who was hardened against Israel, and who was disciplined not by words but by the whip.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>To squander makes one to sin, and everyone who commits sin is a slave of sin; therefore everyone who squanders is a slave of sin; and on the last day he will be pained not a little within himself.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>The Lord humbles the insolent, but to the humble he gives glory.—He speaks of wickedness; for wickedness procures insolence and humiliation of destruction for those practicing it, on the day of judgment; but the humble in mind, the glory with which they glorified God in hymns and in the keeping of his commandments, will glorify them; for it is the glory of God to do his commandments; as he himself says, "I am the Lord, but I will glorify those who glorify me"; but wickedness procures insolence of the rational soul.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>He speaks of no other thief than the devil; but he who is divided—that is, one part keeping the commandments of God and another part doing the work of the evil one—this man hates his own soul; for as much as the devil, having stolen him, has made him small and imperfect, so he will sacrifice him to himself. For the thief, he says, does not come except that he may steal and sacrifice and carry away. — He called the law an oath; for just as an oath places God in the soul, so also the law introduces God into the soul; and in the way that perjury again removes God from the soul, so also lawlessness casts God out of it. If therefore, he says, having heard the trumpet sound they do not confess their sins, fearing and being ashamed of men, they will be tripped up toward destruction; thus says David also: "I will confess my lawlessness against myself to the Lord, and you have forgiven the impiety of my heart"; and: "You first speak your sins, that you may be justified"; and again Solomon says: "He who covers his impiety will not be loved."</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:29">
+<p>As many as we fulfill the commandments, we serve the angels; for they are the ones who lead us, having taken us from the beginning, when the Most High divided the nations, and established the boundaries of nations according to the number of his angels; and in our serving the angels who lead us, in the will of the Lord, it will be just for us in the judgment before the Lord on that day when he judges the inhabited world in righteousness, if indeed the Father has given all the judgment to the Son.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31">
+<p>Courage is a most excellent habit of the rational soul, according to how it has mastered the opposing enemies.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31">
+<p>Having conquered the opposing power, we plunder it, learning the discourses concerning it; so that having made manifest the vile things regarding it, not only the simpler ones, but also those who have been plundered may easily escape from it, remaining uncaught.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31">
+<p>The soul cards wool and flax, exercising the discourses concerning animate and inanimate things; or examining the discourses concerning the practical and the physical; or drawing toward itself the habit of the contemplation concerning bodies and incorporeal things through the practical.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg075.kit-eng1:31">
+<p>The sun of righteousness, the bridegroom, finds the soul that has risen from the night remaining wakeful; and in any case also praying not to fall into temptation, saying, "I have kept watch and I have become like a solitary sparrow upon the roof"; for the study of the divine discourses is food for the soul; and the virtues are works.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

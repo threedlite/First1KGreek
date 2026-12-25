@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae spuriae (development)</title>
+<author>Musonius Rufus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0628.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,326 source words in 9 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1326"/><measure type="passages" quantity="9"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">C. Musonii Rufi reliquiae</title>
+            <author>Musonius Rufus</author>
+            <editor>Otto Hense</editor>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <publisher>Teubner</publisher>
+              <date>1905</date>
+            </imprint>
+          </monogr>
+          <ref target="https://archive.org/details/cmusoniirufirel00hensgoog/page/n179/mode/2up">The
+            Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0628.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0628.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 8b36f3305092e8bd0ce5eed3a6fd85abaa0571e2b61d869f4d673fe9aa240854, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+).(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts letter and section.</p>
+        </cRefPattern>
+        
+        <cRefPattern matchPattern="(\w+)" n="letter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts letters.</p>
+        </cRefPattern>
+      </refsDecl>
+
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6c0ecdefeda35476, chunks 27e2f3a007172a86, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg0628.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="letter" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<head>To Pankratides.</head>
+<p>And from the things reported to us about you and from those things which you yourself sent to your sons, inferring that they do not think the same as the common people, but rather what it is appropriate for you to think concerning philosophy, I desired, for the present, to agree with you concerning them, and for the future, to make an agreement that they should not deviate toward anything else, but keep, if they now have the intention, to philosophize until the end, so that they themselves may depart well and may be able to recompense you for what they suffered from you. For since there are, as it is said generally, two causes by which humans live orderly and according to the way, namely experience and self-control, how would we be able, either toward ourselves or toward others, to do the things that are necessary, being held under ignorance and lack of self-control at the same time?</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>Therefore, the release from these things necessarily seems to be required from us; for we have been made for the purpose of living orderly and decently, since reason has been given to us by nature as an overseer and ruler for this purpose. However, it is not possible for us to be released from ignorance and lack of self-control without permitting them to the healing art through reason; for when this has come, that which is stationed within us, always turning from what is against nature toward what is according to nature, attempts always to cut away and lead out of the soul the wicked judgments and those fixed by distortion, and to introduce the healthy ones and those following nature, or to recover those that are weak.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>And having received strength and stability from these, as it is necessary for them to guide us in all things according to life, so that we may always see the things imposed upon us and act in accordance with what we have approved. Since the healing art according to the soul not only promises but also provides such things, whom could anyone call more just for the purpose of helping your children than me? Or does a father, being a father, not prefer that they be happy, and are you ready to undertake whatever is necessary so that you may see them being in good things? Or did you not generate and nourish them for these very things? And do you not continuously pray to the gods for such things concerning them?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>But if you are seeking virtue and the propriety of life, you would not wish to see your own children orderly in their garments and footwear, but ruling those under the belly, as if they were to use the generative parts for the sole purpose of the sowing of children whenever it is timely, and contenting themselves with little sleep for repose, and clothed in a manner that is not extravagant and not deceptive, but clean and suited to what is required by nature for covering, and their gaze and gait being characterized by modesty and prudence, so that no one would dare to act boldly toward them or do something or say something disorderly, and for them to be ready whenever they should wish and need to use the whole body and every part of it for that for which it is naturally made;</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>nor would you wish them, having contemplated the divine and the human things, to adorn themselves toward the gods with piety and holiness, and toward humans with justice and holiness, and to prefer the fatherland of their parents, and this being the will of the parents if they were sensible, and to be parents to their own household and kinsmen, and to grant the seniority to the father of their parents, considering it impious to ask or to complain against either of them, but necessary to reciprocate toward those who led the way with a grateful and mindful disposition, as if they were only able to exist thus by borrowing old favors for new ones, and having themselves ready to fight for them and to die for them if there were a need, and when they were in a bad temper, to receive gently not only words, but also blows and wounds borne from anger and not from disposition, not then for themselves, but reverently for the parents, lest they should suffer any evil from the disposition?</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>And why would you not endure, so as to be persuaded concerning them, that they shall dwell in the same house throughout life, and that they, having placed themselves and their own things in common, shall continue concordant, using the same means and the same resources? Or would you wish to be such for them, yet not wish them to be superior in death and toil and glory, those for whom the many who are enslaved, wherever they may drink, are led and carried like some dishonored slave by the one who prevails through them; and would you not wish to be such for them, that which is by nature much easier than for the predecessors, but in our times has become more difficult under the distortion that holds sway over so many things, so as not to measure all things by silver concerning them, and to prefer them—both parents and children—rather than money, but to oppose acquisition only so far as it is necessary for the needs of themselves and their kinsmen, and to despise hoarding and that which is more than sufficient, under which people are turned, both privately and commonly, toward evils that are mutually harmful and intolerable?</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>But these things are desirable; yet it is not equally desirable that they should also be able to rule and to judge according to laws and justice, and that those who agree with themselves and one another, both in what they do and in what they say, should always have a life in which the arguments are chosen, and the argument is confirmed by the mind and by the faculty of reasoning as the best, and is stretched toward utterance when the time is right; and to consider this necessary, when they are about to fight for shrines, fatherland, parents, friends, truth, laws, and at the first mention of those who are wronged. For I do not think you or any other person, if you were thinking rightly, would judge a political discourse to be such which is not stretched toward these things but toward the opposite.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>If therefore these things are both desirable and choiceworthy, how would one not also consider philosophizing to be both desirable and choiceworthy, through which alone these things are attained? For he philosophizes who cares for the purification of reason and applies himself to right reason; and he who cares for his own reason simultaneously cares for his fatherland, and his father, and his brothers, and his friends, and all those who are joined together. For nature, having observed the world and having constructed the things in it, through the reason she bestowed upon us—which is common among these [beings] but unique compared to other animals—deems us worthy to both emulate and reciprocate the gods as if they were the best and first leaders and common benefactors and parents of us, and to preside over men both according to the common and according to the particular complexities in a caring and beneficial manner.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>And when we blend the human and the divine with law and justice, he says that we shall be disposed most according to nature as having become complete and having advanced to the highest things—law and justice, by which also the divine things are steered and become blessed—and being such through the correctness of reason and of the character shaped according to it, to live happily and to conclude life happily, just as we would have acted out and completed a well-composed drama with elegance from beginning to end.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>Therefore, being confident, O Pangratides, do not only permit but also encourage the children to philosophize; and providing yourself as a fellow-competitor, awaken them, and prepare the most fitting boldness of all. For it will be possible for you, having chosen such things, to say to those who are just among your blood relatives that you have brought into the lineage not only children but such children, and to the fatherland that you have provided her not only with such men as happened to be, but with such citizens as are necessary.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>But if you will have the courage together, and for the care of yourselves and of one another, as is fitting, to raise up your souls, immediately in the judging of the god you will philosophize together with one another, preparing for it not only the things that are customary, which come from a meager purse, but also that for the sake of which it has been established, following the sacred and ancient tradition, which results from a pious and philosophical disposition alone; and from the orderliness in the contest, toward the contest common to you and to all of us, you will be turned, with nothing of those things according to nature being taken away, but only the causes of grief and turmoil that distract us.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:1">
+<p>In which contest it is necessary for the unprepared to be defeated, and having been defeated, he must fall into slavery and misery, which none of us has been permitted even to swear away. For we are mastered in it both by the eternal things and those of nature and by the established laws, commanding each to be orderly and to live justly and piously at the same time. These things I think you, having received him as a father to children from a father, will cause him to be better and will be of help to the sons toward the best things. I greet you both for other reasons and for the goodwill toward us. Know that you are loved by me. And by philosophizing on such things and others, you will be well-supplied.</p>
+</div>
+</div>
+<div type="textpart" subtype="letter" n="2" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:2">
+<head>Apollonius greets Musonius the philosopher.</head>
+<p>I wish, having arrived at your place, to share with you discourse and a roof, so that I might benefit you in some way, if indeed you do not disbelieve, as Heracles once rescued Theseus from Hades. Write what you wish.</p>
+</div>
+</div>
+<div type="textpart" subtype="letter" n="3" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:3">
+<head>Musonius greets Apollonius the philosopher.</head>
+<p>Whatever you have conceived, praise will remain for you; but the man who endures a defense and, having shown that he does no wrong, releases himself, is [the man].</p>
+</div>
+</div>
+<div type="textpart" subtype="letter" n="4" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:4">
+<head>Apollonius greets Musonius the philosopher.</head>
+<p>Socrates the Athenian, not wishing to be released by his own friends, did indeed go to the court, and he died.</p>
+</div>
+</div>
+<div type="textpart" subtype="letter" n="5" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0628.tlg003.kit-eng1:5">
+<head>Musonius greets Apollonius the philosopher.</head>
+<p>Socrates died because he did not prepare himself for a defense, but I shall make a defense. Farewell.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Vitae Aesopi</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1765.tlg004.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 11,995 source words in 48 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="11995"/><measure type="passages" quantity="48"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Fabulae Romanenses Graece Conscriptae</title>
+  <editor>
+	<persName>
+	 <name>Alfred Eberhard</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg1765" xml:lang="lat">Vitae Aesopi</author>
+  <imprint>
+	<publisher>Teubner</publisher>
+	<pubPlace>Leipzig</pubPlace>
+	<date>1872</date>
+  </imprint>
+  <biblScope unit="volume">1</biblScope>
+ </monogr>
+  <ref target="https://archive.org/details/fabulaeromanense01eberuoft/page/306/mode/2up" xml:lang="eng">Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1765.tlg004.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1765.tlg004.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 102aa6a142331aa8489cd5f2153a9a97155e182679587ed3816dbeca43d15156, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(\w+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3c03f8ec3df43bcf, chunks 4e7ef1ef67dfd945, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1765.tlg004.kit-eng1">
+<div n="urn:cts:greekLit:tlg1765.tlg004.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg1765.tlg004.kit-eng1">
+<p>Aesop the fabulist was Lydian by birth, but by chance he served as a slave in Athens to Zemarchus, who is called Kerasias. Having become very noble in his manners and a servant fond of his master, and with the muse breathing upon his tongue, he used to entertain the Greeks with variegated myths. He was most especially not unsuitable for life-education and the guidance of youth, and having composed admonitory and most useful discourses, he entered into life, having first woven a society of irrational animals, in which he demonstrated the crooked deeds of men and lawless characters and all-variegated manners in the epimythia. According to the law of education, having happened upon the best of natures, he was deemed worthy of a library; whence for those who are practicing statesmanship and those who choose to speak in the competitions for honor, the abundance of discourses increases. There are indeed some who, having gathered the chapters from the tragedies and placed them in the middle for themselves, think that the gnomologies of the poets will provide witnesses for the sciences of the plains and that their manners will be more reliable because of this. Others among those who have spoken well in life have introduced a great multitude of aphorisms, believing that we, remembering these things, will gain much in discourses. Some have attempted to deliver to those practicing statesmanship the oppositions and opinions from the discourses, likewise joining them with parables according to each kind, so that from that they may have many uses for the competitions and be able to prevail through these against those who speak against them. This manner, therefore, Aesop found, seeing that the demonstration of myths to the things previously spoken was useful to slaves and free men in the public assemblies; for he was accustomed, placing before the eyes that which is imposing and shares in wonder from among the lions and the wolves and the deer and other beasts, to enchant the listeners. For we find narratives similar to his in the gnomologies from the poems, indeed paraphrased and resembling these and pre-selected by them, even placing the things said in each myth parallel to the chapters upon the truth itself.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

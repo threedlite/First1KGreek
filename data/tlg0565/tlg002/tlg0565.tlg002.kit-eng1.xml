@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Soranus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0565.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 46,410 source words in 217 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="46410"/><measure type="passages" quantity="217"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+  <monogr>
+   <title xml:lang="lat">Sorani Gynaeciorum Libri IV</title>
+   <title type="sub" xml:lang="lat">De Signis Fracturarum De Fasciis Vita Hippocratis Secundum Soranum</title>
+   <editor>Johannes Ilberg</editor>
+   <author ref="urn:cts:greekLit:tlg0565">Soranus</author>
+   <imprint>
+    <publisher>Teubner</publisher>
+    <pubPlace>Leipzig</pubPlace>
+    <date>1927</date>
+   </imprint>
+  </monogr>
+  <series>
+   <title xml:lang="lat">Corpus Medicorum Graecorum</title>
+   <biblScope unit="volume">4</biblScope>
+  </series>
+  <ref target="http://cmg.bbaw.de/epubl/online/cmg_04.html">Corpus Medicorum Graecorum/Latinorum</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0565.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0565.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ae6dc75a468acc30be1bedbb47bf4027511af36a582785e94e038c4f03a7557f, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+)" n="paragraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cdbe72e7136415f2, chunks 429d93c85e0835ef, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg0565.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<head>SORANUS CONCERNING THE SIGNS OF FRACTURES</head>
+<p>[Concerning the skull] A fracture is a division of bone; according to type, on the skull it is called either a fissure, or an incision, or a vaulting, or an indentation, or a compression, or a peeling away, as some say, and also a recoil and a twisting.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>2, A fissure, therefore, is a simple rupture of bone similar to those seen on the vessels of the loom, one being very narrow and hair-like, and the other somewhat wider, differing in length (since sometimes it extends across the majority of the parts of the skull, and sometimes it is delimited by an internal suture) and in depth (for it happens that the surface alone is ruptured, or up to the diploe, or up to the meninges). It is detected by the removal of those things lying beneath the sight; when the wound is narrow, a probe will be useful, for if a thin probe is inserted, roughness will be felt. It is distinguished from the suture by the fissure being more straight, and by the surrounding parts sometimes being indented and rough, whereas the suture is more crooked and never rough. That which reaches the meninges is to be detected from the remaining meninges being indented and phlegmatic and suppurating; for it is not useful to detect that which produces none of these things, since then it requires restoration, when it produces something of those mentioned.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>An incision is a rupture of bone occurring obliquely through the impact of a heavy body. And in this also, regarding the depth, the difference is similar to the fissure. | It is detectable by sight, to the point that sometimes even the pulsation of the meninges may be seen.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Vaulting is the breaking of two bones toward one another, having made them joined, when some heavy thing having been wedged in is withdrawn with force. This is detected by sight. Regarding the sign, a swelling will be felt along with roughness. There are cases where the diploe is preserved, according to how the lips have joined one another, through which the tip of the probe descends hollowly.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>An indentation is the slipping under the opposing part of bone having been ruptured, producing pressure on the meninges, sometimes having lost the continuity at the base entirely, and sometimes remaining in part;</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Pressure, however, is a multi-part rupture of bone along with the sunken part having descended so as to produce compression. Both are detected by sight and by touch, for each is hollow along with the roughness in the circle, and the broken bone is entirely contiguous.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>7, A complete detachment is the oblique cutting off of a bone, just as in the case of timbers that have been detached from their joints; and it is called "scrapings" when the overlying flesh is also removed.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>A fissure is, in some cases, a rupture occurring from the parts of the skull opposing those which were struck, without blood from the overlying parts;</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>a pit is, in some cases, the cavity on the edges of the bone, similar to that on the clay or lead flasks without a rupture. Demetrius of Tros, however, calls this an indentation.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding other places, fractures occur: some as a split, those which are cleaved straight; some as a reed-like or seam-like or sickle-like fracture; some as a nail-like or cane-like fracture, obliquely toward one another, so that there is a flat circumference in shape similar to a nail; some by fragmentation, as if the continuity has been loosened everywhere; and some as a grain-like or nut-like fracture, those which are broken into many small parts like debris.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the nose. A fracture of the nose is indicated by deviation, and sometimes a part of it is fragmented and is moved by the fingers. A rupture without any distortion we detect by means of a probe or even fingers, pressing upon the overlying parts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the chin. The chin is often fractured in a seam-like manner, and seldom in a split-like manner. Sometimes also, according to fragmentation, it remains without distortion or it is distorted, being turned around while converging or diverging upward or downward, inward or outward. A fracture in this part is to be noted by the prominence and the cavity and the distortion toward any of the mentioned parts, so that the teeth are not in alignment with one another, and there is a sound and a crepitus upon movement by means of the fingers. In the case of convergence, we find the prominence in the wideness of the mouth. When the region of the cavity and the dislocations occur, it is to be distinguished that the fracture occurring in a seam-like manner at the coronoid processes is characterized by moving according to the displacement by means of the fingers, whereas the dislocation is motionless until the separation.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the clavicle. In a fractured clavicle, we see its position wider in a split-like manner, and upon the pressure of the fingers the skin is indented into a longitudinal cavity and is pressed upon; in a seam-like manner, the bone falls under while moving upon the pressure of the fingers and creaks during displacement because of the friction, and the chest appears narrower having become turned around, and distortion and swelling and cavity are also seen; in a nail-like manner, the end of the fracture falls under more narrowly and the junction is pressed upon similarly to a spike; in a grain-like manner, often an irregularity falls under to the fingers.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the scapula. The scapula is fractured and compressed in a trapezoidal manner, although rarely.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the spine. — The spine is fragmented. It is detected by sight when a wound has occurred; without a wound, a simple rupture is detected by irregularities falling under to the fingers together with local pain, and compression by the cavity and a crepitating pain and numbness of the adjacent arm and a sound and a crepitus.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the sternum. The middle of the sternum is divided and compressed, and the end is fractured. The rupture is to be noted by the irregularities falling under to the fingers and the sound, compression 〈however〉 by the cavity and the crepitus, followed by dyspnea and cough and a throbbing pain, and sometimes also the ascent of blood.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the ribs. In fractures of the ribs, an irregularity falls under to the fingers and a sound and distortion and, in most cases, a displacement inward, and a throbbing pain together with dyspnea and cough, and sometimes also the ascent of blood.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the hips. The bones of the hips are fractured transversely and are ruptured and compressed along the length in the middle, producing a throbbing pain and numbness of the adjacent leg. One should therefore examine the sign on the scapula, and likewise also on the bones of the pelvis.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="19" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the arm and the thigh. In a fracture of the arm or the thigh, distortion occurs toward the four directions, and more frequently in the thigh it occurs toward the front 〈and toward the outside〉, for it has been naturally expanded toward these. A swelling falls upon that toward which it is distorted, a cavity from which it is displaced, movement toward the displacement by the hands and a sound and a reduction of the length.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="20" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the forearm and the leg. — When both the bones of the forearm and those of the leg are fractured, the signs are similar to those of the arm and thigh. In the distortion of one of the bones, it is lesser, and it deviates toward two directions, the front and the back; and if the radius has suffered, toward the inside, if the ulna, toward the outside; and if the tibia, toward the back, if the fibula, toward the front.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="21" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the patella. In a fracture of the patella, movement of its continuity falls away, as well as a cavity and a sound.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="22" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the wrist and metacarpus and the tarsals and the tarsus and the fingers. The bones of the wrist and metacarpus and the tarsals and the tarsus and all the fingers, when fractured, move and make a sound, and similarly also the cuboid.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="23" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Regarding the astragalus. The astragalus is not fractured because it is surrounded by a ligament and the cuboid; and for the same reason neither that of the wrist nor that of the neck is the vertebra fractured, for it is hidden by the cavity.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="24" xml:base="urn:cts:greekLit:tlg0565.tlg002.kit-eng1">
+<p>Generally, regarding all, danger is to be noted where, after trauma and after dislocation of the fractured bones, a shock has occurred, and the vital parts are affected and sympathy follows, as well as blackouts and aphonia and coldness. And those things occurring near the joints in the limbs in the middle are to be noted as more difficult, for it does not receive the application equally. And regarding fractures, these things are sufficient.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

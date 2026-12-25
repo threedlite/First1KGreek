@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>4 works (development)</title>
+<author>Soranus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0565.tlg004.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 46,410 source words in 217 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="46410"/><measure type="passages" quantity="217"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+  <monogr>
+   <title xml:lang="lat">Sorani Gynaeciorum Libri IV</title>
+   <title type="sub" xml:lang="lat">De Signis Fracturarum De Fasciis Vita Hippocratis Secundum Soranum</title>
+   <editor>Johannes Ilberg</editor>
+   <author ref="urn:cts:greekLit:tlg0565">Soranus</author>
+   <imprint>
+    <publisher>Teubner</publisher>
+    <pubPlace>Leipzig</pubPlace>
+    <date>1927</date>
+   </imprint>
+  </monogr>
+  <series>
+   <title xml:lang="lat">Corpus Medicorum Graecorum</title>
+   <biblScope unit="volume">4</biblScope>
+  </series>  <ref target="http://cmg.bbaw.de/epubl/online/cmg_04.html">Corpus Medicorum Graecorum/Latinorum</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0565.tlg004.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0565.tlg004.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 eaf1da8538e8f08e81bfc2103260120b430c35338f07eeed920e6eebc2d96571, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cdbe72e7136415f2, chunks 429d93c85e0835ef, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0565.tlg004.kit-eng1">
+<div n="urn:cts:greekLit:tlg0565.tlg004.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0565.tlg004.kit-eng1">
+<head>THE LINEAGE AND LIFE OF HIPPOCRATES ACCORDING TO SORANUS</head>
+<p>Hippocrates was by birth a Coan, son of Heracleides and Phainarete, tracing his lineage back to Heracles and Asclepius; some say he was twenty, others that he was nineteen. Eratosthenes and Pherecydes and Apollodorus and Areius the Tarseian remember his genealogy. He became a pupil of Heracleides his [own] father, then of Herodicus, and according to some also of Gorgias the Leontine rhetorician, and as a philosopher of Democritus of Abdera. According to the Peloponnesians, he flourished in time having been born, as Ischomachus says in the earlier "On the Sect of Hippocrates", in the first year of the eighty-eighth Olympiad; but Soranus the Coan, having searched the archives in Cos, adds that while Abriadas was reigning, on the twenty-seventh day of the month of Algrianus—and the Coans say that they still celebrate it on that day—he was born. Having been trained in medicine and in the general studies, after his parents had died, he departed from his [own] fatherland; as Andreas says maliciously in "On the Genealogy of Medicine", because he burned the archive in Knidos; others say that it was for the purpose of seeing the things produced according to the places and to exercise himself more diversely; but as Soranus the Coan records, a dream appeared to him commanding him to dwell in the land of the Thessalians. While treating the whole of Greece he was admired, so much so that he was summoned publicly to come to Perdiccas, king of the Macedonians, who was thought to be consumptive, together with Euryphontus, who was older than him in age, and to determine whether the affliction was of the soul. For Hera, after the death of her father Alexander, the guardian of his concubine—who, having observed that he was completely turning away from her, disclosed the fact—wished to cure the disease, but rather to acquire the king. He was also requested by [the] Abderites to go to them and to treat Democritus as one in mania, and to save the whole city from a plague.</p>
+<p>But also, when a plague had descended upon the land of the Illyrian and Paeonian barbarians and the kings there were desiring that he come to them, having learned from the ambassadors that many of the spirits were there, he sent those [ambassadors] back without action; and having reasoned that the disease would come upon Attica, having foretold what would happen, he took care of the cities and the students. He was such a lover of the Greeks that, his reputation having become spread as far as the Persians, and for this reason also Artaxerxes, through Hyctanus the Hellespontine who was his official, desiring him to come to him with great gifts, he refused because of his dignity and being unloving of silver and loving of his own people, as this also is made clear through the letter to him. He saved his own fatherland which was about to be warred against by Athenians, having been requested by Thessalians to provide aid. Therefore he happened to receive brilliant honors not only from his own people, but also from Thessalians and Argives and Athenians, who also for a second time initiated him publicly into the Eleusinian mysteries from Heracles, and registered him as a citizen, and granted him the food in the prytaneion for his descendants. He taught the art abundantly to those who were suitable, together with the appropriate Oath. He died among the Larissans. When also Democritus is reported to have died, some say at ninety years, and others at eighty-five, others at one hundred and four, some at one hundred and nine. He is buried between Gyrtone and Larissa, and the monument is shown up to this time, in which for a long time honey was working as a swarm, so that the children who were rubbing their sores by the tomb were easily relieved of the ticks.</p>
+<p>And in many accounts he is written as having covered his head, some saying with a woolen cap, a mark of nobility, just as Odysseus, and others with the garment; and of these, some because of propriety, since he was bald, and some because of the weakness of the head, and some to emphasize the gravity of guarding the ruling part, and some as a sign of being a lover of the people, and some because of the lack of precision in the writings, and some as a contrast to the fact that even those who are healthy must guard against things that are harmful, and some because, while handling [things], in order to keep the hands from being soiled, he would wrap the part of the garment that was around him and place it upon the head. Concerning his writings, much disagreement has come about from others thinking different things. Hence it is not prudent to make a statement about them, because many causes overshadow the judgment: first, the naming; second, the ability to preserve the character of the phrasing; third, because one and the same person wrote sometimes more vigorously and other times more weakly because of age. And there are other causes [along with these] to be mentioned. [He was also not a lover of money and dignified in his ways and a lover of the Greeks, since he treated his fellow countrymen with all diligence, as it has been said that he saved many cities from plagues. Hence he happened to receive brilliant honors not only from the Coans, but also from the Argives and the Athenians.] He left behind children [upon dying] two, Thessalus and Draco, and a great multitude of students, and his own children [it is said to have become] most distinguished.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

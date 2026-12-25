@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>23 works (development)</title>
+<author>Origen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2042.tlg048.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 382,993 source words in 1,661 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="382993"/><measure type="passages" quantity="1661"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Origenis Opera Omnia</title>
+                            <editor>Charles de La Rue</editor>
+                            <editor>Charles Vincent de La Rue</editor>
+                            <author ref="urn:cts:greekLit:tlg2042">Origen</author>
+                            <imprint>
+                                <publisher>J. P. Migne</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1862</date>
+                            </imprint>
+                             <biblScope unit="volume">2</biblScope>
+                        </monogr>
+                        <series>
+                            <title level="s" xml:lang="lat">Patrologiae cursus completus (series
+                                Graeca)</title>
+                            <biblScope unit="volume">12</biblScope>
+                        </series>
+                        <ref target="https://archive.org/stream/patrologiae_cursus_completus_gr_vol_012#page/n49/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2042.tlg048.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2042.tlg048.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 27716a36711e2f5f5b868b1e4d1903e40e321bbe2ee2fa9058a84418502ce451, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="pargraph" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dee6e2f85de2fb6f, chunks f2a4ac34bdaa379d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1">
+<div n="urn:cts:greekLit:tlg2042.tlg048.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="praef" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1">
+<div type="textpart" subtype="pargraph" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:praef">
+<head>FROM THE THIRD VOLUME OF THE EXEGETICAL WORKS OF ORIGEN ON GENESIS.</head>
+<p>Now, since the holy apostles and disciples of our Savior were scattered over the whole inhabited world, Thomas, as tradition contains, took Parthia, and Andrew Scythia; John Asia; among whom, and having spent time in Ephesus, he ends his life; Peter seems to have preached in Pontus and Galatia, and in Bithynia, Cappadocia and Asia, to the Jews of the dispersion; who, having also come to his end in Rome, was crucified head-downward, thus having himself deemed it worthy to suffer. What is there to say concerning Paul, who filled the Gospel of Christ from Jerusalem as far as Illyricum, and later in Rome under Nero bore witness?</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1">
+<div type="textpart" subtype="pargraph" n="2" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<head>SELECTIONS OF ORIGEN ON GENESIS.</head>
+<p>And God said: "Let the earth bring forth grass of seed, and seed of a sowing according to its kind and according to its likeness." It must not be overlooked that according to expression it would seem to be a solecism, "God said: Let the earth bring forth grass of seed, and seed of a sowing according to its kind and according to its likeness," for the sowing would not easily be applied to the grass of seed. But how can it be understood without a solecism, since most people assume that the sowing is spoken in relation to the grass of seed? However, using a distinction of a middle moment, it is possible to read it thus: Let the earth bring forth grass of seed; and having distanced it, he brings in this, seed of a sowing according to its kind; so that it may be, Let the earth bring forth grass of seed, seed of a sowing according to its kind; with the seed of a sowing being brought over to the kind.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="3" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Increase and multiply. Increase signifies the progress toward size, and multiplying signifies the succession toward multitude from mixing.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And God said, "Let us make man according to our image and according to our likeness." It must be grasped first where the being according to the image consists, whether in the body or in the soul. Let us see first what those who speak first say; among whom are the writings left behind by Melito concerning the fact that God is corporeal. For finding members of God being named, the eyes of God gazing upon the inhabited world, and ears of him having reached toward the petition of the righteous, and, "The Lord smelled the scent of fragrance"; and, "The mouth of the Lord spoke these things," and the arm of God, and hands, and feet, and fingers, they say on the contrary that these teach nothing other than the form of God. And how, they say, did God appear to Abraham, and to Moses, and to the saints, if not having been formed? And if having been formed, according to what character, or the human one? And they bring together ten thousand sayings naming members of God. Against whom we must contend first from the wording; and we shall compare sayings against those who know nothing beyond the letter, opposing their assumption; for from Zechariah, that "Seven eyes of the Lord are those gazing upon all the earth." But if God has seven eyes, and we have two, we have not become according to his image. Moreover, we are not winged, but concerning God it says in the ninetieth psalm, that "under his wings you are hopeful." But if he has wings, and we are a wingless animal, man has not become according to the image of God. And how can the spherical heaven and the ever-moving throne be, as they assume, of God? Moreover, how is the earth a footstool for his feet? Let them announce to us. For does the body of that which contains the space between heaven and earth, with the earth being in the middle of the whole world and contained by it, as it stands according to linear demonstrations, have the soles of the feet of God with us or with the counter-earths? And have they filled our entire inhabited world, or do they take hold of something more, or something less? Are his feet separated because of the seas and the rivers, or do they step upon the waters? And how is he, whose throne is a heaven of such size, and the earth a footstool for his feet, found walking in paradise alone, or appearing to Moses on the summit of Sinai? And how will anyone glorifying these things concerning God not be called a fool?</p>
+</div>
+<div type="textpart" subtype="pargraph" n="5" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Having said many things toward the overthrow of such a glory, he brings this forward.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="6" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But he who says that that which is according to the image is not in bodies, but in the rational soul, will set forth a dogma not easily despised, having grasped what the powers of it are. For the gnostic power in man, both critical and well-doing, both practicing justice and strengthened, and absolutely the fulfiller of every good thing, has come to be in him according to the image by God. And that it is the actions that characterize that which is according to the image, and not the form of the body, the Apostle Paul clearly says in the letter to the Corinthians: "As we bore the image of the earthly, so let us also bear the image of the heavenly." For he who lives according to the flesh bears an earthly image, and doing the works of the flesh; but he is the image of the heavenly who, by the spirit, puts to death the actions of the flesh. And in another letter, teaching how one must live, he brings to the commandments the thing: "That you may become according to the image of the Creator." The Lord is long-suffering, and the long-suffering man is thus according to the image of God. The Lord is righteous and holy, and the Lord is compassionate and merciful. Therefore, he who loves righteousness and holiness, and practicing and keeping the commandment of the Savior, "Become compassionate, as also your Father is compassionate," and, "Become perfect, as your Father in heaven is perfect," becomes an image according to all things of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="7" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And you shall rule over the fish of the sea, and the birds of the heaven, and all the cattle, and all the earth, and all the creeping things that creep upon the earth. It must be observed, however, that in the catalog of the creation of animals, the sea-monsters are other things, and the creeping souls are other things; and as it is now said that man rules over the fish of the sea, the kind of sea-monsters and that of wild beasts has been kept silent. For one must not believe without reason that these also were not to be added, while it was possible to have written: "And let them rule over the fish, and the sea-monsters of the sea, and the wild beasts of the earth, and the birds of the heaven, and the cattle." And let it be understood, if it is possible because of the fact that they were kept silent, that not all animals came into being for the sake of man, but these, over which he is said to rule—the fish of the sea, and the birds of the heaven, and the cattle of the earth, and perhaps also the creeping things of the earth—because of the most necessary needs for medicines fulfilled from them; but the great sea-monsters and the wild beasts of the earth did not come into being for the sake of man. For the naming of these would have been added to the given authority of men. Nor do we find in the Scripture the kind of serpents placed among the creeping things, but among the wild beasts. For the serpent, lacking legs above its feet, leaps with them upon the earth; and "you shall eat these from them, the locust and those like it, and the grasshopper and those like it, and the cricket and those like it, and the asp and those like it, and every creeping thing from the birds which have four feet, it is an abomination to you, and in these you shall be defiled." Man, therefore, rules neither over the great sea-monsters nor over the wild beasts, and perhaps the authority did not come into being because of him. But the same thing regarding those written here under the authority of man is said in the psalm: "Having put all things under his feet, sheep and oxen all together, and even the cattle of the field; the birds of the heaven and the fish of the sea, the things that graze in the depths of the seas." For here also the sea-monsters and the wild beasts have been kept silent.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="8" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And God completed on the sixth day his works which he made. Already some, considering it absurd that God should be like a builder who does not persist without more days to complete the building, that the world was completed in more days, say that all things happened in one, and from this they construct this: they think that the list of the days and of the things that occurred in them was spoken for the sake of order. But he who constructs this would likely use the saying: "He spoke, and they were; he commanded, and they were created."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="9" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"This is the book of the generation of heaven and earth, when they were made; on the day when the Lord God made the heaven and the earth." The [word] "book," in this place, does not lie generally with the Hebrews; but it is an error of a Hebrew scribe, having been led into the error of that one, in which it lies according to Aquila: "This is the book of the generations of Adam"; and according to the Seventy: "This is the book of the generation of men." For it was seen that in this place a book had been left out, and thus he added it.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="10" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And God planted a paradise in Eden toward the east, and he placed there the man whom he formed. And God made to grow still from the earth every tree beautiful to sight, and good for food. When, reading, we ascend above the myths and the expectation according to the letter, we seek what those trees are which God cultivates; we say that there are no sensible trees in that place.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="11" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. It is placed in the translation, a garden in Eden, using the Hebrew word itself. Now there is indeed a translation of Eden as properly sweet. Therefore the Hebrews have handed down that the place in which the Lord God planted the paradise or the garden is called Eden; and they say that it is in the middle of the world, like the pupil of the eye; for this reason also the river Pison is interpreted as the mouth of the pupil, as the first river flowing out from Eden. But what they hand down is such: Eden, which is interpreted as sweet, existed before the garden came to be; for in it also the garden was planted.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="12" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the gold of that land is good. When the mouth is changed by our virtue, and the soul masters good thoughts, then it nourishes good dogmas; which the word, speaking enigmatically, called good gold. And the name of the second river is Gihon; this one circling all the land of Ethiopia. Ethiopia, which is in Hebrew Cush; it also signifies darkness. Therefore from Ethiopia, that is, from Cush, because of the darkness of the complexion, which he had compared to the other brothers.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="13" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And he placed him in the paradise." Those who are reborn through the divine baptism are placed in the paradise, that is, in the Church, to work the spiritual works which are within; and they receive the command to love all the brothers, and to eat the coming fruit through patience, according to what has been said: "Of every tree of the paradise he shall eat for food." But some one transgresses the command of the one who reborn him, having made use of the thoughts of the serpent; and loving some as good, and hating others as evil; which is the tree of knowing good. He who tastes of this without permission dies; not with God having made death, but with the human being having hated his neighbor. For God did not make death, nor does he take pleasure in the misery of those living; nor is he moved by the passion of anger, nor does he devise a thing for defense, nor is he altered toward the worthy habit of each one, but he made all things in wisdom, having predestined them to be judged by a spiritual law. For this reason, therefore, he says to Adam: "In the day that you eat, by death you shall depart." And thus we would have demonstrated that to every thing, good and evil, there naturally follows that which is necessary; and not conceptually, as some think, those who are ignorant of the spiritual law.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="14" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And the Lord God made garments of skin for Adam and for his wife, and he clothed them." But what must one understand by the garments of skin? For it is extremely foolish and crude, and unworthy of God, to think that God, after some animals had been slaughtered or had died in some other way, having wrapped their skins, made forms of garments, having sewn together skins like a tanner. Again, fleeing this absurdity, to say that the garments of skin are nothing other than the bodies is probable, and capable of being drawn out for the sake of agreement, but it is not clear as truth. For if the garments of skin are flesh and bones, how does Adam say before these things: "Behold now, this bone from my bones, and flesh from my flesh"? Therefore, some, being surrounded by these difficulties, have declared that the garments of skin happen to be the death with which Adam and Eve are clothed, having been made dead because of the sin. Not entirely are they themselves able to present easily how God, and not sin, brings death upon the one who has transgressed. Because of this, they have necessity to say that flesh and bones are not corruptible in their own nature, if later our fathers received death because of the sin. But if the paradise is a divine place, let them say how each of the members there operated its own energy, not having been created in vain. Regarding the fact that it is said to be the nostril according to Aquila and Symmachus, or the face according to the Seventy, of the one who was formed, into whom God breathed the breath of life, it must be said that one must not be confined by the letter of the Scripture as truth, but must seek the hidden treasure in the letter.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And he placed the cherubim." Not only do the liturgical spirits guard the way of the tree of life, having been sent for the sake of those about to inherit salvation, but also opposing powers guard it, hindering those wishing to advance toward the tree of life.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="16" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Cain said to Abel his brother: let us go into the field." In the Hebrew, that which was spoken by Cain to Abel is not written; and those around Aquila have shown that, they say, the Hebrews in the apocryphon state this to have been created here according to the reception of the Seventy.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="17" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Cain said to the Lord God: Greater is my sin than that I be forgiven." He did not divide correctly; he despised the divine legislation; he murdered a brother; by this he also murdered a righteous man; he lied; he sought death in the failure of life and repentance.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="18" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And he begat according to his idea and according to his image." To those who think that the image of God is one thing, and that which is according to the image is another, it must be said: if Adam is one, and his image is another; and if there is a third according to the one according to whose image Adam is. They use the [passage]: "Lord, in your city you shall make the image of them nothing"; and the [passage]: "Indeed a man wanders about in an image." It must be sought in what way the idea of Adam differs from his image.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="19" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Enoch was pleasing to God after he had begotten Methuselah. If after begetting Methuselah he was pleasing, before this, according to the Scripture, he was not pleasing. It is evident that through repentance he became pleasing, when he begot the dispatch of death, which he had before begetting him.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="20" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And God said: I will blot out man, whom I made, from the face of the earth." I will not blot out absolutely, but from the earth. For it is not the nature of the one who was made to be blotted out entirely, since the one who was made was made according to the image of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="21" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"These are the generations of Noah," and the following [words]. If these were written more commonly, it would have been necessary to bring forward the [phrase], "These are the generations of Noah, Noah begat three sons." Now however, since his generation is according to righteousness, the [phrase] "these are the generations" is placed first, and the [phrase] "being a righteous man" is brought forward.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="22" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Noah pleased God. And Noah begat three sons, Shem, Ham, and Japheth. It contains in the preceding [parts] that Lamech lived one hundred and eighty-seven years, and he begat Noah. And Lamech lived, after he begat Noah, seven hundred and seventy-seven years; and all the days of Lamech were one thousand eight hundred and twenty-seven years, and he died. And Noah was five hundred years old, and he begat three sons. And in this we find a discrepancy of sixty-five years of Noah. But here the Scripture says that Noah pleased God, as it is written also concerning Enoch. For when that man also pleased God, then He removed him. Likewise therefore, the divine Scripture did not reckon for Noah the sixty-five years before the pleasing. Just as also regarding Abraham the sixty years before his knowledge of God were not reckoned toward life, nor thirty years of Enoch; nor twenty years of Saul, nor forty years of Solomon, nor seventeen years of Ezekiel; but also concerning Methuselah a discrepancy of fifteen years is found.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="23" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the earth was corrupted before God; and the earth was filled with unrighteousness; and the Lord God saw the earth, and it was corrupted; because flesh had corrupted its way upon the earth. Unrighteousness indeed corrupts the earth, but righteousness saves; and the one who sins, as much as is in himself, corrupts the earth. The earth did not become corrupted in the flood (for then it was removing the corruption), but in unrighteousness. And that which corrupted the way of God is not spirit, but flesh; for the mind of the flesh is enmity toward God and, those living in flesh are unable to please God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="24" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Two of every kind you shall bring into the ark, that they may be nourished with you. Male and female they shall be." Since he wanted the human beings entering into the ark to remain pure from mixing, he brings them in thus, commanding them according to the entry to conduct their occupation in the ark. For it was not fitting, while those of like kind were being destroyed, for these to be idle with beds and procreation. When however the terrible things had passed, and need called for the earth to be filled with humans, he casts them out according to marital union, saying: "Go out you, and your wife, and your sons, and the wives of your sons."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="25" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"From all the clean animals bring toward you seven seven, male and female; but of the animals that are not clean two, and those following." Someone might ask how, before the law had distinguished clean and unclean, these things are said as if Noah knew a difference of the unclean. Wherefore it is worthy to understand not according to the [idea that] "when nations not having the law do by nature the things of the law," or that Noah was ignorant of these things from the natural law.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="26" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But Noah was six hundred years old, and the flood of the water happened upon the earth. Lest the flood about to happen be confused, it is placed here by fire, the water.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="27" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And there entered toward Noah into the ark two two of every flesh. As to the spoken word, someone might ask why it is not said, the unclean two two, and the clean seven seven; but he has kept silent regarding the clean. See however if there is a defense in the [phrase] "of every flesh," with only the unclean being indicated in the [phrase] "of every flesh."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="28" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And God blessed Noah and his sons, and said to them: "Increase and multiply, and fill the earth." How did Noah increase and multiply, not having yet begotten after the flood? Therefore perhaps it is not necessary to hear "Increase and multiply" physically. If indeed here it is not physically for Noah, it is evident that according to the will of the spiritual law it was thus also in the beginning.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="29" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And your fear and your dread shall be upon all the beasts of the earth," and the following things. Someone forces the meaning according to the spoken word, claiming that every living creature fears upon seeing the human, and even the beasts in the wilderness. But perhaps it is better to understand the evil powers, the wild beasts of the earth, and the other remaining kinds, as experiencing fear from the righteous, and for the dread to be upon such things. For the evil powers fear the righteous.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="30" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"But you shall not eat the blood of souls; for I will require the blood of your souls. From the hand of all beasts I will require it." From the spoken word being sent forth, it must be said that the beasts are opposing powers to those who sin and cause the soul to die, from whose hand the death of the one who has sinned will be required. It is also possible to take this regarding the livestock, from which he commanded the horned ox to be stoned.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="31" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"For in the image of God I made the human." God says, "In the image of God I made the human"; and the Savior is the image of the invisible God. Therefore, according to the Scripture, the Savior is also God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="32" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the sons of Noah, those who came out of the ark, were Shem, Ham, Japheth. And Ham was the father of Canaan. Why then, having said the sequence, "And the sons of Noah were coming out from the ark, Shem, Ham," was added, Japheth, "And this Ham is the father of Canaan"? For if it were necessary to mention the sons, it was necessary to mention all of them, and not only Canaan; for Canaan himself also became impious, as the history makes clear. Wishing therefore the spirit to show the kinship of the father toward the son, it in a certain way distinguishes the piety of the brothers by the addition of "Ham was the father of Canaan." For all are sons of Noah according to lineage; but this one alone is not a son according to manner, but the father of a child like him. Therefore it lies explicitly, "He is the father of Canaan." And the Hebrew who said these things also brought such a tradition, bringing proof for the tradition: that since Canaan first saw the indecency of the grandfather, and reported it to his father alone, mocking as it were the old man. And Ham, being obliged likewise with the brothers not to approach the father impiously, but rather to rebuke the one who first saw and slandered, was himself persuaded, and entered, and saw, and reported to the brothers. And these things seem to be a myth, if the proof were not strong: for he says, "And Noah breathed his last from his breath, and knew what his youngest son had done to him." For Ham was not the smaller of his sons, but the second. For, he says, Shem, and Ham, and Japheth. And if he had wished to indicate the small one, he would have said Japheth. Since however the grandfathers always call the grandchildren "sons," and the distant descendants, the Scripture has spoken that the shortest of the grandchildren, Canaan, was known by Noah to have done these things. And because this is so, it immediately brings in the divine oracle, and said: "Cursed be Canaan, a servant of servants shall he be to his brothers." But if anyone wonders why Ham, who himself was impious, did not have the same curse upon the son, let him recognize that if it had been spoken of Ham, "a servant of servants shall he be," his brothers also would have shared in the servitude, just as the brothers of Canaan became servants according to the curse, of which Canaan was revealed to be a servant.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="33" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>All flesh shall not perish again. He promises that he will no longer make a global flood, even if the mind of men is inclined toward evil things from youth, it no longer remains thus all the days, as it was before the flood. For he grants a certain short indulgence to the young because of the slipperiness of age. Therefore, "I will not again add to destroy the earth because of the works of men; because the mind of man is inclined diligently toward evil things from youth"; that is, I foresee that youth will be slippery for those who are to be. Do not therefore fear. For this reason I will no longer bring upon you total destruction.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="34" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Noah began, a man a tiller of the ground, and he planted a vineyard, and he drank of the wine, and he became drunk, and he was uncovered in his house. Noah did not know the nature of wine, that it intoxicates; and this the Scripture witnesses saying, "he began," and "he was uncovered."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="35" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Earthly wine strips the mind of the knowledge of these things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="36" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Such was the fruit of the tree of the known good and evil, as is the wine that stripped Noah.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="37" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Even if he became drunk, and Noah was uncovered, yet it was in his house; for it is holy not to be uncovered outside his shelter.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="38" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>This one had become a hunter before the Lord God. The hunter does not lie upon the righteous now; and he takes care lest he do so at any other time.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="39" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Now all the earth was one lip, and one voice to all. To those who do not understand "I and the Father are one," and for this reason deny a distinct subsistence of the Son, we shall apply "all the earth was one lip, and one voice to all." But seeking a difference between lip and voice, we shall say that the voice is perhaps arranged according to dialect, while the lip is according to the mind; or vice versa.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="40" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Come, and going down let us confuse their tongue there, so that each may not hear the voice of his neighbor." To have the tongues confused is a mark of wickedness; it is a mark of virtue when the heart and soul of all those believing were one. And thus, observing the Scripture, you will find that wherever there is a multitude of number, wherever there is a schism, wherever there is division and discord and such like things, these are marks of wickedness; but wherever there is unity and concord and great power in words, these are marks of virtue.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="41" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Terah was seventy years old, and he begat Abraham, and Nahor, and Aram." Terah, having become seventy years old, begat the father of the nation that celebrates the week. I am considering whether perhaps he begat the three as triplets. For otherwise, being seventy years old, he would not be able to become the father of the three from one [birth]. But nor are more women than her revealed.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="42" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Abraham went down into Egypt and sojourned there, because the famine was severe upon the land." Abraham did not dwell in Egypt, but sojourned, because the famine was severe upon the land.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="43" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And the Canaanites and the Perizzites dwelt in the land then." As wicked ones, the Canaanites dwelt, and they did not sojourn in the land. So that the wicked dwell, they do not sojourn in the land.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="44" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"If you go to the left, I [will go] to the right; and if you [go] to the right, I [will go] to the left," and the things following. Even if the choice happened to be conceded by the equity of Abraham to Lot; it is to be observed that he who chose does not enjoy his own choice, but he who yielded has the remaining part as blessed.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="45" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But God said to Abraham, after Lot had been separated from him: "Lift up your eyes, and see from the place where you are now, toward the north and west, and east and sea, for all the land which you see, I will give it to you." The exhortation from God follows those who establish virtue. For after having conceded the choice to his brother, and after that one had chosen the most beautiful and most fertile region, God appeared to Abraham, cheering him up with exhortatory words and kind promises, saying in effect: You have despised this land, the smallest and the perceptible one; I will give to you, among the gentle, the land in the region of the living. For lift up the eyes of the intellect. And see from the place where you are now; for the place of the righteous man is virtue, from which he awaits those things that are in hope, and expects those things lying in the heavens. For if it were not this, how likely was it that he should behold land with perceptible eyes? Or until when was he able to gaze, circling and turning around the circle?</p>
+</div>
+<div type="textpart" subtype="pargraph" n="46" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But they took all the livestock of Sodom. Livestock is now first named as belonging to Sodomites, as they are said to be vile.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="47" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And one of those who had escaped, having come, announced to Abraham the traveler. Abraham is called a traveler, since, having crossed from the land of the Chaldeans through Mesopotamia, he came into the regions of the Canaanites. It is also interpreted by those around Aquila as "steadfast."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="48" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he said to him: "Lift up your eyes toward the heaven and count the stars, if you are able to number them; so shall be your seed." For he says the offspring of the soul of the holy one, both in number and brilliance, since, with God cooperating, so many and such things come to be. These present the divine blessing.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="49" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he said: "Master Lord, by what shall I know that I shall inherit it?" and the following things. It was not according to the one who believed for faith to have been reckoned to him for righteousness to disbelieve, as someone might think. But perhaps having believed previously, now he also asks for knowledge concerning those who have believed. Nor does God prescribe to Abraham to sacrifice, but because the most ancient ones used to confirm their oaths through these things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="50" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>In the fourth generation they shall be turned away from here; for the sins of the Amorites have not yet been filled up until now. A gift of four hundred years, so that the seed of Abraham might be multiplied and the things that happened might become signs. How then is it, "The sins of the Amorites have not yet been filled up"? So that he may show that they are rightly cast out because of sin. For whenever he says, "He was distressed," he does not say this as he suffers, nor does he suffer what he says, but he sets forth the absurdity of what happened. And after a short while, "Then there were long ago in Palestine righteous men, Melchizedek and many others." For he was not simply a priest where there were none of those who were persuaded. Therefore, "not yet have they been filled up" is instead of "not yet has a holy man departed from among them"; they have not yet been filled up, and they are completed in sins. For ten righteous men save the city; but then there were not few.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="51" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>They shall humble them for four hundred years. Why then does the Apostle say extra years, both those of the Covenant which he made with Abraham, and the journey out of Egypt in the wilderness, and the giving of the law? He does not fight against the things written here with those in the Exodus. For there it is said, "After four hundred thirty years the power of the Lord went out from Egypt"; but here he says after four hundred. But it must be understood that it was not said, as if when the four hundred years were filled they went out, but after four hundred years, which also indicates the thirty.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="52" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And his mistress was dishonored by her maidservant." It was not made clear by whom, on purpose, so that we, having sought, might find that virtue is natured to be dishonored whenever it brings forth disciplines; not always by Abraham, but perhaps by the maidservant, or by those who rejoiced before the birth of the superior ones from her offspring.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="53" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And your name shall no longer be called Abram, but your name shall be Abraham." Seek the interpretations of the names; for they were named by power by the holy Spirit; but indeed this also must be known, that names are indicative both of states and of qualities, from which it is possible to see the suitability of the one being named.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="54" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Abraham said to God: May this Ishmael live before you." Abraham desired something exceptional concerning Ishmael, not being satisfied with "may he live"; therefore he added "before you." For to live before the Lord is the lot of the blessed and of the saints alone.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="55" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Abraham and Sarah were very old in days." Lest it be thought that "very old in days" is arranged for the righteous alone. It is thus that no worthless person has advanced in days.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="56" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Abraham drew near and said: Do not strive as a just man with an ungodly man." This is a commendation of Abraham. For the certainty of his piety is made manifest, which is why he dared to draw near. But the drawing near is not to be understood physically.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="57" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Lot sat by the gate of Sodom." Lot was not inside Sodom, but by the gate. I would say that just as Abraham sat outside the tent watching for the sake of hospitality and at the proper time those passing through—(for it was noon)—so his kinsman and imitator of manners was sitting by the gate, exhorting those passing by, and already as evening was overtaking; knowing especially the ungodliness of those in Sodom, and how there is no rest there for strangers.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="58" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And they seized him, and they entered into his house." Since Lot was not such as Abraham was, for this reason, those hesitating to pass through to him employ force.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="59" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the men who were at the door of the house they struck with invisibility. Those who have used sight wickedly will be struck with invisibility for the good, and are hindered from sinning by invisibility.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="60" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And he destroyed all these cities, and all the surrounding area, and all those dwelling in the cities, and all things growing out of the earth." The Lord destroys not only the ungodly, but also their foods, being Sodomite and harmful, among which is also a vine, about which it has been written: "For the vine of Sodom is their vine, and their branch is from Gomorrah."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="61" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And his wife looked behind her, and she became a pillar of salt." The being held by the angels did not profit the wife of Lot, even if she had gone out of Sodom, since she turned backward.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="62" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Abimelech did not touch her. The phrase, "he did not touch," has the meaning as that, "it is good for a man not to touch a woman"; which is also without mixing in any other way passively, namely to know, or to touch a woman. God, however, did not allow Abimelech to touch her; perhaps and all those who are extremely concordant; for such a thing is a gift of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="63" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Abraham said to his servants: Sit here with the donkey; but I and the boy will pass through until here, and having worshipped we will return to you." He said these things calculating that God is also able to raise from the dead.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="64" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Abraham took the wood of the burnt offering, and placed it upon Isaac his son." For having as a shoulder-burden his own cross outside the gate the Christ suffered, not having been forced into the passion by human strength, but out of his own will, and by the purpose of God and the Father.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="65" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Milcah bore, and she bore sons to Nahor your brother, Uz the firstborn, and those following. Milcah they interpret as freshness; Uz as one being served; Nahor as a resting place of light; Buz as one made void; Kemuel as the rising of God; Shebah as suspended; Koah as falsehood; Asaah as seeing; Jeldalah as a fall of deficiency, or a fall of poverty; Jedidiah as a hand of joy, or take the hand; Bethuel as a dwelling of God, or a daughter of God; Rebecca as endurance; Reumah as a vision awaited; Tahaam as one subdued; Togath as silence; Machan as an empty belly.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="66" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Behold, I stand at the spring of the water." Therefore it is to be considered an honor to stand at the spring, lest there also fit us that which says, "They have forsaken me, the fountain of living water."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="67" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And the maiden shall be, if I may say, Incline your water-jar, and those following." The voice is appropriate to the elder of the house of Abraham, and fitting to the ruler of all his servants. And see what kind of sign he places as wisdom.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="68" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But the man observed her, and remained silent, to know whether the Lord had made his way prosperous or not. From here it is to be taught that it is good for the one praying not to pray while being heard by a perceiver of the voice, but in the heart to the one who examines hearts and kidneys.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="69" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But Isaac was walking through the wilderness according to the well of the vision. A fitting journey for the holy one, both because he travels through the wilderness due to the great withdrawal, and because he travels according to the well of the vision regarding the contemplation of those things toward God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="70" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Isaac went out to meditate in the field toward evening." Those of the earth who are about to speak concerning divine things must go out, which he now has named as having meditated. Nor does he approach anyone; rightly so, since such a conversation does not happen even among men, but rather either toward God, or someone of himself toward himself.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="71" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. But "toward evening" is a symbol that one having barely reached old age is able to speak after the apprehension of the divine things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="72" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Abraham, having added, took a wife whose name was Keturah. And she bore him Zemran, and those following. From the children of Keturah many nations have come into being, who inhabited the Troglodyte wilderness, and the Happy Arabia, and that which stretched through, both the Midianite [region], and the city Midian lying by the wilderness above Arabia opposite Paran toward the easts of the Red Sea; whence the nation of the Midianites is from Midian, son of Abraham and Keturah; as it is evident from this, that Jethro, the father-in-law of Moses, was a descendant of Abraham and a kinsman of Moses.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="73" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Keturah is interpreted as more bitter or more divine; Jesimiah as release, or he who will release; Shoah as a roasted people; Shubah as a turning away; Dedan as their eclipses, or those completing; Adan as a slow judgment, or solitude; Raguel as a strong friend, or the shepherding of God; Nabidhal as one serving God; Assurim as steadfast, or those ruling; Latusim as smiths; Ephar as lacking, or failing, Apher as a measure, or a handful, or ash. Enuch as your grace; Abida as the height of my father; Ephron as a measure, or a handful, or ash; Shaar as midday; Duma as silence; Mamre from vision; Massa as lifting up, Ishmael as the hearing of God; Choddad as a measure being emptied; Nabaioth as prophecy; Theiman as completion; Kedar as darkness; Jetur as an exile; Nabidhal as one serving God; Caphes as refreshment; Masman as attention, or hearing; Kedma as one in front; Massam from sweetnesses; Euilat as one in labor; Sur as a wall.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="74" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Dwell in the land, if I may say to you; and sojourn in this land, and I will be with you, and I will bless you." If, where it is necessary to dwell by command of God, someone sojourns, God is with him, and blesses him; but if, where it is not necessary to sojourn, someone dwells, God is not with him, nor will He bless him.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="75" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Because Abraham obeyed my voice, and kept my charges and my judgments, and my laws." Even if the law according to Moses had not yet been written, Abraham kept the things that were spoken; he kept them in such a way as those nations who do not possess a written law, and by nature do the things of the law, having the work of the law written in their hearts, their conscience bearing witness, as the Apostle says.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="76" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the sons of Isaac dug in the valley of Gerar and found there a well of living water. It is to be highly prized for each person praying to be a child of Isaac to understand these wells, and to dig them within himself.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="77" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And departing from there he dug another well, and they did not fight over it. Through the fact that he did not stand against those who acted unjustly, he shows that he was truly unformed. Wherefore, God having accepted him for his forbearance, appears to him, and promises him the land, so that he might not be discouraged, since as a stranger and sojourner he is exposed to those wishing to act unjustly, fulfilling that which is spoken always, "if they oppress you."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="78" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he said: "The voice is indeed the voice of Jacob." The pious voice would not have been spoken by Esau; having recognized it, Isaac said: "It is your voice, Jacob."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="79" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he said: "Behold, the smell of my son, as the smell of a field of abundance which the Lord has blessed." Clearly the smell was not perceptible. For what kind of smell can be a smell compared to a field? But perhaps it was such as that which the Apostle, possessing it, said: "We are the fragrance of Christ to God in every place." And I think also that each virtue has its own fragrance, which is complementary to the virtues. And on the contrary, the vices are foul-smelling according to the one who said: "My wounds stink and rot." It is fitting for the Lord to bless a field of virtues that is equally fragrant.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="80" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he said to him: "Behold, Esau your brother threatens you that he may kill you; therefore, child, listen to my voice, and rising up, flee to Mesopotamia." We learn from these things that it is necessary to flee from those who plot, and to escape persecutions, even if we are deemed worthy of visions as Jacob was. And one might be encouraged having seen the things that followed Jacob fleeing from Esau. For he was deemed worthy of visions, and has become the father of twelve tribes; and returning from the flight because of the persecution, he becomes Israel instead of Jacob.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="81" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"You shall not take a wife from the daughters of Canaan." The daughters of Canaan are evil, not in opposition to Esau, but in opposition to Isaac his father.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="82" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the Lord God, seeing that Leah is hated, opened her womb. He opens the womb for a holy birth; and according to the spiritual law of the soul he opens the womb, so that the one who is to be his mother may give birth to the Word of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="83" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. For first she brought forth for God the synagogue and multitude of the Jews, she who was elder in time.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="84" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Rachel said to him: "If I have found grace in your sight, I would have married; for God has blessed me upon your arrival." There is no marriage in Jacob; but Rachel says, "I would have married," as one foreign to the choice of Jacob, though she was not entirely foreign, having been added to the one who married, and the [words], "for God has blessed me upon your arrival."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="85" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Jacob took for himself rods: one of myrtle, one of almond, and one of plane. The three rods are symbolically either the three powers of the soul, the rational, the spirited, the appetitive; or the three contemplations of bodies, of incorporeals, of the holy Triad; or generally, the practical through the myrtle, the contemplative through the almond, and through the plane he indicated this world and the contemplation of it. The peeling of the green part of this signifies its renunciation; and for the practical, the green part is the pleasure-seeking; and for the contemplative, it is to be occupied with bodies; but the green part of the other two tormented the wives.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="86" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the Lord said to Jacob: "Return to the land of your father, and to your kindred; I will be with you." When Jacob had borne fruit, and had become wealthy happening to be outside his kindred, then the Lord said to him: "Return to the land of your father." Something of this sort is to be understood as being spoken by the Lord, when at the exit we shall become those departing to our fathers. And he gives a reward to the one returning to the land of his father, and to his kindred. I think, however, that the Lord was present with him in dreams.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="87" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And your father deceived me, and changed my wages of the ten lambs." Aquila has spoken ten numbers; Symmachus ten times in number. He was saying then, as the Hebrew says, that Laban requested the agreements with Jacob ten times, because of the fact that those being born in the name of Jacob were as many as possible, and that he might keep an eye on him; which the two editions made clear. "And he corrupted my wages of ten lambs"; but of lambs he has no memory at all, which he agreed to give me; it does not appear anywhere that he agreed; but from the things he himself says, it is evident. For just as he does not introduce Lamech as killing, but as being sought, as it is evident from the explanation that this was what happened; so also here. Many times, therefore, the Scripture, which it did not explain in the acting, has made clear through someone explaining.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="88" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Your sheep and your goats have not given birth; they have not eaten the rams of your sheep." The boldness of a good shepherd is evident in these voices, which are to be emulated. Let those in the flocks and the goat-herds therefore bring forth spiritual fruits, but let us not consume the wealthy of the flock. Since his gods are not found, he makes agreements with the divine Jacob; and the world, when it cast away the pseudonymous gods, became a friend of Christ.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="89" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Jacob said to his brothers: "Gather stones"; and they gathered stones. And it is written in Ecclesiastes: "A time to cast away stones, and a time to gather stones together." They are gathered according to the command of Jacob, who was a type of Christ, so that the building may be completed upon the foundation of the apostles and prophets, with Christ our Lord being the cornerstone, from living stones, when it becomes a spiritual house, a holy priesthood. And Laban, having taken leave, departed to his place. For the wicked one, because of wickedness, the place is near; but for the one journeying through progress, since the place is far, the labor is not small.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="90" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the angels of God met him. The Lord says: "I am the way." Therefore, to the one traveling this way, the angels of God meet.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="91" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he commanded them, saying: "Thus you shall say to my lord Esau: Thus says your servant Jacob: I have dwelt with Laban." According to honor, he calls the elder brother his lord without hypocrisy. However, even a submissive answer turns away wrath. And although as a man he feared, having believed in God, he did not flee, but was coming.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="92" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he reached the crossing of Jabbok. Jabbok is a river of Arabia, which is now called Jambikes.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="93" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Jacob was left alone, and a man wrestled with him, and the things that follow. Who else could be the one called a man, who is simultaneously God, wrestling and contending together with Jacob, than the sacred Logos of God, the Lord and God appearing, who spoke in many parts and in many ways to the fathers, who also, having blessed Jacob, named him Israel, having said, "for you have striven with God"? Thus did the men of that time perceive the Logos of God, as also those who said, the apostles of our Lord: "That which was from the beginning, we have seen with our eyes, and we have beheld, and our hands have touched the Word of life"; the Word and life which Jacob also having beheld, reports saying: "For I have seen God face to face."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="94" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But Jacob loved Joseph more than all his sons, because he was a son of old age to him. He made for him a multicolored tunic. A multicolored tunic is a habit adorned with the highest virtues.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="95" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And when his brothers saw that their father loved him above all his sons, they hated him, and they were not able to speak anything peaceful to him. The one who hates is unable to speak something peaceful to the one who is hated. Let us therefore cast away hatred, so that we may be able to speak peaceful things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="96" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the Midianites sold Joseph into Egypt to Potiphar, the captain of the guard. Potiphar is written by Aquila and Symmachus as Potephres in this place, and in another place as Potephare. And the interpretation of the present name lies beside the word; but the exposition of the other will be revealed in the things that follow.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="97" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Onan, knowing that the seed would not be his, it happened that whenever he went in to his brother's wife, he poured it upon the ground. Everyone who sows to the flesh, and treasures the works of the flesh on the earth, is like Onan; therefore he is also put to death by God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="98" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the Lord was with Joseph; and he was a man succeeding. As one casting toward a mark, he extended his ruling faculty, and he always succeeded. In many places the Scripture has made use of this.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="99" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And the Lord blessed the house of the Egyptian through Joseph. Because the holy one was in the house of the Egyptian, the house is blessed, and the possessions, and the field of the Egyptian. But this is not a spiritual blessing.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="100" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And it happened after these words, that the chief cupbearer of the king of Egypt sinned, and the chief baker against their lord the king of Egypt. I think that the analogue to "they sinned against the king of Egypt" would be to say concerning the witnesses, that against the intellectual king of Egypt these sin, but not against God. For they seem to sin against the law of the world, while it is opposite to the law of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="101" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"That by theft I was stolen from the land of the Hebrews, and here I have done nothing." The not doing anything of the native Egyptians is hinted at through "here I have done nothing." And it was also the work of Egyptians to have come together with the wife of the lord.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="102" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Joseph, having answered, said to him: This is his comparison: the three measures are three days. And it has been said above, the three bottoms are three days. Therefore, "three days" is presented both through bottoms and through measures; Providence having made use of familiar examples of each of the two lives for the presentation of three days. You would find such things also in the remaining Scriptures: the same thing being indicated from examples that seem to be different.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="103" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And it happened on the third day, which was a day of birth, and he made a drink for all his servants. Some before us have observed that he is worthless who honors the things of birth, and accepting the day of his birth; but we confirm the narrative, finding a similar thing in Herod, when also the daughter of Herodias danced, and the head of John was cut off; and nowhere does a righteous man seem to spend a day celebrating a birthday.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="104" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And it happened after two years of days, that Pharaoh saw a dream. "I saw myself standing upon the river," and the following things. He who has trusted in the flowing and unstable things saw himself standing upon the river, from where those things that seem to be fortunate ascend, when his oxen are fat; but in any case these things are consumed by the worse ones. And regarding the [phrase], "I saw," you will compare it with [the phrase], "I saw myself binding together bundles." In the second dream, "As," he says, "the sun, and the moon, and the stars worshipped me." Again, the chief cupbearer: "In my sleep," he says, "there was a vine," and the following things; and the chief baker: "I saw myself carrying three baskets of coarse flour upon my head," and the following things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="105" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. The narrative person of the stitching says: "I saw myself standing upon the river," not by the bank of the river; but Pharaoh says: "I saw myself standing by the bank of the river," not upon the river. However, the matters in Egypt which are in the worldly things, beginning from the better ones, of which abundance is the symbol, end in the more bitter ones, of which abundance and famine are the type. Such a thing is also to be observed regarding the discourse concerning the rich man. For it was for him as if the seven years of abundance were his, enjoying his goods in his life, clothed in purple and fine linen, and rejoicing magnificently every day; but it ends for him in the opposite, enjoying the evils after the departure from here. You would see such things also regarding those who travel the broad and spacious way, of which the end is destruction; but for those for whom the beginning is the narrow and the oppressed, the end is life. Therefore woe to those who are filled, for they shall hunger; and to those who laugh, for they shall weep. Blessed are those who mourn and weep, for they themselves shall be comforted.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="106" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And behold, as seven oxen were coming up out of the river," and the following things. The dreams of Pharaoh were oxen and ears of corn. For by these the earth is tilled, and whatever it bears, they became signs of abundance and of scarcity for the king.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="107" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Pharaoh awoke, and he was troubled by the second one; and behold, seven ears of corn rose up in one ear, choice and beautiful." Joseph did not see ears, but things; whereas the Egyptian did not see things, but ears. And again, the chief dreamer sees the three ears for three days; but the king sees the seven ears in one ear for the combined period of the seven years; and there occurs a different interpretation of the one name "ear." If therefore someone narrates the Scripture otherwise, let him not think that he is forcing it. And it is further to be noted, that regarding the abundance there are seven ears rising up in one ear, but regarding the famine there are seven ears, yet not in one ear; another says: in one reed.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="108" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And it happened in the morning, and his soul was troubled, and he sent and called all the interpreters of Egypt, and all its wise men." How he called the interpreters and wise men of all Egypt is to be sought both according to the word, and whether, for the sake of an ascent, Pharaoh has need of Egyptian interpreters as being wiser. And we say "of all Egypt," following the text, "All the interpreters of Egypt, and all its wise men."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="109" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Pharaoh related to them his dream, and there was none who could relate it to Pharaoh." I do not think that they were completely silent, but rather they were saying everything except the actual narration of the dreams. But someone will say: How did Pharaoh know whether the interpreters and wise men of Egypt succeeded in narrating the dreams, or not? Regarding these things the Hebrew said, that Pharaoh, having seen the dream, saw also its narration, which had fallen away from his memory. Hearing each one speaking, he did not recall what he knew he had seen. For this reason Joseph was amazed. And he hastily brought him forward so that all Egypt might believe in him, and its corn, and the salvation of the Egyptians, [might be] with him; since as soon as he related the dreams, this man remembered that they were the same things that had been revealed to him.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="110" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Joseph, having answered Pharaoh, said, "Without God the salvation of Pharaoh will not be answered." Joseph is reasonable in that he is forewarned by God. But observe that to the woman he said, "And I shall do this evil thing, and I shall sin before God." But also to the eunuchs in the prison he says, "Is not their release through God?"</p>
+</div>
+<div type="textpart" subtype="pargraph" n="111" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Pharaoh said to all his servants, "Shall we not seek a man such as this, who has the spirit of God within himself?" Having seen it more than according to a man, he was emboldened that the solution of the dream which had fallen away from his memory should be made clear by Joseph; he said that he has the spirit of God within himself.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="112" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Pharaoh also was compelled to speak of one God; and to this corresponds that which was pre-delivered concerning the solution of the dream.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="113" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And a herald proclaimed before him. The Hebrew has *Abrakh*, which properly signifies, a gentle father. It is fitting that he called Joseph a gentle father, since being gentle according to his age, as a father he showed a saving beginning to the Egyptians. The word denotes nothing else than the act of begetting. For the voice of the herald is clear.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="114" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Pharaoh called the name of Joseph *Psenthophanakh*. It is interpreted as *Bomthophanakh*, to whom the future was revealed. Akylas, the Samarean, [renders it] *Sýmmakhos*, *Daphphanē*, he revealed what was hidden.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="115" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And he gave him Asenath, daughter of Potipherah, priest of Heliopolis, as a wife for him. The name Potiphar is that of the father of the one who was married to Joseph. Someone will think that this is another person from the one who bought Joseph. But the Hebrews have not understood it thus; rather, from a hidden source they say that he is the same man, and that he became both master and father-in-law. And they say that this Asenath slandered the mother to the father as having plotted against Joseph, and [that she] had not plotted. But the one whom he gave to Joseph, he was eager to show also to the Egyptians, that nothing of such a sort had been sinned against in his house.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="116" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>And Joseph called the name of the firstborn Manasseh, "for God has made me forget all my troubles, and all the troubles of my father." That he should forget all the troubles caused by God is clearly a good thing; but whether Joseph also forgot all those of his father Jacob, and that this was done for him by God, must be investigated. For God does not make Joseph forget the words of Jacob and his sons; unless, perhaps, it is of his troubles, so that the term "troubles" may be common, thus: "all my troubles and all the troubles of my father."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="117" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>The name of the second he called Ephraim, "for God has made me fruitful in the land of my humiliation." Mystically, spiritual Egypt is the land of the humiliation of the righteous; for it is said by the Apostle "the body of our humiliation"; and in the Psalms, "our life was humbled to the dust"; and again, "You have humbled us in a place of affliction."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="118" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Now Joseph was a ruler of Egypt. This man sold to all the people of the land. And when the brothers of Joseph came, they bowed down to him on their faces upon the ground. Because the sons of Jacob were not peoples of the land, he did not sell to them; but he gave back the silver twice. For it was fitting that the sons of Israel should receive the grain as a dowry.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="119" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>In the same passage. Graciously concerning them, when at times they buy, he says, "sons of Israel"; but when they bow down to Joseph, "the brothers of Joseph." However, Benjamin bows neither to Esau nor to Joseph. Therefore in his portion the temple comes to be.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="120" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Yes, for we are in bitterness concerning our brother, because he overlooked the affliction of his soul when he was bound. According to what is kept silent, he was bound; for it is not written how he was bound.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="121" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Reuben answering, said to them: "Did I not speak to you, saying, 'Do not wrong the boy'? And you did not listen to me. And behold, the blood of him is sought." In the above it is said, that while Reuben was not present, Joseph was sold to the Ishmaelites, and after he had been sold, Reuben returned to the pit, and he does not see Joseph in the pit, and he tore his clothes; and he returned to his brothers, and said: "The boy is not; where then shall I go now?" And he does not appear to have learned from the brothers concerning Joseph, that he had been sold. Therefore perhaps, thinking that he had been snatched away, he now says this, "Behold, the blood of him is sought."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="122" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But Judah said to Israel his father: "Send the boy with me, and rising up we will go that we may live." Perhaps he prophesies, that Benjamin was intended to be with the tribe of Judah.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="123" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"But I will pledge myself for him; from my hand seek him, if I do not bring him back to you," and the following things. Considering nothing of the possible things to happen as a man of poverty, Judah, I think, promises prophetically to the father.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="124" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Take from the fruits of the earth in your vessels, and carry down to the man gifts of resin, and a cake of honey, and incense and stacte, and terebinth, and nuts." From the fruits of the earth gifts are carried to Joseph, which Egypt does not have; there are resin, honey, incense, stacte, terebinth, nuts; and above, also the camels carried incense, resin, stacte, but not also honey, and terebinth, and nuts.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="125" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. Three kinds the Midianites carry down into Egypt with Joseph, to which other three the sons of Jacob adding bring to Joseph. The seed of Abraham brings both the former and the latter. And it was necessary that the lesser things be brought by children from the illegitimate of Abraham, and the greater from the legitimate, as Egypt had need of these.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="126" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>They said, "Because of the silver that was turned back into the purses, we have entered the beginning; in order to accuse us, and to bring charges against us, in order to take us for slaves, and our donkeys." It is improbable that, considering themselves to be in such a circumstance, they would care about the donkeys, unless it is spoken allegorically.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="127" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But he said to them, "Peace be to you. Do not fear." It seems that the man over the house of Joseph spoke these things, having been benefited toward piety by Joseph.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="128" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>But the portion of Ephraim was magnified above the portions of all; fivefold compared to those of the others. It was magnified either because of Jerusalem, or as a type of the apostle Paul. And Jesus, being of the tribe of Ephraim, divided the land among the other tribes.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="129" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"For God sent me before you, to leave a sustenance for you." Since God sent Joseph before his brothers into Egypt for the life of the many, clearly God, sending him into Egypt, made use of the zeal and the will of his brothers toward the economy concerning Joseph for the life of many. Is it not so that God, making use of the sins of some, plans his own purpose for the salvation of others?</p>
+</div>
+<div type="textpart" subtype="pargraph" n="130" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Now therefore, it was not you who sent me here, but God, and he made me as a father to Pharaoh, and lord of all his house, and governor of all the land of Egypt." The ruler of bodily things, and in no way resembling them, would say, "God made me lord of all the land of Egypt."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="131" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And do not spare the eyes of your vessels. For all the good things of Egypt shall be yours." If anything exists in the Egypt so called, it is not of the Egyptians, but of Israel. For this reason also in the exodus the Hebrews strip the Egyptians, and they take vessels of gold and silver, and whatever good thing was in Egypt.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="132" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And I will bring you up to the end." A fitting promise to God, not only to bring up, but also to bring the one being brought up to the end.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="133" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. To those seeking from the Pentateuch the life after these things, we shall say: since he who spoke is truthful, "I will bring you up," he brought him up later in this life, and after the exodus he brought him up, when after this Joseph placed his own hands upon the eyes of the body of Jacob. But God brought up, raising after the end of life to the end which is with himself, Israel.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="134" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Jacob rose from the well of the oath. And the sons of Israel took up Jacob their father." He who came to the well of the oath is Israel, bringing with him all his own, I think, Jacob; but he who rises from the well of the oath is Jacob; for it was not Israel, but Jacob, who stood in need of resurrection. Then after this, while Jacob the father was in need of being taken up, the sons took him up, not as Jacob, but as Israel.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="135" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. "Pharaoh sent chariots"; he sent them not for Israel, but for Jacob. "He entered into Egypt," Jacob did not descend. For it was said to Israel, "Do not fear to descend into Egypt."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="136" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Jacob entered into Egypt, and all his seed with him." Now the seed of Jacob is spoken of; but above, the sons of Israel. However, if Jacob and all his seed entered into Egypt, Esau and Onan did not enter; they were not the seed of Jacob.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="137" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Daughters and daughters of his daughters." Clearly, having the daughters with himself, he brought along the sons-in-law. For he did not consent to send the daughters outside of his house, lest they should turn to idolatry.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="138" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. If Jacob has no daughters, how do his daughters descend into Egypt? Is it therefore not spoken allegorically? Next he says that they are from Leah, and daughters, Dinah having been named.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="139" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"These then are the names of the sons of Israel, who entered into Egypt." Of the sons, not of Jacob, but of Israel, those who entered, not those who descended into Egypt, these are the names.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="140" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Reuben, the firstborn of Jacob," and the following. Having said above that the names are of the sons of Israel, now he says that Reuben is the firstborn of Jacob.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="141" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. It should be noted that along with the sons of Jacob who came to be in the land of Canaan, he numbers them and also the sons of Joseph who are in Egypt. For this is compared to what is said following concerning the portions, where he says: "To me are Ephraim and Manasseh, as Reuben and Simeon."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="142" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Israel said to Joseph: I shall die from now, since I have seen your face. For you still live." It is marvelous that the one who happened to be in Egypt was not harmed by the Egyptians, and remained in the life according to God. Therefore, Jacob, marveling, said to Joseph, "For you still live."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="143" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Your children are shepherds of sheep from childhood until now" [...] And they said to Pharaoh: "We have come to sojourn in the land." They will speak boldly about being shepherds to Pharaoh. Then, lest Pharaoh be disturbed, they say: "We have come to sojourn in the land."</p>
+</div>
+<div type="textpart" subtype="pargraph" n="144" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Pharaoh said to Joseph, saying: Let them dwell in the land of Goshen." Since in the Quadruplex, from which also the copy was derived for the harmony in the Hebrew and in other editions, it is shown—and also in some places in the Seventy having been transposed—that the first things became last, and the last things first; which was found to have suffered here as well; for this reason we have placed a sequence. And this is it: to the [passage], "Your children shall dwell in the land of Goshen," is joined the [passage], "And Pharaoh said to Joseph: Let them dwell in the land of Goshen." If indeed you know that they are among them; and the following.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="145" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"But if you know that there are powerful men among them, set them as overseers of my livestock." Pharaoh wishes to set the powerful men of Israel as overseers of the Egyptian livestock. If anyone of Israel is powerful, let him flee from this will. "And having blessed Pharaoh, Jacob went out from him." He did not go out from him having blessed a righteous man. It must be sought whether some holy person, having blessed, went out from him. And here indeed he goes out blessing; but above Jacob enters having received blessings.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="146" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Joseph brought all the silver into the house of Pharaoh." And where was it necessary for all the silver of Egypt and Canaan to become, if not in the house of Pharaoh?</p>
+</div>
+<div type="textpart" subtype="pargraph" n="147" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And they brought their livestock to Joseph, and Joseph gave them bread in exchange for the horses, and in exchange for the sheep, and in exchange for the oxen, and in exchange for the donkeys." Joseph does not do this crudely, but so that they might not grow weary feeding the livestock, and so that after these things they might receive them with gratitude from Pharaoh. And there remains to us before our Lord nothing but our own body and our land. Since concerning sinners it is said, "Because they are flesh"; for this reason also now they say that the Egyptians, as flesh, have left to themselves not a soul, but their own body and their land. This is to be considered as being said of all those who are strangers to God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="148" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"Lest we die before you, and the land be desolated, possess us and our land." The Egyptians wish to live before Pharaoh, not before God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="149" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>Of the same. The Egyptians wish to become the possession of Pharaoh, as the holy ones are of God.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="150" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>For the famine mastered them. Clearly of the Egyptians; for it would not be said concerning Israel that the famine mastered them.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="151" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And having strengthened himself, Jacob sat upon the bed." He sat having strengthened himself, so that he might speak words to the inspired. For I think that Jacob was troubled, but Israel had been strengthened, who also blessed the sons of Joseph, and the following things, in which he is not named Jacob concerning the children.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="152" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And he said to me: Behold, I increase you, and I shall multiply you." For does the impious not increase, or does he not increase from God? You will say the same also because of "I shall multiply." For God, when blessing, says these things.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="153" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"To me are Ephraim and Manasseh; as Reuben and Simeon shall be to me." As Reuben, and Ephraim; for both are firstborn; as Manasseh, and Simeon; for each is second to his mother. "But the offspring, if you beget after these things, shall be upon the name of their brothers; they shall be called in the allotments of those." Those who shall be, he says, other children of yours, shall be assigned in the distribution of allotments to the tribes bearing the names of their brothers.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="154" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Israel, seeing the sons of Joseph, said: Who are these to you? and the following things." It will seem contradictory to "And Israel seeing the sons of Joseph," that "the eyes of Jacob were dimmed from old age"; unless somewhere it is the same thing, not being able to see with the eyes, as the seeing of Israel the seed of Joseph, God having shown him the things that would happen.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="155" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"And Israel, stretching out his right hand, placed it upon the head of Ephraim." Because the prophets were following, understanding those things about which they prophesied. Indeed after these things the tribe of Ephraim was leading among the ten tribes. For from him the blessed Joshua the son of Nun, being a true type of Christ, was leading in Numbers. Therefore also the blessing of Joseph is referred to him.</p>
+</div>
+<div type="textpart" subtype="pargraph" n="156" xml:base="urn:cts:greekLit:tlg2042.tlg048.kit-eng1:1">
+<p>"May God make you as Ephraim, and as Manasseh"; and he placed Ephraim before Manasseh. He uses opportunely the saying about the more honorable one standing before in prayer. "Bending, you fell as a lion, and as a young lion." The death according to economy is signified by "you fell." Christ is a lion to those who have been completely transformed into beasts; but to those still introductory, he is a young lion.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

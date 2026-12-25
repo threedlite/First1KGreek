@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Chionis Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0041.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 5,047 source words in 25 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="5047"/><measure type="passages" quantity="25"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+            <monogr>
+                <title xml:lang="lat">Epistolographi Graeci</title>
+                <editor>Rudolf Hercher</editor>
+                <imprint>
+                    <pubPlace>Paris</pubPlace>
+                    <publisher>A. F. Didot</publisher>
+                    <date>1873</date>
+                </imprint>
+            </monogr>
+            <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/194/mode/2up">Internet Archive</ref>
+        </biblStruct>
+    
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0041.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0041.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 445eff0b2139b0c7915706038a987a14acc97549980456befde978e7e48adf98, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+            <p>This pointer pattern extracts epistle and section.</p>
+        </cRefPattern>
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3d52b9a28477c5cf, chunks 4f1df155f0fb419c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0041.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:1">
+<head>α′. Chionis to Mother, greetings.</head>
+<p>Lysias gave me the letter already on the third day of my spending time around Byzantium, by which you made known to me your confusion and that of the entire household. Therefore, another person, if it were possible for as many as possible to console you, would have gone through these things and would have enumerated the hopes from the journey and would have established joy as a counterweight to the grief upon these; I, however, consider it worthy that this same thing happen from you, so that you may make the making of you happy parents a trophy for me of the virtue being hoped for, but not to receive consolation from my education, nor to be grieved by good fortune. But it is better, as for one who bears trophies, to set before me greater trophies, so that I may become a better competitor for them. Therefore, stay thus, O father, and console the mother, since it was fitting for her to be placed among those being consoled, and you among those consoling.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:2">
+<head>β′. Chion greets his Mother.</head>
+<p>Thrason indeed trades in the Pontus, but he seems to me to be more virtuous than according to his profession. And now, having arrived in Byzantium, I owe him a certain gratitude; for to me wishing to see the things worthy of being seen about the country, he became the guide of the way and took care of other things, so that the way might not become difficult and rugged for us, but rather more refined for the sake of vehicles and of the other equipment. This man, as he was sailing toward you, I thought it necessary to send along with this testimony, so that he may encounter the same things. I think therefore that he needs nothing of sights, having campaigned in the Pontus for a long time, but it is clear that into the house he will be welcomed eagerly according to your own habit. As for me, I have set out to sail, but I do not find a wind.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<head>3. Chion greets Matridus.</head>
+<p>I acknowledge much gratitude to the winds that detain us and to those who forced the stay in Byzantium, although at first I was angry with them being in haste. But Xenophon, an acquaintance of Socrates, appeared as a worthy pretext and for a longer stay. For this Xenophon is one of the Greeks who campaigned under Artaxerxes, and he is an ally of Cyrus. And at first he was with one of the generals, not meddling in anything that a soldier should not, although being one of those precious to Cyrus; but when Cyrus died in the first battle and the generals of the Greeks, having been betrayed, had their heads cut off, he was chosen as general both for the sake of courage and of other wisdom, seeming that he would manage things best for the Greeks. And he did not deceive them of their hope, but leading them a short distance through the midst of a land of war, he saved them, being encamped opposite the generals of the king every day.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>These things are indeed marvelous, but much more marvelous and greater than these is that which I myself have now beheld. For the Greeks, having been exhausted by a long-term and difficult campaign and having found no other prize from the dangers except safety, having received them according to the fear of the Byzantines, they decided to seize the city, and a great confusion suddenly seized the Byzantines. And since both the foreigners were arming themselves and the trumpeter signaled, I, having snatched up a shield and a spear, ran to the wall, where I saw some of the ephebes standing. Now the guard of the walls was not at all useful when enemies held the city, but nevertheless we thought it easier to defend ourselves prevailing in place than to perish more quickly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>And while the Greeks were being disturbed by this, we saw a man, a commander, very handsome and gentle to behold, passing through them and stopping the impulse of each one; this was Xenophon. And as the soldiers from the opposite side were entreating him, being one against many, to stand as a guarantee and perhaps to give them rest from the wretched and difficult voyage, he said, "Therefore, go up on foot and deliberate, for there is no fear that the matter lying upon you will escape while you are deliberating." And as they were pleased to disobey him in this, Xenophon, having stood in the midst, delivered marvelous speeches, as he demonstrated by their end; for they were not clearly listening to us. Thus, those who a short time before had known how to plunder the city, we saw them buying necessities in the marketplace in moderation, like each one of the other Byzantines, and no longer longing for that unjust and plundered spoil.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>This sight was a demonstration of the soul of Xenophon, how he was able both to think and to speak. At least I did not endure the man to pass by in silence, and these things likewise having fared well by him as Byzantines (since because of the winds he himself was one of those who were about to be plundered), but I made myself known to him. And he also was reminding me of your friendship toward Socrates and was urging me to philosophize, and he conversed in other things not as a soldier, but by Zeus, and moreover very philanthropically. Now he is leading the army into Thrace; for Seuthes, the king of the Thracians, having sent for some kinsmen who were warring, promising them a full wage, and they obeyed. For they do not wish to be disbanded in poverty, but also to acquire something from their labors, as long as they are still an army.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>Know then that I am now much more eager to sail to Athens to philosophize; for you surely remember that while you were continuously urging me toward philosophy and discussing wonderful things concerning those who have studied it in any capacity, in some parts I was being persuaded, but that part I was also greatly fearing. For it seemed to me that the other things would indeed be made more excellent than he said (for he opined that men do not derive the prudent and the just from anywhere else but from philosophy), but that the practical part would greatly loosen the soul and make it soft toward tranquility. For inactivity and quietude were the wonderful things, as you were telling me, that are praises of philosophers.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>It therefore appeared formidable to me that if, having philosophized, I should be better in other things, I would no longer be courageous, nor would I be able to be a soldier or a distinguished warrior, if it were necessary, but I would despise all these things as if pushed by some kind of forgetfulness, having been called away to philosophy from every more brilliant task. I was therefore ignorant that those who have philosophized are also better toward courage, and I learned this barely from Xenophon, not because he conversed with me about him, but because, being such a man, he appeared what he is. For most certainly, having shared in the discourses of Socrates, he is sufficient to lead both armies and to save cities, and philosophy made him no less useful to himself and to his friends.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:3">
+<p>Tranquility, therefore, is perhaps more productive of happiness; for already he who is able to be well quiet will also perform each thing well, since he would be greater than the one who fights, by handling greed and desire and other passions, by which even those who win wars are defeated. I therefore hope that, having philosophized, I shall be superior in other things and no less courageous, but less rash. These things, therefore, are not only sufficient, but beyond sufficient. Know me already to be ready to sail; for indeed the things concerning the winds have also become more favorable.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:4">
+<head>4. Chion greets Matrid.</head>
+<p>Having happened upon those sailing as you do for trade, we learned concerning Simon and [wish] to declare the things that happened to us in Perinthus. For the setting of the sun was discordant, and I was saying in advance to the sailors with us to delay the sailing out, and to spend this time in Byzantium if they were able; but they were not persuaded, but they even quite mocked my prediction, saying that some disease of astronomy had befallen me from Archedemus the astronomer. And I resisted until a certain point, but being fought against by them, I yielded, and not even knowing myself whether I might predict anything true, while at the same time a favorable wind and a good voyage appearing made my forewarnings more unbelievable.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:4">
+<p>As however we set sail, until we shifted to Selymbria, I was laughed at concerning the things I had said in advance, indeed praying that they might laugh until the landing. As however we had advanced some thirty stadia from it, a terrible winter storm seized us. And for a long time, being unable to moor the ship anywhere, we were quite badly tossed about; and having at last perhaps sighted Perinthus, we forced ourselves toward it, the rowers having become good; for the wind was not carryable by the sails. And having suffered terrible things, so that I do not speak of the intervening matters, in the middle of the night we were brought into Perinthus. And then indeed we descended, but there remained for us yet another winter no milder than that of the sea. For the Perinthians were being warred against by Thracians, and this, having ignored all things, we did not inquire, although having spent twelve days in Byzantium, but as is likely the raid of the barbarians happened suddenly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:4">
+<p>Having risen, therefore, we went out to see the city, as we thought, I and Heracleides and Agathon the virtuous; and there were spoken to us and the servants Baitylos and Podarkes and Philon the bold, we being unarmed, while each of the servants had a sword at hand, for Philon moreover was carrying a spear. Having proceeded a little from the harbor, we saw both a camp not far from the city and, what was worse, three horsemen not far from us. And Philon, having given me the spear, so that he himself might be swifter in running, was fleeing toward the ship, but I, not hoping to be faster than a horse, was winding a piece of cloth around my arm and, having gripped the spear, remained. The servants were doing the same, and Heracleides and Agathon, having stones, were hiding behind us.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:4">
+<p>And the Thracians, having approached, before reaching an accessible distance, each threw three spears, and these fell a little before us; those who had turned back, as if the work had been completed for them, were hurrying toward the camp, and we, having picked up the spears, withdrew to the ship and, having loosened the moorings, we are sailing. Now we are in Chios, the winds having used themselves very moderately for us throughout the whole voyage. Say therefore to Archedemus that a western sunset signifies difficult winters not only by sea, but also more difficult by land; for you have from our misfortune a joke to make to him.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:5">
+<head>5. Chion to Matrid, greetings.</head>
+<p>We are arriving at Athens and we are conversing with Plato, the acquaintance of Socrates. For in all other things he is a wise man, and he does not make philosophy an alien work to his acquaintances, but he is also very well-adapted both to the practical side of life and to an unbusy tranquility. And you were writing to me also concerning your friendship toward him, that your acquaintance with Socrates would be no small advantage for me toward him. Know therefore, that while he makes mention of all those who have conversed with Socrates even for one day, he does not make anyone so intimate with himself as the one who is most able to enjoy him. And according to this, therefore, we have hastened not to be disadvantaged by the friendship of Plato, but to be placed among those whom he says fare well, if one is able to do them well. For he says that doing good things is no less a happiness than becoming good. For he himself provides the benefit to those who are able to be benefited, and he receives no less the benefit from those who are able to benefit.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:6">
+<head>ς′. Chion greets Matridis.</head>
+<p>Phaidimos has delivered to me a shipment of salted fish from Rhodes and five amphorae of honey and twenty ceramic vessels of the shared wine and with these three talents of silver. And for the trust I praise him, but for the care I recognize you. Already, however, I would wish to send you some of the local produce as if they were certain first-fruits, if the time permits; for by these it is possible to delight other friends and to instruct Plato, since he is not a giver of gifts, and as for possessions, not one is a desire to me, and most especially while being in Athens and conversing with Plato, since it is perhaps absurd that we should have sailed into Greece so that we might become less lovers of money, yet the love of money should no less sail to us from the Pontus. Therefore you will make these things more pleasing by sending those which will remind of our fatherland, not those which will remind of wealth.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:7">
+<head>ζ′. Chionis greetings to Matridis.</head>
+<p>Archepolis is Lemnian, as he says, by lineage, but he is a worthless and unstable man and a seditionist toward everyone, and most of all toward himself, and along with these things he is also loosened by delirium and says whatever he thinks; he always conceives the most foolish things. This man first, as I understand, having become a treasurer in Lemnos and having held similar offices, did not return them properly, and as it seemed to him to despise philosophy, he sailed to Athens, and there he displeased Plato in many things, and he blasphemed us in many things. For we appeared of no use to him, since we make discourses about virtue but not about money-making.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:7">
+<p>Now however he says he is going to the Pontus to trade, not unwisely, if indeed he has calculated that this alone is appropriate for him; but his unstable and flying nature does not even admit this prudence, so that he may know who he is and for what he is useful; for he is inflated by whatever is always appearing. This man, having forgotten the blasphemies, approached me and begged me to write to you about him, but to him, so that I might not grant the appearance of Bellerophon to one being unworthy, I gave another letter, nor did I lie similarly there, but this one I handed over to Lysidas, who is the advance-agent.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:7">
+<p>I think indeed that you ought to receive the man with all philanthropy and say at the end that "thus Chionis rewards those who have blasphemed; for this is one of his lessons, which you were mocking, to defend no evil until he himself be good." And this will be so, if we defend them by doing them good. I know indeed therefore that nothing will persuade the soul to be invulnerable to foolishness, yet nevertheless let this conduct be for our own sake. These things about him I have declared openly and without concealment, since I have never blasphemed anyone of those existing toward another, and toward you it is right that my mind be simple and clear, not being diverted by any word.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:8">
+<head>8. Chionis greets Matris.</head>
+<p>Archepolis the Lemnian, who is delivering the letter to you, trading in the Pontus, requested of me that I should recommend him to you, and I, being willing, accepted; for he happened not even to be a friend of mine. I thought therefore that I had taken a great gain as an opportunity to make some man a friend who was not previously so. To this gain you also will contribute by receiving him philanthropically. I believe moreover that he is a moderate merchant; for having philosophized previously, he now trades.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:9">
+<head>θ′. Chionis greets Bion.</head>
+<p>I did not expect you to be so negligent concerning me, nor did I wish to receive it, but I marvel at the coincidence through which no letter has come to me from you for some time, while other friends are writing continuously. Concerning the things that have happened, I myself will make an excuse for you; as for the remainder, whether those who do not deliver have been the cause, take care of this by writing continuously; for in this way you will also succeed with those who will deliver; or if you yourself are not writing, take care of this also. And the guarding of it is easy. Yet there was something in our friendship of such a sort that it could overcome even difficult things. Either you have forgotten the Heraion and Kallichoros and the times spent with Kallisthenes and as many others with whom we mixed our own souls, or you yourself have not forgotten, but you assume that I, having tasted philosophy, forget them? But it is not fitting for you either to be base concerning the friendship or to imagine base things about me, but rather to write more continuously as if it were remembered and as if [I] were remembering.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:10">
+<head>15. Chionis to Matris, greetings.</head>
+<p>Plato has four daughters of siblings. Of these, he gave the eldest to Speusippos for marriage and a moderate dowry of thirty minae, which Dionysios had sent to him for these purposes. I, therefore, having considered the occasion welcome, added a talent to the dowry; and for a long time he resisted, but we stormed him with a very true and just argument. For we said that we do not approach you for wealth, but for philanthropy, and that it is necessary to accept such gifts; for these increase honors, while others dishonor. Therefore, you honor philanthropy, but you dishonor wealth. And you have already joined the other children to the most charming Athenians. But while some are wealthy, Speusippos, being more charming, is poor. I thought it right to make this gain known to you, of which I do not know if anything greater can happen in all life.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="11" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:11">
+<head>11. Chionis to Matris, greetings.</head>
+<p>I received the letter from Bianoros, in which you urged me to return; for a period of five years is sufficient for a journey undertaken for a purpose, and my sojourn in a foreign land is beginning its sixth. As for me, how great a longing I have both for you and for the fatherland, you yourselves clearly know; but it seems that this very longing compels me to spend more time in Athens; for it is more beneficial to those whom I wish to be sympathetic toward, and this power is possessed by philosophy alone. A period of five years, O father, does not seem to me sufficient not only for those who philosophize, but nor even for those who trade more diligently. Indeed, some are sent for the most trivial things, but we trade for virtue, which is bought with nothing other than nature and diligence and time. Of these, some things are not entirely lacking in us, but we lack time. Having therefore spent another five years, we shall return, if God preserves us. And you, with whatever reasoning you waited for us having sent us out, it is necessary that you not be grieved by our staying long, knowing these things, that it is not the sailing away for education that makes men good, but the staying long while studying for education.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="12" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:12">
+<head>10.. Chionis to his Mother, greetings.</head>
+<p>Previously indeed, as I wrote to you, having completed a decade, thus I wished to return to you; but now, having heard of the tyranny, I would not still endure being in a safer state than the citizens, but whenever spring begins, I shall sail, God preserving me (for now, while the winter is still in the midst, I was not able), since it is also entirely absurd for us to be like those who, as soon as something of the fatherland is disturbed, flee wherever it may happen, but not to be present especially then, when it needs men who will be useful. If indeed it were entirely in the impossible to be useful, then to share in the harm willingly seems to me nearly similar in virtue, although perhaps more lacking in gratitude. I have written to you more boldly, since Lysis was also bringing the letter.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="13" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:13">
+<head>13. Chionis greets Matridis.</head>
+<p>Indeed Clearchus, as you wrote to me, does not fear Seilenus having seized his fortress in such a way as we who philosophize do. Against that man at least he did not send the besiegers for the time being, as I hear, but to me came Cotys the Thracian, having become his bodyguard (for I learned this after these things), and a little later than my having written to you the letter concerning the sickness among us he attempted to reach me (for I had already recovered sufficiently), and around the sixth hour while I was walking alone in the garden and attending to some covering, he suddenly approached me.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:13">
+<p>I immediately suspected what it was; and as I saw a small sword poorly affecting me, having shouted I struck him away and running forward I seize his right hand already having grasped the handle, and then by kicking and twisting the arm I drove out the sword from him, and I was wounded while he was being brought down to the ground, though not severely. From this, therefore, dizzy, I bound him with his own belt, turning his hands behind, and I lead him to the generals. And that man paid the penalty, but I have not become any more cowardly regarding the voyage, but when the annual winds have ceased I shall sail as soon as I am able; for it is absurd for us to be living in a democracy while the fatherland is under a tyranny.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:13">
+<p>And as for our affairs, however they may be, they are secure; for I shall be a good man both living and dying. So that we may also act politically on behalf of the fatherland, persuade Clearchus that having philosophized we are accustomed to quiet and are completely removed from political affairs; and persuade him of these things also through Nymphidus, who is a friend to us and is also a kinsman to that man; for in this way he would be led far away from any suspicion. We write to you without concealment, since we entrust the letters to faithful men and Clearchus, as it is clear he does well, does not meddle much concerning these things.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="14" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:14">
+<head>14. Chion greets Matris.</head>
+<p>I sail to Byzantium more boldly and therefore more quickly; having been saved, I thought it best for myself to remain for a time which should seem well to me, and to send to you Krobylo the servant, so that we may effect the descent profitably for the fatherland; for our own matter is not secure under Clearchus. I wish, however, since I have once been brought forward, to declare my opinion to you in general. For it seems to me that for the fatherland the greatest danger is present along with misfortune already existing. For now, as I hear, it endures both the slaughter of men and flights, being deprived of the best citizens, and serving the most impious, and it is not just any danger that threatens it, lest from the coincidence concerning these things there may arise for some a longing to tyrannize, and for others a habit of slavery, and the affairs for the remainder stand fixed in an unbreakable monarchy.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:14">
+<p>For indeed small handfuls of evils, both long-lasting and almost to say ceaseless, rule, and they do something very similar to the diseases of bodies. For just as those are more easily rid of by men at their beginnings, but having prevailed they become difficult or even completely incurable, so also are the diseases in the constitutions. For as long as the memory of freedom prevails and overcomes those who are enslaved, the alignment becomes very strong against the multitude; but once the evil prevails and there is no longer a discourse for men as to how they may rid themselves of it, but rather how they might most easily live within it, then the total destruction occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:14">
+<p>The fatherland, therefore, is in such evils and dangers, but I, if indeed I wish to consider myself for myself, am entirely secure. For I consider this slavery, which holds the souls along with the bodies under itself, to be [slavery]; but that which does not touch the soul in any way, having only the body, does not seem to me to happen to be slavery at all. And the proof is this: for if there is any evil of slavery, this descends upon the soul, since otherwise it would not even be called an evil; for the fear of suffering and the grief arising from suffering are the most terrible things for those who are not free. What then? If someone does not fear the future evil nor is grieved by that which is happening, will he be enslaved? And how, he who does not possess the evils of slavery?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:14">
+<p>Know, therefore, that I have become such a person through philosophy, that however Clearchus may bind me, and whatever of the difficult things he may do, he will never make me a slave; for he will never harm my soul, in which is the enslaved or the free, since the body is always defeated by chance, even if it is not placed under a man as a master. But if he kills me, then he will grant me perfect freedom. For since even the surrounding body had not subjected this [soul] to its own slavery, what management do you think will be lacking for it when separated from the body? And not only I, whatever I suffer, am free, but also Clearchus, whatever he may inflict upon me, will become a slave; for he will inflict [it] fearing, and the freedom of the soul has no bond.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:14">
+<p>Therefore, as you see, it is safer for my own affairs to be watched over by themselves than for Clearchus to act, and my own [affairs] require not care but neglect; for to worry about their beginning is the mark of a man who is not entirely free. But the things bound to me concerning the fatherland do not permit this autonomous freedom, but compel me also to engage in political life and to run a risk, and the risk is not that I myself should suffer something, but that I should not benefit the fatherland if it suffers something. For this reason it is necessary for me, although I do not fear him, to anticipate death, lest I die before I shall be able to die for the fatherland. Conduct yourself therefore toward the tyrant as I wrote to you previously, persuading him that we are lovers of peace, and write to us if anything else seems to you to pertain to the political life there, since it is necessary for me, while caring about these things and deliberating, to take away something of my own for the freedom of the fatherland.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="15" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:15">
+<head>15. Chionis to Matridis, greetings.</head>
+<p>Regarding the persuading of the tyrant with those things which you were saying to him about me, I rejoice for the fatherland; and I myself shall write also, as you advised, leading him away from the truth as far as is most possible. For doing the opposite, I would deceive my own citizens and friends who hoped from me, and these are not worthy of being deceived; but the tyrant being completely crude and harsh I consider for my part more beneficial to the city than to overthrow him and be revealed as having a reputation for moderation.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:15">
+<p>The reason is that when those who are harsh are destroyed quickly, even if they are not overthrown, they nevertheless leave a hatred of tyranny to the multitude and they have completely slandered the monarchy from themselves. Thus it happens that for the remaining time all become more guarded and more prudent of the democracy. When however, having enslaved, he overthrows the democracy of those who have been enslaved, even if he is overthrown quickly, he nevertheless leaves many evils of tyranny in each person, of which some, desiring something good, are persuaded, and others, having been led by demagogues in another way, are blind to the things that benefit them in common; and they kill the one who is overthrown as if it were moderate, and they guard tyranny not as an unbearable evil, ignoring that, even if a tyrant be moderate in all things, for this reason he must be overthrown, because it is possible for him also to be harsh.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:15">
+<p>Clearchus, however, being crude, will himself be easy prey while being hated, and he will make the tyranny more difficult to correct for others; but pretending to be moderate, he would himself reap this reputation, and he would leave the acropolis as an easy entrance for those wishing it later. But these things are clearly evident to you also; as for the manner of the writing and the delivery of the letters, I rejoice that indeed you considered them secure, and the end testifies that they were not found to be out of place. And I have sent to you also the copy of the letter to Clearchus, having made it intentionally more dithyrambic, so that he may despise us as being completely fond of words.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="16" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<head>155. Kion greets Clearchus.</head>
+<p>While I was spending time in Athens for the sake of philosophy, some of my common friends and my father wrote to me that I was under suspicion toward you, and they urged me to resolve the causes; for this would be just and better for him and for me. Now, as for the fact that they correctly advised these things, I knew it clearly, but they were ignorant of the reasons why I was slandered, and this was a difficulty for me regarding my defense; for neither was he present when you took over the government, nor, being absent, was I able to oppose you, nor did any word or deed of mine at all have any connection with the matters there. What then are the possible oppositions of a man departing with few servants against a monarch? I did not find them, and for this reason precisely I was at a loss for a defense, because I had seen nothing of that which was being accused.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>Yet I was not at a loss in conceiving nothing of such a kind as that for which I am perhaps suspected, but I am very confident in persuading you that my soul is not susceptible to any such designs. I think, therefore, that even if I had not practiced philosophy, the fact that I have not been wronged in any way by you would be sufficient evidence that I do not feel hatred toward you. For even those who do not practice philosophy, at least not entirely, do not revive hatreds according to some pleasure, nor do they take on loves as if they were childhood pursuits, nor hates (much is required), but they are very well aware that nothing is more wretched for humans than hatreds; and when their souls are divided from one another by some irresistible force, then they hate, and not even then willingly.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>But for us, until this present day, there has been nothing, neither great nor small, as a deed of hatred toward one another; rather, for you it is nothing more than suspicion and talk, and I cleanse my soul even from these things. What then am I wishing, that I suddenly set myself in opposition to you, and having not yet seen these things, nor even today, the fatherland beginning [to be affected] by you? Or by Zeus, do the many triremes and the cavalrymen puff me up, so that, if nothing else, you may suspect that I am able to be an enemy? But I departed with eight attendants and two friends, Heracleides and Agathon, and I am dismissing two of the servants. I do not know how these things persuade you that this is a sufficient preparation against you; but you do not consider that, if I were conscious of being rightly suspected, I would never willingly deliver myself into the hands of the one suspecting.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>Or am I such a lover of hatreds, that I do not preserve even the friendship toward myself, but willingly hand over my body to those who will rightly punish it? But these things are sufficient even for those who have not practiced philosophy, and more than sufficient as a defense. As for me, not having become in any other way averse to the goods from philosophy, I grasped them as much as was in my nature; and having become a youth, I did not seek beginnings nor honors, but immediately to become a celebrated admirer of the nature of discourses. And this love led me to Athens and made me a friend of Plato, and until now I have not been filled by him.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>Therefore, as for my nature, I had such a disposition toward tranquility, that while still entirely young I despised all things which one is able to rule through a more turbulent life; and having come to Athens, I neither hunted, nor did I sail as a mariner into the Hellespont toward the Lacedaemonians with the Athenians, nor was I trained in these things, through which I would be an enemy to tyrants and kings, but I conversed with a man a lover of tranquility, being trained in the discourse nearest to God. And it was first commanded to me by him to desire tranquility; for this is the light of the discourse according to philosophy, while political life and busyness cover it as if with a certain darkness and make it undiscoverable to those who search.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>But as it seemed that I was neither naturally ill-disposed toward it nor easily persuaded concerning it, at that time I was already learning a god who is the overseer of all and the construction of the world, and I was seeing the principles of nature and was being taught to honor justice and whatever other such things philosophy teaches. And nothing is as [valuable] as knowing these things, but not even seeking them is more precious. For what is more beautiful than, being a man of mortal nature and blended by lot with god, to have the opportunity alone with the immortals of oneself and to lead these things toward that which is kindred? And by kindred to the divine I call the divine things,</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>these I both prayed for and strove to learn; but as for political affairs (for you will bear with me speaking with frankness) I did not even deem it worthy to remember them, but I learned many other things and these, which I shall now use toward you: to honor the one who does not do wrong, and to defend oneself against the one who does wrong by benefits, or if not, at least by tranquility; and to consider a friend most precious, and to prepare no enemy for oneself, but rather to make even the existing one a friend, and to consider no evil so great as that which would disturb the soul and divert from the proper works toward other things. Do you think that I use these things knowing them for an evil purpose? By no means; but let the works of war and of political affairs remain with you, and for us let there be cut off from your tyranny so much as seems to a man undisturbed to be a place to dwell in tranquility. I am persuaded that if you should allow me to converse with your friends, I would make them peaceful and departed from those things which you wish, by explaining the praises of tranquility which we always study, since I would be ungrateful if I were entirely not thinking of these things.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>For bring it to pass, if something of those things which you suspect should happen to me being disturbed, the gentle goddess Tranquility should perceive it and say these things, "You are ungrateful and wicked, O Chion, and you have memory neither of those beautiful studies nor at all of yourself. Using me, you practiced justice and acquired temperance and learned about God and renewed your own kinship toward him and you despised these lowlier things, which are marvelous to others, namely ambition and wealth and as many things as are similar to these. Now then, when you must render the gratitude, being together with me and conversing, accompanying a greater law and a better soul, will you leave me without even having remembered that you learned not only other things from philosophy, but also how to seek rightly those things which you do not yet know? And how would you yourself seek or find them being deprived of me?"</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:16">
+<p>If she were to say these things, what would I answer to her justly? For I see nothing. But indeed know well that I always say these things to myself (for each one says to himself those things which he thinks) and that I would never abandon them. Therefore you have no reasonable fear from us; for my tranquility will not even touch your affairs.</p>
+</div>
+</div>
+<div type="textpart" subtype="epistle" n="17" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:17">
+<head>16. Chion to Plato, greetings.</head>
+<p>Two days before the Dionysia I sent to you my most faithful servants, Pylades and Philokalos; for I intend to set upon the tyrant during the Dionysia, having for a long time lived as a citizen and become unsuspected by him. But on this day a procession is sent to Dionysus, and it seems that because of it the guards will be fewer; but even if not, even if it be necessary to come through fire, we shall not hesitate, nor do we shame ourselves nor your philosophy. And the matters of the conspirators are strong for us, and stronger in faith than in number.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:17">
+<p>I know indeed that I shall be destroyed, but I pray only to suffer this having completed the tyrannicide. For I would leave life with a paean and victory-ribbons, if, having dissolved the tyranny, I depart from among men. For both sacred rites and omens and all divination simply signify death to one who has successfully accomplished the deed. And I myself beheld a vision more vivid than a dream. For there seemed to me a woman, a divine thing in beauty and size, to crown me with a basket and fillets, and after a short while she showed some beautiful monument and said, "Since you have won, O Chion, come to this monument to rest." From this dream I am hopeful of meeting a noble death; for I believe that no divination of the soul is false, since you also knew this.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0041.tlg001.kit-eng1:17">
+<p>But if even the divination should be true, I consider myself to be more blessed than if life were given to me into old age after the tyrannicide; for it is beautiful for me, having first performed great things, to depart from among men rather than to enjoy some time, and whatever we may do, it will be thought much greater than that which we shall be persuaded of, and we ourselves shall be more precious to those who fare well, if by our own death we purchase liberty for them. For the benefit to be to those who are benefited seems greater than that which the one who acts partakes of. Thus indeed we are ready for the divination of death. And you, Plato, farewell, and may you be happy into a complete old age. I greet you last, as I am persuaded.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

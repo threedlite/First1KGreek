@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>22 works (development)</title>
+<author>Aristotle</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0086.tlg019.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 370,071 source words in 1,476 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="370071"/><measure type="passages" quantity="1476"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="lat">Aristotelis Opera</title>
+<author>Aristotle</author>
+<editor>Immanuel Bekker</editor>
+<imprint>
+<publisher>Oxford University Press</publisher>
+<pubPlace>Oxford</pubPlace>
+<biblScope unit="volume">6</biblScope>
+<date>1837</date>
+</imprint>
+</monogr>
+    <ref target="https://archive.org/details/operaexrecension06arisuoft/page/174/mode/2up">Internet Archive</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0086.tlg019.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0086.tlg019.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 90d7a294101e60167635ba49ee534426f72904a94218ebd10d626d3485e95d88, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 4b7a1be108eea71a, chunks 323452a570369fab, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<div n="urn:cts:greekLit:tlg0086.tlg019.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Now, are there indivisible lines, and is there overall in all magnitudes something indivisible, as some say? For if the large and the great, and those opposed to these, the small and the little, exist similarly, and that which has almost infinite divisions is not small but large, it is evident that the small and the little will have finite divisions; and if the divisions are finite, it is necessary for there to be some indivisible magnitude, so that in all things there will exist something indivisible, since also the small and the little.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, if there is a form of a line, and the form is first among co-named things, and the parts are prior to the whole in nature, the line itself would be divisible, and in the same way the square and the triangle and the other figures, and overall the plane itself and the body; for it will happen that there are things prior to these.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, if there are elements of a body, and none of the elements is prior, but the parts of the whole are prior, fire would be indivisible, and overall each of the elements of the body, so that not only in the intelligibles but also in the sensibles there is something indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, according to the argument of Zeno, it is necessary for some magnitude to be indivisible, since it is impossible to touch infinite things in a finite time, touching each one; and it is necessary for the moving thing to first reach the half, and that which is not indivisible always has a half.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But if that which is carried along the line also touches infinite things in a finite time, and that which is faster traverses more in the same time, and the motion of the mind is fastest, even if the mind touched the infinite things one by one in a finite time, so that if the touching one by one is to count, it is possible to count the infinite in a finite time.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But if this is impossible, there would be an indivisible line. Furthermore, from those who themselves speak in the mathematical arts, there would be an indivisible line, as they say, if those measured by the same measure are commensurable; and as many as are commensurable, all are measured. For some length would be such that it will be measured by all. This necessarily must be indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For if it were divisible, the parts would also be of some measure; for they are commensurable with the whole. Thus it would be the case that some part is double the half, since this would be impossible as a measure.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>In the same way also those measured once by it, just as all the lines composed from the measure, are composed from indivisibles. The same will happen also with the planes; for all those which are commensurable with one another from the rational lines, so that their measure will be indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But indeed if something is to be cut from a line having been arranged and defined by some measure, it will be neither rational nor irrational, nor any of the others that have now been mentioned, such as an apotome from two named things; but in themselves they will have no natures, whereas toward one another they will be rational and irrational.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Or first, it is not necessary that that which has infinite divisions not be small and little; for we say that space and magnitude and the continuous in general are small, and while the term "little" is appropriate to them, we nevertheless say they have infinite divisions. Furthermore, if there are lines in the composite, the small is said according to these indivisibles, and infinite points exist within.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Or if it is a line, division is according to a point, and similarly according to whatever it may be, all that is not indivisible would have infinite divisions. Some of these are toward long things and the ratios are infinite. It is possible for the non-indivisible to be cut entirely in the accelerated case. Furthermore, if the large is composed from some small things, either the large will be nothing, or that which has finite divisions will not be large.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For the whole has divisions similarly to those of the parts. It is reasonable that the small has finite divisions and the large infinite, as they are claimed to. Thus it is evident that the large and the small would not be called such by the fact of having finite and infinite divisions.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But if, because in numbers the few have finite divisions, some should similarly claim the small in lines, it is plausible. For there, both the genesis is from indivisibles, and there is something which is the principle of numbers, and every non-infinite thing has finite divisions; but regarding magnitudes it is not similarly.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>And those who construct the indivisibles among the forms perhaps give less value to the prior existing thing, namely the posing of forms for these; and in a certain way they abolish these by means of which they demonstrate. For by means of these arguments the forms are abolished. Again, regarding the somatic elements, it is plausible to claim the indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For if some demonstrate this thus, yet with respect to the underlying consideration they take the thing from the beginning. But the more the thing from the beginning seems to be taken, the more it seems that body and length and volumes and intervals are divisible.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>The argument of Zeno does not agree that in non-finite time the thing being carried should touch the infinite ones in the same way. For time and length are said to be both infinite and finite, and have so many divisions.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Nor indeed is it for the thought to count the touching of each of the infinite ones, if indeed someone should conceive of the thought touching the infinite ones thus. Which is perhaps impossible; for the motion of the thought is not in continuities and underlyings, as is that of things being carried.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But if it does allow itself to move thus, it is not possible to count this; for counting is that which is after a pause. But it is perhaps absurd, not being able to solve the argument, to be a slave to weakness, and to deceive oneself with greater deceits, aiding the incapacity.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But that which concerns commensurable lines, as that all are measured by some one and the same measure, is in a way sophistical and least according to the hypothesis in the mathematical arts; for neither are they hypothesized thus, nor is it useful to them. At the same time, it is contrary to maintain that every line is commensurable, and that there is a common measure of all commensurable lines.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>So it is ridiculous that, according to their opinions and from what they themselves say claiming they will demonstrate, an argument should incline at once toward the eristic and the sophistical, and these in such a weak manner. For it is in many ways weak to escape both the paradoxes and the refutations in every way.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, it would be absurd if, because of the argument of Zeno, some were persuaded to make lines atomic, for the lack of being able to answer, and because of the straight motion toward the sesquialter motion, if it is necessary to cut immediately infinite circumferences and intervals falling between, and again because of that concerning equal circles, which is most persuasive, that it is necessary that if it be moved, a larger semicircular motion be moved, and whatever other such things have been considered concerning lines, not to allow that such a certain motion could happen as to not fall first upon each of those between; for these are much more readily admitted than those things.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>That therefore, from the spoken arguments, it is neither necessary nor probable for lines to be atomic, is evident. Furthermore, it could become even more evident from this. First, from those things shown and posited in the mathematical arts, which it is not right to move with less reliable or more reliable arguments.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For neither the definition of the line nor that of the straight line will apply to the atomic, because of its being neither between some things nor having a middle. Then, all lines will be commensurable. For all will be measured by the atoms, both those commensurable in length and those potentially.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>And all atoms are commensurable in length; for they are equal; so too potentially. If this is so, the square will be divisible. Furthermore, if that which, when compared, makes the width greater, [then] the equal of those compared from the atom and from the foot will make the width of the indivisible smaller than the double; that from the atom will be smaller.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, if a triangle is composed out of three given straight lines, it will also be composed out of atoms. In every equilateral [triangle] the perpendicular falls upon the middle, so too upon the atom. Furthermore, if the square of the indivisibles is cut through the middle by an intersecting and perpendicular line, the side of the square can [measure] both the perpendicular and the half of the diameter, so that it is not the least.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Nor will the area from the diameter be double that from the atom. For having removed the equal, the remainder will be smaller than the indivisible. For if the diameter were to write exactly four times, or if someone were to bring together others of such a kind; for it opposes, as it were, all things in the mathematical arts.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Again, for the indivisible there is one contact, but for the line there are two; for the whole touches the whole, and at the end from the opposite side. Furthermore, a line added does not make the whole greater; for the indivisibles being put together will not make it greater.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, that nothing continuous comes to be from two indivisibles because every continuous has more divisions; for no line would be continuous beside the atom if the line were an atom. Furthermore, if every line is divided by the atom, both equals and unequals, and not out of three atoms and entirely odd numbers, so that the atom is indivisible.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Similarly even if it is cut in two; for every [line] from the odd numbers [is so]. If however not every [line] is cut in two but only that from the even numbers, then that which is divided in two and as much as it is possible to cut will be divided and thus be an atom, when that from the even numbers is divided into unequals.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Again, if that which has been set in motion moves the whole in a certain time, it will move the half in the half [of the time], and in the lesser [time] less than the half; so that if the length consists of an odd number of atoms, the middle cut of the atoms will be abolished, since in the half time they traverse the half; for both the time and the line will be cut.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>So that none of those composed will be cut into equals and unequals, nor will they be cut similarly with respect to the times. There will not be atomic lines. And these things are of the same argument, as has been said, as the making of all these things out of indivisibles. Furthermore, everything that is not infinite has two limits; for a line is defined by these.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But the atom is not infinite, so that it will have a limit. It is therefore divisible; for the limit is one thing and that of which it is the limit is another. Or there will be some line apart from these that is neither infinite nor limited. Furthermore, there will not be a point in every line. For in the atom there is not; for if there is only one, there will be a line, then a point; but if there are more, the line is divisible.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>If therefore a point does not exist in the atom, it will not be in a line at all; for the others [are composed] out of atoms. Furthermore, either nothing of the points will be between or a line [will be]; but if there is a line between, and in all [lines] there are more points, there will be no atom. Furthermore, not every line will be square; for it will have length and breadth, so that it is divisible, since the one is something and the other is something.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But if it is square, then the line [is also square]. Furthermore, the limit of the line will be a point, but not a line. For it is a limit, but the last [part] is the atom. For if it is a point, the limit for the atom will be a point, and there will be a line of a line greater than a point. If however the point exists in the atom, because of the same limit of continuous lines, there will be some limit of the indivisible,</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>In any case, how will a point differ from a line? For the indivisible line will have nothing peculiar to itself apart from the point except the name. Similarly it remains that the surface and the body are indivisible. For if one is indivisible, the others will follow, because the one is divided according to the other.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>A body will not be indivisible because there are in it depth and breadth, nor would a line be indivisible; for a body is according to surface, and a surface according to line. Since then the arguments by which they attempt to persuade are weak, and all opposing opinions that are powerful for conviction are false, it is evident that a line would not be indivisible. It is clear from these things that a line would not be from points either.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For almost the same arguments will fit. For it is necessary for the point to be divisible, whenever either equals are cut from odds or unequals from evens. And that the part of the line is not a line, nor the part of the surface a surface.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>And a line of a line is greater than a point; for since it is composed of them, it will also exceed them. This, however, is impossible, as it is clear from the things in mathematics, and furthermore it would happen that the point is clearly that which is carried in time, if the greater is in more time, and the equal in equal time, and the excess of time is time.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>But perhaps time also is from the nows, and to say the same thing concerning both. If indeed the now is the beginning and end of time and the line [is so] of a point, and if the beginning and the end are not continuous but have something between them, neither the nows nor points would be continuous with one another.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, the line is a certain magnitude, but a composition of points produces no magnitude because it does not occupy more space. For when a line is placed upon a line and fits, the breadth becomes nothing greater. And in the line points also exist, nor would the points occupy more space, so that they would not produce magnitude.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, if everything touches everything, either the whole of the whole, or some part of some part, or the whole of some part, and the instant were entirely indivisible and touched. That which touches the whole of the whole must necessarily be one. For if there is something [else], or if the other is not, it would not touch the whole of the whole.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>If, however, the indivisibles are simultaneous, more than one occupies the same place which also the one occupied previously; for when things are simultaneous and do not have extension, the same place is that of both. But the indivisible does not have distance, so that a continuous magnitude would not be from indivisibles. Therefore, neither the line is from instants nor time from the nows,</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, if it is from instants, an instant will touch an instant; for if A B and Γ Δ are cast out from K, the instant in K Δ will also touch K. Thus it will also touch some other thing; for the indivisible of the indivisible touches the whole of the whole. Thus it will occupy the same place as K, and instants touching one another are in the same place.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>If, however, they are in the same place, they also touch; for those things being in the same place must first touch; thus a straight line will touch a straight line according to two instants. For the instant in A K touches the instant in K Γ and another instant. Thus that from Γ Δ touches according to more instants.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>The same argument applies even if it touched a line not through one another but in some other way. Furthermore, that of the circle will touch the straight line according to more. For of the contiguous, both that in the circle and that in the straight line touch, and each other.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>If, however, this is not possible, neither is it possible for an instant to touch an instant; and if they do not touch, the line cannot be an instant; for it is not necessary for them to touch. Furthermore, how then will there be a straight line and a curved one? For the connection of the instants in the straight line and in the curved line will differ in nothing.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For the indivisible of the indivisible touches the whole of the whole, and it is not possible at all to touch. If, therefore, the lines are different, but the connection is indifferent, then the line will clearly not be from the connection, so that it is not from instants. Furthermore, it is necessary either for the instants to touch one another or not to touch.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>If, then, it is necessary to touch successively, the same argument will be; but if it is possible for something to be successive without touching, and we say nothing other than that which is from things touching is continuous; thus even in this way it is necessary for the instants to touch one another, or for the line to be continuous.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, if it is absurd for an instant to be upon an instant, in order that there be a line and upon an instant, since the line is a plane, it is impossible for the things said to be. For whether the instants are successive, the line will be cut not by either of the instants, but in the middle; if they touch, the space of one instant will be a line. This is impossible.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Furthermore, one would divide all things and resolve them into instants, and the instant would be a part of a body, if indeed the body is from planes, and the plane from lines, and the lines from instants. But if each thing is from first things existing in it, these are elements; the instants would then be elements of bodies. Thus they would be co-nominal elements, neither being [the same] in kind.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>It is evident therefore from the things said that there is no line from instants. But it is not possible either to remove an instant from a line. For if it is possible to remove, it is also possible to add; and when something is added, the thing added will be greater than that from the beginning, if the thing being added is such as to make one whole.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>There will be a line greater than a line by an instant. This is impossible. But while in itself it is not possible, by chance it is possible to remove an instant from a line, by the fact of it existing in the line being removed. If, when the whole is removed, both the beginning and the end are removed, and the beginning and the end of the line were an instant, and there is room in the line to remove and it might be possible to remove an instant.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>This removal is by chance. But if the end touches, there is neither an end of it nor of any thing from it. And the instant, as the end of a line, touches; either therefore an instant will be greater than a line, or the instant will be from instants; for of things touching there is nothing in the middle.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>The same argument applies also to the cut, if the cut is of an instant and the cut touches something, both in a solid and in a plane; and likewise the solid is from planes and lines. It is not true to say according to an instant, nor that the least of those from a line is said to be the least of those existing within. But the least, being the least, is also smaller.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>In the line, nothing other than instants and lines exist within. And the line is not greater than the instant; for the plane is not [greater] than the line. Thus the instant will not be the least in a line. If the instant is commensurable with the line, and the least is in three aspects, the instant will not be the least of those in the line.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>And other things exist within besides the instants and the lines in the length; for it is not from instants. If that which is in a place, the instant, is a length or a plane or a solid, one of these, from which the line is, those are in a place (for the line also is), and neither body nor plane nor any of these exists within the line, there will not be absolutely nothing besides the instants and the lines in the length.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, if that which is said to be the greater of those in a place is length, surface, or solid, and the instant is in a place, and that which exists in the length besides the instants and the lines is nothing of the aforementioned, then the instant will not be the least of those existing within.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, regarding that which is something least among those in the house, it is not said so while the house is compared to it; and likewise concerning the others; nor will the least in a line be so while being compared to a line. Thus the least will not be fitting, since that which is not in the house is not the least of those in the house. And likewise concerning the others.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>For it is possible for an instant to be the same with itself. It will not be true in this case to say that that which is in a line is the least, because the instant is not an indivisible part. For a part is always a boundary that divides in two, but the instant is a boundary even of one line. Further, the former is a limit, while the latter is more a division.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0086.tlg019.kit-eng1">
+<p>Further, the line and the surface will be parts; for they have a proportion, because the part is in some way different, which is why Empedocles also made it so that it must be correctly. But the instant is among those things which are immobile. Further, no one has infinite parts in the body or the hand, but infinite instants. Further, there is not a part of a stone, nor does it have any, but it has instants.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

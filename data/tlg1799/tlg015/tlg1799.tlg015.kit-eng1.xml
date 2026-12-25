@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg015.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+					<biblStruct>
+						<monogr>
+							<title xml:lang="lat">Musici scriptores Graeci</title>
+							<editor>
+								<persName>
+									<name>Karl Jahn</name>
+								</persName>
+							</editor>
+							<author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+							<imprint>
+								<publisher>Teubner</publisher>
+								<pubPlace>Leipzig</pubPlace>
+								<date>1895</date>
+							</imprint>
+						</monogr>
+						<ref target="https://hdl.handle.net/2027/mdp.39015016868666?urlappend=%3Bseq=246%3Bownerid=13510798888313003-250">Hathi Trust</ref>
+					</biblStruct>
+				</listBibl>
+			
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg015.1st1K-grc2.xml, edition urn:cts:greekLit:tlg1799.tlg015.1st1K-grc2, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 639f43fa1fb267bf0fab88a19d38ac1f8fc50b088ee06660388a58f9befd81b8, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+				<cRefPattern matchPattern="(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+			</refsDecl>
+		
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg015.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="pr" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<head>EUCLID</head>
+<p>Division of the canon.</p>
+<p>If there were stillness and motionlessness, there would be silence; and while there is silence and nothing moving, nothing would be heard; if therefore something is to be heard, a strike and motion must first come to be. Thus, since all sounds come to be from some strike coming to be, and a strike cannot come to be without motion having come to be first, — and of the motions, some are denser and some are rarer, and the denser ones make the sounds sharper, and the rarer ones heavier, — it is necessary for the sharper ones to be so, since they consist of denser and more motions, and the heavier ones since they consist of rarer and fewer motions. Thus the sharper ones, having been raised from what is necessary, happen to be a subtraction of motion from what is necessary, and the heavier ones, having been extended, happen to be an addition of motion to what is necessary. For this reason it is to be said that sounds consist of parts, since they happen to be an addition and a subtraction from what is necessary. And all things consisting of parts are spoken of toward one another by a ratio of number, so that it is necessary for sounds also to be spoken of toward one another in a ratio of number; and of numbers, some are spoken of in a multiple ratio, some in a superparticular ratio, and some in a superpartient ratio, so that it is necessary for sounds also to be spoken of toward one another in such ratios. Of these, the multiples and the superparticulars are spoken of toward one another by one name.</p>
+<p>We know also that of sounds, some are consonant and some are dissonant, and that the consonant ones produce one blending from both, and the dissonant ones do not. These being thus, it is probable that the consonant sounds, since they produce one blending of the voice from both, are of those numbers spoken of toward one another by one name, whether being multiples or superparticulars.</p>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>If a multiple interval, having been compounded twice, makes some interval, that also will be multiple.</p>
+<p>Let the interval be b g, and let b be a multiple of g, and let it have come to pass that as g is toward b, so b is toward d. I say then that d is a multiple of g. For since b is a multiple of g, g therefore measures b. And it was also that as g is toward b, so b is toward d, so that g also measures d. Therefore d is a multiple of g.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>If an interval having been compounded twice makes the whole a multiple, then it itself will also be a multiple. g b d s ib kd</p>
+<p>Let the interval be b g and let it have come to pass that as g is toward b, so b is toward d, and let d be a multiple of g. I say that b also is a multiple of g. For since d is a multiple of g, g therefore measures d. But we have learned that, if numbers are proportional in any way, and the first measures the last, it will also measure those in between. Therefore g measures b, so b is a multiple of g.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>In a superparticular interval, no middle number, neither one nor more, will fall proportionally.</p>
+<p>For let the interval b g be superparticular; and let d z th be the least numbers in the same ratio as b g. These therefore are measured by the unit alone as a common measure. Subtract from h z an amount equal to th. And since d z is superparticular to th, the excess d h is the common measure of both d z and th; therefore d h is the unit; therefore no middle will fall into d z th. For the one falling in would be less than d z and greater than th, so that the unit would be divided, which is impossible. Therefore no one will fall into d z th. And as many as fall proportionally into the least, so many will also fall proportionally into those having the same ratio. But no one will fall into d z th, nor will any fall into b g.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>If a non-multiple interval is compounded twice, the whole will be neither a multiple nor superparticular.</p>
+<p>For let there be a non-multiple interval, bg, and let it have been produced as the [one] toward b is b toward d. I say that d of g is neither a multiple nor superparticular. For let d of g first be a multiple. Then we have learned that if an interval having been compounded twice makes the whole a multiple, then it itself is a multiple. Therefore b of [it] will be of the multiple. But it was not. It is therefore impossible for d of [it] to be a multiple. But indeed it is not superparticular either. For into a superparticular interval no proportional middle falls. But into dg, b falls. It is therefore impossible for d of g to be either a multiple or superparticular.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>If an interval having been compounded twice does not make the whole a multiple, then it itself will not be a multiple.</p>
+<p>For let there be an interval bg, and let it have been produced as the [one] toward b is b toward d, and let d of [it] not be a multiple. I say that neither will b of g be a multiple. For if b of [it] is a multiple, then d of g will be a multiple. It is not, but d is. Therefore b of [it] will not be a multiple.</p>
+<p>6. The double interval consists from two of the greatest superparticulars, both from the sesquialter and from the epitritus.</p>
+<p>For let b of dz be sesquialter, and dz of theta be epitritus. I say that b of theta is double. For an equal has been subtracted from theta, namely zk, and from dz, namely gl. Now since bg of dz is sesquialter, bl is therefore a third part of b of bg, and a half of dz. Again since dz of theta is epitritus, dk is a fourth part of dz, and a third part of theta. Now since dk of dz is a fourth part, and bl of dz is a half, a half of bl will be dk. But bl was a third part of bg; therefore dk of bg is a sixth part. But dk was a third part of theta; therefore b of theta is double.</p>
+<p>Otherwise. For let a of b be sesquialter, and b of gamma be epitritus. I say that a of gamma is double.</p>
+<p>For since a of b is sesquialter, a therefore has b and the half of it. Therefore two a are equal to three b. Again since b of gamma is epitritus, b therefore has gamma and the third of it. Therefore three b are equal to four gamma. But three b are equal to two a. Therefore two a are equal to four gamma. Therefore a is equal to two gamma; therefore a of gamma is double.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>From the double interval and the sesquialter, a triple interval is made.</p>
+<p>For let a of b be double, and b of gamma be sesquialter. I say that a of gamma is triple.</p>
+<p>For since a of b is double, a therefore is equal to two b. Again since b of gamma is sesquialter, b therefore has gamma and the half of it. Therefore two b are equal to three gamma. But two b are equal to a. And a therefore is equal to three gamma. Therefore a of gamma is triple.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>If from a sesquialter interval an epitritus interval be subtracted, the remainder is left as epogdoon.</p>
+<p>For let a of b be sesquialter, and gamma of b be epitritus. I say that a of gamma is epogdoon.</p>
+<p>For since a of b is sesquialter, a therefore has b and the half of it. Therefore eight a are equal to twelve b. Again since gamma of b is epitritus, gamma therefore has b and the third of it. Therefore nine gamma are equal to twelve b. But twelve b are equal to eight a; therefore eight a are equal to nine gamma. a therefore is equal to gamma and the eighth of it, therefore a of gamma is epogdoon.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>Six epogdoon intervals are greater than one double interval.</p>
+<p>For let one number be a. And let b be epogdoon of a, and gamma be epogdoon of b, and delta be epogdoon of gamma, and epsilon be epogdoon of delta, and zeta be epogdoon of epsilon, and eta be epogdoon of zeta. I say that eta of a is greater than double.</p>
+<p>Since we have learned to find seven numbers epogdoon of one another, let a b gamma delta epsilon zeta eta be found, and a becomes 26 myriads 2843,</p>
+<p>and b 29 myriads 4612,</p>
+<p>and gamma 33 myriads 156,</p>
+<p>and delta 37 myriads 365,</p>
+<p>and epsilon 41 myriads 964,</p>
+<p>and zeta is 56 myriads 82 92,</p>
+<p>and eta 73 myriads 1, and the eta of a is greater than double.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The interval by all is multiple.</p>
+<p>For let the hyperebolaion note be a, the middle gamma be b, and the proslambanomenos be g. The a g interval therefore, being twice by all, is consonant. Therefore it is either epimorion or multiple. It is not epimorion; for in an epimorion interval no middle falls analogous. Therefore it is multiple. Since then two equal intervals the ab bg having been added together make the whole multiple, then the ab is also multiple.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The interval by four and the interval by five are each epimorion.</p>
+<p>For let the synhemmenon note be a, the middle be b, and the mesos hypate be g. The a interval therefore, being twice by four, is dissonant; therefore g is not multiple. Since then two equal intervals b the ab bg having been added together do not make the whole a multiple, then the ab is not multiple. And it is consonant; therefore it is epimorion. And the same proof applies also to that of the by five.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The interval by all is double.</p>
+<p>For we have shown it multiple. Therefore it is either double—or greater or double. But since we have shown the double interval to be composed from two of the greatest epimoria, so that if the by all were greater than double, it would not be composed from two only epimoria, but from more—and it is composed from two consonant intervals, namely from the by five and the by four; therefore the by all will not be greater than double. Therefore it is double.</p>
+<p>But since the by all is double, and the double consists of two of the greatest epimoria, the by all therefore consists of a sesquialter and an epitritus, for these are the greatest. And it consists of the by five and of the by four, being epimoria; therefore the by five, since it is greater, would be the sesquialter, and the by four the epitritus.</p>
+<p>It is evident then, that both the by five and the by all are triple. For we have shown that from a double interval and a sesquialter a triple interval is made, so that both the by all and the by five are triple.</p>
+<p>The twice by all is quadruple.</p>
+<p>It has been demonstrated therefore, for each of the consonant [intervals], in what ratios it has the containing sounds to one another.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>It remains then to go through concerning the tonic interval, that it is epogdoon.</p>
+<p>For we have learned that if an epitritus interval be subtracted from a sesquialter interval, the remainder is left as epogdoon. And if the by four be subtracted from the by five, the remainder is a tonic interval; therefore the tonic interval is epogdoon.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The by all is less than six tones.</p>
+<p>For it has been shown that the by all is double, and the tone is epogdoon; but the six epogdoon intervals are greater than a double interval. Therefore the by all is less than six tones.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The by four is less than two tones and a semitone, and the by five is less than three tones and a semitone.</p>
+<p>Let therefore the nēte of the separated be b, the paramesē be c, the mesē be d, and the hypatē of the middle be f. Is it not then that the cd interval is a tone, and the bf, being by all, is less than six tones? Therefore the remaining [parts], the bc and the df being equal, are less than five tones. So that that which is in the bc is less than two tones and a semitone, which is the by four, and the bd is less than three tones and a semitone, which is the by five.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The tone shall not be divided into two equals nor into more.</p>
+<p>For it was shown to be superparticular; and in a superparticular interval, neither more nor one proportional falls in the middle. Therefore the tone shall not be divided into equals.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The paranytai, which are also lichanoi, shall be taken through harmony thus. For let the mesē be b. Let it be stretched by four to c, and from that let it ascend by five to d. Therefore the bd is a tone. Again, from d let it be stretched by four to e, and from e let it ascend by five. Therefore the ze is a tone. Therefore the zb is ditone. Tone tone. Therefore the z is lichanos. Similarly also the paranytai shall be taken.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>The parypatai and the tritai do not divide the pyknon into equals.</p>
+<p>For let the mesē be b, the lichanos z, d be g, e be b, and the hypatē be d. Let it ascend from b by five to z. Therefore the zd is a tone. And from z let it be stretched by four to e. Therefore the zd interval and the be are tones. Let the dg be common. Therefore the ze is equal to the db. And the ze is by four; therefore no proportional falls in the middle of the ze, for the interval is superparticular. xd and the db is equal to the ze; therefore no middle will fall into the d, which is from hypatē to lichanos. Therefore the parypate does not divide the pyknon into equals. Similarly neither the trite.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>To describe the canon according to the system called immutable.</p>
+<p>Let the length of the canon, which is also that of the string, be ab, and let it be divided into four equals according to the gd. Therefore the ba, being the lowest sound, will be the bombyx. And this ab is the epitritos of the gb, so that the gb will agree with the ab by four toward the sharpness. And the ab is the proslambanomenos; therefore the gb will be the hypate diatonos. Again, since the ab is double that of the bd, it will agree with the dia pasōn and the bd will be the mesē. Again, since the ab is four times that of the eb, the eb will be the nētē hyperbolaion. I cut the gb in half according to the z. And the gb will be double that of the zb, so that the gb agrees with the zb by dia pasōn; so that the zb is the nētē synemmenōn. I took from the db a third part, the dh. And the db will be sesquialter that of the hb, so that the db agrees with the hb in the dia penten; therefore the hb will be the nētē diezeugmenōn. I set equal to the hb the ht, so that the tb agrees with the hb by dia pasōn, so as for the tb to be the hypate mesōn. I took from the tb a third part, the tk. And the tb will be sesquialter that of the kb, so that the kb is the paramesē. I took equal to the kb the kl and the lb will become the hypate bareia. Therefore all the standing sounds of the immutable system will have been taken in the canon.</p>
+<p>a l g d k z h e proslamb. hypate hyp. lich. hyp diat. hypate mes. Mesē paramesē nētē syn. nētē diez. nētē hypb.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg1799.tlg015.kit-eng1">
+<p>It remains then to take the pheromenoi.</p>
+<p>I divided the e b into eight and I set the em equal to one of them, so that the mb of the eb becomes epogdoon. And again, having divided the mb into eight, I set the nm equal to one of them; therefore the nb will be a tone heavier than the bm, and the mb than the be, so that the nb will be the third of the hyperbolaiōn, and the mb the diatonic of the hyperbolaiōn. I took a third part of the nb and I set the nx, so that the xb of the nb is epitriton and agrees by dia tessaron toward the heaviness and becomes the xb the third of the diezeugmenōn. Again, having taken a half part of the xb, I set the xo, so that the ob agrees by dia penten toward the xb; therefore the ob will be the parypatē mesōn. And I set the op equal to the xo, so that the pb becomes the parypatē hypatōn. I took then a fourth part of the b, the gr, so that the rb becomes the mesōn diatonic.</p>
+<p>proslambanomenos a</p>
+<p>hypatē hypatōn</p>
+<p>paryp hypatōn</p>
+<p>lichanos hypatōn</p>
+<p>hypatē mesōn</p>
+<p>parypatē mesōn</p>
+<p>lichanos mesōn</p>
+<p>Mesē</p>
+<p>paramesē</p>
+<p>tritē diezeugmenōn</p>
+<p>paranētē diezeugmenōn</p>
+<p>nētē diezeugmenōn</p>
+<p>tritē hyperbolaiōn</p>
+<p>paranētē hyperbolaiōn</p>
+<p>nētē hyperbolaiōn</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

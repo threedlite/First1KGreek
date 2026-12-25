@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>9 works (development)</title>
+<author>Euclid</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1799.tlg010.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 64,232 source words in 373 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="64232"/><measure type="passages" quantity="373"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name>Johan Ludvig Heiberg</name>
+                                </persName>
+                            </editor>
+                            <editor>
+                                <persName>
+                                    <name>Heinrich Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg1799">Euclid</author>
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <date>1895</date>
+                            </imprint>
+                            <biblScope unit="volume">7</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/details/euclidisoperaomn07eucluoft/page/142/mode/2up?">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1799.tlg010.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1799.tlg010.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 0225b5a3fd86580e158deea66e23214a8ce19d4dee6e0961724b779eb92f4ae7, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6595f2ad81e6ba08, chunks b94aba5d2fd85b6c, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<div n="urn:cts:greekLit:tlg1799.tlg010.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="pr_1" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<p>Demonstrating the things concerning vision, he brought some reports, reasoning that all light is carried along straight lines. And the greatest evidence of this are both the shadows cast by bodies and the rays carried from windows and openings; and each of these would not happen, as it is now observed to happen, if the rays carried from the sun were not carried along certain straight lines. And concerning the fires that are with us, he said that the rays sent forth are the cause of both some of the nearby bodies being illuminated and of casting shadows, some equal to the underlying bodies, some greater, and some smaller than the underlying bodies. And it casts equal shadows when the illuminating fires are equal, for the outermost rays on these happen to become parallel, and neither by joining nor by diverging do they diminish or increase the shadow, but it preserves such a symmetry of the shadow as is the added amount. But the shadows are smaller than the bodies when the illuminating fires are greater; for the outermost rays happen to coincide with themselves; wherefore they diminish the shadows. But the shadows are greater than the bodies when the illuminating fires are smaller; for the outermost rays on these happen to diverge and to constitute a greater shadowed part. Nor would this ever happen if the rays carried from the fire were not carried along straight lines. And most clearly of all these things, this happens to be observed in those things made by construction. For if to a lamp placed in any way a plate having a cut of a thin saw were added, such that the cut also falls across the middle of the lamp, and to this plate on the other sides a nearby plate were placed, to which the ray carried through the cut will arrive, we shall in any case find the arriving ray contained by straight lines by the plate, and the line joining both the middle of the lamp and the cut of the plate to be along the same straight line.</p>
+<p>Since it is evident that every light is carried along a straight line, and it is manifest to all that it happens that both the rays flowing out from the sight and those arriving at the sight are agreed to be carried along straight lines and these in intervals, and for this reason the things seen are not all seen at once, such a reminder is brought: for many times, when a needle or some other such small body has been dropped onto the ground, some more zealous people have applied themselves to the search and have many times pointed out the same place without anything being added to the sought-for body; but then indeed later, applying the sight to the place in which the small body was, they saw the needle. It is evident therefore that when the dropped thing was not seen, neither was the place in which it was seen; so that of the place lying under the sight of the one searching, not all the parts are observed. For if it were observed, the sought-for thing would also be seen; but it was not seen. Moreover, addressing those gazing at books, he said that even these would not be able to see all the letters on the page. For we are often forced, wanting to point out some of the sparsely written letters, to be unable to point them out because the sights are not carried toward all the letters, but exist from intervals and do not observe many of those which are arranged. So from this it is clear that not even the whole place of the page will be seen. And upon other sights the same thing happens. So not all the things seen will be seen at once; but it seems to be seen because the sights are moved with exceeding speed leaving nothing behind, that is, being carried along by continuity and not jumping.</p>
+<p>And regarding the fact that no image does not fall upon the sight from the thing seen in order to move it toward grasping the thing seen, he provided such causes: for while bringing a difficulty concerning the sought body and the person gazing at the book, he was saying: if it were according to images, and the visual passion falls, and from every body images flow continuously, which move our sensation, what is the cause that becomes, through which neither the one seeking the needle nor the one gazing at the book sees all the letters? Is it perhaps because of being suspended in the mind? But no less carefully considering, they seek and do not find completely, while often conversing with others and being distracted in the mind, they find more quickly. But do not all the images enter into the sight? And what is the cause of the ones entering being left out? And indeed he was saying that nature, according to the animals, has constructed some of the sense organs well-disposed for reception, and others not. For it has constructed hearing and taste and smell hollow inside so that bodies may fall upon them from without to move these sensations. For a voice falling upon hearing ought to find a suitable place in order to remain and not to keep the sensation motionless by being immediately repelled according to the fall, nor to confuse the voice being brought. Similarly also smell; and concerning taste, what is there to say? Therefore and most of all these sensations were constructed hollow and cave-like in order for the falling bodies to remain for longer times. And concerning sight then, if the bodies that move it fell upon it from without, and it did not send something out from itself, its construction ought to be hollow and well-disposed for the reception of the falling bodies; now however this is observed not to be thus, but rather being spherical, the sight is observed.</p>
+<p>For toward the being reliable according to the present, it seemed sufficient to be said that there are rays being poured out and moving the visual passion; but concerning the fact that circumferences lying on the same plane appear straight to the sights, he said this: because the sight lying on the same plane is such for a certain observer as to be neither higher nor lower than the thing being observed; for to lie on the same plane is this. If therefore the sight is neither lower nor higher than the circumference drawn on the plane, it does not strike rays higher upon some parts and lower upon others, but it strikes rays brought through the plane equal upon all parts of the circumference, so that the same thing becomes the cause of both the plane leaving a straight appearance and the circumference drawn on the plane. For the plane lying straight toward the sight is itself unobserved because none of the rays being poured out from the sight falls upon it, but its boundary is observed, which is the circumference. And he says the line lying toward the sight, which being added to the remaining parts of the plane makes the plane unobserved. And the same cause concerning the plane lying straight makes it render a straight appearance to the eye and also the circumferences lying on the same plane to the eye. And for the larger to appear, when more sights are applied; the equal, when equal; and the smaller, when the sights become fewer, such as certain angles toward the eye.</p>
+</div>
+<div type="textpart" subtype="chapter" n="pr_2" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<p>Definitions.</p>
+<p>1. Let it be assumed that the straight lines from the eye carry an interval.</p>
+<p>2. And let the figure contained by the sights be a cone, having its vertex at the eye and its base toward the limits of the things seen.</p>
+<p>3. And let these be seen toward whatever the sights fall upon, and not be seen toward whatever the sights do not fall upon.</p>
+<p>4. And let those things seen by a greater angle appear greater, and those by a lesser appear lesser, and those seen by equal angles appear equal.</p>
+<p>5. And let those things seen by higher rays appear higher, and those by lower appear lower.</p>
+<p>6. And likewise let those things seen by more right-hand rays appear more to the right, and those by more left-hand rays appear more to the left.</p>
+<p>7. And those seen by greater angles appear more clearly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>I.</head>
+<p>Nothing of the things seen is seen whole at once.</p>
+<p>For let some thing seen be AD, and let the eye be B, from which let sights BA, BC, BK, BD fall upon it. Now since the falling sights are carried in intervals, they would not fall continuously upon AD. So it would happen that there are also intervals along AD toward which the sights will not fall. Therefore the whole of AD will not be seen at once. But it seems to be seen at once because of the sights being carried over rapidly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>2.</head>
+<p>Of equal magnitudes lying in a space, those lying nearer are seen more accurately.</p>
+<p>Let the eye be B, and the things seen be GD and KL; it is necessary to understand them as equal and parallel, and let GD be nearer; and let sights fall as the BG, BD, BK, BL. For we would not say that the sights falling from the eye B toward KL will pass through the points G, D. For in the triangle BDLKB, KL would be greater than GD; but it is assumed to be equal. Therefore, that which is seen by more sights is seen rather than KL. Consequently, GD will appear more accurately than KL.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>3.</head>
+<p>Each of the things seen has a certain length of distance, upon becoming which it is no longer seen.</p>
+<p>For let the eye be B, and a thing seen be GD. I say, then, that GD, having become at a certain distance, will no longer be seen. For let GD have come to be in the intervening interval of the sights, where K is. Therefore, toward K none of the sights from B will fall [for that which the sights do not fall upon, that is not seen]. Therefore, each of the things seen has a certain length of distance, upon becoming which it is no longer seen.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>4.</head>
+<p>Of equal intervals being on the same straight line, those seen from a greater distance appear smaller.</p>
+<p>For let BG, GD, DZ be equal, and let the eye be K, from which let sights KB, KG, KD, KZ fall; and let KB be perpendicular to BZ. Since then in the right-angled triangle KBZ the BG, GD, DZ are equal, the E angle is greater than the H angle, and the H angle is greater than the Theta angle. Therefore BG appears greater than GD, and GD greater than DZ.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>5.</head>
+<p>Equal magnitudes being placed at unequal distances appear unequal, and that which lies nearer to the eye always appears greater.</p>
+<p>For let GD be equal to KL, and let the eye be B, from which let sights BD, BL, BK, BG fall. Is it not then that GD is seen under a greater angle than KL? Therefore GD appears greater than KL.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>6.</head>
+<p>Parallel intervals, when seen from a distance, appear unequal in breadth.</p>
+<p>For let the interval BG be parallel to DZ, and let the eye be K. I say that BG and DZ appear unequal in breadth, and the nearer interval always greater than the more distant one.</p>
+<p>Let rays KX, KL, KP, KN, KB, KD fall, and let the lines XL, PN, BD be joined. Since therefore the angle under XKL is greater than the angle under PKN, the line XL therefore appears greater than PN. For the same reasons indeed the line PN appears greater than the line BD. Therefore the intervals will no longer appear parallel, but smaller and unequal in breadth. Therefore parallel intervals, when seen from a distance, appear unequal in breadth.</p>
+<p>Thus it is if the eye were lying in the same plane as that which is seen; but if the eye were higher, thus.</p>
+<p>For let there be K, and let the perpendicular KA be drawn from K onto the underlying plane, and from A onto ZL let AM be drawn and let it be extended to O, and let rays KB, KH, KZ, KD, KN, KL fall, and let KM, KX, KO be joined. Since therefore KM is joined from the higher K onto M, it is therefore perpendicular to ML. Similarly indeed KX onto HN, and KO onto BD. Therefore the triangles KML, KXN, KOD are right-angled. And XN is equal to ML; for MXN is a parallelogram; but each of XK, KN is greater than each of MK, KL. Therefore also the angle under MKL is greater than that under XKN. Therefore ML will appear greater than XN, and similarly ZM greater than HX. So that the whole ZL appears greater than the whole HN. For the same reasons indeed HM greater than BD. Therefore in this way also the magnitudes appear unequal in breadth.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>7.</head>
+<p>Magnitudes being equal on the same straight line and placed further from one another appear unequal.</p>
+<p>For let the magnitudes BG, DZ be equal, and let the eye be K, and from the eye K let rays KB, KG, KD, KZ fall, and let the angle under KZB be right. Therefore the angle S is greater than the angle Ph. So that also DZ will appear greater than GB. Therefore the magnitudes BDZ appear unequal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>8.</head>
+<p>Equal magnitudes being placed at unequal distances are not seen proportionally to the distances.</p>
+<p>For let BG be equal to DZ and let it be parallel to it, and let the eye be K, and from it let the sights KZG, KB, KD fall, of which KG let it be right to GB. I say, then, that the magnitudes BG, DZ will not appear proportionally to the distances GK, KZ.</p>
+<p>For since the angle under DZK is right, therefore the angle under ZTK is acute so that also TK is greater than KZ. Therefore, a circle being drawn with center K and distance TK, it will overshoot KZ. Let it be drawn and let it be ETH. And since the triangle TDK has a greater ratio to the sector TEK than the triangle ZT has to the sector HTK, therefore, by alternation, the triangle TDK has a greater ratio to the triangle ZTK than the sector ETK has to the sector HTK. Therefore, the triangle ZDK put together with the triangle ZTK has a greater ratio than the sector EHK has to the sector HTK. But as the triangle ZDK is to the triangle ZTK, so is DZ to ZT, and as the sector HEK is to the sector HTK, so is the angle under DKZ to the angle under TKZ. Therefore, DZ is also in a greater ratio to ZT than the angle S, R is to the angle R. And as DZ is to ZT, so is GK to KZ; and therefore KG is in a greater ratio to KZ than the angle S, R is to the angle R. And from the angle S R, DZ is seen, and from the angle R, BG. Therefore, equal magnitudes are not seen proportionally to the distances.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>9.</head>
+<p>Right-angled magnitudes, when seen from a distance, appear circular.</p>
+<p>For let BC be a right-angled magnitude seen from a distance. Now since each of the things seen has some length of distance, upon which having become it is no longer seen, the angle C therefore is not seen, but the points D, Z only appear. Similarly also on each of the remaining angles this will happen. So that the whole will appear circular.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>10.</head>
+<p>Of those lying as planes below the eye, those distant will appear more elevated.</p>
+<p>For let the eye be B lying above the plane GK, from which eye let rays BG, BD, BZ, BK fall, of which BK let it be perpendicular to the underlying plane. I say that GD appears more elevated than DZ, and DZ than ZK. Let a random point E be taken on ZK, and let EH be drawn perpendicular. And since the sights fall first upon HE than upon EG, let BG fall upon HE according to point H, and BD according to L, and BZ according to M. Since therefore H is more elevated than L, and L than M, but in that which H is, in that is G, and in that which L is, in that is D, and in that which M is, in that is Z, and because through BG, BD the DG is seen, and through BD, BZ the ZD, and through BZ, BK the KZ, therefore GD appears more elevated than D, and ZD than ZK, for things seen by more elevated rays appear more elevated.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>11.</head>
+<p>Of those lying as planes above the eye, those further away appear lower.</p>
+<p>For let the eye be B lying below the plane DZ, from which let rays BD, BG, BZ fall, of which BZ let it be perpendicular to the underlying plane. I say that GD appears lower than GZ. For by the previously set forth theorem, the lowest of the rays falling from the eye B toward the plane D is BD, and BG is lower than BZ. But through the rays BD, BG the DG is seen, and through the rays BG, BZ the GZ. Therefore DG is seen as lower than GZ.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>12.</head>
+<p>Of those having length in front, those on the rights seem to be shifted toward the lefts, and those on the lefts toward the rights.</p>
+<p>For let BG, DZ be visible, and let the eye be K, from which let sights KG, KA, KB, KZ, KH, KD fall. Does not D seem to be shifted toward the lefts more than H? Similarly also B seems to be shifted toward the rights more than A. So that of those having length in front, those on the rights seem to be shifted toward the lefts, and those on the lefts toward the rights.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>13.</head>
+<p>Of those of equal magnitudes lying under the eye, those lying further away seem more elevated.</p>
+<p>For let BG, DZ, KL be equal magnitudes lying under the eye N, and from the eye N let rays BN, ND, NK fall. Now NB is the furthest of the remaining rays; so also is the point B. Therefore BG seems more elevated than DZ, and DZ than KL. Thus of those of equal magnitudes lying under the eye, those lying further away seem more elevated.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>14.</head>
+<p>Of those of equal magnitudes lying above the eye, those lying further away seem lower.</p>
+<p>Let KN, LZ, GD be equal magnitudes lying above the eye B, and from the eye B let rays BN, BZ, BD fall. Consequently, BD is the lowest, and so also is D. Therefore GD seems lower than LZ, and LZ than KN.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>15.</head>
+<p>Of those lying under the eye, whatever exceed one another, when the eye approaches the greater, that which appears greater seems greater, and when it departs toward the smaller, greater. For let BC be greater than GZ, and let the eye K be situated above BC and GZ, and let a ray KD fall through G. Consequently, BC of G appears greater than BD; for GZ would have appeared equal to DG, since it was seen by the same eye and by the ray KD. Again, let the eye be moved to L, and let a ray LN fall through G. Consequently, again BC of G appears greater than BN. Therefore, the exceeding of BC over GZ appears smaller when the eye departs than when it approaches.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>16.</head>
+<p>Of those lying below the eye, whatever exceed one another, when the eye approaches the smaller, that which exceeds appears greater, and when it departs toward the larger, greater.</p>
+<p>let BZ be greater than TK, and from the eye L lying below, let a ray LG fall through T; consequently BZ appears greater than TK to BG. Let the eye L be moved to N, and let a ray ND fall through T. Consequently again BZ appears greater than TK to BD. Therefore, when the eye approaches the smaller, the exceeding of BZ over TK appears greater, and when it departs toward the larger.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>17.</head>
+<p>Those things which exceed one another, when the smaller is of size in a straight line from the eye, whether the eye approaches or departs by an equal amount, that which appears to exceed will always seem to exceed the smaller.</p>
+<p>For let BD exceed TH by BG, and let CG, having been joined, be extended, and let the eye be upon Z. Then the ray falling from the eye will be contained according to ZG. Again, let the eye be situated upon K. Then for the same reasons the ray falling from the eye at K will be contained according to KG. Therefore BD will exceed TH by the same amount both when the eye approaches and when it departs.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>18.</head>
+<p>To know the given height, how much it is.</p>
+<p>For let that which must be known as to how much the height is be BG, and let a ray of the sun fall through B as BD; therefore the shadow will be GD. Now I have taken some known magnitude KZ and I have drawn under D a line parallel to BG. Therefore it is, as DG is to GB, so is DZ to ZK. And the ratio of DZ to ZK is known; therefore also that of DG to GB is known. And the shadow DG is known; therefore the height GB is also known.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>19.</head>
+<p>To know the given height, how great it is, when the sun is not present.</p>
+<p>For let that which must be known as to how great the height is be BG, and let a mirror be AK, and let the eye be D, and from it let a ray DT fall and be reflected as TB upon the extremity B, and from the eye D let DZ be perpendicular. Therefore the angles at T are equal to one another; for this is demonstrated in the Catoptrics. But also the angle at G is equal to that at Z; for each of them is right. Therefore the remaining angle at B is equal to the remaining angle at D. So the triangle BGT would be similar to the triangle DZT; therefore, as TG is to GB, so is TZ to ZD. And the ratio of TZ to ZD is given; therefore also the ratio of TG to GB is known. Since TG is known, the height GB is also known.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>20.</head>
+<p>To determine the given depth, how great it is.</p>
+<p>For let the depth, which must be determined, how great it is, be KB, and let the eye be D, and let a ray DLK fall upon the depth, and let DZ be drawn from D parallel to BK. Since BK is parallel to DZ, and DK falls upon them, it makes the alternate angles BKL and LDZ equal to one another. And also those at the vertex at L are equal to one another; therefore the remaining angle is equal to the remaining angle. The triangle BKL is therefore equiangular to the triangle LDZ. Therefore, as LZ is to ZD, so is LB to BK. And the ratio of LZ to ZD having been given, the ratio of LB to BK is therefore also given. And since DB is given, BK is therefore also given.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>21.</head>
+<p>To determine the given length, how great it is. For let that which must be determined, how great the length is, be BG. Let the eye be D, from which let rays DB, DG fall upon it, and from D let ZK be drawn parallel to BG. Therefore it is, as ZK is to KD, so is BG to GD. And the ratio of ZK to KD is known; therefore also the ratio of BG to GD is known. And GD is known; therefore also BG is known.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>22.</head>
+<p>If the circumference of a circle be placed in the same plane in which the eye is, the circumference of the circle will appear as a straight line.</p>
+<p>For let the circumference be BG. And let the eye be D being in the same plane as the circumference BG, and from it let the sights DB, ZD, DG fall. Now, since nothing of the things seen is seen together, the circumference ZB would not appear, but the ends Z, B. Therefore the circumference ZB will seem to be straight. And similarly also the ZG. Therefore the whole circumference BG will seem to be straight.</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>23.</head>
+<p>Whenever a sphere is seen by one eye, it will always be seen as less than a hemisphere, and that which of the sphere is seen appears to be contained by a circle.</p>
+<p>For let there be a sphere, of which let the center be K, and let the eye be B, and let BK be joined, and let GKD be drawn through K perpendicular to it, and let the plane through BK, GKD be projected; it will indeed make a circle in the sphere. Let LN be made as GD, and let a circle be drawn around the KB [diameter], and let KZ, ZB, BL, LK, LZ be joined. Now since the angles under KZB, BLK are right because they are in semicircles and KZ, KL are from the center, BL, BZ will touch the sphere at one point; therefore the rays falling from the eye B will fall according to BZ, BL. And since each of the angles at Theta is right because GD is parallel to ZL, and ZTheta is equal to ThetaL, if indeed while ThetaB remains the triangle ThetaZB having been carried around be restored again to the same place from which it began to be carried, both BZ being carried around will touch the spherical surface at one point according to Z, and a circle will be drawn through the points Z, L. So that the seen part of the sphere would be contained by a circle, which is less than a hemisphere; for ZL is less than a semicircle. So that also that which is contained by the sight is less than a hemisphere.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>24.</head>
+<p>When the eye is situated closer to the sphere, the seen part will be smaller, but it will seem to be seen larger.</p>
+<p>For let there be a sphere, of which let K be the center, and from the eye D let DK be joined to the center, and through K let BG be drawn at right angles, and let a circle be drawn around DK, and let DN, NK, DL, LK be joined. Therefore the angles at L, N will be right because they are in a semicircle; therefore DL, DN touch the sphere at one point. Therefore the rays falling from the eye D will fall according to DL, DN. Again let the eye D be moved to R, and let a circle be drawn around RK, and let RZ, ZK, RS, SK be joined. Therefore RZ, RS touch the sphere at one point. And the rays falling from the eye R will fall according to RZ, RS. So that there is seen by the angle R the ZS and by the D the NZL, and the NZL is greater than the ZS. But it appears smaller; for the angle R is greater than the angle D, and those things seen by a greater angle appear greater. Therefore the ZS appears greater than the NZL, but it is smaller.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>25.</head>
+<p>When a sphere is seen by the two eyes, if the diameter of the sphere is equal to the straight line stretched across from the eyes, a hemisphere of it will be seen.</p>
+<p>For let there be a sphere, whose diameter is BG, and from B, G let BZ, GL have been drawn at right angles, and from Z let ZL have been drawn parallel to BG, and let one eye be upon Z, and the other upon L, and from the center D let DK have been drawn parallel to BZ. Now if, while DK remains, the BK parallelogram having been carried around into the same is restored again to where it began to be carried, the figure described by BD will be a circle, which indeed is through the center of the sphere. So that only the hemisphere of the sphere will be seen by the Z, L eyes.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>36.</head>
+<p>If the distance of the eyes is greater than the diameter of the sphere, that which is seen of the sphere will appear greater than a hemisphere.</p>
+<p>For let there be a sphere, whose center is K, and let the distance of the eyes be BG being greater than the diameter of the sphere, and let a plane have been projected through K and BG and let it make in the sphere the circle Delta Delta Zeta, and let rays BD, Gamma Zeta fall touching one another. Therefore, being projected, they will coincide with one another, since BG is greater than the diameter in the sphere. Let them coincide at the point Theta. Therefore, since from the point Theta the lines Theta Zeta, Theta Delta have fallen touching one another, the arc Zeta Nu Delta of the semicircle would be smaller; for the angles Theta Zeta K, Theta Delta K are right. The remainder therefore of the sphere is seen by BD, Gamma Zeta as greater than a hemisphere.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>27.</head>
+<p>If the distance of the eyes is smaller than the diameter of the sphere, the visible part of the sphere will appear smaller than a hemisphere.</p>
+<p>For let there be a sphere, whose center is K, and let the distance of the eyes be BG, being smaller than the diameter of the sphere, and let a plane have been projected through K and through BG, and let it make in the sphere the circle ZHN. And let the BZ, GN be tangent from the B, G eyes one by one and let them coincide with one another at Theta; for they will coincide, since both GB and the diameter of the sphere are unequal. Therefore those falling from the point Theta toward the sphere will encompass less than a hemisphere; therefore ZHN is smaller than a hemisphere. So that the part seen by the B, G eyes would be smaller than a hemisphere.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>28.</head>
+<p>Whatever cylinder is seen by one eye will appear as less than a half-cylinder.</p>
+<p>For let the center of the circle about the base of a cylinder be K, and let NK be drawn from the N eye to K, and let BG be drawn through K perpendicular to it, and let a circle be drawn about KN, and let NZ, ZK, ND, DK be joined. Therefore the [angles] at Z, D are right; therefore ZN, ND touch according to one [point], and the rays coming from the N eye will fall according to NZ, ND; so that only ZLD will be seen. But ZLD is less than the GLB half-circle; therefore ZLD will be seen as less than a half-circle, that is, the cylinder; for we shall demonstrate the same as the base according to the entire surface of the cylinder. So that of the whole cylinder, less than the half appears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>81.</head>
+<p>But when the cylinder is placed closer to the eye, that which is comprehended by the views of the cylinder will be less, but it will seem to be seen as greater.</p>
+<p>For let the center of the circle about the base of a cylinder be K, and let BK be joined from the B eye to the K center, and let GD be drawn through K perpendicular to it, and let a circle be drawn about KB, and let BN, NK, BL, LK be joined. Now because of the former things, LZN is less than a semicircle, and similarly to the base of the whole cylinder less than the half will be seen. Now let the eye be brought closer and let it be Ph, and let a circle be drawn about PhK, and let PhR, RK, KS, SPh be joined. Therefore the rays coming from Ph falling according to PhR, PhS will fall, whereas those from B according to BL, BN; therefore NZL is greater than RZS, but RZS will seem to appear greater than NZL; for the angle of the B angle is greater. So that also of the cylinder a lesser part will be seen, but it will seem to be seen as greater.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>l'.</head>
+<p>Of a cone having a circle for the base, that which is seen by one eye will appear smaller than a half-cone.</p>
+<p>For let the base of a cone be a circle, of which the center is K, and from the eye B let BK be drawn to the center, and through K let NL be perpendicular to KB, and let a circle be drawn about KB, and let BZ, ZK, BD, DK be joined. Therefore the angles at Z, D are right; consequently BD, BZ touch at one point, and the rays falling from the eye according to BD, BZ will fall. The seen ZRD will therefore be smaller than NRL. But NRL is a half-circle; therefore ZRD is smaller than a half-circle. So that also the seen part of the cone is smaller than a half-cone; for similarly we shall demonstrate regarding the remaining circles in the surface of the cone.</p>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>lambda'.</head>
+<p>But if the eye, having been moved closer in the same plane, the part encompassed by the sights will be smaller, but it will seem to be seen as greater.</p>
+<p>For let the base of a cone be a circle, of which let the center be K, and let the eye be A, and from A let AK be joined to K, and let GKB be drawn through K perpendicular to it, and let a circle be drawn about AK, and let AZ, ZK, AD, DK be joined. Now let the eye A be shifted to N, and let a circle be drawn about KN, and let NR, RK, NS, SK be joined. Therefore the rays falling from the eye A according to AD, AZ will fall; so that Z phi D will appear. For the same reasons also the rays falling from the eye N according to NR, NS will fall; therefore R phi S will be seen. But Z phi D is greater than R phi S. Yet it seems smaller; for the angle at N is greater than the angle at A.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>32.</head>
+<p>In a cone having a circle as the base, if straight lines are drawn from the adjacent rays falling from the eye toward the base of the cone through the surface of the cone toward its vertex, and if planes are projected through those drawn and those falling from the eye toward the base of the cone, and if the eye be placed upon the common intersection of the planes, the visible part of the cone will always appear equal when the sight is upon a plane parallel to the underlying plane.</p>
+<p>For let there be a cone, of which the base is the circle Gamma Delta, the vertex is the point Beta, and the eye is Kappa, from which let rays Kappa Delta, Kappa Gamma fall, touching according to Gamma, Delta, and let Delta Beta, Gamma Beta be joined from the points Delta, Gamma to the vertex of the cone, and let a plane be projected through Gamma Beta, Phi Kappa, and likewise let another plane be projected through Delta Beta, Delta Kappa. Therefore they will coincide; for both Gamma Beta, Delta Beta coincide and Kappa Gamma, Kappa Delta. Let then the planes coincide, and let their common intersection be Beta Kappa. I say that wherever upon the Beta Kappa the eye is placed, the visible part of the cone appears equal.</p>
+<p>For let the eye Zeta be lying upon the Beta Kappa, and let Zeta Nu be drawn through Zeta parallel to Kappa Delta, and Zeta Sigma parallel to Gamma Kappa; therefore Zeta Nu, Zeta Sigma touch the surface of the cone according to Nu, Sigma; for the sections of the parallel circles in the Beta Gamma Delta surface of the cone are similar. Therefore the intervals seen in the Beta Delta Gamma surface of the cone appear equal. For since the angle which Zeta Sigma Zeta Nu contain is equal to the angle contained by Kappa Delta, Kappa Gamma, the Sigma Nu interval of the cone would appear equal to the Delta Gamma interval. Thus wherever the eye is placed upon the Kappa Beta straight line, the visible part will always appear equal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>13.</head>
+<p>But always, while the eye is distant from the cone, if the eye is placed elevated, the visible part of the cone appears smaller, and if lower, larger.</p>
+<p>For let the vertex of a cone be at point Delta, and the base be the circle Beta Gamma, and let Kappa Theta be drawn parallel to Beta Delta, and let the eye be upon Theta. I say then that the visible part of the cone will appear smaller with the eye placed upon point Theta than upon Sigma; for from point Delta onto points Theta, Sigma let Delta Theta, Delta Sigma be joined and let them be extended onto Nu, Lambda. Now therefore, with the eye placed upon point Mu and upon point Lambda, the visible parts of the cone appear unequal, and the one toward Nu appears smaller, and the one toward Lambda larger. But the one toward Nu is equal to the one toward Theta, and the one toward Lambda to the one toward Sigma, as was shown in the preceding. Therefore, with the eye being at point Theta, the visible part of the cone appears smaller than at Sigma.</p>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>34.</head>
+<p>In a circle, if one is carried from the center toward the perpendiculars to the plane of the circle, and if the eye be placed upon this, the diameters of the circle appear equal.</p>
+<p>For let there be a circle, of which the center is K, and let KB be carried up from K toward the perpendiculars to the plane of the circle, and let the eye lie upon B, and let the diameters GA, DZ be drawn. I say then that AG appears equal to DZ. For let BA, BZ, BG, BD be joined. Therefore, two [lines] BK, K are each equal to the other BK, KG. And the angle R is also equal to S; therefore the base BZ is also equal to the base BG. For the same reasons then also BD is equal to BA. Therefore the two DB, BZ are equal to the two GB, BA. And DZ is also equal to GA; therefore the angle under DBZ is equal to the angle under GBA. But things seen under equal angles appear equal. Therefore GA appears equal to DZ.</p>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>34.</head>
+<p>And if that which is raised from the center be not perpendicular to the plane, but equal to that from the center, the diameters will appear equal.</p>
+<p>Let there be a circle whose center is K, and let KB be raised from K not perpendicular to the plane, but let it be equal to that from the center of the circle, and let the same [lines] as before be joined from point B. Now since DK, KB, KZ are equal to one another, the angle contained under ZB D would be right. For the same reasons then also that under ABG would be right; therefore they will be equal to one another. But things seen under equal angles appear equal. Therefore DZ appears equal to AG.</p>
+<p>But let AZ be neither equal to that from the center nor perpendicular to the plane of the circle, but let it make equal angles under DAZ, ZAG and EAZ, ZAB. I say that even thus the diameters will appear equal. For since DA is equal to AG, and AZ is common, and they contain equal angles, base DZ is therefore equal to base ZG and the angle under DZA to that under AZG. Similarly then we shall show that also that under EZA is equal to that under AZB. Therefore the whole [angle] under DZB is equal to the whole [angle] under EZG. So that the diameters will appear equal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>36.</head>
+<p>If the line falling from the eye toward the center of the circle is neither perpendicular to the plane of the circle nor equal to that from the center nor containing equal angles with those from the center, but is greater or smaller than that from the center, the diameters will appear unequal.</p>
+<p>For let there be a circle, whose center is A, and from the eye B let the straight line BA be drawn to the center of the circle, and let it be neither perpendicular to the plane nor equal to that from the center of the circle nor containing equal angles with those from the center. I say that the diameters of the circle will appear unequal.</p>
+<p>For let GZ be a diameter being perpendicular to AB, and DK making unequal angles with AB, and let BG, BD, BZ, BK be joined; and let BA first be greater than AK. Then the angle contained by GBZ is greater than that contained by KBD, as is demonstrated in the theorems. But things seen under a greater angle appear greater; therefore GZ appears greater than DK. But if BA be smaller than AK, DK appears greater than GZ.</p>
+<p>Let there be a circle, of which the center is A, and the eye is B, from which the perpendicular drawn to the circle does not fall upon the center A, but outside, and let it be BG, and let GA be joined from G to A, and further BA from A to B. I say that of all the straight lines passing through A and making angles with BA, the least is that under GAB. For let a straight line DAE be drawn, and let GZ be drawn from G to DE perpendicular in the plane, and let BZ be joined; and BZ is therefore perpendicular to DE. Since therefore that under GZA is right, that under AGZ is therefore less than right; therefore the side AG is greater than AZ. BA therefore has a greater ratio to AZ than to AG. But the angle under AGB and that under BZA are right, and GA, AZ are unequal; and therefore the remainder under ZAB is greater than that under GAB. Similarly indeed it will be shown that of all the straight lines passing through A and making an angle with the straight line AB, the least is that under GAB.</p>
+<p>That ZB is perpendicular to DE, we shall show thus.</p>
+<p>since BG is perpendicular to the plane of the circle, and therefore all planes passing through BG are perpendicular to the plane of the circle. One of the planes passing through BG is the triangle BGZ; and therefore the triangle BG is perpendicular to the plane of the circle. Since therefore two planes, both that of the circle ED and that of the triangle BGZ, intersect one another, and in their common intersection GZ is perpendicular to ZD in the plane of the circle—for GZ has been drawn perpendicular to ED—and therefore ZD is perpendicular to the plane of the triangle BG. So it is also perpendicular to all straight lines touching it and being in the plane of the triangle GZB; therefore DZ is perpendicular to ZB. Conversely therefore BZ is perpendicular to the diameter EZD.</p>
+<p>Let there be two triangles BGA, BZA having right angles at G, and let BA have a greater ratio to ZA than to GA. I say that the angle under ZAB is greater than the angle under GAB. For since BA has a greater ratio to ZA than to GA, and conversely therefore ZA has a lesser ratio to AB than that which GA has to AB; so that GA has a greater ratio to AB than ZA has to AB. Let it be made therefore, as GA is to AB, so ZA is to a line AD lesser than AB; therefore the triangles BGA, DZA are equiangular. So the angle under GAB is equal to the angle under ZAD. Therefore the angle under ZAB is greater than the angle under GAB.</p>
+<p>Let there be a circle AGBD, and let two diameters AB, GD be drawn cutting one another at right angles, and let the eye be the point E, from which the line EZ, joined to the center, is at right angles to GD, and contains a random angle to AB, and let EZ be greater than either of the [lines] from the center. Since therefore GD is at right angles to either of AB, EZ, then all the planes projected through GD are at right angles to the plane through EZ, AB. Let there be drawn therefore from the point E a perpendicular to the underlying plane; it falls therefore upon the common section of the planes, AB. Let it fall and let it be EK, and let a diameter HT be drawn, and let LM be equal to the diameter of the circle and let it be cut in half at N. And let there be raised from N a line NX perpendicular to LM, and let NX be equal to EZ; the section therefore described about LM and coming through X is greater than a semicircle, because NX is greater than either of LN, NM. Let the [figure] be L SXM, and let XL, XM be joined. The angle therefore at X contained by LXM is equal to that at the point E contained by the lines joining E and the points G, D. Let that under LN, NO be equal to that under EZ, ZH, and let NO equal to EZ be subtracted, and let LO, MO be joined, and let a triangular section of the circle LOM be described about LOM. The angle at the point O will then also be equal to that under HET. Further let that under LNP be equal to that under EZK, and let NP be equal to EZ, and let LP, PM be joined, and let a triangular section of the circle be described about LPM.</p>
+<p>the angle at point P will also be equal to the angle under AEB. Since therefore the angle at X is greater than the angle at O—for indeed the angle at X is equal to the angle at S, and the angle at S is greater than the angle at O, for it is outside the triangle LSO; and therefore the angle at X is greater than the angle at O; and since the angle at X is equal to that under GED, and the angle at O to that under HET, the GD will also appear to be greater than the HT—again, the angle at O is equal to that under HET, and the angle at P to that under AEB, but the O is greater than the P. Therefore the HT will appear to be greater than the straight line AB.</p>
+<p>Let not then the line joined from the eye to the center be greater than that from the center, but rather smaller; it will then be the opposite concerning the diameters; for the diameter which was then greater will now appear smaller, and the smaller one greater. Let ABGD be a circle, and let two diameters AB and GD be drawn cutting each other at right angles, and let another diameter HT be drawn, and let E be the eye from which the line EZ joined to the center Z be smaller than each of those from the center, and let EZ be at right angles to GD, and let LM be equal to the diameter of the circle and let it be bisected at N, and let NX be drawn from N at right angles equal to EZ, and let a circular segment LXM be described about LM and the point X; the LXM will then be smaller than a semicircle, since NE is smaller than that from the center. The angle at the point contained by the LXM will then be equal to that at E contained by the GED. Further, let that under the EZH be equal to that under the LNO, and let NO equal to EZ be subtracted, and let the LOM segment be described about LM and the point O. The angle at the point O contained by the AOM is then equal to that at E contained by the THE. Further, let that under the AZ, ZE be equal to that under the LN, NP, and let NP equal to EZ be subtracted, and let the circular segment LPM be described about AM and the point P; the angle at P contained by the LPM will then be equal to the angle at E contained by the AEB. Since therefore the one at P is smaller than the one at O, and since the one at O is equal to the one at E contained by the THE, and the one at X to the one at E contained by the GED, the GD will therefore appear to be smaller than the HT. Again, since the one at E contained by the THE is smaller than the one at E contained by the AEB, the HT will therefore also appear to be smaller than the AB.</p>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>67.</head>
+<p>The wheels of chariots appear sometimes circular, and sometimes stretched.</p>
+<p>For let there be a wheel, of which the diameters are DZ, BG; therefore when the line extending from the eye to the center is perpendicular to the plane or equal to that from the center, the diameters appear equal, as was demonstrated in the theorem before it; so the wheel of the chariot appears circular these things being present. But when the chariot is carried and the radius extending from the eye to the center is neither perpendicular to the plane of the wheel nor equal to that from its center, the diameters will appear unequal similarly because of what was shown before it; so the wheel would appear stretched.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>37.</head>
+<p>If some magnitude be suspended perpendicular to the underlying plane, and the eye be placed upon some point of the plane, and the thing seen be moved upon the circumference of a circle, the thing seen will always appear equal.</p>
+<p>let some magnitude AB be the thing seen, suspended above the plane, and let G be the eye, and let GB be joined, and with center G and distance GB let a circle BD be described. I say that, if AB be moved upon the circumference of the circle, it will always appear equal from the eye G. For since AB is perpendicular and makes a right angle to BG, all the magnitudes falling from the center G toward AB make equal angles with one another. Therefore the thing seen will appear equal. Similarly, even if a straight line be carried suspended from the center G, and the eye be placed upon it at a point being parallel to the magnitude seen, and the magnitude be moved, the thing seen always appears equal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>21.</head>
+<p>If however the thing seen is perpendicular to the underlying plane, and the eye is moved upon the circumference of a circle, the thing seen will always appear equal.</p>
+<p>let the AB be the thing seen, being suspended and perpendicular to the underlying plane, and let the G be the eye, and with center the B, and distance the BG, let a circle GD be described. I say that, if the G is moved upon the circumference of the circle, the AB will always appear equal. This however is evident; for all the rays falling from the point G toward the AB fall toward equal angles, since the one toward the B is perpendicular. Therefore the thing seen will appear equal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>40.</head>
+<p>If however the seen magnitude be not perpendicular to the underlying plane, but be moved upon the circumference of a circle, it will always appear unequal.</p>
+<p>let the AT be a circle, and let a point D be taken upon its circumference, and let a straight line DZ be erected not perpendicular to the circle, and let the E be the eye. I say that, if the DZ be moved upon the circumference of the circle, at times it will appear greater, at times smaller.</p>
+<p>Now the DZ is either greater than that from the center, or equal, or smaller. Let it first be greater, and let a line EG be drawn through the E center parallel to the DZ, and let the EG be equal to the DZ, and let a perpendicular GH be drawn from the point G upon the underlying plane and let it meet the plane at the point H, and let the EH being joined be extended and let it meet the circumference at the A, and let a line AB be drawn through the A parallel to the EG, and let the AB be equal to the DZ. I say that the AB will appear smaller than all the straight lines moved upon the circumference of the circle. For let the GZ, EZ, BG, EB be joined. And we have in the adjacent theorem 36, that of all the straight lines led through the point E and making an angle with the EG, the angle under GEA is the least. Since therefore the GE is parallel to the AB, but also equal, and the EA is therefore both equal and parallel to the GB; the BE is therefore a parallelogram. For the same reasons indeed the ZE is a parallelogram. And since it is necessary to show that the AB appears smaller than the DZ, it is evident that it is necessary first to show that the angle under BEA is smaller than the angle under ZED. Since therefore it has been shown that of all the straight lines passing through the point E and making angles with the GE, the angle under GEA is the least, the angle under GEA is therefore also smaller than that under GED.</p>
+<p>Let KAL be equal to the semicircle of the circle, and let its center N be taken, and let the angle under KNM be equal to the angle under GEA, and the angle under KNO be equal to the angle under GED, and let each of ON, MN be equal to DZ, and through M let MP be drawn equal and parallel to KN, and let PK be joined; therefore NP is a parallelogram and equal and similar to BE. Again, through O let OR be drawn equal and parallel to KN, and let RK be joined; therefore RN is a parallelogram equal and similar to ZE. And let the diagonals RN, PN be joined. So that also the angle under KNP is smaller than the angle under KNR. And the angle under KNP is equal to the angle under AEB, and the angle under KNR is equal to the angle under DEZ; therefore the angle under AEB is smaller than the angle under DEZ. So that also the magnitude of AB will appear smaller than the magnitude of D.</p>
+<p>Similarly indeed we shall show that BA is smaller than ZD, being both equal and smaller than that which exists from the center.</p>
+<p>But now let D be equal to that from the center, and let all the same things be constructed as before, and let a semicircle TK L be equal to the semicircle of the circle, and let its center N be taken. And since DZ is situated equal to that from the center of the circle, DZ is therefore equal to TN. And let the angle under TNK be equal to the angle under GEA, and let KX be drawn parallel to TN, and let KX be subtracted equal to TN, and let XT be joined; and let the angle under TND be equal to the angle under GED, and let DO be drawn parallel to TN, and let DO be subtracted equal to TN, and let OT be joined; therefore each of TD, TK is a parallelogram, and they are both equal and similar to EZ, EB. So that also the angle under TND is equal to the angle under GED, and the angle under TNK is equal to the angle under GEA. But the angle under GEA is smaller than the angle under GED; therefore also the angle under TNK is smaller than the angle under TND. [And] let the diagonals EN, ON be joined; therefore also the angle under TNX is smaller than the angle under TNO. Now the angle under TNX is equal to the angle under AEB, and the angle under TNO to the angle under DEZ; therefore also the angle under AEB is smaller than the angle under DEZ. Therefore the magnitude of AB will appear smaller than the magnitude of DZ; which was to be shown.</p>
+<p>But now let DZ be smaller than that from the center of the circle, and let the same things be constructed as before, and let them lie. Let TM be equal to the semicircle of the circle, and let the center of the circle be taken as N, and let NX, equal to DZ, be subtracted from TN, and let the angle under TNK be equal to the angle under GEA, and the angle under TNL be equal to the angle under GED, and let each of NK, NL be equal to DZ, and let KO be drawn through K, equal to and parallel to NX, and let OX be joined, and let LP be drawn through L, parallel to XN, and let PX be joined; therefore each of KX, XL is a parallelogram, and KX is both equal and similar to EB, and XL to EZ, so that also the angle under TNK is equal to the angle under GEA, and the angle under TNL to the angle under GED. But the angle under GED is greater than the angle under GEA; therefore also the angle under TNL is greater than the angle under TMK. Let NO, NP be joined; and therefore the angle under XNO is smaller than the angle under XNP. But the angle under XNO is equal to the angle under AEB, and the angle under XNP to the angle under DEZ; therefore also the angle under AEB is smaller than the angle under DEZ; and the magnitude of AB is seen under the AEB, and DZ under the angle under DEZ. Therefore the magnitude of AB will appear smaller than the magnitude of DZ; which was to be shown.</p>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>101.</head>
+<p>There is a certain place where, while the eye remains, but the thing seen is moved, the thing seen always appears equal.</p>
+<p>For let the thing seen be the BG. And let the eye be the Z, from which rays ZG, ZB may fall, and let the ZBG triangle be enclosed by the circle DBZ. I say that the BG being moved upon the circumference of the drawn circle will always be seen as equal. For let the BG be shifted onto the GD, and let the DZ be joined. Is not then the BG circumference equal to the GD circumference? Therefore also the e angle is equal to the S angle. And things seen under equal angles appear equal. Therefore the BG appears equal to the GD.</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>12.</head>
+<p>There is a certain place where, the eye being moved, but the thing seen remaining, the thing seen always appears equal.</p>
+<p>For let the thing seen be BC. And let the eye be F, from which rays FB, FC may fall, and let the triangle BFC be enclosed by the circular sector BFC, and let the eye be moved to D, and let the rays DB, DC fall. Then the angle P is equal to the angle S; for they are in the same sector. And things seen under equal angles appear equal. Therefore BC appears equal throughout the moving of the eye upon the circumference BGD.</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>13.</head>
+<p>There is a certain place where, the eye being moved, but the thing seen remaining, the thing seen appears unequal.</p>
+<p>For let the thing seen be KD, and let BG be a straight line coinciding with KD being extended, and let GZ be taken proportional to DG and GK, and let ZK and ZD be joined, and let a section be drawn about KD having an acute angle; it will touch the straight line BG, since it is, as DG is to GZ, so ZG is to GK. Let the eye therefore be upon the point B, and let DB, BK be cast, and let SD be joined. Then the angle Phi is equal to the angle Sigma; for they are in the same section. And Sigma is greater than the angle B; and therefore the angle Phi is greater than the angle B. Therefore, with the eye being upon Z, KD appears greater than when it is upon B.</p>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>144.</head>
+<p>The same will happen, even if the line upon which the eye is placed be parallel to the seen magnitude.</p>
+<p>For let BG be parallel to the seen DZ, and let DZ be cut in half at K, and let KN be raised at right angles. Let the eye therefore be upon N, and let ND, NZ be joined, and let a section be drawn about DZ, which shall receive the angle Phi, A. Since then KN is a diameter, and KN has been raised from the ends at right angles to BG, BG therefore touches the section DNZ. Let the eye now be moved to G, and let GZ, GD be cast, and let RZ be joined. Then the angle Phi, A is not equal to the angle Rho. And Rho is greater than the angle Sigma; therefore Phi, A is also greater than Sigma. But things seen under a greater angle appear greater; therefore DZ will appear greater with the eye lying upon N than upon G. Therefore, with the eye being placed upon BG while it is parallel to DZ, the seen thing appears unequal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>35.</head>
+<p>There is a common place, in which equal magnitudes appear unequal.</p>
+<p>For let BG be equal to GD, and about BG let BZG be drawn as a semicircle, and about GD a segment greater than a semicircle, and let ZB, ZG, ZD be joined. Now the angle in the semicircle is greater than that in the greater segment. But things seen under a greater angle appear greater; therefore BG appears greater than GD; yet it was also equal. There is therefore a common place, in which equal magnitudes appear unequal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>36.</head>
+<p>There is a certain common place, from which unequal magnitudes appear equal.</p>
+<p>For let BG be greater than GD, and about BG let a section of a semicircle be drawn being greater, and about GD one similar to that about BG, that is, receiving an angle equal to that in BZG, and let ZB, ZG, ZD be joined. Now since the angles in similar sections are equal to one another, the angles in the sections BZG, GZD are also equal to one another. But things seen under equal angles appear equal; therefore, with the eye placed upon the point Z, BG would appear equal to GD, yet it is greater. There is therefore a certain common place, from which unequal magnitudes appear equal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>37.</head>
+<p>There are certain places in which two unequal magnitudes, having been placed together toward the same point, appear equal to each of the unequal ones.</p>
+<p>For let BG be greater than GD, and let semicircles be drawn about BG, GD and about the whole BD. Now the angle in the semicircle BAD is equal to the one in BKG; for each of them is right. Therefore BG appears equal to BD; and likewise also BD to GD, with the eyes lying upon the semicircles Theta AD, BKG, Gamma ZD. There are therefore certain places in which two unequal magnitudes, having been placed together toward the same point, appear equal to each of the unequal ones.</p>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>80.</head>
+<p>To find places from which the equal magnitude appears as a half or a fourth part and generally in the given ratio, in which also the angle is cut.</p>
+<p>For let LZ be a straight line, and let a random segment be drawn about LZ, and let an angle, K, be inscribed in it; and let BG be equal to LZ, and let a segment be drawn about BG which will receive the half of the angle K. Therefore the angle K is double the angle Δ. Therefore LZ appears double BG with the eyes placed upon the circumferences LKZ, BDG.</p>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>81.</head>
+<p>Of those being carried with equal speed and being upon the same straight line, when approaching the eye, the last one will seem to lead; but when they have shifted, the one that was leading will seem to follow, and the one that was following will seem to lead.</p>
+<p>For let BG, DZ, KL be carried with equal speed, and let rays MG, MZ, ML fall from the eye M. Now the ray MG of those falling from the eye is the highest and the most right; therefore BG will seem to lead. But when BG, DZ, KL have shifted and have become NX, PR, ST, let rays MN, MP, MS fall. Now of all the rays falling from the eye, MS is the most right, and MN is rather the most left; so that ST will seem to lead, and NX to follow. Therefore BG, having been leading, having become NX will seem to follow, and LK, having been following, having become ST will seem to lead.</p>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>15.</head>
+<p>If, while some things are being carried, the eye is also carried along with them toward the same things with unequal speed, those being carried with equal speed to the eye will seem to be standing still, and those more slowly to be carried toward the opposite, and those more quickly toward the front.</p>
+<p>For let B, G, D be carried with unequal speed, and let B be carried most slowly, and G equally with the eye K, and D more quickly than G, and let rays KB, KG, KD fall from the eye K. Now, while the eye is being carried along with B, G, D, G, being always carried according to GK, will seem to be standing still, and B, remaining behind, will seem to be carried toward the opposite, and D, since it is carried more quickly than G, will seem to be toward the front; for it will stand further away from G.</p>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>50.</head>
+<p>If, among things being carried, something appears not to be carried, the thing not being carried will seem to be carried toward the opposite.</p>
+<p>For let B, D be carried, and let G remain, and let rays ZB, ZG, ZD fall from the eye Z. Now B being carried will be nearer to G, and D departing further away. So G will seem to be carried toward the opposite.</p>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>122.</head>
+<p>When the seen thing is closer to the eye, the seen thing will seem to have increased. For let BG be seen by the rays ZB, ZG, the eye being situated at Z, and let the eye be moved closer to BG and let it be at D, and let the same thing be seen by the rays DB, DG. Therefore the angle D is greater than the angle Z. And things seen by greater angles appear greater; therefore BG will seem to have increased when the eye is at D than when it was at Z.</p>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>23.</head>
+<p>Of things being carried with equal speed, those far away seem to be carried more slowly.</p>
+<p>For let B and K be carried with equal speed toward the Z parts, and let the rays AG, AD, AZ have been led from the A eye. Now K has smaller rays led from the A eye than B; therefore it will pass through a smaller interval and, by shifting the AZ sight sooner, it will seem to be carried more quickly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>54.</head>
+<p>When the eye is carried along, those of the seen things which are far away will seem to be left behind.</p>
+<p>For let the eye be B, from which rays BΓ, BΔ, BΖ have been led, and let the seen things be K, Λ. Now, when the eye is carried along toward the Γ parts, the sights of K will pass by more quickly than those of Λ. It will seem, therefore, that K is left behind, and that Λ is carried in the opposite direction, that is, toward the Z parts.</p>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>140.</head>
+<p>Those of the magnitudes increasing seem to be brought closer to the eye.</p>
+<p>For let Gamma Beta be seen by the rays Kappa Beta, Kappa, and let Beta Gamma be increased by Beta Delta, and from the eye Gamma let the ray Kappa Delta fall. Is it not so that the angle Delta Kappa Gamma is greater than the angle Beta Kappa Gamma? But things seen under a greater angle appear closer. Therefore Gamma Delta will seem to be closer than Beta Gamma.</p>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>56.</head>
+<p>Those things which are not situated at the same distance, not lying next to one another, the ends not lying appropriately to the middle nor being on a straight line, the whole figure makes sometimes concave, and sometimes convex.</p>
+<p>For let B, G, D be seen by the eye being situated at G, and let the rays KB, KG, KD fall upon them. Then the whole figure would seem to be concave. Let the thing seen be moved again and let it be situated closer to the eye. Then the DBG would seem to be convex.</p>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg1799.tlg010.kit-eng1">
+<head>57.</head>
+<p>Given a square, if one is raised from the junction of the diameters toward perpendiculars to the plane of the square, and the eye is placed upon this, both the sides of the square and the diameters will seem equal.</p>
+<p>For let the G Z be a square, and let the GZ, KD be diameters, and let the TB be raised from the T toward perpendiculars to the plane, and let the eye lie upon the B, and let the rays KB, BD, BG, BZ fall. Therefore the two ZT, TB are equal to the two GT, TB. And also the angles contained by them are equal, that is, those at the T; therefore the ZB base is also equal to the BG base. For the same reasons indeed the KB is also equal to the BD. Therefore the two ZB, BG are equal to the two KB, DB, each to its corresponding one; and the diameters are equal; so that also the angles at the eye will be equal. But things seen under equal angles seem equal; therefore both the diameters and the sides of the square will seem equal.</p>
+<p>But if the line from the eyes to the junction of the diameters is neither perpendicular to the plane nor equal to each of those led from the junction toward the corners of the square nor contains equal angles with them, the diameters will seem unequal. For we shall demonstrate the things that happen in the same way, just as also in the circles.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

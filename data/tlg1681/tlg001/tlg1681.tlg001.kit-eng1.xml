@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Solonis Epistulae</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1681.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 447 source words in 4 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="447"/><measure type="passages" quantity="4"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/636/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1681.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1681.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 29fa961250fabdaf7f06bbe39f793196c80d2f38fa2f265aabfdbfdc0e5034d1, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units da308e969c97e8b1, chunks d3ead5dc10416748, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1681.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg1681.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg1681.tlg001.kit-eng1">
+<head>α′. To Periander.</head>
+<p>You report to me that many are plotting against you. But if you intend to make all of them outcasts, you would not succeed; for someone might plot even among those not suspected, since the one who is afraid for himself, having discovered something about you, is not [afraid] of what he does not fear. And even for the sake of the city he might denounce you if he finds [evidence], provided you are not suspected. It is therefore best to abstain, so that you may be freed from the charge. But if you must in any case rule as a tyrant, take care how you may make the foreign power greater than that which is in the city, and then no one will still be formidable to you, nor will you make anyone an outcast.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg1681.tlg001.kit-eng1">
+<head>β′. To Epimenides.</head>
+<p>Therefore neither were my laws destined to benefit the Athenians very much, nor did you benefit the city as its governor. For neither the divine nor the lawgivers are able to benefit cities of themselves, but they always lead the multitude so that they may have a purpose. In this way both the divine and the laws are useful to those leading well, but to those leading badly they are of no use. Neither are mine better, nor the things I enacted; and those who permitted the common good to be harmed were those who did not become an obstacle to Peisistratus attacking with tyranny. Nor was I, forewarning, trusted, while he was more trusted, flattering the Athenians, than I, speaking the truth. I indeed, having placed the arms before the general's office, said that I was more prudent than those who did not perceive Peisistratus to be becoming a tyrant, and more courageous than those hesitating to defend. And they were recognizing the madness of Solon. Finally I testified, "O fatherland, this Solon is ready to defend you both in word and deed, but to the others I seem also to be mad, so that for you the only enemy of Peisistratus is far away from the midst. And those who escort him, if they wish anything." For know the man, O companion, to be most formidable in seizing the tyranny. He began to lead the people, then, having made wounds upon himself, passing by to the Haliia he shouted saying that he had suffered these things by his enemies, and he demanded that the newest four hundred provide guards. And they, having not heard me, provided the men. These were spear-bearers. And after this he disbanded the people. Alas, in vain I hastened to relieve the poor among them of their status as helots, who now all serve one man, Peisistratus.</p>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg1681.tlg001.kit-eng1">
+<head>3. To Peisistratus.</head>
+<p>I trust that nothing evil will come from you; for before the tyranny you were a friend to me, and now you are no more different than any other of the Athenians who does not find the tyranny pleasing. Whether it is better for them to be ruled by one or to be a democracy, let each be persuaded as he recognizes. And I say that you are the best of all tyrants. As for returning to Athens, I see it as not being well, lest someone blame me, if having granted equal citizenship to the Athenians and while present not having deemed himself worthy to tyrannize, now having returned I should please those whom you govern.</p>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg1681.tlg001.kit-eng1">
+<head>δ′. To Croesus.</head>
+<p>I thank you for the kindness toward us, and by Athena, if it were not my desire in all respects to dwell in a democracy, I would have rather accepted to have my residence in the kingdom beside you than in Athens with Peisistratus tyrannizing by force. But our life is also more pleasant where all things are just and equal. I shall therefore arrive at your place hastening to become your guest.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>34 works (development)</title>
+<author>Libanius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2200.tlg00524.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 139,530 source words in 555 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="139530"/><measure type="passages" quantity="555"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                <biblStruct>
+                    <monogr>
+                        <editor>
+                            <persName>
+                                <name xml:lang="lat">Richardus Foerster</name>
+                                <addName xml:lang="deu">Richard Foerster</addName>
+                            </persName>
+                        </editor> 
+                        <author ref="urn:cts:greekLit:tlg2200">Libanius</author>  
+                        <title xml:lang="lat">Declamationes XIII-XXXX</title>
+                        <imprint>
+                            <publisher>B.G. Teubner</publisher>
+                            <pubPlace>Leipzig</pubPlace>
+                            <date>1911</date>
+                        </imprint>
+                        <biblScope unit="volume">6</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/operarecensuitri06libauoft">Internet Archive</ref>  
+                </biblStruct>
+            </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2200.tlg00524.opp-grc1.xml, edition urn:cts:greekLit:tlg2200.tlg00524.opp-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2a00109d3ca1d8523946d0fe8245c6e05a496f3261e4a6a5e96eec873b988637, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dc494e549a2a242c, chunks 4e74bd2a6e4f6239, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1">
+<div n="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:1">
+<head>Law in Lacedaemon that those under thirty years of age shall not deliver public speeches. The Thebans, having won the battle at Leuctra, sent ambassadors to the Lacedaemonians threatening war unless they should leave Messene autonomous. While some were saying that they should leave it, Archidamus, being still young, advised that they should accept the war. He persuaded them. A reversal of the hostile forces occurred, and someone writes that Archidamus was a lawbreaker. Let us study Archidamus.</head>
+<head>Preliminary Study.</head>
+<p>Nature often grants to young people the ambition to speak useful things and to calculate something more wisely than time does. For achievement is not a matter of age, but rather of the power of a soul that knows how to judge affairs.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:1">
+<p>Since, however, according to Laconian law, Archidamus did not seem [eligible] while being young, someone writes that he was a lawbreaker and a court is assembled, not leaving him unaccountable even though he was winning; there some of the things legislated by Lycurgus seem to be lacking. But he who flees, considering it worthy to observe the opinion of the legislator and bringing forward both his own victory and that of the city, will attempt to show himself free from the accusation.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:1">
+<p>But if, having made a study as a Spartan, I should seem to be violating another law, a Laconian one, by lengthening my speeches, let no one be envious. For the Laconians do not find it advantageous to use few syllables for every single thing that happens, but they always study that their words should correspond to the power of the affairs, striving to avoid the greater [number of words] in those things in which to speak briefly is not impossible. And he who examines the speeches accurately will find that I too have done this.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1">
+<p>The study.</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>I have gratitude to the gods who have saved the city through me, O men of Lacedaemon, and even if they should now wish me to suffer, I shall not avoid the danger, because this worthy accuser of my age, having been guarded by a Laconian mindset for Sparta, is bringing a lawsuit as a consequence of the benefit through which to him the indictment and the tribunal and the speaking with authority—the symbols of liberty—were granted. For if matters had turned out according to the will of the enemies and Messene, about which we think greatly, had commanded that we should yield to the Thebans, which might happen by the choice of some, but seems to have been prevented by my foresight before the dangers, tell me, what was it that it was fitting to expect? To be Lacedaemonians serving, O Zeus, the Thebans, after Pylos and Plataea and the many trophies of the barbarians were left behind.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Since however my youth prevented me from experiencing anything shameful, some, pretending to assist the laws, and grieving in truth for the Thebans and having a fair-faced cause for the accusation, are bringing another dishonor upon the city. For they allow those of the Greeks who wish to do so to suspect that Lacedaemonians, having won by chance, not by virtue, credit their own people for bravery, considering it necessary not to let their eagerness in dangers be precarious. For this reason let him who wishes now indict me. I shall never be willing to betray the fact of being a Spartan.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>As for me, I had hoped that after the resolution of the difficulties we had expected and that trophy which moved many to tears from joy, I should immediately carry a crown as one having won at Olympia and be called the savior of Lacedaemon; but now, because of those things by which the city is cheered and the accuser has been honored, it happened that I alone should be in danger, having given the pretext for this good fortune. But I do not seem to be deceiving with words the virtue of those praising my own; I wish briefly to remind the many how matters stood for the city throughout the whole time and how I was attached to these things. For you will know clearly from these whether the things on our part happen to be worthy of gratitude or whether the accuser has reasonably contrived the things of the indictment.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>It was ancestral for us both to go forth into wars and always to reap glory through hardships. From this it happened that the Spartans were seen to prefer death to one who lives without honor. Having this mindset, we set up trophies everywhere in the land, believing that nothing is of value unless we attain it along with the virtue of arms. For it seemed better to possess immortal glory than an idle safety, which guards the city being unfortified. For we define security in arms.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Being children, we are taught immediately to decide matters by courage while being educated. This is the beginning of our constitution and way of life. And, as it were, we have been victorious throughout all time. For courage is by nature disposed to accomplish all things, as is fitting. If it should happen to stumble through ignorance, it is no less wondered at by those among whom virtue is the thing striven for, and what has happened is corrected by second achievements. For courage is by nature easier to recall errors, treating the reasoning with good hopes.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>I wish also to go through the irrational change of fortune, not so that I may gladden the accuser with the narratives—for he who is indignant at the resolution of difficulties is evident and is gladdened until the hearing of them—nor so that I may remind the city of the misfortunes, for I would have shunned remembering those things, by my own Agesilaus, lest we be thought to fall short of the glory of our ancestors, unless I should accompany the misfortune with the things done through me; rather, I shall demonstrate the one goodwill that I have toward the city.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>For since it once seemed that Fortune was with the Thebans, the accursed ones, having sent ambassadors, O gods, they were commanding Messene to yield to the Lacedaemonians. For the irrational good luck was preparing a power for them to be ignorant of each other. If you desire peace, they say, this is the pretext for security; but if you have the mind and, after the experience of the Laconian by the Thebans, we shall possess Messene with the war along with your possessions. These things the Thebans were threatening the Lacedaemonians.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>It was necessary, therefore, for us, if anything of the necessary things were happening, first to send ambassadors there who had emulated those over the Median affairs and those from the barbarians of the ancestors, and then, having considered the matter not to be in need of a council, to show the Thebans immediately that Sparta does not know how to yield to the blunders of irrational fortune. Yet, I do not know how, when the assembly and the council met concerning these things, I from the beginning remained silent and welcomed the elders, thinking it fitting for them to bring forward something worthy of their lineage and age; but those who went into the midst were delivering speeches to you which ought to have been spoken among the Thebans, but not among us.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>One was saying that it was necessary to make a respite from the labors, another to establish the city free from enemies, another to leave Messene autonomous because of necessity; and already some one, O gods, has dared to say, "The Thebans are unbeatable and it is necessary to obey their command." Some Seriphos, hearing these things, would not have suspected our own [city]. For the misfortunes of the one being spoken of are terrible, leaving one widowed; for something must be said before these things, to humble a mind that is very overbearing.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>I, therefore, being indignant that the city uses such men as counselors, having covered myself again and remained silent, was praising the law to myself, which does not allow those from other places to mix with the affairs of the Lacedaemonians, lest they should learn who are diligent in guarding the faults of Sparta. As they were saying such things, as if they had not even uttered the beginning, they hardly ceased, and then the herald called for anyone wishing to speak against these; but no one of those present obeyed, and all were indicating in silence that it would be well to surrender the trophy to the Thebans without struggle; I was grieving and was calling those who lay long ago blessed.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Passing through there, and again the herald, reluctant, as I think, yet dared nonetheless to speak: "It seems to all that Messene should be detached"; but having seized the voice of the herald, I was shouting: "Do not count me also, man, among those who are tearing down the spirit of Sparta." You, having wondered, and moreover having accepted the thing said suddenly—for the divine nature is accustomed to aid those who practice virtue, so that even if they should forget themselves for a short time, they are again called back to glory—you were urging me to proceed to the platform and you were commanding the youth to speak the useful things.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>While I was inquiring many times and asking each of the citizens whether it was necessary for me also to express my own opinion—for the desire to do what seemed right according to the law was restraining my tongue and it was more hesitantly venturing toward the advice of those in need—the crowd gave the permission, and having passed forward, I spoke something free and worthy of the ancestors. I reminded them of Leonidas and those three hundred and I was urging them to fight. And you immediately nodded.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>From this point Sparta again returned to herself and the Thebans recognized her inherent nature, and Messene remains serving the Lacedaemonians. After the trophy, therefore, the accuser accepts what was done and rightly admits that it would not have happened while I was silent; yet he pursues the one who gave the pretext, as if he had spoken what was not necessary, with a harshness that seems to be so that we may not serve the Thebans.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>But Lycurgus, he says, observing the instability of age, excludes you by the law of the rostrum, when the moment is not acute with dangers and time does not allow one to deliberate within the laws. What do you say? When the disaster was not hanging over them, was he commanding the counselor to defer? Should they not then also have been persuaded regarding the Thebans? To defer the war? I will &lt;not&gt; enter into this. Lycurgus does not wish to see the city of the subjects widowed. For tell me, by the gods, whether, observing that which is most profitable, he was legislating and to whom he was permitting to speak, or whether he simply, out of malice toward the age of the rostrum, has forbidden it? It is clear that even &lt;you&gt;, not erring, will say that he does not neglect the advantageous. But if, as it is, you admit that the laws exist for benefit, whether it was more desirable that the spirit of Sparta be preserved and that the city rule over those whom it did before, or the opposite, to have peace as an unfree person, just because you do not tolerate me when I am counseling as is necessary?</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>If therefore he was establishing the law thinking of the advantageous, and I, looking toward both glory and security for the city, gave advice, it is clear that in deed I preserve the laws and I benefit the constitution. Toward this also Lycurgus was looking when he was legislating for the Laconians. For he who, serving with his deeds that which the law desires, exactly preserves the aim of the legislator, even if he seems not to agree with the letters.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>What age then is it likely to accept? And for what kind of moment, when slavery is expected, are words to be guarded? For if some one of those who have grown old—those whom you say know what is necessary because of time—having come forward, said something Laconian and worthy of the experience of affairs, I would rightly have loved the silence; but if, instead of choosing these while they were urging slavery, I prepared the trophy with liberty, who, thinking well, would not think that the things of the accusation rightly remain for others, and the things of the praises for me?</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Furthermore, I wish to demonstrate that the lawsuit is one of envy, but not resulting from crimes. For why then, hearing the things spoken before the assembly, did you not stand up and obstruct them? For if you considered that things were well, why now do you speak at length in vain, when even the trophy followed, demonstrating the utility of my words? If, however, having remained silent then, when it was more necessary to contradict, you have now appeared—I know not how, as one caring for the laws—it is clear that you have made the accusation envying the things that have been done. And take care that, slandering me as a sycophant, you do not cast away the victory. For you force the city that gave the occasion of the trophy to recover lawsuits against those upon whom we have succeeded, because they are difficult to deal with.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>But it is a work of chance, he says, that the achievement has happened, and you must not let a law-breaker go free from penalty, lest the youth, benefiting from boldness, become a pretext for dangers to the city. Until when do you outrage the city, being honored with trophies by the luck of the Lacedaemonians, but not by virtue? Until when do you speak together with the Thebans, calling them alone to be the defeated of chance? You have greatly ignored how great is the difference between irrational chance and providence. For the former has its action contrary to expectation and happening contrary to merit, while the latter, even before its trial, beholds what is coming as if it were already present.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>If indeed I did not foretell the future before the assembly, whether that which is greater than the victory or that which is according to us was achieved for the city, I too would have yielded the glory to chance along with the accuser; but if, having announced beforehand what happened, it was not contradicted by the council, and the end of the war for Sparta has been consistent with those who took the lead, how is it that we have not become superior to the enemies by providence and power?</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>But if the law had brought loss to me and danger to him who saved the city, I would never have endured my own safety to be preferred over the common prosperity. For how is it not absurd that while others of the city's youth venture forth with arms, I, if it seems so to the slanderer, should not endure being the cause of the whole salvation about to come to the city, not even from the category of speaking?</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>"But you have given," he says, "an occasion for the youth to be emboldened." This is indeed the greatest point of his accusation; and indeed, savior gods, the young would not cease, if a suitable opportunity calls, to be emboldened similarly to me, if it is necessary to name the reasonable as boldness. For answer me, I who inquire: for what reason does the law exclude the youth from the rostrum, while it has granted to the elders the liberty to speak? Or is it evident that it considers those who think well and through experience provide the most benefit to be the ones to lead the city, while those who err do not yet know things, having not been educated by age?</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Let us therefore examine what each side perhaps attempted to persuade the city of. "Let us purchase peace with slavery," the elders were shouting, "it is permissible to lead a tranquility without danger. Sparta has no need of wounds and war." These are the words of an age that acts with prudence. O labors and battles and the noble trophies of Lacedaemon. I am renewed in memory of that Othryades, and I am ashamed to call these men Lacedaemonians.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>And what of the things of my youth? The city was not lacking in danger, but refrained. By these things it acquired a praised reputation among all. Remember those who gave their bodies at Pylae for the liberty of the Greeks. For using war always as the judge of disputes, it makes virtue public. Therefore, if ever one city had enslaved Greece beyond what was fitting, did the Lacedaemonians then consider their own misfortune to be the suffering, thinking it necessary to suffer anything rather than to behold others enslaved, and that these matters ought to be judged as a penalty of the Athenians? Then, for the love of the gods, if it was necessary to undertake so great a danger for others, is it just to tolerate a certain slackness in those who propose that we and the Thebans should not carelessly become inferior to the Lacedaemonians? And what remains except to give the matters to the Thebans without struggle?</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>Being persuaded by these things in the young man speaking, you have remained, O Laconians. These things, as the law truly judges the words, are those of elders. A city that is widowed of prudence does not know how to be respectful. But nevertheless, on these grounds I am rightly obliged to be admired in Laconian oratory and, before the victory, and after the trial, to be worthy of crowns and gifts.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>"I accept the victory," he says, "and I rejoice in the trophy, but it was rather necessary for the action to have been performed by another proposing it, to whom the law permitted the authority. He accuses those who remained silent, whereas he describes me as having spoken. No one contradicted our voice, to whom the law gave the authority. But you wished to collect a penalty from the benefactor of the error of the others, whereas he ought rather to have applied his mind to the matters, and not to occupy himself with who those were that had spoken against him. For what better result do you think there will be for those using the matters if an elder, and not a young man, happened to have proposed the action?"</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>I marvel, however, how you do not understand that you make me unaccountable through the things you admit, but you do not prove that I have wronged you with your argumentative proofs. For in praising what was done, you fail to see that you honor the one who proposed it for having endured the danger. Either slander the action by disparaging it, or, honoring the event, accept the cause.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>What is the need for arguments? If I seem to you to have erred zealously concerning liberty, it is clear if Sparta were willing to be a slave to the Thebans; but if even down to the words you admit that this is shameful to the Lacedaemonians, how do you accuse me of being lawless, since it happened that while the city was besieged, if I were silent, the laws of the fatherland are guarded because of whom and you happen to be free?</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg2200.tlg00524.kit-eng1:2">
+<p>I wish therefore indeed to summarize briefly and to show the things that were done according to each one. I stopped the insolence of the Thebans, I liberated the city from enemies with glory, I guarded Messene for the Lacedaemonians uncorrupted, I prevented the Thebans from achieving obedience by the Eurotas. What then is the exchange for these? Accusation and lawsuit and expected danger. And adding that, I shall descend thus: the present judgment will either teach many to risk themselves for the city or to make no account of this city while honoring a silent man who does nothing.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

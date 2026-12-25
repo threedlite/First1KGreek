@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistulae (development)</title>
+<author>Anacharsis</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0037.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,348 source words in 11 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1348"/><measure type="passages" quantity="11"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+    <title xml:lang="lat">Epistolographi Graeci</title>
+    <editor>Rudolf Hercher</editor>
+<imprint>
+<pubPlace>Paris</pubPlace>
+<publisher>A. F. Didot</publisher>
+<date>1873</date>
+</imprint>
+</monogr>
+    <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/102/mode/2up">Internet Archive</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0037.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0037.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 2e511732edde923bcfb2cbbf9a0b6b6c7e6cb02fbcfabc8ae027b1fea92ddabe, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="epistle" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+            <p>This pointer pattern extracts epistle.</p>
+        </cRefPattern>
+    </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 172698b8624d2a7c, chunks 0085c1c1c2d31b86, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0037.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="epistle" n="1" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>α′. To the Athenians.</head>
+<p>You laugh at my voice, because it does not speak Greek letters elegantly. Anacharsis solecizes among the Athenians, and the Athenians among the Scythians. Men have not been made worthy of consideration by their voices, but by their thoughts, just as Greeks have been among Greeks. They are not praised for being elegant in their Attic speech, but for being brilliant and well-reputed in their deeds. Do the Scythians not judge a discourse that manifests the things that are necessary, nor do they praise that which has not attained the necessary? Many things you yourselves manage without attending to articles not possessing the voice. You bring in Egyptian physicians, you use Phoenician captains, you buy in the marketplace not giving more than the value to those who speak in Greek, nor do you hesitantly receive from barbarians, if they sell according to the method. The kings of the Persians and the friends of those, being haughty, when they wish to speak with a Greek voice to ambassadors of the Greeks, are forced to solecize, whose neither counsels nor deeds do you criticize. And a discourse does not become bad, when the counsels are good, and fair deeds follow the words. But the Scythians judge a discourse trivial, when the reasonings become trivial. You will fall behind in many things, if you are fastidious toward barbarian voices, and for this reason do not accept the things being said; for you will make many hesitant to bring to you the things that are advantageous. Why do you value barbarian fabrics, but do not approve a barbarian voice? From those playing the aulos and those singing you seek diligent voices, and you seize upon poets making metrical compositions, if they do not fill out the meters with Greek letters; but from those speaking you consider the things themselves being said; for the end of these is toward profit. And being persuaded by barbarians you would not permit your wives and children, and they attend to you, if you solecize; for it is better for those solecizing and obeying to be saved, than for those elegantly Atticizing and following to be greatly harmed. These are the things of the uneducated and the inexperienced, men of Athens; for no temperate man would conceive these things.</p>
+</div>
+<div type="textpart" subtype="epistle" n="2" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>β′. To Solon.</head>
+<p>Greeks, wise men, you are certainly no wiser than barbarians; for the gods did not deprive barbarians of the beauty of knowing and understanding. It is possible to take a test by examining whether we think well, and to test whether we agree; whether in words compared to deeds we are like those who live well. But attire and adornment of the body let them not be an obstacle to right judgment; for others have adorned their bodies differently according to the laws of their fathers; but the signs of lack of understanding are the same for barbarians and Greeks, and likewise those of understanding. And you, because Anacharsis, having come to your doors, wished to become a guest to you, you deemed it unworthy; and I answer, that one must not establish hospitality in one's own native land. But if some Spartan dog were given to you, you would not command that man who brought this dog to Sparta to give it to you. When then shall we be guests to one another, since each says this word? To me these things do not seem to be well, Solon, wise Athenian, and my spirit urges me to go again to your doors, not expecting what I did before, but inquiring how it stands with those things which I gave in exchange for hospitality.</p>
+</div>
+<div type="textpart" subtype="epistle" n="3" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>3. To Hipparchus.</head>
+<p>Much unmixed wine of another is an obstacle to the proper arrangement of duties; for it confuses the minds in which the capacity for reasoning is established in men, and for one aspiring to great things it is not easy to perform well those things which are imposed upon him, unless he establishes a sober and diligent life. Having therefore abandoned dice and drunkenness, turn toward those things through which you shall begin, according to the manner of the benefit of your father, doing good to friends and associates; but if not, in addition to being shameful, you will risk your own body. Then friends of Anacharsis, the Scythian man, will remember you.</p>
+</div>
+<div type="textpart" subtype="epistle" n="4" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>δ′. To Medocus.</head>
+<p>Envy and fear are great proofs of a wicked soul; for envy is followed by grief at the prosperity of friends and citizens, and fear by the hopes of empty words. Scythians do not accept such men, but they both rejoice in those who prosper, and seek that which it is reasonable for them to attain; and hatred and envy and every difficult passion, driving them out as enemies with all their strength, they bring to an end.</p>
+</div>
+<div type="textpart" subtype="epistle" n="5" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>ε′. To Annon.</head>
+<p>For me, the garment is a Scythian cloak, the footwear leather of the feet, and the bed the whole earth, dinner and supper milk and cheese and roasted meat, to drink water. Since therefore I spend my leisure away from those things for the sake of which most men are occupied, come to me, if you have need of me for anything. As for the gifts in which you indulge, I shall give them back to you as return-gifts, and you, as many as are Chalcedonians, dedicate to the gods for your favor.</p>
+</div>
+<div type="textpart" subtype="epistle" n="6" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>ς′. To the son of the king.</head>
+<p>For you flutes and balls, but for me javelins and bows. Therefore it is right that you are a slave, but I am free; and for you there are many enemies, but for me none. But if you wish, having cast away the silver, to carry a bow and a quiver and to live as a citizen among Scythians, the same shall be for you also.</p>
+</div>
+<div type="textpart" subtype="epistle" n="7" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>7. To Terei.</head>
+<p>No ruler who is good destroys those who are ruled, nor does a good shepherd soil the sheep; but for you every land is deserted of those who are ruled and badly protected by rulers, and every house of a private citizen has shrunk to a lowly state, so as not to be able to be useful in affairs. It is better to spare those of whom you are master; for your own possessions will not increase and remain by your kingship. Now, if you lack men for war, but you seize the wealth of those whom you govern, who are not soldiers but rightly observers of one body, unless you leave sufficient food, they will flee and, having settled in mountains and in deserts, they will dwell in these and will work the things of the bees.</p>
+</div>
+<div type="textpart" subtype="epistle" n="8" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>η′. To Thrasylochus.</head>
+<p>A dog is a noble animal in soul, remembering benefits, it loves the house of its benefactors, maintaining good order until death; but you fall short of a dog, being able by reasoning to be equal to men in benefits. My argument therefore seeks what kind of just spirit you could have, when toward your benefactors you carry the soul of a lion. Try therefore to save my habit which we had toward you; for there are indeed beautiful hopes for such a man.</p>
+</div>
+<div type="textpart" subtype="epistle" n="9" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>θ′. To Croesus.</head>
+<p>The poets among the Greeks, distributing the world by word, assigned to the brothers, the children of Cronus, the domain of the heaven to one, of the sea to another, and of the gloom to a third. This is a Greek invention; for knowing no fellowship of property, they attributed their own evil to the gods; yet even these left the earth common to all. Let us consider where this notion leads. They wished all the gods to have honors among men and all to be givers of good things and averters of evil; but the earth was anciently a common possession of the gods and a common possession of men, and over time they committed lawlessness, naming as private the precincts of the gods which were common to all, and the gods in return for these gave back fitting gifts: strife and pleasure and small-mindedness to men. From these being mixed and separated, all things became evil for all mortals: unplowed lands, seeds, mines, wars; for having brought in fruits many times over, they carry away small ones, and diversifying arts they have found short-lived sustenance, and grazing the diverse colors of the earth they have made a marvel, and those who first found this little thing lead the most blessed life. And they do not realize that they deceive themselves in the manner of children; for having valued nothing by toil, they later marvel at the toil itself. I heard from most men that this is the evil that flowed to you. From this come the other things; for neither great wealth nor fields bought wisdom. For they say that the body which is filled by the most of others' things is also filled with diseases, and it commands the swiftest draining for those whom love is to praise. But you have doctors without measure for bodies through pleasures without measure, but you have no soul, nor anything wise; to compare them. When much gold flowed to you, then there flowed together with the gold also the glory of the gold and the envy and the desire of those wishing to take the gold away from you. If indeed you had cleansed yourself of the disease, you would be healthy, speaking and ruling freely; for this is the health of a king, which having possessed within, it is not marvelous if you also possessed the other things; but having seized you incontinent, the disease has branded you a slave instead of a free man.</p>
+<p>But have a good spirit, having taken the image of fire in wood, which puts the burnt things to ashes, but manages the unburnt things. And your own evils of long ago have migrated to those who possess you and your things. Expect that the troubles of those will come second. But listen to the story of my sight. A great stream flows through the land of the Scythians, that which they call the Ister. In this, ships laden with cargo, having wrapped them in light materials since they were unable to provide enough, set sail fully loaded. Robbers, therefore, having perceived the misfortune of those and sailing with an empty ship, attacked the cargo without restraint, and they carried away the portable things of the ship, and they carried away the suffering as well without noticing. For the one, having been emptied, was relieved and was a ship, but the other, having taken on the cargo of that one, quickly went to the bottom by the snatching of others' property. This is what the one who possesses it can always carry. The Scythians stood outside of all these things. We all possess the whole land. Whatever they give willingly we take; whatever they hide, we allow them to rejoice in. Saving livestock from wild beasts, we receive milk and cheese in return. We have weapons not against others, but for ourselves if there be need. And there has never been need; for the same are the combatants and the prizes lie before those who shall come. But not many will welcome the prize. The same things Solon, a man of Athens, also counseled to you, commanding to watch the end, not the present departure, but saying to prefer from where you will end well. And he did not speak in the opposite way; for he was not a Scythian. You, if it is dear to you, carry my counsel also to Cyrus and to all tyrants; for it is more beneficial; he lives for those in power among the perished.</p>
+</div>
+<div type="textpart" subtype="epistle" n="10" xml:base="urn:cts:greekLit:tlg0037.tlg001.kit-eng1">
+<head>15. To Croesus.</head>
+<p>I have arrived among the Greeks, King of the Lydians, to be taught the customs and the practices of these people. For I have no need of gold, but it is necessary for me to return to the Scythians as a better man. Therefore I have come to Sardis, intending to become great in your estimation.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

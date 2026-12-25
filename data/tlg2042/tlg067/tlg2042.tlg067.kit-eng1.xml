@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>23 works (development)</title>
+<author>Origen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2042.tlg067.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 382,993 source words in 1,661 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="382993"/><measure type="passages" quantity="1661"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Origenis Opera Omnia</title>
+       <editor>Charles de La Rue</editor>
+       <editor>Charles Vincent de La Rue</editor>
+       <author ref="urn:cts:greekLit:tlg2042">Origen</author>
+       <imprint>
+        <publisher>J. P. Migne</publisher>
+        <pubPlace>Paris</pubPlace>
+        <date>1857</date>
+       </imprint>
+       <biblScope unit="volume">7</biblScope>
+      </monogr>
+        <series>
+          <title level="s" xml:lang="lat">Patrologiae cursus completus (series
+          Graeca)</title>
+         <biblScope unit="volume">17</biblScope>
+        </series>
+      <ref target="https://archive.org/details/patrologiae_cursus_completus_gr_vol_017/page/n15/mode/2up">The Internet Archive</ref>
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2042.tlg067.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2042.tlg067.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 d974fddb4b5f2db47b1ce9f13e930821ae1e8877aa0201dc884000aa091166d9, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern n="verse" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+    <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dee6e2f85de2fb6f, chunks f2a4ac34bdaa379d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1">
+<div n="urn:cts:greekLit:tlg2042.tlg067.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1">
+<div type="textpart" subtype="verse" n="25" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1:15">
+<head>SELECTIONS OF ORIGEN ON THE EXODUS.</head>
+<head>CHAP. 15.</head>
+<p>Verse 25. "There God set for him statutes and judgments, and there he tested him."</p>
+<p>God tests for the sake of benefit. For he is not the tester of evils. But for this reason he tests, so that if they obey him, they may obtain good things, and be delivered from evils.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1">
+<div type="textpart" subtype="verse" n="4" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1:20">
+<head>CHAP. 20.</head>
+<p>Verse 4. "You shall not make for yourself an idol." One thing is an idol, and another thing a likeness. For it is a likeness if you make a likeness of a fish or a four-footed animal, or of a beast, whether through craftsmanship or through painting; but an idol is whatever the soul produces by imprinting from non-existent prototypes; for example, some animal mixed from a human and a horse.</p>
+<p>Verse 4 "Whatever is in the heaven above, and whatever is on the earth below, and whatever is in the waters below the earth. You shall not bow down to them, nor shall you serve them."</p>
+<p>To bow down is one thing, and to serve is another. For he who serves these with his whole soul does not only bow down, but also serves; but he who acts hypocritically, and does so because of the customs, does not serve, but he bows down. And you will find such people in the Numbers, those who are pleasing to women, and who bow down to idols.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1">
+<div type="textpart" subtype="verse" n="30" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1:28">
+<head>CHAPTER 88.</head>
+<p>Verse 30. Since it is fitting for the high priest, both before and behind, as if with a shield, to carry around a prophylactic care, lest some contrary intention of the spirits of wickedness should gnaw away the rational [part], and disturb the proven [part] of the judgments, and cause the manifestation and the truth to depart by the mixing of evil.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1">
+<div type="textpart" subtype="verse" n="1" xml:base="urn:cts:greekLit:tlg2042.tlg067.kit-eng1:31">
+<head>CHAPTER 81.</head>
+<p>Verse 1. "And the Lord spoke to Moses." For forty whole days to give the law, the all-wise God held Moses, although he was powerfully able to give the Law in three days. But this was so that the time of the absence of Moses might expose that which was hidden of impiety in the depth of the heart of the Jews.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

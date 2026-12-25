@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Epiphanius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2021.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 232,533 source words in 882 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="232533"/><measure type="passages" quantity="882"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+<biblStruct>
+<monogr>
+<title>Epiphanius</title>
+  <title type="sub" xml:lang="deu">Bände 1‑3</title>
+<editor>Karl Holl
+</editor>
+<author ref="urn:cts:greekLit:tlg2021">Epiphanius</author>
+<imprint>
+<publisher>J. C. Hinrichs'sche Buchhandlung</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date from="1915" to="1933">1915-1933</date>
+</imprint>
+  <biblScope unit="volume" from="1" to="3">1-3</biblScope>
+</monogr>
+  <series>
+    <title>Die griechischen christlichen Schriftsteller</title>
+    <biblScope unit="volume">25, 31, 37</biblScope>
+  </series>
+  <ref target="Internet Archive">https://archive.org/details/diegriechischenc25kirc</ref><note>Volume 1</note>
+  <ref target="Internet Archive">https://archive.org/details/epiphanius02epip/</ref><note>Volume 2</note>
+</biblStruct>  
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2021.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2021.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 abd9ca6ff3649b08a2929ff82888a28fca0e877c49e30cc04faf36086e918a81, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+        <cRefPattern n="haeresis" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units dc16a034f082cbe3, chunks 624951923003f95b, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg2021.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="haeresis" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:1">
+<p>These things are contained also in the third volume of the first book, in which there are thirteen heresies;</p>
+<p>These things are contained in the first volume of the first book of the refutation against the twenty heresies, &lt;in which there are heresies k&gt;</p>
+<p>First, indeed, are the mothers and prototypes of all the heresies, from which mothers the others were born, and these first ones are four:</p>
+<p>&lt;a.&gt; First is Barbarism, which in itself lasted from the days of Adam over ten generations until Noah.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:1">
+<p>And it is called Barbarism because the men of that time had neither a leader nor one harmony, but rather each one walked by himself and became a law to himself according to the preference of his own will.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:2">
+<p>&lt;b.&gt; Second is Scythism, from the days of Noah and thereafter until the building of the tower and Babylon, and after the time of the tower for a few years, that is, until Phalec and Ragau;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:2">
+<p>who, having migrated to the climate of Europe, were assigned to the region of Scythia and to their nations from the age of Terah and beyond, from whom the Thracians have come.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>&lt;g.&gt; Third is Hellenism, beginning from the times of Shem because of idolatry, and as each one then walked according to some superstition for the sake of being more political and for the sake of customs and institutions.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>However, when idols began to be set up, they were deifying the races of men who then lived, delineating the beginning through colors and depicting those who had been honored among them of old, whether tyrants or sorcerers or some who had done something in life deemed worthy of memory, either through strength or robustness of bodies;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>then from the times of Terah the father of Abraham and having introduced the error of idolatry through statues, having honored their own forefathers through likenesses and having fashioned those who had died before them first from the science of pottery, then having imitated through each art—builders having carved stone, and silversmiths and goldsmiths having fashioned through their own material, and likewise carpenters and those following;</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>Egyptians and Babylonians and Phrygians and Phoenicians together have been the first introducers of this religion, both of statue-making and of mysteries, from which most things were transferred to the Greeks from the age of Cecrops and onward, and later and much later those concerning Cronus and Rhea,</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>Zeus and Apollo and the gods following.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>Greeks have been called from a certain man named Hellas among those who dwelt in Hellas and giving the name to the land, as others say from the olive tree that sprouted in Athens.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>Ionians have been the leaders of these, as is the accuracy, from Iowan, one man among those who built the tower when the tongues of men were divided, for which reason also all Meropes are called because of the divided voice.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>later however Hellenism became divided into sects at a lower time, I say Pythagorean and Stoic and Platonic and Epicurean and the remaining.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:3">
+<p>but a character of piety was present together with the law according to nature, governing itself from these Mnones, distinguishing itself from the beginning of the world until now, happening to be in the middle of Barbarism and Scythianism and Hellenism, just as it was joined to the piety of Abraham.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="4" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:4">
+<p>&lt;δ.&gt; And later Judaism, having taken the character from the times of Abraham through circumcision and in Moses, seventh from Abraham, having been expanded through the law given by God through him, and from Judah, the fourth son of Jacob who was called Israel, through David the first to reign from his tribe of Judah, having been allotted the complete name of Judaism.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:4">
+<p>for clearly concerning these four sects the apostle spoke rebuking "for in Christ Jesus there is neither barbarian, nor Scythian, neither Greek nor Jew, but a new creation."</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="5" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:5">
+<head>Differences of the Greeks;</head>
+<p>&lt;εݲ.&gt; Whether they be Pythagoreans or Peripatetics; the monad and providence and the forbidding to sacrifice to the so-called gods Pythagoras dogmatized, and not to partake of living things, and to be temperate regarding wine.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:5">
+<p>And he distinguished at the same time those things from the moon and above as immortal, and those below as mortal; and he taught the transmigrations of souls from bodies into bodies even unto animals and pigs, and at the same time to practice silence for a period of five years. And the last one he named himself a god.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="6" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:6">
+<p>ݲ. Platonists [dogmatized] god and matter and form, and that the world is created and corruptible, but the soul unborn and immortal and divine; and that there are three parts of it, the logical, the spirited, and the appetitive;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:6">
+<p>and that women should become common to all and that no one should have a private wife, but that those wishing should be with those willing; and likewise the transmigration of souls into differences of bodies even unto pigs, and together they dogmatized many gods from the one.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="7" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:7">
+<p>ζݲ. Stoics, dogmatizing the whole as body and considering this sensible world to be god, and some declared that it has its nature from the essence of fire.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:7">
+<p>And they define god as mind and as the soul of the whole of existing being, heaven and earth; and his body is the whole, as I said, and the luminaries are the eyes. That the flesh of all is destroyed and the soul of all is transmuted from body to body.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="8" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:8">
+<p>ηݲ. Epicureans posited atoms and indivisible bodies, and homogeneous and infinite things to be the beginning of all, and they dogmatized pleasure to be the end of happiness, and that neither god nor providence governs things.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="9" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:9">
+<p>θݲ. Samaritanism and the Samaritans from it, which is from Judaism, before indeed the heresies came to be among the Greeks and before their dogmas were composed, but after the religion of the Greeks was, having taken the pretext in the midst of Judaism from the times of Nebuchadnezzar and the captivity of the Jews;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:9">
+<p>And being resident aliens from the Assyrians into Judea and having received the Pentateuch of Moses alone, the king having sent it to them from Babylon through a priest called Ezra,</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:9">
+<p>having all things equal to the Jews, except for the abhorring of the nations and not touching any of them, and except for the denying of the resurrection of the dead and the other prophecies after Moses.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="10" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:10">
+<p>There are four nations of Samaritans:</p>
+<p>1. Gorithenoi, who keep the feasts at other times than the Sebouaios.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="11" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:11">
+<p>11. Sebouaios, differing from the Gorithenoi for the same reason concerning the feasts.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="12" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:12">
+<p>12. Essenoi, opposing neither of them, but feasting indifferently with those they happen to be with.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="13" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:13">
+<p>13. Dositheoi, living according to the same customs as the Samaritans, both in circumcision and the sabbath and the others, and using the Pentateuch, but observing more strictly than the others the abstaining from living beings and living more continuously in fasts.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:13">
+<p>And some of them practice virginity, while others exercise self-control. And they believe in the resurrection of the dead, which is strange to the Samaritans.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="14" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:14">
+<head>Seven sects of the Jews;</head>
+<p>14. Scribes, who were indeed legalists and secondaries of the traditions from their elders, observing customs through an excessive voluntary piety which they had not learned through the law, but had devised for themselves as venerations of the righteousness of the legislation.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="15" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:15">
+<p>15. Pharisees, interpreted as those set apart, who live in the utmost manner and are ostensibly more tested than the others; with whom there is also the resurrection of the dead as also with the Scribes, and the matter concerning angels and the holy spirit, that it exists, an agreement, a different way of life, self-control until a time and virginity, and fasting twice on the sabbath, purifications by hot water of plates and cups, as also with the Scribes,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:15">
+<p>tithes and first-fruits and a complete prayer and voluntary pious forms of dress because of the ampechone and the dalmatics, that is, short coats, and the widening of the phylacteries, that is, the signs of purple, and tassels and fringes upon the wings of the ampechone, which these happened to be signs of their self-control until a time; who also admitted origin and fate.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="16" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:16">
+<p>16. Sadducees, interpreted as most righteous, who were indeed of Samaritan descent but also of a priest named Sadduc, denying the resurrection of the dead and not accepting either angel or spirit, but in all other things being Jews.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="17" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:17">
+<p>17. Daily-baptizers; these were in every way Jews, but they claimed that no one attains eternal life unless he baptizes himself according to each day.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="18" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:18">
+<p>18. Ossenoi, who are interpreted as the most humble. And these were performing all things according to the law, and they also used other scriptures after the law, but they rejected the majority of the later prophets.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="19" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:19">
+<p>19. Nazaraioi, interpreted as those who leave behind, who forbid all eating of flesh, not partaking at all of living beings, and believing and having used the holy names of patriarchs in the Pentateuch down to Moses and Joshua the son of Nun,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:19">
+<p>and I say Abraham and Isaac and Jacob and those above them and also Moses and Aaron and Joshua. But they dogmatize that the scriptures of the Pentateuch are not of Moses, and they maintain that there are others besides them.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="20" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:20">
+<p>20. Herodians, who were Jews in every respect, but expected Herod to be the Christ, and to him they attributed the mark and name of the Christ.</p>
+<p>This is the first volume, containing [treatises] according to all these twenty heresies; and in it also is the thesis concerning the indwelling of Christ and the confession of the truth.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="21" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:21">
+<p>These things are present also in this second volume of the first book, in which there are thirteen heresies as follows:</p>
+<p>21. Simonians, those from Simon the magician who was in the time of Peter the apostle, from the village of Gitton in Samaria. This man originated from the Samaritans, but assumed the name of Christ only.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:21">
+<p>And he taught obscenity, [claiming] that the mixing of polluting women is indifferent; and he rejects the resurrection of bodies and says that the world is not of God.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:21">
+<p>But an image of himself as God and of the harlot with him, named Helen, as a type of Athena, he handed over to his own disciples for worship. And he called himself to the Samaritans the Father, and to the Jews the Christ.</p>
+<p>22.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="22" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:22">
+<p>Menandrians, those who began from this Simon through a certain Menander, but differ from the Simonians in some respects; who said that the world was generated from angels.</p>
+<p>23.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="23" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:23">
+<p>Saturnilians, those who in Syria practice the obscenity of the Simonians, and who preach other things besides the Simonians for greater astonishment, having had their beginning from Saturnilus,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:23">
+<p>who himself also, according to Menander, claimed that the world was generated by angels, only seven of them, according to the opinion of the Father above.</p>
+<p>24.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="24" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:24">
+<p>Basilidians, practitioners of the same obscenity, from Basilides who was at the same time a disciple of Saturnilus, the Simonians, and the Menandrians, thinking similar things, but differing in some respects.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:24">
+<p>And he says that there are three hundred sixty-five heavens and assigns to these angelic names. Therefore also [he says] that the year is of so many days, and that the name Abraxas is of the same number and is 365. And he says that this is the holy name.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="25" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:25">
+<p>202. The Nicolaïtes from Nicolas, who was appointed by the apostles over the widows, who through zeal for his own wife taught his disciples to perform obscenity together with others,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:25">
+<p>and having introduced [the practice] concerning the Caulacau and Prounicus and other barbaric crimes.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="26" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:26">
+<p>205. Gnostics, having received the same heresies, but working out obscenity more intensely than all of them, called in Egypt Stratiotikoi and Phibionitai, and in the upper regions Secundianoi, in other regions Socratitai, and by others Zacchaioi;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:26">
+<p>others say they are Coddianoi, and others call them Borboritai. These [worship] the Barbelo, also called Barbero.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="27" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:27">
+<p>205. Carpocratians, from a certain Carpocrates who was in Asia, who taught to perform every obscenity and every practice of sin. And if one does not pass through all things, he says, and fulfill the will of all demons and angels, he is not able to transcend into the highest heaven nor to pass by the principalities and the authorities.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:27">
+<p>And he used to say that Jesus had taken a rational soul, and that he proclaims here as one knowing the things above, and that if anyone should do things similar to Jesus, he would be according to him.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:27">
+<p>But he forbids the law along with the resurrection of the dead, as the heresies from Simon onwards.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:27">
+<p>Marcellina in Rome became a follower of this man. Having made images in secret of Jesus and Paul and Homer and Pythagoras, she offered incense and prayed to these.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="28" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:28">
+<p>208. Cerinthians, who are also Merinthians. These are from Cerinthus and Merinthus, certain Jews avoiding circumcision, saying that the world was generated by angels and that Jesus is called Christ according to progress.</p>
+<p>209.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="29" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:29">
+<p>Nazarenes, confessing Jesus the son of Mary as Christ, but conducting themselves in everything according to the law.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="30" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:30">
+<p>30. Ebionites, similar to the aforementioned Cerinthians and Nazarenes, to whom was joined in some respect the heresy of the Sampsaites and Elkesaites,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:30">
+<p>who say that Christ was created in heaven and the holy spirit, and that Christ dwelt first in Adam and at times departed from Adam and again entered him; for they say that he accomplished this in his incarnate presence.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:30">
+<p>And being Jews they have used gospels, they abhor the eating of flesh, they have water instead of God, and that Christ was clothed as a man in the incarnate presence, as I said.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:30">
+<p>and they are continuously baptized in the waters of summer and winter, for a supposed purification just as the Samaritans.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="31" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:31">
+<p>31. Valentinians, who forbid the resurrection of the flesh, and reject the old covenant and prophets, reading them indeed but accepting those things which can be interpreted by trope in accordance with their heresy, while introducing other mythologies,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:31">
+<p>saying there are thirty aeons by name of male-females, together having been born from the father of all, whom they consider both as gods and as aeons.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:31">
+<p>and that Christ suspended a body from heaven and as through a pipe penetrated Mary.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="32" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:32">
+<p>32. Secundians, to whom Epiphanes and Isidore are joined, having used the same syzygies, having thought things similar to Valentinus, but relating other things somewhat differently from him.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:32">
+<p>and they add the teaching of obscenity; and these also forbid the flesh.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="33" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:33">
+<p>33. Ptolemaists, being themselves disciples of Valentinus, to whom Flora is joined. They say the same things concerning the syzygies as Valentinus and the Secundians; but in some respects these also differ.</p>
+<p>This is the summary of the second volume of the first book of the thirteen heresies.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="34" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:34">
+<p>34. Marcossians. A certain Marcus became a fellow-student of Colrubas, himself introducing two principles. He denies the resurrection of the dead, and having changed certain fantasies from a spell into a cyan color and purple, he initiates women who have been cut.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:34">
+<p>And he himself wishes to consider all things concerning the twenty-four elements similarly to Valentinus.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="35" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:35">
+<p>35. Colrubasians. And this Colrubas likewise relating the same things, but in some respects differing from the other heresies, I say that toward those concerning Marcus and Valentinus, he taught the emanations and ogdoads differently.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="36" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:36">
+<p>36. Heracleonites are also carried by the mythology of the ogdoads, but differently from Marcus and Ptolemaeus and Valentinus and the others.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:36">
+<p>But also at the end, those who die among them are delivered similarly to Marcus through oil, spikenard, and water, uttering certain invocations in Hebrew words upon the head of the one supposedly being delivered.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="37" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:37">
+<p>37. Ophites, those who glorify the serpent and consider this one to be Christ, having by nature this creeping serpent in a certain casket.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="38" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:38">
+<p>38. Cainites likewise, while rejecting both the law and the one who spoke in the law, and denying the resurrection of the flesh, glorify Cain, saying that he is of the stronger power.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:38">
+<p>At the same time they also deify Judas, and together those concerning Core and Dathan and Abiram, but also the Sodomites.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="39" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:39">
+<p>39. Sethians. These again glorify Seth, claiming that he is from the upper Mother, who, having repented that she had previously brought forth those concerning Cain, then came together after Cain had been cast out and Abel had been killed with the upper Father and made Seth as pure seed; from whom henceforth the whole race of men was descended.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:39">
+<p>And they also have dogmatized beginnings and powers and as many things as the others dogmatize.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="40" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:40">
+<p>40. Archontics. These again bring the all into many rulers and say that the things that came to be were born from these; and they are also obsessed by a certain obscenity.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:40">
+<p>And they reject the resurrection of the flesh and slander the old covenant. Moreover, they make use of both the old and new covenant, contriving every word according to their own mind.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="41" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:41">
+<p>41. Kerdonians, those from Kerdon who received the share of error from Heracleon, having added to the deceit; who, having migrated from Syria to Rome, set forth his preaching in the times of Hyginus the bishop.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:41">
+<p>And this man preaches two beginnings opposite to one another, and that Christ is not begotten; likewise he rejects the resurrection of the dead and the old covenant.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="42" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:42">
+<p>42. Marcionites. Marcion, originating from Pontus, was the son of a bishop, but having corrupted a virgin he fled because he was being driven out from the church by his own father,</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:42">
+<p>and having gone up to Rome and requested repentance from those according to that time * and not succeeding, having been provoked against the faith he dogmatized, having introduced three beginnings, a good and a just and a wicked one, and that the new covenant is alien to the old and to the one who spoke in it.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:42">
+<p>He rejects the resurrection of the flesh; he gives baptism not only once, but also twice and thrice after one has fallen away; and for the dead catechumens others are baptized among them. And shamelessly he also permits himself supposedly to give a bath to women.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="43" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:43">
+<p>43. Lucianites. A certain ancient Lucian, not the one who came to be now in the times of Constantine, dogmatized everything according to Marcion, and other things besides Marcion he himself supposedly dogmatizes more excessively.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="44" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:44">
+<p>44. Apellians. And this Apelles also, like Marcion and Lucian, defames the whole creation and the one who created.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:44">
+<p>But not like these he introduced three beginnings, but rather one beginning and one god, being uppermost and unnameable, and that the one alone has created another. And this one who came to be, having been found evil, made the world in his own wickedness.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="45" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:45">
+<p>45. Seucherians. A certain Seucheros, having followed Apelles, rejects wine and the vine, mythologizing that they came to be from the dragon-shaped Satan and the earth, having come together with one another.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:45">
+<p>And he avoids the woman, claiming that she is of a left-hand power. He also introduces certain names of rulers and certain apocryphal books. 3 D217 Like the others, he denies the resurrection of the flesh and the old covenant.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="46" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:46">
+<p>46. Tatianites. This one was a companion of Justin the martyr, the holy one, who was also a philosopher. But after the end of Justin the martyr and philosopher, he was corrupted by the dogmas of Marcion, having been discipled by the same [man], and he dogmatized the same things as him and added others besides him. It was said that he originated from Mesopotamia.</p>
+<p>These are the chapters of the first book of the three volumes according to the forty-six heresies.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="47" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<p>These things are present also in this first volume of the second book, being fourth according to the sequence of the number of the volumes from the beginning, in which there are 17 heresies:</p>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:47">
+<p>47. Encratites, those who happen to be fragments of Tatian, rejecting marriage, claiming that this is of Satan, and forbidding all eating of animals.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="48" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:48">
+<p>48. According to the Phrygians, who are also Montanists and Tascodrugites, who accept the old and new covenant, but introduce other prophets after the prophets, honoring a certain Montanus and Prisca.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="49" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:49">
+<p>49. Pepouzianites, who are also Quintillianites, to whom the Artotyrites are joined; they are indeed from those according to the Phrygians, but dogmatize different things besides them, deifying a certain city Pepouza, deserted in the midst of Galatia and Cappadocia and Phrygia (and there is also another Pepouza), and granting to women both the ruling and the priesthood.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:49">
+<p>They are initiated by piercing a certain child, mythologizing that Pepouza has been revealed in a female form.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:49">
+<p>And they have become like those who are as if [abstaining].</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="50" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:50">
+<p>50. Tesserdecadites, those who perform the Passover on one day of the year, on whatever day the fourteenth of the moon may fall, whether on a sabbath or on a Sunday, fasting on that day and at the same time keeping vigil.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="51" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:51">
+<p>51. The Alogoi, so called by us, those who reject the gospel of John and the Word in it who is always God from above from the Father, not accepting indeed the gospel according to John itself nor his Apocalypse. |</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="52" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:52">
+<p>52. Adamianoi, and according to some called Adamizontes, having as their dogma [that] the lame or also women [are excluded].</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:52">
+<p>For they are naked men as from the womb and do not accept prayers nor any marriage, considering their church to be paradise.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="53" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:53">
+<p>53. Sampsaioi, who are also Elkesaites, still inhabiting Arabia, a land situated beyond the Dead Sea;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:53">
+<p>those of whose race were Marthou and Marthana, two women worshipped by the heresy as goddesses, having all things similarly to the Ebionites.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="54" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:54">
+<p>54. Theodotianoi, those from Theodotus the scythian who is from Byzantium. This man had become foremost in Greek education, but while being with others in the days of the persecution then occurring, he alone falling away and those others having borne witness, having devised to say that Christ is a mere man because of being reproached, so that he might not become guilty of having denied God, thus he taught.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="55" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:55">
+<p>55. Melchisedekianoi, those who venerate Melchizedek, claiming him to be a certain power and not a mere man and having dared both to refer all things to his name and to say so.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="56" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:56">
+<p>56. Bardesianists. This Bardesianes originated from Mesopotamia, first being truly believing and excelling in wisdom, but having deviated from the truth he dogmatized similarly to Valentinus, without a few small things concerning which he differs from Valentinus.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="57" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:57">
+<p>57. Noetianoi. This Noetus was from Smyrna of Asia. Having been influenced for a short time together with certain others, he taught Christ to be the son of the father, saying that the same is father and son and holy spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:57">
+<p>And he said himself to be Moses and he said his brother to be Aaron.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="58" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:58">
+<p>58. Valesians. These, as we have mentioned, [those] inhabiting Bakath, a village of Philadelphia in Arabia, those who castrate those who happen to be near | and those who are guests with them; and the majority of them also are eunuchs having been cut off.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:58">
+<p>And they teach certain other things, being full of heresy, abolishing the things of the law and of the prophets and introducing certain other obscenities.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="59" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:59">
+<p>59. Pure ones, those who were corrupted together with Nauatus the Roman, and completely casting out those who are twice-married and not accepting repentance.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="60" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:60">
+<p>60. Angelics. These have completely perished; but they were boasting that they have an angelic order, either because they have been called angels.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="61" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:61">
+<p>61. Apostolics, who are also Apotactics, and they themselves inhabiting around Pisidia, accepting only Apotactics, and praying according to themselves. And they resemble the Encratites, but they think other things among themselves.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="62" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:62">
+<p>62. Sabellians, those believing similar things to the Noetians, except that they say that the father has not suffered.</p>
+</div>
+</div>
+<div type="textpart" subtype="haeresis" n="63" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg2021.tlg003.kit-eng1:63">
+<p>63. Origenians, of a certain Origen. And these are practitioners of obscenity, making things unspeakable and delivering their own bodies to corruption.</p>
+<p>64. Other Origenians, of Origen and of Adamantius the compiler, those casting out the resurrection of the dead, and introducing Christ and the holy spirit as creatures, and allegorizing paradise and the heavens and all the holy things, and raving that the kingdom of Christ will come to an end.</p>
+<p>These again are the heresies of the second book, of the first volume, eighty-four.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

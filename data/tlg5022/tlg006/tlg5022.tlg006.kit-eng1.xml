@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>6 works (development)</title>
+<author>Scholia in Euclidem</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5022.tlg006.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 29,166 source words in 123 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="29166"/><measure type="passages" quantity="123"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Euclidis Opera Omnia</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Henricus Menge</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg5022" xml:lang="lat">Scholia in Euclidem</author>
+                            <imprint>
+                                <publisher>Leipzig</publisher>
+                                <pubPlace>Teubner</pubPlace>
+                                <date>1916</date>
+                            </imprint>
+                            <biblScope unit="volume">8</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/euclidisoperaomn08eucluoft#page/134/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5022.tlg006.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5022.tlg006.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b640bde9f7b34df4d99daca3bfe7bf4b500d54d40098db5611bbbecc73c88ba1, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 95af334d318704b2, chunks f2742c23a2f4ef76, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div n="urn:cts:greekLit:tlg5022.tlg006.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="pr" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>At the beginning: Only three things are sought in this composition: that the whole is a sphere, that the similar is spheroidal, that the earth has the ratio of a center.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Having the same intervals p. for example, the chance interval of Orion from the belt until his feet is always the same.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>These are p. those which neither rise, clearly, nor set.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>R. these as toward the stars at the visible pole.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>All these were demonstrated by Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>In the alternating sections this was demonstrated in the 19th theorem of the second book of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>On the oblique circles p. clearly that of the Milky Way and that of the zodiac.</p>
+<p>΄. Concerning the Milky Way and the zodiac.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Being taken p. being seen.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Always being carried on equal semicircles through the whole stars, this he says concerning those seen in the zodiac and in the circle of the Milky Way, that, if the cosmos were not spherical, but a cone or a cylinder, the appearing section of the zodiacal circle or of the Milky Way would not always appear as a semicircle, but sometimes greater than a semicircle, sometimes less, and moreover a section of another and another circle, and these would not even be circles, but most skewed.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Not according to the base p. clearly not parallel.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Not parallel according to the base.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Of such a shape p. of a cone or a cylinder.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Unequal sections p. those according to length compared to those according to width.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>For indeed p. because it is impossible for the cosmos not to be spheroidal.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>In the same time p. because of the 2nd of Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Each of the cutting [lines] p. because of the 12th of the 1st of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>If indeed in a sphere p. because of the 12th of Autolycus. From this it is evident that those things previously defined regarding the 12th will appear useless, if they remain thus; if a circle remaining in a sphere cuts a greatest circle of those in the sphere in half, then the remaining one will also be greatest. Since however Autolycus is unable to see the greatest, for this reason he defines it as a priority, saying: if a circle remaining in a sphere always cuts in half some circle being carried among the circles in the sphere, and the other of them is neither perpendicular to the axis nor through the poles of the sphere, each of them will be greatest.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>Because of the 12th of Autolycus, if it is written: and the other of them is neither perpendicular to the axis nor through the poles, but it is written neither.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>What is the change of the circumference or of the hemisphere?</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:pr">
+<p>R. that is, then some circumference passes through, changing the visible hemisphere by transferring the motion from the visible hemisphere to the invisible, when—the unmarked point being the preceding one, and let AB be the circumference pointing toward the east—the following B has risen and, having become toward the west, having hidden the leading point A, it hides also the following B.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:1">
+<p>It is straight p. because of the limit of the Optics</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:1">
+<p>Having been moved p., how, with the dioptra and the zodiac having been moved, will Leo be seen? And indeed, from whichever circumference Cancer rises, from that one also Leo rises, so that the dioptra will not be moved because Leo also rises from the beginning of the rising of Cancer. It must be known, therefore, that rising here does not speak of the whole ascent of the sign above the horizon, but of that of the beginning and of it alone, since setting is not the whole descent of Leo under the horizon, but the setting of the preceding point. Since, therefore, even if the signs make their ascent from the same circumference of the horizon, Cancer, namely, and Leo make the beginnings of their rising from different and different points. For where the beginning of Leo first rises, from there the end of Cancer is visible; and where again the end of Leo, being brought up, is shown, from there again first the beginning of the sign of Cancer rises. For this reason Euclid says that the dioptra is to be moved, with the beginnings of the signs of Cancer and Leo rising from different and different points, which beginnings he wishes the observer also to behold. This also applies to the settings of the signs. For even at the same and one place of a segment of the horizon, when Leo and Cancer set, the signs hide their beginnings and their ends from different and different points. For where the beginning of Leo sets, there the end of Cancer is; and where the end of Leo is, there is the beginning of Cancer.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:1">
+<p>"Rising p., making the beginning of the rising.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:1">
+<p>"Setting p., making the beginning of the setting.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Ad fig. The pole of the horizon in this diagram is between the summer tropic and the always-visible circle according to point ε.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>R. one revolution of the world is for the motion to reach from the same point to the same point.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>The poles of the sphere are called those parts in which its axis turns; and the pole of a circle is called a certain point on the surface of the sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>When the tropics are midheaven, that is, when they are on the meridian.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Which is from the right sphere until the zenith.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Therefore, at our habitation, the zodiac is never perpendicular to the horizon.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Between p. either the summer tropic or the greatest of the always-visible or the arctic ones.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>It has been demonstrated p. in the 10th theorem of Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>From the 10th of the [work] concerning the moving sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>A meridian circle through the poles of the sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>The KL p. the zodiac.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Therefore it is equal p. because of the 9th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>From the 9th in the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>It is present on the P p. because of the 2nd of Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>From the 2nd of the [work] concerning the moving sphere.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>The XTHOP therefore p. because of the 5th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>For the meridian is always perpendicular to the horizon. For since in a sphere two circles, the horizon and the arctic, touch one another, and since the meridian is through the poles of the arctic, it will therefore also be through the poles of the horizon because of the 5th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>It will be perpendicular p. because of the 15th of the 1st of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>From the 1st of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>TH B P p. the zodiac.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>the XTHOP p. the meridian.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>the KL circle p. the zodiac.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>AO circle p. either the meridian.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>R. so that you have also the second proposition demonstrated; for the zodiac was shown to be perpendicular to the meridian and from the position.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>R. now he demonstrates the propositions after the second, and first this, that the zodiac will never be perpendicular to the horizon when the pole is between the summer tropic and the greatest always-visible, and successively the others.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>the northern pole of the horizon is on the summer tropic according to point M.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>He cuts it through the poles p. through the 13th of the 1st of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Which is impossible p. for the zodiac touches the tropic, but it does not cut it.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>For it always touches.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>in the pole of the horizon between the tropics. It is according to point Theta.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>They will touch indeed p. through the 7th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>And it cuts it in half p. through the 15th of the 1st of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>The KS is similar p. through the 13th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:2">
+<p>Again, since p. for since the KM was shown to be similar to the LN, from which the K S is similar to the L, then the remaining SM is similar to the remaining TN. Through the same things also the MP is similar to the NR, if we draw the zodiac in the same way.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:3">
+<head>Ad prop. III.</head>
+<p>The K Theta Gamma therefore p. through the 1st of Autolycus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:4">
+<p>For example, as on the zodiac it was possible and also on another.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:4">
+<p>Similar therefore p. through the 13th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:4">
+<p>Remaining therefore p. since every circle is similar to every circle.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:4">
+<p>I say that p. or even thus; I say, that the former is able [to set] before the Z. For since the K Theta is greater than or similar to the M Lambda, of which the K Zeta is similar to the M Nu, the remaining Theta Zeta is therefore greater than or similar to the Nu Lambda. The N therefore is able [to set] before the Z; but also the H [sets] before the N, therefore the H will set much before the Z.</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:4">
+<p>Similar therefore p. through the 13th of the 2nd of the Spherics.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>According to syzygy p. that is, when one sets, the other rises, and when this sets, the other rises.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>To rise and set according to syzygy is said of those stars which, being opposite across a diameter, traverse equal circumferences in an equal time, and one proceeds from east to west, and the other from west to east.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>The E B is therefore equal p. for if we join the A B, E Z, they will be equal to two others, as from the center and the angles are equal by vertex; the base therefore from the E to the B is equal to the base from the A to the Z, so that also the circumference E B is equal to the A Z circumference.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>But the EB p. for since two parallel planes, the EZ and BG, are cut by some plane, the ATHBG, their common sections are parallel; therefore the line from the E to the Z is parallel to the line from the B to the G. If therefore we join as the EG and the BZ, the alternate angles under EGB and GEZ will be equal to one another, so that also the circumference EB is equal to the GZ. For in equal circles the angles have the same ratio to the circumferences on which they have been placed, whether they have been placed with respect to the circles or with respect to the circumferences.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>Equal therefore p. because of the 17th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>Equal therefore p. because of the 19th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>In equal therefore p. because of the 2nd of Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:5">
+<p>Again, since p. for under the greatest circle of the horizon each of them, being greatest, is cut in half.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>Moving p. moving.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>And at other times p. instead of sometimes being more upright, and sometimes inclined.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>That indeed p. because of the 11th of Autolycus.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>Lemma. For in a sphere let the greatest circle be the BELM; let the AL touch it according to the Δ, and let the TEMH be the parallel circle along which it is carried, I say, that the ED is equal to the DM.</p>
+<p>For let the pole of the TEM be the R, and through the R and the arete let the greatest circle be drawn, the RDG; therefore the RDG will go through the poles of the BELM circle because of the 5th of the 2nd of the Spherics. And since in a sphere two circles, the BEDM and TEMH, cut one another, and since the greatest circle RD has been drawn through their poles, the RDG therefore cuts in half the remaining segments of the circles, so that the ED is equal to the DM.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>And since it is equal p. because of the lemma.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>A semicircle however p. because of the greatest circles cutting one another in half, the zodiacal and the horizon.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:6">
+<p>And it is evident p. because of the 32nd of the 2nd of the Spherics.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:7">
+<p>Lemma. The HK, KN, NG are equal because of the hypothesis. That each of the GH, HB is a fourth part is evident from there. Since the zodiacal and the tropical touch one another, and since through the poles of one and the arete the greatest circle has been drawn, the meridian, it will therefore also go through the poles of the zodiacal. Since then in a sphere two circles, the zodiacal and the equinoctial, cut one another, and since through their poles a greatest circle has been drawn, the meridian, it cuts in half the remaining segments.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:7">
+<p>The ZL, LX, XG p. because of the 7th of the 3rd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:7">
+<p>Therefore equal p. because of the 17th of the 2nd of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:7">
+<p>therefore p. because of the 18th of the 2nd of the Spherics.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:8">
+<p>The predefined things are well [stated].</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:8">
+<p>When p. that is, let the sphere not have a right motion.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:8">
+<p>An error occurred to me in the present place, that the two figures, which the opposite had, are one figure either of the theta and i??.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:9">
+<head>Ad prop. XI.</head>
+<p>And since p. because of the 6th.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:9">
+<p>In which therefore rec. because of the fact that the E point, connecting the 80 and 3 circumferences, being carried by the 80 circumference, is always brought together and the GE circumference joined to the 80, and the Theta and Gamma points are on the horizon.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>The second edition is clearer, which lies after gamma leaves.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>It is erroneous.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>The drawing is erroneous. For where the A lies, the B ought to lie, and where the B, the A; and where the Gamma lies, the Delta ought to lie, and where the Delta, the Gamma. And thus the circle of the zodiac has the position BD. For when the semicircle after Cancer is risen, it ought to lie as the westerns are in the easterns, and thus the drawing becomes secure.</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>Of the BX, DX p. that the BX is equal to the XD, it is shown in the lemma in the 8th theorem [v schol. mr. .</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>Having been written through the greatest circle touching at K, of which also the horizon touches according to the E, so that the semicircle from the 6 is not coincident as toward the K parts with that from the E, as the horizon touches the tropical semicircle, as toward the E, Pi parts.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>R. So that you have it demonstrated, that in a greater time the one toward the conjunction of the tropical either the B K, but in a lesser from this onward either the K L.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>RL p. that the RL is greater than or equal to the Xa, it is evident. For since the Ha is immediately greater than the ai, and the ab than the bX, the Ha will also be greater than the bX; with the ab being common and adjacent, the Hb is greater than the aX, so that the Hb is also greater than or equal to the sX. But the Hb is equal to the RL; for it is between the non-coincident semicircles; therefore the RL is greater than or equal to the aX. But the RL was shown to be smaller than or equal to the HX, so that that which is placed equal to the RL from the point between the a points will fall as the Xe.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>KL circumference p. for this is the Og having descended.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>R. you have also this proposition demonstrated, "that in the shortest times toward the equinox"; for the LX is toward the equinox.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>And since p. having shown those toward the conjunction of one of the tropics, that they are in a greater time, he shows also those toward the other conjunction of the other tropic, that they are in a greater time.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>I say, that p. having said in the last proposition, "that those equidistant from the equinoctial circle are able to set and rise in equal times," and having shown that they set in equal times, he now shows as in another diagram, that they also rise in equal times.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>But PW p. as the equal of equal circles is equal.</p>
+</div>
+<div type="textpart" subtype="section" n="101" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>R. you have also the final proposition demonstrated, "that in equal [time] those equidistant from the equinoctial circle," for the LX and the XM are equidistant from the equinoctial.</p>
+</div>
+<div type="textpart" subtype="section" n="102" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>From an excess. While the same diagram remains, I say that AB sets in equal time to BC. For since GD is greater than or equal to BE, let GZ be equal to BE, and let the circle of the zodiac have the position ZEH. And since AB is equal to BC, the circle AT is equal to the circle GD; therefore AE is also equal to ED. And ZE is also equal to EH, since GB is also equal to BA; therefore also that from H toward A is equal to that from D toward Z; therefore also the circumference AH is equal to the circumference DZ; but AH is equal to EB; and EB is therefore equal to DZ. In the time, therefore, in which B, having started from B and having traversed BE to E, arrives, in this also Z, having started from Z and having traversed ZD to D, will be present; but while B arrives at E, the circumference BA sets; while Z arrives at D, ZE sets, that is, GB; therefore AB sets in equal time to BC.</p>
+</div>
+<div type="textpart" subtype="section" n="103" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:10">
+<p>For BC is the same as EZ; likewise also AB is the same as HE, for the zodiacal circle ABG between H and Z is the same.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="104" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>The second edition is clearer, which lies after three and a half sheets.</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>A clearer edition is found after four and a half sheets.</p>
+</div>
+<div type="textpart" subtype="section" n="106" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>1) An alternation of the visible hemisphere is when, while the preceding point of the circumference is on the east, the following has risen and, having traversed the whole visible hemisphere, has become on the west; that is, so that the circumference of the two points, the leading and the following, has come from the invisible hemisphere into the invisible.</p>
+</div>
+<div type="textpart" subtype="section" n="107" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>107, Of the circle of the zodiacs, of equal circumferences and equidistant from the contiguous tropic whichever one, in which the one sets, the other rises and vice versa.</p>
+<p>let there be in the cosmos the horizon ABG, and let the summer tropic be AB, and the winter tropic be GD, and let the circle of the zodiacs be APRGEΞ, and let PR be equal to ΞH, I say: in which PR sets, ΞH rises.</p>
+<p>For let there be taken a circumference ST equal to and opposite to the circumference PR, and between ΞH and ST let the equinoctial be YXΦ. And since in the time in which PR sets, ST rises; but in which ST rises, in this also HΞ [rises]; for they are equidistant from the equinoctial; and therefore in which PR sets, HΞ rises; for it is indeed evident that AΞ is equal to APR.</p>
+</div>
+<div type="textpart" subtype="section" n="108" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>How ST and HΞ are equidistant from the equinoctial is demonstrated thus: since A is opposite to G across the diameter, and P is equal to T, then the circumference AP is equal to ZT, for when the diameters are joined, it is evident that this is so, as the equal angles move upon equal circumferences. But AP is equal to AΞ because of the scholion of the ξ. And AΞ is therefore equal to TG; since the whole AX is equal to the whole XG, from which AΞ is equal to TG, the remainder ΞX is therefore equal to the remainder XT. Because PR is equal to Ξ from the scholion in the ζ', and PR is situated as equal to ST, HΞ is equal to Σ; therefore the remainder HX is equal to the remainder XS. Thus ST and HΞ are equidistant from the equinoctial.</p>
+</div>
+<div type="textpart" subtype="section" n="109" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>Again, since p. let the reader traverse the proof of the κβ' of the β' of the Spherics, and there he will learn that the poles of all the greatest circles touching the circles of the same circle are upon one circle.</p>
+</div>
+<div type="textpart" subtype="section" n="110" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>R. you have, that equal circumferences do not change in equal times.</p>
+</div>
+<div type="textpart" subtype="section" n="111" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>R. and since H is the same as M as if in one circumference, Δ is further from Ξ.</p>
+</div>
+<div type="textpart" subtype="section" n="112" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>It is therefore equal p. because of the ιγ' of the β' of the Spherics.</p>
+</div>
+<div type="textpart" subtype="section" n="113" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:11">
+<p>It is possible p. because of the lemma written outside after five leaves, in which also there is such a sign Ϲ; v. schol. nr. 107.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="114" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:12">
+<p>The change of the invisible hemisphere is when, the preceding point of the circumference being able and having traversed the whole invisible hemisphere, the following one occurs upon the east, that is, so that the circumference formed by the preceding and the following point comes from the visible hemisphere into the visible again.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="115" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:13">
+<p>But in what time p. because of the 15th; for either of those adjacent are equidistant from the scholion of the z8.</p>
+</div>
+<div type="textpart" subtype="section" n="116" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:13">
+<p>But in what time p. because of the 15th, the beginning of which is ‘likewise and upon the hemisphere after the Capricorn’.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="117" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:14">
+<p>Because of the same things p. since the ML, TK are equidistant from the summer solstice, and we have from the 15th theorem that those equidistant from the summer solstice change the visible hemisphere in equal times, and further also from the 17th, that those equidistant either of those adjacent change the invisible hemisphere in equal times, and also from the equal as the equal and opposite circumferences in what time the one changes the visible hemisphere, in the same the other the invisible and vice versa. Because of these things therefore in what time the Z changes the visible hemisphere, in this the Ko the invisible and vice versa.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="118" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:15">
+<p>Scholion. It is necessary to know that, if we wish to show that it changes the visible hemisphere in a greater time, it is necessary to keep it motionless, that is, not to take the one according to the diameter itself, but to say ‘of the one happening’ the one according to the diameter; for the one taken according to the diameter is found closer to the winter solstice, while the one remaining motionless is closer to the summer solstice.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="119" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:16">
+<head>To prop. XII alternative demonstration.</head>
+<p>P. So you have the first position demonstrated.</p>
+</div>
+<div type="textpart" subtype="section" n="120" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:16">
+<p>And since p. the LK, KT, which were equal, have been transposed; therefore the SE, El are equal.</p>
+</div>
+<div type="textpart" subtype="section" n="121" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:16">
+<p>Scholion. That those being equidistant from the equinox rise in equal time has indeed been demonstrated in the other edition of the theorem in the description before this one; and this is the demonstration in this work concerning the ability of those on either side of the equinox to rise in equal time. For if we rotate the zodiac and make the AG under the earth, as is in the description, the same proof will fit.</p>
+</div>
+<div type="textpart" subtype="section" n="122" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:16">
+<p>To the end of the prop. For while the same description remains, if we rotate the zodiac and make the AG semicircle of the zodiac under the earth, the same proof will proceed and those equidistant from the equinox will be shown to rise in equal time.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="123" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>Therefore let the TY circumference p. through the Y and the M pole of the ABG circle be the great circle MUomega; therefore the MUomega is perpendicular to the ABG; for it is through its poles. And since on the diameter of the ABG circle from the omega a perpendicular arc of a circle omegaYM stands and the Yomega having been subtracted is smaller than half of the standing arc; for indeed the distance from the omega to the M pole of the AMG circle is a fourth part; for the pole lies between the AD and the LK circle; therefore the Yomega is smaller than half of the standing arc. And by the 1st and 3rd of the Spherics, the distance from the Y to the omega is smaller than that from the Y to the T, and that from the Y to the T is smaller than that from the Y to the S; so that the YT is also smaller than the YNS.</p>
+</div>
+<div type="textpart" subtype="section" n="124" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>Keep your attention, man.</p>
+</div>
+<div type="textpart" subtype="section" n="125" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>The SH, PR therefore p. has been demonstrated moreover, that in equal time those which are equally distant from the summer solstice.</p>
+</div>
+<div type="textpart" subtype="section" n="126" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>Scholion. It is necessary to know in general, that when the preceding points are on the horizon, the circumference does not yet rise nor set, but when the following points are on the horizon, all has risen and all has set. For the preceding points both rise earlier and set earlier according to the 4th theorem. Of the PR circumference, the preceding point is P, and of the HZ the preceding is H. Having taken therefore the PR setting, and the HZ rising, seeking necessarily their alternations on the visible hemisphere, he took of the PR the setting, and of the HZ the rising. For when P comes to L, the PR does not yet set, but is still above the earth; therefore he took of it the setting. For while P is according to K on the east, the PR is all below the earth and, as the sphere moves, is all carried upward. Therefore, while P comes from K to L, the time is after the setting of the PR, in which the PR alternates the visible hemisphere. Again, while Z is according to K on the east, the HZ has all pre-risen; therefore he took of it the rising. And when Z has become according to L, all the HZ sets. Therefore, in that which comes from K to L, the time is after the rising of the HZ, in which the HZ alternates the visible hemisphere. If however, as it is in another edition, he takes of the PR the rising, and of the HZ the setting, he will no longer take the P, Z points, but the R, H and the time, in which then R passes through the NM and H through the NM.</p>
+</div>
+<div type="textpart" subtype="section" n="127" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>From an excess. With the same things lying under, let the EZ be taken not greater than a quarter-circle, and let the ZKT circle be along which the Z point is carried; therefore the E is equal to the EK [Theodos. II, 5 "let the LK be equal to the EK, therefore the whole EZK is equal to the whole EL"; I say that, if indeed the EZ is a quarter-circle, the ZEK and EKL alternate the visible hemisphere in equal time; but if the EZ is less than a quarter-circle, the ZEK alternates the visible hemisphere in more time than the EK. Let the EZ be first a quarter-circle; and therefore the EK is a quarter-circle; therefore the HZ is equinoctial. And since the EK and KL are equidistant from the equinoctial, in whatever time the EK sets, in this also the KL [sets]; and in whatever time the EK sets, in this the EZ rises; and in whatever time the EZ rises, the KL sets. Let the time in which the EK alternates the visible hemisphere be common; therefore the time in which the KL sets, together with the time in which the EK alternates the visible hemisphere, is equal to the time in which the EZ rises and the EK alternates the visible hemisphere. But the time in which the LK sets and the KE alternates the visible hemisphere is the time in which the KL alternates the visible hemisphere; and the time in which the EZ rises, together with the time in which the EK alternates the visible hemisphere, is the time in which the ZEK alternates the visible hemisphere; therefore the ZEK and EKL alternate the visible hemisphere in equal time.]</p>
+<p>But let the EZ circumference be less than a quarter-circle; and the EK is therefore less than a quarter-circle. Let the EM be a quarter-circle and let the KN be equal to the MK. The remaining EN is therefore equal to the remaining ML. And the EN is closer to the conjunction of the summer solstice than the ML; it therefore sets in more time than the ML. For the same reasons, then, the NK also sets in more time than the KM; and the EK therefore sets in more time than the KL. In the time in which the EK sets, the EZ rises. The EZ therefore rises in more time than the KL sets. Let the time in which the EK alternates the visible hemisphere be common; the ZEK therefore alternates the visible hemisphere in more time than the EL.</p>
+</div>
+<div type="textpart" subtype="section" n="128" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>From a surplus. With the same things being assumed, let the EZ be taken as not greater than a quarter-circle, and let a point H be taken by chance, and let there be a parallel circle THKL along which the point H is carried, and let the KM be equal to the ZH; the KEH is therefore also equal to the MEN. I say that the KEH circumference alternates the visible hemisphere in more time than the MEZ.</p>
+<p>Let there be a parallel circle NMX along which the point M is carried; the KM is therefore equal to the OH. And since the OH is closer to the conjunction of the</p>
+<p>summer solstice than the HZ, the OH therefore sets in more time than the HZ. In the time in which the OH sets, the MK rises; the MK therefore rises in more time than the HZ sets. Let the time in which the MEH alternates the visible hemisphere be common; the KEH therefore alternates the visible hemisphere in more time than the MEZ.</p>
+</div>
+<div type="textpart" subtype="section" n="129" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:17">
+<p>From a surplus. Given the same conditions, let there be equal and opposite circumferences ZH and TK, and let the ZH be closer to the conjunction of the summer solstice than the TK; I say that the ZH alternates the visible hemisphere in more time than the TK.</p>
+<p>For since the ZH is closer to the conjunction of the summer solstice than the TK, the TH is greater than the EZ. Let the EL be equal to the ZE, and the LM be equal to the ZH. Since therefore the LM and ZH are equidistant from the conjunction of the summer solstice, in the time in which the LM alternates the visible hemisphere, in this also the ZH does. But in more time the LM alternates the visible hemisphere than the TK; therefore in more time also the ZH alternates the visible hemisphere than the TK.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1">
+<div type="textpart" subtype="section" n="130" xml:base="urn:cts:greekLit:tlg5022.tlg006.kit-eng1:18">
+<p>Ad p. because of the 19th and 18th of the second [book] of the Spherics and from the axioms, if you subtract equals from equals.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

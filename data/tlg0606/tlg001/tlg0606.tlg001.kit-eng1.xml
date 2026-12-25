@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Ars rhetorica (development)</title>
+<author>Rufus Soph.</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0606.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 1,465 source words in 7 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="1465"/><measure type="passages" quantity="7"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Rhetores Graeci</title>
+                            <editor>
+                                <persName>
+                                    <name>Leonhard von Spengel</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0606" xml:lang="lat">Rufus
+                                Soph.</author>
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <date>1853</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/rhetoresgraeci03spengoog#page/n506/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0606.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0606.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 1e44ee904766da6843de832d6ceb1e49e98c7df6749f8f225694ab52434ab935, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 823456ec82185ccc, chunks 8b44d2a3b9c3f639, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0606.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="pr" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:pr">
+<head>THE ART OF RHETORIC BY RUFUS.</head>
+<p>1. Rhetoric is the science of arranging every discourse presented before one well and persuasively.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:pr">
+<p>2. The kinds of the rhetorical are four: forensic, deliberative, epideictic, historical.</p>
+<p>Forensic, therefore, is that in which we accuse or defend, or otherwise dispute in a court.</p>
+<p>Deliberative is that in which we exhort someone or dissuade.</p>
+<p>Epideictic is that in which we praise someone or censure.</p>
+<p>Historical is that in which we narrate certain actions with ornament as having happened.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:pr">
+<p>3. The parts of the forensic discourse are four: introduction, narration, proof, epilogue.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<head>CONCERNING THE INTRODUCTION.</head>
+<p>4. An introduction is a discourse preparing the listener advantageously for the case at hand. Its function is both to prepare the attentive listeners for the things that will be said, and to produce goodwill or hatred.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>5. Introductions are taken from a person, either one's own, when we recommend ourselves, for example: "First, Athenians, I pray to all the gods, male and female; as much goodwill as I continue to have toward the city and all of you, so much may there be for me from you in this contest." Or introductions are taken from the opponents, when we slander them, for example: "The insolence, O Athenians, and the arrogance which Meidias always uses toward everyone, I presume that none of you nor of the other citizens is ignorant of."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>6. There are also introductions to be taken from the judges, when we bring them toward the matter, for example: "Knowing that you, O Athenians, are accustomed to help those who are wronged with readiness, and to render the greatest gratitude to benefactors, we have come begging you not to overlook us having become refugees from the Thebans."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>7. There are also introductions to be taken from those being assisted, when, as they are unable to defend themselves excessively, we speak, for example: "The inexperience in speaking and how unable Phormion is, all of you see, O judges."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>8. Furthermore, there are introductions to be taken from the gods, when we manifest their goodwill; for example: "If anyone, O judges, should see the goodwill from the gods becoming evident toward the city in many things, it is not least in the present matters."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>9. From matters, introductions are taken by way of pre-announcement, comparison, division, attack, time, cause, opinion.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>10. Pre-announcement, therefore, is a summary declaration concerning the things we are about to speak of, for example: "But if I reason and observe correctly, that we may safely hold Chersonnesos and not be deprived of it again having been driven away, concerning this is all my diligence."</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>11. Comparison is an examination of persons or of matters; of persons, therefore, in this way: "It was necessary, O Athenians, that all those speaking should neither make their speeches toward enmity nor toward favor, but that each should manifest that which he judged to be best"; and of matters in this way: "Instead of many things, O Athenians [...]" for it compares what is advantageous and what is useful.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>12. Division is a description into parts of the legal justification, for example: "I shall refute, first, how he himself was insulted, then how much you were wronged, and after these things I shall examine also the rest of his life and show him to be worthy of many deaths, not one."</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>13. Attack is a reasonable cause for a narrative, for example: "I wish, having demonstrated each of the things I have suffered, to speak also concerning the blows which he recently inflicted upon me; for there is nothing by which it will appear that, not being just in the things done, he should perish."</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>14. Introductions taken from time are to be found everywhere, and in the first speech: "The present moment, therefore, is the opportunity."</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:1">
+<p>15. The cause, for which someone has come to the contest, has a composition of the matter, as in the case against Neaira: "Many were the things urging, O Athenians, that Neaira should write this indictment." For this method makes the pre-position of the speech more dignified, as Thucydides does everywhere.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<head>CONCERNING NARRATION.</head>
+<p>16. Narration is the making known of the matters in the case, pertaining to the part of the speaker. The virtues of narration are three: clarity, brevity, probability.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>17. Clarity, therefore, is called such when we use neither foreign words nor thoughts nor solecisms.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>18. Brevity is when we set forth only the things that are necessary, neither beginning far back nor ending at the longest points.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>19. Probability is when we make known the things that are true and capable of being believed.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>20. The modes are four: narration, digressive narration, preliminary narration, and supplementary narration.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>21. Narration, therefore, is, as we have said, a simple statement of the things that have happened, for example: "since there was no established choragus for the Pandionid tribe for this third year, and while the assembly was present, the law commands the archon to order the flute-players for the choruses; and after a dispute and abuse had occurred, and the archon was accusing the overseers of the tribe, and the overseers the archon, I came forward and promised to act as choragus as a volunteer."</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>22. Digressive narration is a narration added and taken aside from the useful part of the underlying speech in the manner of a digression, for example: "since Philip took Olynthus, he was holding the Olympic Games; and to this sacrifice and festival he brought all the artists. While he was feeding them and crowning those who had won, he saw this Satyrus the comic actor, who is not announced." And Xenophon: "there was here by the road a spring called Midas, after the king of the Phrygians; it is said that Midas captured Satyrus having mixed wine for him." And again: "here it is said that Apollo flayed Marsyas while they were contending about wisdom, and hung the skin in the cave from which the springs flow, and for this reason the river is called Marsyas."</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>23. Preliminary narration is the cause taken up before the narration that leads to the matter, by which someone has come to the contest, for example: "I, O Athenians, have encountered a man wicked and loving to be hated and an enemy of the gods, with whom the whole city has encountered at the end, I speak of Androtius."</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:2">
+<p>24. Supplementary narration is when, after the matters, we speak also the opinions of each of those who acted and the causes, for example: "there was no end to the war against us nor escape from Philip, unless he should make the Thebans and Thessalians enemies of the city; but even though our generals were warring against him miserably and badly, nevertheless he suffered ten thousand evils from the war and from the robbers."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<head>CONCERNING PROOF.</head>
+<p>25. Proof is the restoration to agreement of the matters being contested in the case. And each matter is proven from the arguments.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>26. An argument is a device which establishes the thing sought. And there are four types of arguments; for some are taken from persons, some from matters, some from examples, and some from the unartful.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>27. Those therefore taken from persons are considered from those things from which also the encomia [are taken], namely genus, nature, upbringing, fortune, occupations, actions, dispositions.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>28. And those from matters [are taken] from essence and specificity. Essence is that which is considered commonly and generally, for example: what is homicide? what is sacrilege? what is adultery? Essence also includes the definitive, for example: what is by nature good? peace; what is by nature base? war. Specificity is when we consider the particular of the underlying matter, from the accuser, according to the things from beginning until end, and from the defendant, according to the reasonable causes. And cases consist of the cause, the connecting factor, and the matter being judged. The cause therefore is that because of which there is the accusation, the connecting factor is that because of which there is the defense, and the matter being judged is left to the judges.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>29. And those taken from examples are considered from three times. For either we remember a matter having happened, and this is called an example. Or [we remember it] happening and occurring, and this is called a comparison; or neither having happened nor happening, but being hypothesized by the rhetor—that if this and that should happen, what would occur—and it is called according to hypothesis.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>30. An example therefore is the recalling of a matter having happened for the purpose of similarity to the thing sought, for example: "those then to whom they did not grant favors, saying, nor did they love them as these now love you, for forty-five years they led the Greeks willingly, and more than ten thousand talents they brought up to the acropolis"; and the following.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>31. A comparison is the recalling of a matter being and occurring for the purpose of similarity to the thing sought; for just as, I think, of a house, and a ship, and other such things, the lower parts must be stronger, so too the beginnings and the hypotheses of actions must be true and just.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>32. That according to hypothesis is not the declaration of a matter having happened nor occurring, but of that which is hypothesized by the rhetor—that if this and that should happen, what would occur—for example, "if indeed Leukon, having sent [a messenger] to us, asks what reason we have to indict him and what complaint regarding the failure we might take away from him, what shall we say to the gods."</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>33. The things from the untechnical are considered from written documents, laws, contracts, wills. And it is called untechnical because it is not from any art that one reads a written document and through it demonstrates the matter.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>34. An enthymeme and a maxim follow the argument.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>35. An enthymeme, therefore, is the conclusion of the preceding argument, brought forward to the question in a single period, for example: "since therefore through these things he rose to greatness, when each person thought it beneficial to themselves to do something for him; so he ought through these same things to be brought down again, since he has been proven to do everything for the sake of himself."</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>36. A maxim is a common matter declaring how one ought to be, for example: "the end of life for humans is death, even if someone, having shut himself in a hut, should keep [himself there]." and "good men must strive for all that is noble, remaining with the hope of projecting the good, and bear whatever God gives nobly."</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>37. These have been distinguished from propositions, and from hypotheses, and from counter-hypotheses.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>38. A proposition, therefore, is, in a category, the cause of the crime, and in a council, the declaration of the merit.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>39. A hypothesis is to put forward a certain notion, then to meet it. Now the hypothesis is similar to deliberative speeches, and the counter-hypothesis—that is, to bring back the argument which the opponent uses—to forensic speeches.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:3">
+<p>40. The forensic speech and the deliberative speech are both shared by figures according to thought and according to word.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0606.tlg001.kit-eng1:4">
+<head>CONCERNING THE EPILOGUE.</head>
+<p>41. An epilogue is that which is spoken after the demonstrated arguments for the purpose of increase or anger, or concerning the judge or the opponent, or for the purpose of recollection, which we call a recapitulation.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

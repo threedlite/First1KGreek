@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>8 works (development)</title>
+<author>Vitae Homeri</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1805.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,082 source words in 39 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9082"/><measure type="passages" quantity="39"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Homeri Opera</title>
+            <editor>Thomas W. Allen</editor>
+            <imprint>
+              <pubPlace>Oxford</pubPlace>
+              <publisher>Clarendon Press</publisher>
+              <date>1912</date>
+            </imprint>
+            <biblScope unit="volume">5</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/homeriopera05home/page/238/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1805.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1805.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 89eb3aec3816ca2a7a4e697c1fe1bd2148ac36b971b06e76acdc3ddac0eeebba, fetched 2026-11-11; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+          <p>This pointer pattern extracts part and section.</p>
+        </cRefPattern>
+        <cRefPattern n="part" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts part.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cce8ed691408d4c3, chunks 02c5b82a90348396, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg1805.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="part" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:1">
+<p>It may perhaps seem superfluous to some to be overly curious about Homer, as to what parents he was born and from where; since he himself did not deem it worthy to speak about himself, but rather held himself so restrained as not even to mention the origin of his name. But since, as for an introduction, much experience is useful for those who are to be educated, we shall attempt to speak as many things as have been recorded by the ancients concerning him.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:1">
+<p>Ephorus the Cymean, therefore, in the composition inscribed as Local, attempting to prove that he himself was a Cymean, says that Apelles and Mion and Dios were brothers of Cymean lineage; of whom Dios, for the sake of necessity, migrated to the village of Ascra in Boeotia and there, having married, begot Hesiod, the son of Pykimede. Apelles, however, having died in his fatherland Cyme, left behind a daughter named Krithia, appointing his brother Mion as her guardian; who, having tutored the aforementioned woman and having shown her to the citizens upon her coming of age, gave her in marriage to Phemius the Smyrnan, a teacher of letters. And she, while attending the laundries which were by Meletus, conceived Homer by the river, and for this reason he was called Meletigenes; and he was renamed Homer because his eyes were blinded; for thus both the Cymeans and the Ionians called those whose eyes were blinded, because of the need of those who are blind, which is to say, of those who are led. And these things are from Ephorus.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:1">
+<p>Aristotle, however, in the third [book] concerning poetics, says that in Ios the island, at the time when Neleus the son of Codrus was leading the Ionian colony, a certain daughter of the locals, having become pregnant by some daemon of those who dance with the Muses, being ashamed of what happened because of the bulk of her belly, went to a place called Aegina; into which, having rushed, pirates kidnapped the aforementioned woman and, having led her to Smyrna, which was then under the Lydians, gave her as a gift to the friend of the king of the Lydians, a man named Maion; and he, having loved the girl because of her beauty, married her; who, while spending time by Meletus and having been seized by the pangs of childbirth, happened to give birth to Homer by the river. Whom, having taken him up, Maion nourished as his own, after Krithia had died immediately after the pregnancy. And when not much time had passed, he himself died. And of the Lydians, being exhausted by the Aeolians and having decided to abandon Smyrna, the leaders having proclaimed that whoever wished to follow should go out from the city, while Homer was still an infant, he said that he himself wished to be a hostage; whence instead of Meletigenes he was called Homer.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:1">
+<p>And having become of age and already having acquired fame for poetry, he inquired of the god who his parents were and from where; and he answered thus: "There is the island of Ios, the homeland of your mother, which will receive you as a dead man; but guard a riddle of young men." Another oracle is also reported to be such: "Happy and wretched; for you were born of both; seek your fatherland, but for you the metropolis of your mother, not of your father, is in the island under wide Crete, neither almost nor far from the land of Minos. In your lot it is to end the course of life well, if you should not know, having heard from the tongues of children, a hymn spoken in difficult and crooked words. For you have fallen the two portions of life, one dim as double suns, and the other equal in portion to the immortals, both living and perishing; and while perishing, still much without wealth." After not much time, sailing to Thebes for the Cronian games; for a musical contest was being held among them; he came to Ios; where, sitting upon rocks, he observed fishermen sailing near, of whom he inquired if they had anything. And they, while on the hunt having caught nothing but wasting away because of the scarcity of the game, answered thus: "As much as we catch we leave behind, as much as we do not catch we carry," riddling that those whom they had caught of the prey, having killed them, they left behind; and those whom they had not caught they would carry in their garment. Which thing, being unable to piece together, Homer ended his life because of despondency. Having buried him, the Ians magnificently wrote such a thing upon his tomb: "Here the earth covers the sacred head of divine Homer, the adornment of heroic men." There are indeed those who also attempt to prove him to be a Colophonian, using as the greatest evidence for proof the elegiac verse inscribed upon the statue; and it is thus: "Son of Meletus, Homer, for you have placed glory for all Hellas and for the fatherland Colophon into eternity; and these two daughters of demi-gods you begot for an opposing soul, having written double pages. The one sings the much-wandering return of Odysseus and the other the Iliadic war of the Dardanians." It is not worthy either to omit the epigram written by Antipater the epigrammatist, which is not without dignity; it is thus: "Some place you, Homer, in Colophon, some in beautiful Smyrna, some say Chios; some Ios, some cried out Salamis of clear sound, and some now Lapithia, mother Thessaly; others were distressed by another limb; but if I must speak the wide-reaching prophecy of Phoebus, the great heaven is your father, and from no mortal woman but from Calliope you sailed."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:1">
+<p>As for his birth, some say it was during the Trojan war, of which he also became an eyewitness; others say one hundred years after the war; and others after one hundred and fifty. He wrote two poems, the Iliad and the Odyssey; as some, not speaking truthfully, added for the sake of exercise and education also the Batrachomyomachia and the Margites.</p>
+</div>
+</div>
+<div type="textpart" subtype="part" n="2" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:2">
+<p>It is fitting that we should first examine Homer the poet, who became first in time according to most and in power according to all, benefiting greatly as to voice and intellect and the wide experience of things. Let us speak concerning the poetry of this man, having previously mentioned briefly his origin.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:2">
+<p>Therefore, Pindar said that Homer was born both a Chian and a Smyrnian, Simonides a Chian, Antimachus and Nicander a Colophonian, Aristotle the philosopher an Ietan, and Ephorus the historian a Cumaean. Some did not hesitate to say he was a Salaminian from Cyprus, some an Argive, and Aristarchus and Dionysius the Thracian an Athenian. He is said by some to be the son of Maon and Critheis, and by others of Meletus the river.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg1805.tlg002.kit-eng1:2">
+<p>Just as the matters of his origin are confused for him, so also concerning the times in which he was born. For those around Aristarchus say that he was born during the colonization of the Ionians, which follows the descent of the Heracleidae by sixty years, and the matters concerning the Heracleidae are left by eighty years from the Trojan wars. But those around Cratetus say that he was born before the descent of the Heracleidae, so as not to be distant from the Trojan wars even by a full eighty years. But it is believed by most that he was born one hundred years after the Trojan wars, not long before the establishment of the Olympiads, from which the time according to the Olympiad is counted. The rest we have omitted.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

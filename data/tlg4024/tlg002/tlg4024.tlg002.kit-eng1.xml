@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Agathias Scholasticus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg4024.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 66,239 source words in 322 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="66239"/><measure type="passages" quantity="322"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+          <biblStruct>
+            <monogr>
+              <title xml:lang="lat">Agathiae Myrinaei historiarum libri quinque</title>
+              <editor>
+                <persName>
+                  <name>B.G. Niebuhr</name>
+                </persName>
+              </editor>
+              <author ref="urn:cts:greekLit:tlg4024" xml:lang="lat">Agathias Scholasticus</author>
+              <imprint>
+                <publisher>Weber</publisher>
+                <pubPlace>Bonn</pubPlace>
+                <date>1828</date>
+              </imprint>
+            </monogr>
+            <series>
+              <title level="s" xml:lang="lat">Corpus scriptorum historiae byzantinae</title>
+              <biblScope unit="volume">1</biblScope>
+            </series>
+            <ref target="https://archive.org/details/corpusscriptorum01niebuoft/page/356/mode/2up">Internet Archive</ref>
+          </biblStruct>
+        </listBibl>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg4024.tlg002.1st1K-grc2.xml, edition urn:cts:greekLit:tlg4024.tlg002.1st1K-grc2, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 e5da6d01fa73c24ad038148db3d14d9213174216fc1a9be18d539528290c1831, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units a31b9ab6dca90928, chunks 050c11d6f11aec3b, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg4024.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="pr" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<head>EPIGRAMS OF AGATHIAS SCHOLASTICUS.</head>
+<head>EPIGRAMS OF AGATHIAS SCHOLASTICUS. * FROM THE ANTHOLOGY OF CONSTANTINE OF THE CHAPTER.</head>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>A collection of epigrams of Agathias Scholasticus the Asian Myrinaean set forth in the city of Constantine to Theodore Decurion Cosmas; and the prefaces have been said after the continuous hearings that took place at that time.</p>
+<p>I think indeed you, men, filled from so great a banquet of words, still somewhere belch out the meals; and indeed you sit satiated with luxury. For many having set out for us luxurious and varied words, mixed banquets, persuade to despise the customary ones. What then shall we do now? Shall I leave the things previously worked out thus to be dissolved lying, or shall I set them out in the middle of the market cheaply selling them to petty traders? And who will endure to share in my things? And who would buy the words for three obols, if he does not somehow bear unpierced ears? But there is hope that you will partake of the things being done favorably, and not foolishly. For it is your custom, by the eagerness alone of those who call, to measure the meals; and for this also I have come having prepared a dinner to set out from new delicacies. Since it is not possible for you, men, to partake of worthy food from me alone, I persuaded many to join me in the labor, and to contribute and to dine more together. And indeed the rich provided abundantly from those things by which they luxuriate, and having received them genuinely I am frying in their dishes. This someone will perhaps say to another appropriately, pointing to me, just now having mixed music and new, this man set out that which was mixed by me. This indeed someone will say, I know, of the wise, the sauce-makers, for whose sake I seem alone to be of such a banquet. For trusting them I myself mixed a meager portion from home, so that I might not seem at all a stranger to those gathered by me. But from each I draw out a small portion, as much as to taste. And if someone wishes to obtain all the rest, and to partake to satiety, let him know that these are to be sought in the market.</p>
+<p>Adding ornament to my labors, I shall make the prologues from the king; for everything will proceed rightly for me. And may it happen for me to find words that are raised up while the greatest affairs are being hymned.</p>
+<p>Let no barbarian, leaving the belt of a leather apron of one who is proud, stretch his eye toward the king who fights with force, nor let a fearless Persian woman, having adjusted her veil, look upright; but bowing to the earth, and bending the ridge of the sinews of the neck, let her submit to the fortunes of the Ausonians, unbidden. O Hesperian handmaiden, you, to the quay of Gades, and beside the crossing of Iberia, and to Thule the Ocean-dweller, may you breathe; and having measured the powers of alternating tyrants with your hidden dust, with bold palms embrace beloved Rome. And to the Caucasian stretching, and in the rift of Cytae, where the back of dust was crushed by the bronze hoof of a bull, let a nymph, having woven a dance concordant with the Adriades, whirl with a friendly leap, and let her sing the labors of the many-sceptered king, having cast away the toil of a giant offspring. For neither should the envoy of Iolkos boast of Argos, that having admired the pains of the hero of Pagasae, Colchis is no longer a field, filled with the seed of Giants, [but] row by row those fighting ones with well-fought ears; for either some myth fashioned this, or it was accomplished through an unholy art, when a maiden, seizing madness and deceiving, moved the necessity of the magus. But outside of deceits and the drink of the orphan, a Bactrian Giant thundered against our people with missiles. For me there is no longer any inaccessible place, but in the sea of the Hyrcanian gulf, and to the Ethiopian depth, the day-water shall be furrowed by Italian ships. But go now, traversing the whole land unguarded, O Ausonian, leap, traveler, and having circled the contest of Massagetae, step upon the strange passes of Susa of India at the end of the market; and if you should say in the ways that you thirst, draw water from the servant of Hydaspes; yes indeed, you blue-eyed one, creeping fearless beyond the west, follow Alkeidas of the doves, and may you tread the track boldly upon the sands of the Iberians, where, fair-flowing beyond the breach of the sea, the cape, having met the double-yoked land, brought sleep to the hopes of men treading the journey. And stepping toward the furthest limit of the Libyans of the Nasamones, come, and beside Syrtis, where the North Wind, having been reflected in an opposite slope by southern storms, and the divine sea opens a land-way for men over the salty rift with a rustling tide. For no customs of the earth shall welcome you, but you shall converse with the acquisitions of a wise king, wherever you may go, since sovereignty has encircled the world; and the Tanais would vainly limit the land toward Scythia and toward the lake of Maeotis.</p>
+<p>Therefore, whenever a friendly calm has filled the sea, whenever the hopes of both stranger and citizen were shattered by our king, come, blessed Theodore, having established a wise contest, let us set in motion the games of a singing choir. For I have labored for you for the prize; and for you I have practiced the work of myths, and under one joining volume I have gathered the trade of a multi-guest bee, and from the unpolished flower of speech, so many-seeded, I have fitted for you, O well-mythologized one, a crown of Calliope, as [I] did for the sons of Cronus, and ships for the Earth-shaker, and a belt for Ares, and a quiver for Apollo, and a lyre for Hermes, and cymbals for Dionysus. For I know how the prayer of the name of Theodore might drip with my sweat, caring [for it].</p>
+<p>First then let me tell you, contending with those of ancient generation, whatever the producers of a new song have written, as it was expected for the blessed ones of old; for it was fitting to preserve a wise imitation of ancient writing.</p>
+<p>But again after those things, whatever we have engraved with styli more anciently, whether in some place, even if it were well-done upon tablets, or by the labors of another artisan in many-seeded contests.</p>
+<p>And a third volume of the new work he has allotted, as much as is fitting for tombs; these God may incline to complete in song, or pursue in precision.</p>
+<p>And whatever we have written of the many-seeded paths of life, but by the slippery fortunes of unstable luck, let there be for me a fourth volume beside the quay.</p>
+<p>Yes, perhaps the grace of a fifth may charm the prize, wherever we have written the sound of song having fallen in upon those who are cut; and a sixth song, stealing, Cythera might divert the course of speech toward the depths, and toward sweet loves; and in the seventh, you shall perceive for the bee, the joys of Bacchus, and well-pleasing dances, and wine, and the mixing-bowl, and blessed feasts.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>By the same Agathias. Tablets and styli and ink-wells are causes</p>
+<p>of great joy for those who have possessed these things; but for as long as they live; for empty glories do not greatly benefit</p>
+<p>souls departing from the living; but the virtue of wisdom and grace entwines there,</p>
+<p>and here it keeps a memorial being drawn back. Thus neither is Plato worn away, nor indeed Homer,</p>
+<p>by colors or by tablets, but by wisdom alone. Blessed are those whose memory remains in the leaves of books,</p>
+<p>but does not dwell in empty images.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>CHRISTIAN EPIGRAMS.</p>
+<p>On an image of the archangel in Plate. Unseen leader of messengers, in form incorporeal;</p>
+<p>you dare much in shape, O wax that was molded; it is not ungracious, since a mortal, while polishing an image,</p>
+<p>exhausts his spirit for a superior fantasy; and he no longer has reverence for that which is placed before him, but, having engraved the type within himself as being present,</p>
+<p>he trembles; and the eyes probe a deep mind; for art knows</p>
+<p>how to ferry across by colors the longing of the mind.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the same in the Sosthenion. Caricus Aemilianus, and Joannes with him,</p>
+<p>Rufinus of Pharia, Agathias of Asia, a quartet, having obtained laws that are favorable, O leader of messengers,</p>
+<p>offer their own stylus as a blossom to you, O blessed one, requesting a good time hereafter; but may you appear</p>
+<p>to direct the hopes of a life that is to be.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On an image of Theodore Illustrious and twice proconsul, in which it is written that he receives his honors in Ephesus from the archangel.</p>
+<p>Be propitious, having been formed, O archangel; for you are</p>
+<p>unseen; but these are gifts of mortals. For Theodore has from you a belt of a magistrate,</p>
+<p>and he strives twice toward the throne of proconsuls, and the stylus is witness to this gratitude; for he has counter-imprinted a grace mimicked by colors of your own.</p>
+<p>EROTIC EPIGRAMS.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>If you love, do not let your spirit, completely broken, slip away in an overflowing longing.</p>
+<p>But consider something more secret, as much as to protect the eyebrows, as much as to see with a sparing glance.</p>
+<p>For it is a certain task for over-proud women to be harvested, and to be worn down by those who are most piteous.</p>
+<p>He is the best lover who will mix these things, having pity combined with a little lack of nobility.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The serious Polemon, who in the plays of Menander had entwined the locks of Glycera the wife,</p>
+<p>a more armed warrior imitated him, and he seized the clusters of Rhodanthe with all-daring hands,</p>
+<p>and having exchanged the comic work for tragic laments, he whipped the supple touch of the more feminine one.</p>
+<p>He is madly zealous for the punishment; for why did the maiden strive so much, if she had wished to pity me being tormented?</p>
+<p>Wretched, he pierced through both, until they themselves, having fixed their gaze, cast a dark evil eye.</p>
+<p>But he will finish it being hated; as for me, I am difficult, not seeing the one who is surrounded.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Even if now old age has overcome you, and that blooming sting of erotic desire has been blunted,</p>
+<p>O Cleobulus, having known the longings of youth, you would have wished now also to pity the pains of those more armed,</p>
+<p>neither to boast greatly about common things, nor to completely strip the supple maiden who is combing her hair.</p>
+<p>previously you were an opponent to the child's misery, and now you have become an exhausted opponent.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To Ariadne</p>
+<p>If ever a maiden, washing herself, touched the plectrum of a lyre, she was outdoing Terpsichore with the strings;</p>
+<p>if ever she broke her voice with a tragic sound, she had reshaped the hum of Melpomene.</p>
+<p>If indeed a judgment of beauty were established, rather she herself would have conquered Cyprus, even if Paris were judging.</p>
+<p>Be silent concerning us, so that Dionysus, having heard, may not have jealousy of the speakers of Ariadne's things.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I toss and turn all the night; and when dawn comes, wishing to please, I am eager to be a little.</p>
+<p>Swallows flutter around, and they cast tears upon me, having passed by a sweet sleep.</p>
+<p>She guards eyes that are dripping; and the Rose-flower again is concerned to return to my breasts.</p>
+<p>O envious ones, stop, you chatterboxes; for I certainly have not clipped the Philomela-like tongue.</p>
+<p>But you might weep for Itylus through the mountains, and you might lament, playing a clear flute for the shepherd,</p>
+<p>in vain so that we might know; perhaps some dream will come, who may embrace me with Rose-flower arms.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I am indeed not a lover of wine; but when you wish to make me drunk, bring it first having tasted it yourself, and I shall accept.</p>
+<p>For if you touch with the lips, it is no longer prudent to be sober, nor to flee the sweet wine-pourer;</p>
+<p>for the cup from you ferries the kiss to me, and announces to me the grace which it received.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>May you not bring a mushroom, O lamp, nor stir up rain, nor stop my little bride who is coming.</p>
+<p>You are always envious of Cyprus; for as soon as Hero was joined to Leander[...] O heart, leave the rest.</p>
+<p>Having been completed by Hephaestus, I am persuaded that, deceiving Cyprus, you cherish a masterly pain.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>α Why do you sigh? β I love. α Whom? β A maiden. α Was she perhaps beautiful? β Appearing beautiful to our eyes.</p>
+<p>α And where did you perceive her? β There, having come for dinner, I saw her reclined together on a couch.</p>
+<p>α And do you hope to happen upon her? β Yes, yes, friend; but I do not seek a friendship openly, but one stolen away.</p>
+<p>α You flee a lawful marriage more so; I knew correctly that of the things acquired, much is left behind.</p>
+<p>β I knew it. α You do not love, you have lied; for how can a soul be driven by erotic desire while reasoning correctly?</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Once I lay alone in the middle of two females, being a sharer of one, and pleasing to the other.</p>
+<p>but the one loving me drew me; again I, as if some thief, while sparing the lip, was loving the other,</p>
+<p>stealing the jealousy of the neighbor, whose detection and the longing-inducing reports were trembling.</p>
+<p>And having become annoyed, I said: for me perhaps even the like as loving is difficult, being punished twofold.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The former was opposite in brightness, her braided locks shaking, and becoming aged,</p>
+<p>she who had held her neck high according to our melody, has left behind the strengthy grace of before.</p>
+<p>The breast has leaned back, eyebrows have fallen, the eye is melted, the lips are stammering with an aged voice.</p>
+<p>I call the grey one Nemesis of Desire, because she judges legal things, coming upon the aged ones more quickly.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>This gift I bring to you, my betrothed, shining with a gold-pinned stylus.</p>
+<p>But place it in your locks; and having fastened this strap over the shoulders on the white breast, give it.</p>
+<p>Yes, yes on the breast; rather, so that it may be a charm wrapped around you, being delicately fitted.</p>
+<p>And you should wear this as a maiden; but also open the bed, and produce a well-formed bloom of virginity,</p>
+<p>so that I may complete for you also a silver-shining band, and hidden networks of stone-joined gems.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Cytherea herself and longing Loves will melt my empty heart, being grieved,</p>
+<p>if I hasten to love males ever. May I neither happen upon, nor slip into greater delusions.</p>
+<p>The misfortunes of females are enough; those I carry, and I will leave the young ones to the foolish Pittalacus.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Or perhaps you too, Philinna, bear longing, or perhaps you yourself are wasting away, melted with sorrowful eyes?</p>
+<p>Or you have a sweetest sleep, and of our care there is neither word nor number?</p>
+<p>You will soon find similar things; but I, O dweller in a great house, shall behold your cheek touched with excessive tears.</p>
+<p>For Cyprus is in other things returning; but in one thing she has won a beauty, to hate the aged ones.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The slender Melite, stretched upon the path of age, did not cast away the grace from her youth,</p>
+<p>but still the cheeks shimmer, and the eye does not fail to enchant; and the decade of her years is not small.</p>
+<p>She remembers also the childish softness; here I knew that time is not able to conquer nature.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Being worked to love me with beautiful mouth, Rhodanthe was stretching her maidenly girdle in the middle,</p>
+<p>and she was loving that one; but I, as if some guide, drew the water of the beginning of love toward another,</p>
+<p>the airy kiss; and while kissing a maiden on the breast around her girdle, they were kissing each other from afar.</p>
+<p>And this was a labor and a deception; for the sweet girdle was a ferry for the lips of both.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>If the fair-faced Ereutho hastens to learn whether I love her, I was testing her heart with a cunning device;</p>
+<p>"I shall go to some foreign land; stay, slender-footed maiden, keeping memory of our longing."</p>
+<p>But she groaned greatly and rushed, and she struck her face, and she broke a well-woven lock of hair,</p>
+<p>and she begged me to remain. I, as if slow to be persuaded, consented to remain at the sight of her being tormented.</p>
+<p>I am fortunate in longing; for to ravish the one who begs to stay is the greatest favor I have given of all.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The grey-haired old woman, who through the hardships of fate has often received insults from us,</p>
+<p>has a savage heart, and she is not gratified either by gold nor by a larger, more luxurious gift.</p>
+<p>She is always watching the maiden; and if she ever sees her stealing away with secret eyes,</p>
+<p>then, having been greatly bold, she strikes the soft one with slaps, while she is piteously wailing.</p>
+<p>If you loved Adonis poorly, Persephone, have more pity for the pains of a common longing woman.</p>
+<p>Let there be one [peace] for both, and you, save the maiden from the old woman, before she suffers some evil.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Sent as a reminder to Paul</p>
+<p>Silentiarius, by Agathias, who is crossing beyond the city because of the dissolutions of the laws.</p>
+<p>Here, sprouting in the tender grass, a cluster of fruit-bearing leaves showed all its grace;</p>
+<p>and here, under shady cypresses, the birds of the cool meadows cry out;</p>
+<p>and the goldfinches chirp shrilly; and she, having shrieked, creaks, passing through rough brambles.</p>
+<p>But what are these pleasures to me, since I desired to hear news of you, or the strikes of the Delian lyre?</p>
+<p>And a double love entwines me. For I long, blessed one, to behold both you and sweet Damalis,</p>
+<p>about whom the songbirds whisper to me; but the laws keep me far from the slender gazelle.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The envious old woman had leaned away from the maiden neighbor, having propped her back on a bed.</p>
+<p>She was like a projection, an unscalable rampart; such a tower protected the maiden with simple bolts.</p>
+<p>And a heavy nurse, having fastened the doors of the inner chamber, lay weighed down by a pebble-strewn stream.</p>
+<p>These things did not frighten me; for, being more nimble than a door-bolt, lifting my body with unwearied hands,</p>
+<p>you extinguished the smoking torches with the flicking of my hand, and having entered as a thief into the bridal chamber,</p>
+<p>I escaped the guardian who was searching; and then, gliding on my belly under the cords beneath the bed,</p>
+<p>I rose up against the body, where the wall was passable, and having propped myself near the breast of the maiden,</p>
+<p>while I was grasping the breasts, I was emboldened by the mouth, drinking the breast with the sweetness of the lip.</p>
+<p>Thus the spoils for me were a beautiful mouth, and I held the kiss as a symbol of the courage of the night.</p>
+<p>I have not yet leaped over the tower of my dear girl's modesty; but it is still fastened by an unyielding bolt.</p>
+<p>If we set up a contest of another kind of effort, yes, I shall quickly storm the walls of the virgin,</p>
+<p>and ramparts shall no longer hold me; and if I succeed, I shall weave crowns for you, Cyprus-born bringer of trophies.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Since the hum of a far-reaching trumpet sounded, having struck the belly of a kyssibion flute,</p>
+<p>I knew that you love me; and you shall soon be persuaded of the truth, touching our all-night bed.</p>
+<p>For this shall show you to be entirely truthful; but I shall leave the drunkards enjoying themselves with the games of the banquet.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>For men there is not so much toil as was necessary for us with the soft-souled women.</p>
+<p>For there are peers beside them, to whom the pains of cares are told with a bold voice;</p>
+<p>and they exchange jokes in the marketplace, and in the streets they wander, tossing about with the colors of pencils.</p>
+<p>But for us it is not permitted even for light to shine, but we hide ourselves in inner chambers, wasting away with dark anxieties.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>"Nothing in excess," a wise man said; but I, as if I were very beautiful, was carried away by delusions of grandeur,</p>
+<p>and I thought that the whole soul of the maiden, who is quickly irritable, was being held in my hands.</p>
+<p>But she was offended, and she raised a heavy eyebrow, as if blaming me for my former habits.</p>
+<p>And now he who was bold, the brazen one, the slow-to-be-persuaded, he who was previously swift-footed, has been brought low;</p>
+<p>and all things have become reversed; having fallen upon his knees, he cried out to the maiden: "I am exhausted, my youth has departed."</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Should one rub arrows against loves? In the streets you wail like a widow with a golden-haired luxury.</p>
+<p>but if you approach the bed of a maiden, you will arrive at a lawful marriage, or at the penalties concerning those who corrupt.</p>
+<p>Who would endure waking the unpleasing Cyprus for young girls, being drawn by a debt?</p>
+<p>Adulterous beds are worst, and they are from without; let abstinence lie with a youth-mad person who is loving.</p>
+<p>As for the widow, she who is undisciplined has a public lover, and she thinks all things as a snare of wretchedness;</p>
+<p>but she who is prudent, having been joined by love with difficulty, accepts the darts of renewed betrayal from one without affection,</p>
+<p>and she hates that which has been completed; and possessing a remnant of modesty, she is bewildered by the deceits of those who break marriages.</p>
+<p>But if you mix with a private handmaiden, endure it and become a slave yourself in turn to a bondwoman;</p>
+<p>but if you do so with a married woman, then the law will kindle shame for you, tracing the insolence of another's house.</p>
+<p>Therefore Diogenes fled all these things, and he saw him with the palm of his hand, the one not to be neglected of Laüs.</p>
+<p>VOTIVE EPIGRAMS.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To the two-pronged one the two-horned, to the rough-necked the rough-haired, a well-carved axle, a lot-winning forest-walker,</p>
+<p>to Pan the cliff-loving, a shaggy goat beside the meadows Charicles has offered as a sacrifice and dedicated this goat.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>An unwearying bronze plowshare, a breaker of furrows, a cutter of soil, and the hide of the bull-tethered one under the neck,</p>
+<p>and a newly-made ox-goad, and a firm peg, the tiller of the earth Callimenes the son of Deio dedicated,</p>
+<p>having cut the spine of a fertile plot; but if you wish to reap the ear of corn, I will also bring a sickle.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To the Paphian crowns, to the Pallas the headband, to Artemis a girdle Calliroe dedicated.</p>
+<p>For she found the suitor whom she wanted, and she obtained a prudent youth, and bearing children she gave birth to a male lineage.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I saw the pauper sitting near a penniless Bacchic woman, not working much of the cluster.</p>
+<p>And having spoken to the land-surveyor, he slept; but the unobservant one, having struck the brain, rolled it out with a stone.</p>
+<p>And the tiller of the earth said also, rejoicing: "Perhaps I have given a mixed gift of leftovers and incense to Bacchus."</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Bacchic Eurynome the cliff-runner, she who once, having scratched many long-limbed breasts of bulls,</p>
+<p>she who, shouting loudly upon victories against lion-slayers, having a head as a plaything of an athletic beast,</p>
+<p>O Dionysus, you have neglected her dancing choir, being more eager to revel for Cyprus.</p>
+<p>I have placed these rattles for you; and having cast aside the ivy, I shall bind my hand with a gold-bound ribbon.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Your consort is Anchises, for whose sake, Cyprus, you previously ran often to the dawn-lit Idaean mountain,</p>
+<p>now he has barely found to cut black hairs from the temples, and has placed for you a remnant of age.</p>
+<p>But O goddess, for you are able, either make me more youthful, or accept the grey as youth.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Aspora, all-crest-loving, Stratonikos, having ceased from his labors, has dedicated these plots to you in exchange for benefits.</p>
+<p>"Graze," he said, "rejoicing in your flocks, and look upon your land, which is no longer being cut with bronze."</p>
+<p>You will find the next day auspicious; for here Echo, delighting herself, shall also fulfill a marriage.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I am nine books of Daphniac poems of Agathios; but the one who composed me has dedicated me to you, Paphian.</p>
+<p>For I am not so much a concern to the Pierides as to Eros, reciting the rites of so many longings.</p>
+<p>He asks in exchange for his labors, that those who pass by because of you might not fail to love her, or that she might be quickly persuaded.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To you, blessed goat-slayer, [he dedicated] the goat as a coastal offering for the surrounding area, O leader of double hunts—</p>
+<p>for to you [he dedicated] the hide of castors and a three-pronged spear, and the works of swift hare-slaughter,</p>
+<p>and nets spreading in the rushing streams, and the toil of reed-catchers, and the snare of the slow-moving skin-throwers—</p>
+<p>and Cleonikos dedicated them, since he also achieved a maritime catch, and often drove away the fleeing.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The purple-clad Knidian [dedicated] the wreaths, and this braided dithyrambic garment, and the cymbal,</p>
+<p>with which she used to dance Bacchically when she went to Dionysus, having cut a fawn-skin for her chest in the manner of the ivy-clad,</p>
+<p>O soft-haired Dionysus, before the feast she prepared these ornaments of beauty and madness.</p>
+<p>EPITAPHIA EPIGRAMS.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>No longer do you have a home woven with slender twigs among the lygo-bushes, O bird, migrant of the cliffs,</p>
+<p>nor do you brush against the peaks of the warm-winged Eriigeneia with your shimmering wing.</p>
+<p>A cat has plucked your head; and it has snatched all other things, and did not sate its envious belly.</p>
+<p>Now may not light dust hide you, but heavy [dust], lest that one dig up your remnant.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>My domestic cat, having eaten my partridge, expects to live in our halls.</p>
+<p>I will not leave you, partridge, partridge, perished and unburied, but I shall slay for you your opposite life.</p>
+<p>For your soul will be more eager, if I break into it as much as Pyrrhus did for the tomb of Achilles.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Having traveled to Ephyrra, I saw the tomb of ancient Laïs along the road, as the inscription says.</p>
+<p>And having poured out a tear, [I said], "Farewell, woman; for from hearing I have come pitying, pitying her whom previously I did not see."</p>
+<p>"Oh, how much of a longing mind you had; but now you dwell in Lethe, having been seated in beauty in the earth."</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Letoios and Paulos, both being brothers, held a common union of life,</p>
+<p>and they also received a common thread of Fate, and beside the Bosphorian shore they cast common dust.</p>
+<p>For neither was able to live apart from the other, but they ran together even to Persephone.</p>
+<p>Farewell, oh sweet and like-minded ones; upon your marker an altar of Like-mindedness ought to have been established.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>"Oh stranger, why do you weep?" β "Because of my misfortune." α "Do you know who I am?" β "No, by the god; but I see the end as something pitiful."</p>
+<p>β "And who are you?" α "Pericleia." β "Whose wife?" α "Of the best man, a rhetorician from Asia, named Memnonios."</p>
+<p>β "How then does Bosphorian dust hold you?" α "Ask Fate, which gave me a stranger's tomb far from my fatherland."</p>
+<p>β "Did you leave a child?" α "A three-year-old, who in the halls, grieving, awaits a drop of our kisses."</p>
+<p>β "May he live well." α "Yes, yes, friend, pray for him, lest a dear tear should fall for me as he grows."</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>This is the marker of Kandaylos; Diche, having seen my flock, said that she would not allow her bed-companion to be diminished in anything.</p>
+<p>For she wished not to appear under two men, but either to have the former or the one who followed.</p>
+<p>It was therefore necessary for Kandaylos to suffer evil; for she would not have endured showing her own [body] to the eyes of others.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>In Anth. Planudea Ρ. 262. HSt. unclear.</p>
+<p>A demon snatched away her who had twice-bright moons, whom Thaleia bore alone to father Didymos.</p>
+<p>Oh Fates, why are you so hateful, neither having led her to weddings, nor to the lovely works of child-bearing?</p>
+<p>For the parents were leading me as a bride toward Hymenaios; but I went toward the grim Acheron.</p>
+<p>But I beseech the gods, at least stop the wailings of my mother and father, who are grieving because of my perished state.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Yes, I beseech you, passer-by, alight at a friend's inn, if you should reach my own fatherland, Thessaly;</p>
+<p>your bed-companion has died, and a tomb holds her in the earth, alas, near the Bosphorian shore;</p>
+<p>but for me, fashion a small monument there near yours, so that she may remember her former maidenhood.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>A secret man did not delight in things that are holy, stealing the bed of another's wife;</p>
+<p>but a roof fell from above the houses, and it covered the evildoers, while they were still mingled with one another.</p>
+<p>a common snare holds both; for they lie in one place, no longer ceasing from their union.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Laws were cared for by Agathonikos, who was well-disposed; but Fate has not feared to frighten laws;</p>
+<p>rather, having snatched him away from the wisest and most lawful of men, [he had] not yet entered the lawful age.</p>
+<p>companions lying over the tomb groaned piteously, mourning the ornament of the assembly.</p>
+<p>and the mother, plucking her hair, was shaken by grief, alas alas, knowing the labor of the pitchers.</p>
+<p>happy is this one, who, having withered in youth, escaped the unremitting misery of life.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The tomb holds the strong Panopeus, the hunter of lions, the striker of shaggy-chested leopards,</p>
+<p>for a scorpion from the polished earth killed him, having stung the foot of the mountain-walker.</p>
+<p>and the wretched one, wailing, lies with her cheek against the earth, alas alas, the plaything of the gazelles of Tharsalus.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Neither did marriages happen, nor bridal beds, for there would not have appeared a pretext for the wedding songs.</p>
+<p>now indeed the thrice-wretched woman sits giving birth, and in her difficult womb there is a dead child;</p>
+<p>a triple misfortune has driven her path, since she remembers the infant being born with unfulfilled hopes.</p>
+<p>your belly shall be fulfilled for you, child, instead of dust; for she herself carries you, and you do not fear the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Do not announce anything to Antioch, traveler, lest the waters of Castalia wail again.</p>
+<p>because Eustorgios left behind a muse, and a bright hope of Ausonian laws,</p>
+<p>having lot for the seventeenth year; but his fruitful age was changed into empty dust.</p>
+<p>the tomb of the earth holds him, and instead of him we behold the name and the colors of the pencils.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>A Brunckio inter luliani epigrammata editum.</p>
+<p>The King himself shall avenge [him] upon the waves of the wide-surging sea, having covered the body of Hypatius;</p>
+<p>for he wished to have as a final honor, such as those who have died, and let the sea hide the grace of great-mindedness.</p>
+<p>from this, a great sign of a premature heart, he honored the dead with this bright empty monument.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Her whom previously they blossomed in splendor and song, her mindful of the many-chambered laws,</p>
+<p>Eugenia is hidden by earthly dust; and upon her they lay, the Muses, Themis, Paphia.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Upon Theodotus the son-in-law, upon the hatred of his own spouse.</p>
+<p>Yes, by the path that is lowest in the earth, neither did she love me, nor did Theodotos love Eugenia.</p>
+<p>I did not become an enemy willingly. But envy or some delusion brought us to such great confusion.</p>
+<p>Now, having come upon the pure shore of Minoa, we both have received a white stone.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Eustathius, you have indeed a sweet form; but I see you as wax, and that soft word of yours</p>
+<p>is no longer buzzing in mouths; alas, alas, your flower-like youth is now the dust of the earth.</p>
+<p>For having exhausted the fifth and tenth year, you saw only twenty-four solar days;</p>
+<p>nor did the throne of your grandfather suffice, nor the wealth of your progenitor; and everyone seeing your image</p>
+<p>blames the unjust Fate, because she extinguished such splendor, being not at all merciful.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Alas, alas, the tenth Heliconian, the lyre-singer of Rome and Pharia, this dust has covered her.</p>
+<p>Have the strumming sounds of the phorminx perished, have the songs ceased? Just as Ioanne combined all things.</p>
+<p>And quickly the nine Muses placed a burden of lamentation, that Ioanne should have a tomb instead of Helicon.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Three-times-blessed Hellanis, and the graceful Lamaxis stood once in the lights of the city of Lesbos.</p>
+<p>When Paches, with ships toward the Athenians, brought this Mitylenean woman here in misery,</p>
+<p>he loved this maiden unjustly, and thus he killed her in intercourse, as he was about to force her here.</p>
+<p>And she was carried by the wide fate of the Aegean stream, and toward the rocky Mopsopia she ran;</p>
+<p>and the saltless works of Paches brought news to the village, having dragged her in the middle to total destruction.</p>
+<p>Such things, O maiden, you have suffered; then you came to the city, and in it you lie perished;</p>
+<p>but you have well escaped your labors, since you slept in intercourse with bodies, for a small memory of prudence;</p>
+<p>and all like-minded people here hymn the heroines, having avoided the misfortunes of cities and husbands.</p>
+<p>EPIGRAMS OF DISPLAY.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Here is the famous city of Priam, which the receiver of Greeks did not suffer Ares</p>
+<p>to ruin on every side, but rather the evil wood of a horse. If only Epeius had died before he fashioned the formidable snare.</p>
+<p>For fire, having touched the roof-eating things of the Atreidai, would not have rushed so upon our people.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>O city, where are those walls of yours? Where the ships? Where the shouts of those being slaughtered?</p>
+<p>Where are the alabastra of Paphian, and the all-golden tripod? Where is the indoor mirror of Tritogeneia?</p>
+<p>All things were a tumult, a long pouring out, and powerful Moira snatched them away, casting a different fortune around.</p>
+<p>And heavy envy has so far conquered you. But surely your name alone and your fame it cannot hide.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>If you, stranger, were born from Sparta, do not laugh at me; for fortune has not wrought these things for me alone.</p>
+<p>If you are from Asia, do not mourn; for every city has trembled before the scepters of the Dardanian Aeneadae.</p>
+<p>If Ares, the eager destroyer, emptied the sanctuaries of the gods, and the walls, and the ships,</p>
+<p>I am again royal palaces; you, O child, Rome, do not be afraid, cast the yoke-bond of justice upon the land of the Hellenes.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To you, inhabitant of the grey city, I shine with golden light; as is right, the fertile Ilios has departed.</p>
+<p>But you have left me, a little apple; instead of an apple I shall roll down the whole beauty of the wall.</p>
+<p>It would have been enough for the herdsman to die; for if he had sailed lawlessly, this would not be the disaster of the fatherland.</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>(IX, 204.)</p>
+<p>O traveler, do not touch me, the Ajax-stone, the thrower against the chest of Hector.</p>
+<p>I am black and rough; you ask divine Homer how I rolled the son of Priam upon the ground,</p>
+<p>but now the unplowed men barely push me aside, a shame of the race, wretchedly.</p>
+<p>But would that someone hide me under the earth; for I am ashamed of becoming a plaything to insignificant men.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>A certain gripper was struggling over fish; seeing him, the daughter of the desirable sea bent her mind with longing,</p>
+<p>and she took him as a bed-companion. He, from a wretched life, received the bulk of all kinds of nobility.</p>
+<p>And Fortune, laughing, stood nearby, and to the Cyprian she said, "this contest is not yours, but it is mine."</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>For the dice of Zeno the king.</p>
+<p>Insignificant men of many people, even if we have wrought a great deed, we do not come into the memory of time;</p>
+<p>but the good, even if they do nothing, only that they breathe, as the Libyan man said, this with adamant</p>
+<p>for indeed Zeno the city-holding king was performing a game of dice of the unutterable,</p>
+<p>such was the placement of the variegated throw, as soon as it was from the white, which also returns backward upon the way.</p>
+<p>For it had seven within, one of nine; but the sum was equal to ten, having wrapped two around.</p>
+<p>who also had two with the soummon, and another single die, the pyma, fell around the dibos;</p>
+<p>but the black ones left two in the eightieth space, and as many others in the eleventh position.</p>
+<p>around the twelfth others similar were distributed, and in the thirteenth one die lay;</p>
+<p>pairs adorned Antigonus; but also equal to him a mark remained in the fifteenth,</p>
+<p>identical in the eighteenth; furthermore he had other doubles of the fourth from the pyma.</p>
+<p>But the king, having won the marks of the white pessos, and not perceiving the snare that was to be,</p>
+<p>having thrown triples of dice unexpectedly from a high tower on a sloping ladder,</p>
+<p>he brought down doia and ix and pente; immediately he had eight odd ones in total being divided before.</p>
+<p>Everyone flee from the game of dice, since even the ruler himself did not escape the irrational chances of that thing.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On a bath in Byzantium having Aphrodite bathing.</p>
+<p>Now I have known, Cytherea, from where you won the contest, having snatched away the previous die of Alexander.</p>
+<p>For here, touching your body, you found how to refute Hera, having bathed in the waters of Inachus.</p>
+<p>She won the bath; but this resembles Pallas; I was defeated by the waters, not by the Paphian.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the Agamemnonian hot springs in Smyrna.</p>
+<p>I am a place cared for by the Danaans, where those having come escaped the skill of Podaleirius.</p>
+<p>For they healed their limbs with my streams after the wound, having driven away the poison of a barbarian spear.</p>
+<p>From there I was increased as a bringer of health; but instead of honor they found the Agamemnonian name.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the bridge of the Sangarius.</p>
+<p>And you with the West, haughty, and nations, and the whole barbarian flock,</p>
+<p>Sangarius, having been bound by strong and swift currents, you yourself were enslaved by a royal palm.</p>
+<p>He who previously was impassable to boats, he who previously was uncrossable, you lie bound by a common leather strap.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the inns in Myrina from the suburbs.</p>
+<p>All the revelry of mortals and the much-profitable gluttony judged here for the sake of previous destruction.</p>
+<p>For the pheasants and the fish, and those which are ground over the intestines, and that so great a mixture of food-deception,</p>
+<p>becomes here dung; thus the belly discharges as much as it received in hungry greed.</p>
+<p>And late does one realize that, carrying a foolish mind, he bought the dust of so much gold.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the same.</p>
+<p>Why do you groan, having afflicted your head? For what do you wail, thinking entirely of heavy burdens?</p>
+<p>For what do you shake your belly with alternating slaps, seeming to wish to compress the work of a mill?</p>
+<p>You have no need of so much toil, if at the table you did not examine too much beyond what is necessary,</p>
+<p>but rather you care greatly for the mattress, and you delight your mouth with foods, counting those as happiness;</p>
+<p>but here you stumble; only the belly bears the misfortunes of the throat, being often beaten.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the same.</p>
+<p>Well done, blessed and fortunate tiller of the soil; for you life is always to remember and the pains of digging and poverty;</p>
+<p>and simple are your suppers, and you sleep among the wood-cutters, having filled your immoderate throat with water.</p>
+<p>You are a lean man, O you who, having sat here foolishly, immediately made your belly the lightest.</p>
+<p>Nor do you exhaust the sacred spine, nor do you strike the thighs in any way, having spontaneously driven away the burden.</p>
+<p>Wretched are those who are wealthy, see, those who dwell with those for whom a simple meal is more pleasant than a feast.</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On a house situated on a height in Byzantium.</p>
+<p>"The gods placed the sweat of virtue first," the Ascraean said, speaking of this house,</p>
+<p>for crossing a long ladder with a worn-out rope, I drenched my hair on both sides with sweat;</p>
+<p>but from the height I perceived a maritime view. Yes, it is quickly the most faithful chamber of Virtue.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Previously I was a place hateful to behold, being divided on both sides by mud-brick walls;</p>
+<p>and here the filth of strangers and inhabitants and peasants was poured out in a courtyard.</p>
+<p>But my father Agathias, having exchanged me for the city, made the previously most dishonored one highly prized.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I found for myself the famous sanctuary of Daphne, lying away from the sea, a beauty of wilderness unravished.</p>
+<p>For here the tree-dwelling Nymphs and the Nereids who are in the sea have established a common companionship.</p>
+<p>For they were fluttering around me; and Cyanohaites judged, and he placed me as a boundary between both.</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>* IX, 677.)</p>
+<p>Musonius, having labored much, produced me, such a great house, being shaken by bear-like blasts.</p>
+<p>The colorless dwellings of Fate did not send me away, but having left me, they let me dwell in the earth.</p>
+<p>And indeed, while one lies in a little dust, I am poured out as an abundant pleasure upon stranger men.</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Anth. Plan. . HSt. unknown</p>
+<p>On a mosquito net.</p>
+<p>The purpose of webs is to enclose nations of flying things, and within them the swift-winged ones;</p>
+<p>but I delight in weaving, and I do not cover those within, but rather I drive away those who approach.</p>
+<p>Nor would anyone forget me, even if he wove a short one, the mosquito passing through our linen-stretched web.</p>
+<p>Perhaps I save birds; but I guard beds for mortals. Which of us is more just?</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Anth. Plan. . HSt. unknown; attributed by Brunck to Paul Silentiarius.</p>
+<p>On a gaming board.</p>
+<p>Sitting here by a smooth table, the pleasant movements of the game of dice are games.</p>
+<p>Neither exult having won, nor grieve having been defeated, blaming the small die.</p>
+<p>For even on small things the mind of a man is revealed; and the die announces the depth of rashness.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the same.</p>
+<p>All these are games; but the fickle impulse of Fortune is carried by these irrational throws.</p>
+<p>And you will understand a precarious imitation of mortal life, now surpassing, now falling behind.</p>
+<p>Let us then praise him who in the die and in the game-piece set a measure of joy and grief.</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On the same.</p>
+<p>For the simple-minded these are games; but for the intemperate, madness and confusion and automatic pain.</p>
+<p>But you do not say anything as a latecomer crawling to watch, nor be startled by a nose-striking slap.</p>
+<p>For it is necessary neither to toil in trifles, nor to play anything with earnestness. But be mindful to distribute what is fitting in due time.</p>
+<p>EXHORTATORY EPIGRAMS.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>The sea is dyed a clear color; for the waves are not whitened by being scratched with foam.</p>
+<p>But no longer having been encircled by spots, the sea is again led contrary to the depths.</p>
+<p>The west winds blow; and the swallow rejoices, having built a chamber with sticky straws.</p>
+<p>Be confident in sailing, you who have experienced it, even if you sail your small boat past Syrtis, or past Sicily.</p>
+<p>Only do not set out past the altars of Priapus, either for a feast, or to bend red-flushed drinkers.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Where then is that great boasting? And where did the excessive flatterers go, who were suddenly near at hand?</p>
+<p>For now you have departed with the flight of a city; but previously Fortune gave the vote against you to the wretched.</p>
+<p>Much is your grace, renowned-working Fortune, because you always play all equally, so that we may still take pleasure.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>If someone happens to come to wealth from poverty, and also to power, he no longer recognizes those who were previously his equals.</p>
+<p>For he denies the friendship of old. And being foolish, he has not learned the slippery pleasure of Fortune.</p>
+<p>For you were once a wretched poor man; but you are not willing, blaming your followers, to provide for others now.</p>
+<p>All things, friend, pass away for mortals; and if you wish, blaming again, you may have yourself as a witness.</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>It is indeed fine to have a mind that hates bonds; but if there is necessity, let manly affection never shake you.</p>
+<p>To love women is a small evil, because to them nature has given Cyprian desires.</p>
+<p>Look at the race of irrational animals; for nothing in those dishonors the laws of mating.</p>
+<p>For the female is joined to the male. But the wretched men lead a strange marriage toward one another.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Why do you fear death, the begetter of silence, the one stopping diseases and the pains of poverty?</p>
+<p>It happens only once to mortals, and never has anyone of mortals seen it coming a second time.</p>
+<p>But the diseases are many and varied, coming one after another upon mortals, and changing.</p>
+<p>EPIGRAMS FOR AMUSEMENT.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>An old man with a belly full of milk smells of the Bacchic wine of Oinopion, yet he did not dip his cup.</p>
+<p>But still thirsting, he blamed with his own hand, as if nothing had been drawn from the fountain.</p>
+<p>But the young men are coughing, and they have neither the strength nor the number to know the cups that are still being drunk.</p>
+<p>Drink, old man, and live; for in vain did divine Homer say that grayness comes from youth.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>We, while sailing, were weaving an endless Bacchic rhythm of dancing.</p>
+<p>Already the spray was flowing down; and like small boats of the coast, sweet wines were carried over the oars,</p>
+<p>for we, having drawn a drink at random, were already not very much longing for the warm Nereids.</p>
+<p>And the beautiful Rhodanthe, leaning over the vessel, was brightening the stream with shimmering beauty.</p>
+<p>The swift minds were released from the seas, and there was none of us who was not subdued by Bacchus and Paphia.</p>
+<p>They are possessors; but he was abundant to us in drinking; but her we alone were playing with through desire.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>* XI, 350.)</p>
+<p>To a judge who does wrong.</p>
+<p>Child, how has the yoke of Justice escaped you? Do you not understand that the vote is owed to men who are not holy?</p>
+<p>You trust a speaker of dense mind, and your own spirit knows how to sound a variegated tale.</p>
+<p>It is possible to hope; but Themis does not know how to change from the playful fantasy of your impiety.</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>In Anth. Plan. . masterless.</p>
+<p>Someone asked Androtion, who was wise in the lyre and musical, for such chromatic wisdom:</p>
+<p>"When you have shaken the right-hand hypate with the plectra, the left-hand nete vibrates automatically,</p>
+<p>sounding a thin note, and suffers a corresponding resonance, while its own hypate is being struck;</p>
+<p>so that I marvel how breathless nerves have nature as sympathetic to one another."</p>
+<p>But Aristoxenus, who was unexcelled in the plectra, swore not to know this divinity;</p>
+<p>"There is," he said, "this solution. All the strings are of the same wood being smoothed.</p>
+<p>For that reason they are sisters, and as if co-planted they cling together, sharing a voice related to one another.</p>
+<p>For all these are genuine, having been from one belly, and they inherit the corresponding vibrations.</p>
+<p>For even the right eye, when suffering, often gives its own pains to the left eye."</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Another Aristoteles, Nicostratus, of equal breadth, a speaker of scandals of the highest wisdom,</p>
+<p>someone would ask such things about the soul: how is it lawful to call the soul, mortal or again immortal?</p>
+<p>and must one call it a body or incorporeal; and is it to be arranged among the intelligible things or the subtle, or both together?”</p>
+<p>But he who had read the books of Aristotle, and also the work concerning the soul,</p>
+<p>and having recognized a Platonic height alongside Phaedo, was everywhere beset by complete confusion.</p>
+<p>Then, tightening his cloak, then smoothing the edges of his beard, he brought forth the solution:</p>
+<p>„if indeed there is at all a nature of the soul, for it is neither entirely mortal nor immortal,</p>
+<p>nor dry-grown nor incorporeal; but when you cross Acheron, there you shall know the unerring truth, like the one who drinks.</p>
+<p>But if you wish, imitate the boy Cleombrotus the Ambraciote, and loosen your body as well as your garment.</p>
+<p>And then you would recognize yourself immediately without a body, leaving behind only that which you seek.”</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>In Anth. Plan. . it is clear</p>
+<p>Calligenes the rustic, when he had sown the seed, went to the house of Aristophanes the astrologer,</p>
+<p>and asked to know, if a favorable summer shall be for him, and an abundance of ears of corn.</p>
+<p>But he, having taken the pebbles, while crowding them over the tablet and snapping his fingers, spoke to Calligenes:</p>
+<p>„if the plowed land is not raided, as much as is necessary, nor shall any blight destroy the bloom,</p>
+<p>nor shall frost break the furrow, nor shall the tip of the sprouting crop be stripped away by hail,</p>
+<p>nor shall kids graze the pastures, nor shall he see any other misfortune of the air or of the earth,</p>
+<p>I prophesy for you a good summer, and you shall cut the ears of corn well; fear only the locusts.”</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Bearing a shadow-like body, O invisible one; breathing with the breeze, may you never dare to come near anyone,</p>
+<p>lest some one breathing within the darkness should lull you to sleep, being much more fragile than an airy gasp.</p>
+<p>You do not fear death; for then again you have nothing to exchange but to be likewise a phantom, having been finished.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>A cowardly man, having gone to the Orator against Diodorus, woke him concerning such a legal dispute:</p>
+<p>„our handmaid fled once; and someone finding her, knowing that she was another's slave,</p>
+<p>joined her to his own servant; and she bore children by him, and are they more justly bound to serve some one else?”</p>
+<p>And when he was perplexed, and had looked at each book, he spoke, turning a curved brow:</p>
+<p>"Either you, or the one who captured her, must serve those for whose sake you are anxious,</p>
+<p>beware of a favorable legal advocate, and soon you will depart with a more excellent vote, if you speak truthfully."</p>
+</div>
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>No one will dare to see more wretched teeth than yours, should one approach you in your halls;</p>
+<p>for if you always have the hunger of Erysichthon himself, yes, quickly you will snap at even the one you call friend.</p>
+<p>But my limbs will not receive you; for I certainly shall not step into your belly, guarding myself.</p>
+<p>If ever I should come to your house, Lartiades would not have raised me greatly by crossing the chasms of Scylla;</p>
+<p>but I shall be some one more long-suffering if I pass you, Cyclops, nothing lighter than a cold [stone].</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Alkimene lay wounded from a fever, and about the throat there was a hoarseness of barking,</p>
+<p>and his side was being pricked as if having been wounded by swords, and with a great difficulty he breathed with labored breaths;</p>
+<p>and Kallignotos the Coan came, the broad-tongued one, being filled with the wisdom of the Paeonian art,</p>
+<p>having all foresight in pains, announcing nothing else in excess than that which was to happen.</p>
+<p>He seemed to examine Alkimene's reclining, and he spoke from the face, and he touched with the palm knowingly.</p>
+<p>And he considered the letter concerning critical days, recalling everything, not the [writings] of Hippocrates.</p>
+<p>And then he voiced the prognosis for Alkimene, having assumed a grave countenance and having become serious.</p>
+<p>"If the throat having buzzed, and the wild bruises of the side, and the breath being harshly measured by fever should cease,</p>
+<p>he will no longer die in the side; for this shall be to us a sign of being free from danger.</p>
+<p>Be courageous; and call the legal expert, and having well disposed your money, cease the anxiety-bearing care of life,</p>
+<p>and leave me the physician, because of my renowned excellence, as heir in a third part."</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On an image of some sophist given at Pergamum on a political embassy.</p>
+<p>The images for myths and for the nimble-wheeled bee I am clearly owing,</p>
+<p>but now for the sweats and for the bone-dweller we have set you thus with the stylus, Heraklamon.</p>
+<p>If the reward is small, do not complain; for thus we always recompense good men.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>On an image dedicated in the [house] of Placidia by those of the young scrinium.</p>
+<p>Thomas, the blameless guardian of the all-king, they praised, those following the new order,</p>
+<p>nearest to the divine consort, so that she also may have a neighbor of authority in her image.</p>
+<p>For he himself raised the thrones of the divine one from the depths, having increased wealth, but not my piety.</p>
+<p>The labor is well-measured. For what does a stylus know how to surround, if it is not indebted to the memory of good men?</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To a Bacchante in Byzantium.</p>
+<p>Not yet knowing how to quickly set the cymbals in her hands, the people-forming artist placed the Bacchante as being modest.</p>
+<p>For thus she has signaled; and this resembles one crying out: "Go out, and I flutter, while no one stands still."</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>I became a charm within Byzantium of Rome, pleasing to every friend as a purchase;</p>
+<p>but I am Callirhoe of many arts, whom Thomas, having been stirred by love, set thus with the stylus,</p>
+<p>showing how much longing he has in his mind; for just as the wax is melted, so his heart is melted.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To Hippolytus, conversing with the nurse of Phaedra.</p>
+<p>Hippolytus utters a pleading tale in the ear of the old woman; but we are not able to hear;</p>
+<p>as much as it is possible to perceive from the eyelid that has remained, that he no longer speaks an unlawful thing with a guarantee.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To an image of a Satyr having the flute at the hearing and as if listening.</p>
+<p>Automatically, little Satyr, your reed sends forth a sound, or do you lead the pipe having inclined your ears?</p>
+<p>But he fell silent laughing; perhaps he would have uttered a tale, but he was held in oblivion by pleasure.</p>
+<p>For the wax did not move, but he welcomed silence of his own will, having turned his whole spirit to the leisure of the flute.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To an image of a plutocrat.</p>
+<p>They have set your much-celebrated likeness, Plutarch of Chersonesus, sons of strong Ausonians;</p>
+<p>that you joined the best Greeks of Rome to those skilled in war with parallel lives.</p>
+<p>But a life parallel to your own life, not even you would be able to write another; for you do not have one like it.</p>
+</div>
+<div type="textpart" subtype="section" n="101" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>To an image of Aesop.</p>
+<p>Doing well, old Lysippus, sculptor of Sicyon, you have set the image of Aesop the Samian</p>
+<p>before the seven wise men, since those indeed cast necessity, not persuasion, with their words;</p>
+<p>but he, having spoken with wise tales and inventions at the opportune time, playing in earnest, persuades one to think prudently.</p>
+<p>For the rough exhortation is to be fled from; but the Samian's sweet tale has a beautiful lure.</p>
+</div>
+<div type="textpart" subtype="section" n="102" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Of Paul Silentiarius.</p>
+<p>Save yourself, intending to speak; I bind again the returning arrow, and I remain again nearby.</p>
+<p>For I [am] your splendid distinction, as I drive away the bitter night of the Acherontian.</p>
+<p>For in the day there is a light like you; but that is perhaps voiceless; but you bring to me also the speech,</p>
+<p>that which is sweeter than the Sirens, upon which all the hanging hopes of my soul are.</p>
+</div>
+<div type="textpart" subtype="section" n="103" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Adeleon.</p>
+<p>I shall provide for you a flute and all our skins, Euious, having beautifully left your choir from Paphos. For Echo loves, and is bewildered; but you, Bacchus, be propitious to the art that is common in its invocation.</p>
+</div>
+<div type="textpart" subtype="section" n="104" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Adespotos.</p>
+<p>One grave holds two brothers; for they fell together in day and of generation, and of death.</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Of Lucian.</p>
+<p>May no one, Erasistratus, make for me this your feast, by the gods, at which you feast,</p>
+<p>lest the small children of our adversaries should eat the evils of stomachs in a perverse way, worse than famine.</p>
+<p>For I would hunger again more, or before I hungered, than if I were satiated by the feast at your place.</p>
+</div>
+<div type="textpart" subtype="section" n="106" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Of Palladas.</p>
+<p>We ate a bird, having been called wretched men, becoming the food of other birds.</p>
+<p>And two vultures feed Tityos upon the ground, but four eagles feed us while we are living.</p>
+</div>
+<div type="textpart" subtype="section" n="107" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Of the same.</p>
+<p>An arrow and a producer set a contentious struggle, to see who, having spent more, would eat the entire inheritance.</p>
+<p>And after the monetary eating of almost all, they have it left as a last thing to eat one another.</p>
+</div>
+<div type="textpart" subtype="section" n="108" xml:base="urn:cts:greekLit:tlg4024.tlg002.kit-eng1">
+<p>Lucian.</p>
+<p>A certain father sent his dear son to me, so that he might learn these grammatical things from me.</p>
+<p>And as he learned "Sing of the wrath" and "set many pains," and the third following word,</p>
+<p>"he sent many souls to Hades," he no longer sends him to me to learn,</p>
+<p>but the father, having seen me, said, "thanks to you, comrade; however, the boy is able to learn these things from me.</p>
+<p>For now I send many souls to Hades, and for this I have need of nothing grammatical."</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

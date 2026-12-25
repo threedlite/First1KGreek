@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Vitae Sophistarum (development)</title>
+<author>Eunapius</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg2050.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 802 source words in 4 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="802"/><measure type="passages" quantity="4"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                          <title xml:lang="lat">Libanii Opera</title>
+                             <title type="sub" xml:lang="lat">Orationes I-V</title>
+                            <editor>Richard Foerster
+                            </editor> 
+                            <author ref="urn:cts:greekLit:tlg2200">Libanius</author> 
+                            <imprint>
+                                <publisher>Teubner</publisher>
+                                <pubPlace>Leipzig</pubPlace>
+                                <date>1903</date>
+                            </imprint>
+                            <biblScope unit="volume">1.1</biblScope>
+                        </monogr>
+                      <ref target="https://archive.org/details/operarecensuitri01libauoft/page/4/mode/2up">Internet Archive</ref>                        
+                    
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg2050.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg2050.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4a315d34a116c11d8f1f432f58a866c01cb5e3ee225c8df5c16835b7f6271032, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units f829c6e80a7e7d30, chunks 397299fe6d133dab, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg2050.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>Libanios, however, was produced by Antioch in Coele Syria, the first of the cities, the work of Seleucus Nicator having been called upon. It was among those things well made and extended to the furthest limits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>While still young and master of himself, his fathers having been left behind, arriving at Athens, he neither approached Epiphanios as one from Syria, who possessed the greatest glory, nor did he study under Proairesios, lest he be overshadowed by the multitude of the teachers and the greatness of their glory; but having been ensnared by the followers of Diophantos, he committed himself to Diophantos.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>And as those who had most thoroughly learned the man claimed, having learned what had happened through conversations and associations, he appeared very little, and he was not troublesome to the teacher; but he kept himself to his studies and forced his soul and his speech to conform to the ancient model.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>Just as for those who labor often, it happens that even when they hit the mark, the continuity of study through the exercise of the instruments has produced for them not knowledge, but the art of hitting the mark for the most part, so also Libanios, out of both zeal and the arrangement according to imitation, attaching himself and aligning himself with the best leaders, the ancients, and those whom he needed to follow, entering upon the best track and reaping the probable fruits of the way.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>Having gained confidence in speaking and having persuaded himself that he might be equal to those who think highly of themselves in this matter, he did not choose to hide himself in a small city and sink with the dignity of the city, but crossing over to Constantinople, which was just now growing in size and flourishing and simultaneously in need of both works and speeches for those who would adorn it, he very quickly shone forth there, appearing most excellent and most graceful in association and most spirited in the exhibition of speeches.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>But some slander having occurred against him concerning the boys, which it was not permissible for me to write into the record of worthy men, having fallen from Constantinople, he took possession of Nicomedia.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>But when the report was sent there also and brought accusations against him, having been repelled quickly, after some time he returns to his own fatherland and city, and there he spent the whole of his time, which became long and extended.</p>
+<p>A memory appropriate to him has therefore been preserved, and the writing in the books according to Julian has been made; but the matters concerning each will now be explained.</p>
+<p>No one among those who mingled with Libanius and were granted companionship departed unscathed, but immediately the character of whatever kind a person was became known, and he perceived the things of the soul [tending either toward the worse or the better], and such was his skill in molding and in making himself like everyone. So that the many-worded nonsense of one was refuted, while each of those who conversed with him imagined he saw another self. For those who had tried him claimed that he was a kind of tablet and a mirror of all kinds of characters and diverse ones; nor did he ever capture by what he was more pleased among many and different people who had come together, but he was even praised in the opposite [manner] by those who led a life opposite [to the other], and everyone thought that he admired their own things. In this way, he was a polymorphous thing and one that adapted itself to others. And he neglected marriage as well, except for as much as some woman shared with him, not from an equal worth.</p>
+<p>As for his discourse, regarding the studies it was completely weak and dead and breathless, and indeed this reveals that he had not happened upon a teacher, for he was ignorant of most of the common things known even to a child concerning the studies; but regarding letters and other social intercourse he sufficiently brings forth and awakens a pattern according to the ancient [manner], and indeed his writings have been filled with both grace and comic buffoonery, and elegance runs all around everywhere, serving the words. And that which all the Syrophoenicians possess according to common encounter, being sweet and graced, it is possible to obtain from him along with poverty. The Athenians, therefore, call this wit and jesting, but he, as if it were the pinnacle of education, pursued this from ancient comedy, having been drawn entirely toward the reporting of it and having become one who is pleasant at the door and charms the hearing.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>But an excess of education and reading is to be found in the words encountered in polished phrases. For instance, he would not have passed by the trees of Eupolis, the Laispodian and the Damasian, if he had known the names of the trees by which people now call them.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>Thus, having found some strange word escaping through antiquity, as if clearing away some old offering, he brought it into the middle and, having cleared it, he embellished it, wrapping the whole premise around it and following with thoughts like certain ribbons and handmaidens for a newly rich mistress and one from whom old age has been erased.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>Indeed, the most divine Julian admired him for these things, and he admired also how human the grace in the words was. And indeed many carry his books, and the one who possesses intelligence, reading each of them, will know.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>He was also capable of conversing on political matters and, beyond the words, to venture something else and to work skillfully for a more theatrical pleasure.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>But he did not accept the kings after these things, nor the honors that added the greatest thing to him; for he commanded that he should have the prefect of the court down to a greeting, but he did not accept it, saying that the sophist is greater. And this is no small praise, because a man inferior in reputation was defeated only in regard to the words, but he surpassed the other in that which is common and vulgar.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg2050.tlg001.kit-eng1">
+<p>But he also ended his life, having reached a very long old age and leaving behind for all no small a marvel.</p>
+<p>17. To this man, the one writing these things was not joined, as happened otherwise through the influence of other obstacles of chance.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

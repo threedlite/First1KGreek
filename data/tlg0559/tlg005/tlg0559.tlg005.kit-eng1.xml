@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>10 works (development)</title>
+<author>Hero of Alexandria</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0559.tlg005.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 102,577 source words in 424 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="102577"/><measure type="passages" quantity="424"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+     <biblStruct>
+      <monogr>
+       <title xml:lang="lat">Herons Von Alexandria Mechanik Und Katoptrik</title>
+       <editor>
+        <persName>
+         <name xml:lang="deu">Wilhelm Schmidt</name>
+        </persName>
+       </editor>
+       <editor>
+        <persName>
+         <name>Ludwig Nix</name>
+        </persName>
+       </editor>
+       <author ref="urn:cts:greekLit:tlg0559">Hero of Alexandria </author>
+       <imprint>
+        <publisher>Teubner</publisher>
+        <pubPlace>Leipzig</pubPlace>
+        <date>1900</date>
+       </imprint>
+      </monogr>
+      <series>
+       <title xml:lang="lat">Heronis Alexandrini Opera Quae Superunt Omnia</title>
+       <biblScope unit="volume">2.1</biblScope>
+      </series>
+      <ref target="https://archive.org/details/heronisalexandr02schogoog/page/368/mode/2up">The Internet Archive</ref>
+      
+     </biblStruct>
+    </listBibl>
+   
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0559.tlg005.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0559.tlg005.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 8e1b5dd18b877ebcc82a0184570a2abeb4b0089514d2ce701bb930dbf52362b9, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+    <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+   </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 8473bb7197f28745, chunks e17fadbcbe73eb35, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0559.tlg005.kit-eng1">
+<div n="urn:cts:greekLit:tlg0559.tlg005.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0559.tlg005.kit-eng1">
+<head>CATOPTRICS.</head>
+<p>For since it is agreed by all that nature does nothing in vain nor labors in vain, if we do not grant that the reflection occurs toward equal angles, nature labors in vain toward unequal angles, and instead of the thing seen reaching the sight through a short circuit, this will appear as capturing it through a long circuit. For the straight lines containing the unequal angles, which are carried from the sight toward the mirror and from there toward the thing seen, will be found to be greater than the straight lines containing the equal angles. And that this is true is evident from here.</p>
+<p>For let a certain straight line AB be the mirror, and let the observer be G, and the thing seen be D, and let E be the point of the mirror at which the sight, falling upon it, is reflected toward the thing seen, and let GE and ED be joined. I say that the angle under AEG is equal to the angle under DEB. For if it is not equal, let another point of the mirror, at which the sight falling upon it is reflected toward unequal angles, be Z, and let GZ and ZD be joined. It is evident that the angle under GZA is greater than the angle under DZE. I say that the straight lines GZ and ZD, which contain the unequal angles with the straight line AB lying beneath, are greater than the straight lines GE and ED, which contain the equal angles with AB. For let a perpendicular be drawn from D onto AB at point H and let it be extended in a straight line as far as Theta. It is clear then that the angles at Theta are equal. For they are right angles. And let DH be equal to HTheta, and let ThetaZ and ThetaE be joined. This is the construction. Since therefore D is equal to HTheta, but also the angle under DHE is equal to the angle under ThetaHE, and the side HE is common to the two triangles, and the base ThetaE is equal to the base ED, then the triangle HThetaE is equal to the triangle DHE, and the remaining angles are equal to the remaining angles, under which the equal sides lie. Therefore ThetaE is equal to ED. Again, since HD is equal to HTheta and the angle under DHZ is equal to the angle under ThetaHZ, and HZ is common to the two triangles DHZ and ThetaHZ, then the base ThetaZ is equal to the base ZD, and the triangle ZHD is equal to the triangle ThetaHZ. Therefore ThetaZ is equal to ZD. And since equal...</p>
+<p>therefore the base THE is to ED, let EG be common. Therefore the two GE, ED are equal to the two GE, ET. Therefore the whole GT is equal to the two GE, ED. And since the two sides of every triangle are in any case greater than the remaining one, therefore in the triangle TZG the two sides TZ, ZG are greater than the one GT. But GT is equal to the two GE, ED. Therefore TZ, ZG are greater than GE, ED. But TZ is equal to ZD. Therefore ZG, ZD are greater than GE, ED. And GZ, D are those containing the unequal angles; therefore those containing the unequal angles are greater than those containing the equal angles.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

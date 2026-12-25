@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>7 works (development)</title>
+<author>Scholia in Euripidem</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5023.tlg012.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 332,078 source words in 1,333 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="332078"/><measure type="passages" quantity="1333"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+                            <title xml:lang="lat">Scholia Graeca in Euripidis tragoedias</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Wilhelm Dindorf</name>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg5023" xml:lang="lat">Scholia in
+                                Euripidem</author>
+                            <imprint>
+                                <publisher>Oxford University Press</publisher>
+                                <pubPlace>Oxford</pubPlace>
+                                <date>1863</date>
+                            </imprint>
+                            <biblScope unit="volume">1</biblScope>
+                        </monogr>
+                        <ref target="https://archive.org/stream/scholiagraecaine01dind#page/40/mode/2up">Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5023.tlg012.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5023.tlg012.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 3d84ab775f9db6614910408392edc26d1ec499f450c0c8121fd68abbb52d7a83, fetched 2026-11-14; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+).(.+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+                <cRefPattern matchPattern="(.+)" n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 329866a0c9f563a1, chunks 30becfdd1a7937aa, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1">
+<div n="urn:cts:greekLit:tlg5023.tlg012.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:1">
+<head>TROY WOMEN.</head>
+<head>ARGUMENT OF THE TROY WOMEN.</head>
+<p>AFTER the sack of Ilium it seemed to Athena and Poseidon that the army of the Achaians should be destroyed, the one favoring the city because of its foundation, the other having hated the Greeks because of the outrage against Cassandra by Aisnos. And the Greeks, having cast lots concerning the captured women, gave those in high positions: Cassandra to Agamemnon, Andromache to Neoptolemus, and Polyxena to the son of Achilles. This one, therefore, they slaughtered at the burial of Achilles, and Astyanax they threw down from the walls. Menelaus led away Helen as if killing her, and Agamemnon took the prophetess as a bride. Hecuba, however, having accused Helen, and having mourned those who were killed and having buried Astyanax, was brought to the tents of Odysseus, having been given to serve him.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<head>SCHOLIA TO THE TROJAN WOMEN.</head>
+<p>I have come, having left: Euripides is the whole of the theater, toward which Poseidon, being present in the orchestra, now directs his speeches. And he is like this in many places, as in the Bacchae Dionysus, "I have come, son of Zeus, to this land of the Thebans."</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>never out of the mind: the following, out of my mind. And these are according to Homeric Poseidon.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for the Parnassian: he called him Parnassian being a Phocian because Delphi was arranged by Phocians. Homer [says] "but Schedios and Epistrophus of the Phocians were leaders, sons of bold Naubolidas Iphitus. these are those who have Cypress and rocky Pytho." For which reason they were deemed worthy to have the care of the sanctuary and of the properties there. From this also the sacred wars were broken out, since the Lacedaemonians gave back the sanctuary to Delphi after having fought against the Phocians, and the Athenians gave it back again to the Phocians, as Thucydides says. It is called sacred because it happened concerning the sanctuary in Delphi. And of Phocus, the son of Psamathe and Asterodia of Deion, Panopeus and Crisus the judge were born, and of Panopeus, Epeius. This one, having campaigned to Troy, made the wooden horse. Otherwise. The Phocian is called Parnassian, since Delphi, being with the Phocians, was arranged, or because Parnassus is near Phocis.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>wooden horse: he etymologized the horse coldly from spears; for it is better to say it was made from timbers than from spears. Homer [says] "wooden", which is made of wood.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>desolate are the groves: he says they themselves are desolate, as the sanctuaries having been abandoned by the gods. Therefore Poseidon himself says "I leave famous Ilium and my altars."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>at the bases of the embankments: by the bases of the embankments of the enclosure of Zeus instead of under the altars of Zeus. Other historians record the Zeus of the enclosure, relating a certain particular account concerning him, saying that he used three eyes, as those [say] concerning Agia and Derkylos. Priam has been killed by Neoptolemus justly, since those around Alexander, in the sanctuary of Apollo of Thymbraeus, also took away with spears his father Achilles having come to the marriage of Polyxena.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>in a ten-seeded time: instead of for ten years; from this also they called the years "poias" from the returning of the fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>he is sick of the things of the gods: instead of he is weakened, as the things of the gods being neglected by men.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Scamander shouts: instead of he is shouted at; in the [fact] that Neoptolemus and certain others shout at them.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>I have taken the first fruits of the daughters of Theseus of the Athenians: some say these things are said for favor; for those around Acamas and Demophon took nothing from the spoils, but only Aethra, because of whom also they arrived at Ilium with Menestheus as leader. Lysimachus says that the one who made the Persian [version] writes thus "and he sent gifts to the daughters of Theseus, Agamemnon being more powerful and to Menestheus the great-leader of the people." Otherwise. Some say Euripides says these things for the favor of the Athenians; for it is dear to those around Demophon to have taken back Aethra, for which reason they say he came to Troy with Menestheus leading the Athenians.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>unallotted of the Trojans: it is written [as] virgins. Therefore, as many as were allotted were given away, but as many as were unallotted happen to be given exceptionally to the first [ones] here.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the wretched woman: it would have been better to proceed from the events lamenting the present things. For thus the tragedy would have had the passion, but now she converses coldly with the theater.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whom Apollo has had as a virgin: whom he did not deflower, but had as a virgin; for those who are possessed by the god are permitted to the communion.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>he marries by force: instead of he will marry; it is marked that she is no longer inhabiting [her home]; Aristophanes suspected from this the "now indeed the force of Aeneas shall come upon the Trojan women."</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>it is possible; for the: Poseidon is contentious to save Ilium, since he built it.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>he went there first: instead of that, he took the account of that man and ascended to the account concerning the Greeks.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Mykonos: a certain cape so called. Kaphireus is a promontory of Euboea, between Skyros. Neanthes the Cyzicene says that Kaphireus was previously called thus; for there is an altar there upon which the Euboeans, purifying themselves, sacrificed. As time passed, it was called Kaphireus because the speech of the inhabitants had become corrupted. Concerning this, most of the Greeks were destroyed during the voyage. These things are common through history.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>tombs and shrines: he omits the "for," so that it may be that he who has made the shrines of the dead desolate is himself destroyed later.</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>wretched woman: Hecabe says these things to herself, rise up your head, O Hecabe. The speech, however, is, wretched woman, O head born wretched from the gods, rise up. Now the head from the ground is more pathetic and naturally suited to those in a subordinate position. For Hecabe has thrown herself upon the ground because of the misfortunes, and for this reason she naturally spoke "lift up your neck," as having fallen and being reclined upon the ground. And she similarly established Priam lying before, thus "and upon the bases of the steps Priam has fallen." So it is likely because of such things that Hecabe, having abandoned the favorable seats, lies upon the ground.</p>
+</div>
+<div type="textpart" subtype="section" n="101" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>endure: endure, she says, finding yourself in wretchedness; for the things present now are neither Troy nor the previous happiness, nor are we now kings of Troy.</p>
+</div>
+<div type="textpart" subtype="section" n="103" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>nor let her stand against: instead of not standing against the waves toward the prow, which is to say, do not resist the fate of life, but sail according to the straight course; for when the ship sails against a wave or against a wind, it is harmed. You therefore, she says, sailing against a wave, do not resist fortune. This is opposite to "but she was rushing along the course against the wave."</p>
+</div>
+<div type="textpart" subtype="section" n="108" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O great bulk: he speaks of bulk metaphorically as the former prosperity; O great happiness of the ancestors having been contracted.</p>
+</div>
+<div type="textpart" subtype="section" n="113" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>joints of the hovel: instead of the bending of the limbs as I lie.</p>
+</div>
+<div type="textpart" subtype="section" n="117" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>acanthan: the acantha of the thighs. And he speaks of the lumbar vertebrae. He has spoken of the sides as walls metaphorically. Therefore he calls the spine the acantha. And the sense is, it is my desire to bend the spine around the sides.</p>
+</div>
+<div type="textpart" subtype="section" n="119" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>upon the ever tears: the preposition epi instead of dia, which is, I wish to wear myself away; for I am exhausted because of the elegies and the laments.</p>
+</div>
+<div type="textpart" subtype="section" n="120" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Muse moreover herself: and she herself, he says, is a companion to those who are unfortunate in lamenting their own misfortunes. For there is also a muse of threnodies.</p>
+</div>
+<div type="textpart" subtype="section" n="122" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>ships ocean-going: O prows of the ships, you who with toil across the sea and the harbors, moving with flutes, unraveled the woven education of Egypt, which is the ropes, in the bays of Troy, following the wife of Menelaus. Otherwise: the ropes, he says, you unraveled at the stern in the harbor of Troy. And the education of Egypt are the ropes, since Egypt nourishes the papyrus. And the thought is such, O ships, with a grim paean upon flutes you approached Troy. To the extent that they have flutes for the ships. "But some one plays the flute for Heracles."</p>
+</div>
+<div type="textpart" subtype="section" n="132" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Castor's loban: the loban that happened to Castor and the dyskleia to Eurotas, the river of Lacedaemon. And he makes it common to all Greece.</p>
+</div>
+<div type="textpart" subtype="section" n="139" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Agamemnonian tents a shelter: she was outside the tent, and the chorus inside.</p>
+</div>
+<div type="textpart" subtype="section" n="141" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>with a razor-shorn lock: having shorn her mourning head with the razor-lock, instead of having a mourning head.</p>
+</div>
+<div type="textpart" subtype="section" n="147" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>mother as if with birds: just as the mother leads the flight for the birds, so also I lead according to the clanging and the lament; and I lead not according to that song which I was accustomed to say while fortunate.</p>
+</div>
+<div type="textpart" subtype="section" n="150" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Priam's scepter: being struck by the scepter of Priam with well-curved blows, the Phrygians of the lead-dancer's foot began the gods, which is to say, they sang hymns.</p>
+<p>being struck through: the word possesses both, and her own weakness and the power of Priam.</p>
+</div>
+<div type="textpart" subtype="section" n="168" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>be carried out of houses: prepare yourselves outside the houses, you are preparing yourselves for sailing. He speaks to those remaining inside, so that the semi-chorus may come out.</p>
+</div>
+<div type="textpart" subtype="section" n="169" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not now her who is dancing wildly: since the Trojan women are about to come out, Hecuba advises not to let Cassandra come out because of her madness.</p>
+</div>
+<div type="textpart" subtype="section" n="171" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>a disgrace to the Argives: do not send her as a disgrace to the Greeks, so that the Greeks may disgrace her.</p>
+</div>
+<div type="textpart" subtype="section" n="176" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>oioimri: the remaining semi-chorus went out.</p>
+</div>
+<div type="textpart" subtype="section" n="182" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>lift up your soul: lift up your own soul, O chorus. From a metaphor of those who are awakened at dawn.</p>
+</div>
+<div type="textpart" subtype="section" n="187" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>who of the Argives: who of the Thessalians ever, or of the islanders, will bring me? Either a Thessalian or an Argive.</p>
+</div>
+<div type="textpart" subtype="section" n="192" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>wretched form of a dead person: since I am a wretched form of a dead person, or a statue of the dead.</p>
+</div>
+<div type="textpart" subtype="section" n="193" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>statue, or her there before the doors: either becoming a doorkeeper and holding the guard of the fore-doors, or I am led as a nurse of children. It is necessary, she says, for the mistress of Troy to do these things.</p>
+</div>
+<div type="textpart" subtype="section" n="197" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>with what pities: she is able to say to Hecuba, so that it may be thus, how are you sufficiently able to lament the things concerning yourself?</p>
+</div>
+<div type="textpart" subtype="section" n="199" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not with variegated looms: not as before, delighting in the looms, weaving and turning the shuttle.</p>
+</div>
+<div type="textpart" subtype="section" n="201" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>young having given birth: by how much, she says, being young she has become a captive, she is superior in enduring hardships. As those who are strong and powerful do everything that is commanded; and if also beautiful, and insulted. Otherwise: I see your bodies young for the endurance of pains.</p>
+</div>
+<div type="textpart" subtype="section" n="203" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>or having been spread upon beds of Greeks: or having approached the beds of the Greeks.</p>
+</div>
+<div type="textpart" subtype="section" n="204" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>let the night perish: let the night that betroths me to the enemies perish, and likewise let the fate perish.</p>
+</div>
+<div type="textpart" subtype="section" n="209" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>let us come to the blessed land of Theseus: saying these things, she is flattering the Athenians.</p>
+</div>
+<div type="textpart" subtype="section" n="210" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for not indeed the whirlpool: from the common [word] "let us come." I should not come, she says, under the whirlpool of the Eurotas, which is Therapne, the city of Helen. As for the dwelling, she says, the Therapnae of the Dioscuri are said to be under the earth of Therapne while living, as Alcman says.</p>
+</div>
+<div type="textpart" subtype="section" n="214" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the noble land of Peneus: the land of Peneus, which is Thessaly. For Olympus is of Macedonia, and Macedonia is of Thessaly. And she alludes to Neoptolemus. Callimachus [writes] "Peneian Phthiotian."</p>
+</div>
+<div type="textpart" subtype="section" n="218" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>these in second place for me: in second order for me among the beautiful things are these concerning Peneus, after the sacred city of Theseus.</p>
+</div>
+<div type="textpart" subtype="section" n="220" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the Aetnaean of Hephaestus: the meaning is, and Aetna, the land of Hephaestus lying directly opposite Phoenicia and Carthage, so that he may speak of the land of the Liby-Phoenicians. But I hear the mother of the Sicels being honored upon crowns of mountains. And he calls Sicily the mother of mountains, since it is mountainous.</p>
+</div>
+<div type="textpart" subtype="section" n="221" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Phoenicia a land opposite: he has spoken of Libya and Carthage as opposite to Sicily, since the Lilybaeum promontory of Sicily lies opposite Carthage, to which Tyrians emigrated. And Carthage is a city of Libya. A little before the Trojan wars, Eudoxus the Cnidian [wrote] that the Tyrians emigrated there, led by Azarus and Carthago, from which the city also received its name. Some say that both Rome and Carthage were founded during the first Olympiad. Sophocles [says] that Carthage was settled in the times of Triptolemus, in which he says "and the border of Carthage, which I embrace." Otherwise: he says Libya and Carthage are opposite to Sicily, since the Lilybaeum promontory of Sicily is directly opposite Carthage. But Parmeniscus says that Sicily is opposite Phoenicia.</p>
+</div>
+<div type="textpart" subtype="section" n="224" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>that which is neighboring: and the land neighboring the Ionian [sea]. By common usage "I hear virtues being proclaimed upon crowns." And he speaks of Italy as being near the Ionian sea; for the sea toward Italy is the Ionian sea.</p>
+</div>
+<div type="textpart" subtype="section" n="228" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Krathis: there are two Krathides, as Iarmeniskos says; one from the Peloponnese having its springs as far as Arcadia, which flows into the Alpheios, where if anyone leaves the water for a long time it does not putrefy, nor if breads have been baked from it do they grow moldy; and the other in Italy, of which Euripides now makes mention, in which if anyone bathes he emerges appearing as if he had been anointed and the hair turning yellow, as if in a few days the one bathing in it becomes red-haired. And some say that this Krathis does not do this, but the one in Troy does, from which it is also named Scamander. They say that Euripides transferred this to the Krathis. But Aischrion says that in the Peloponnese there was a river called Krathis, which made the hair of those bathing yellow. And those from the Peloponnese, having set out for a colony and founded Sybaris, named the river there Krathis. Thus, from the one in the Peloponnese Euripides makes mention of the one in Italy as having not only the same name as the river in Achaia, but also the power.</p>
+</div>
+<div type="textpart" subtype="section" n="244" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>what fortunate fate: which of the Trojan women does a fortunate fate await?</p>
+</div>
+<div type="textpart" subtype="section" n="250" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>or to the Lacedaemonian woman: since Clytemnestra is the daughter of Tyndareus, and he is a Lacedaemonian.</p>
+</div>
+<div type="textpart" subtype="section" n="258" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>sacred robes: the robes of the crowns as if they were making them a garment for her.</p>
+</div>
+<div type="textpart" subtype="section" n="267" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>what is lawful: what is law-making, permissible, or the law of the Greeks.</p>
+</div>
+<div type="textpart" subtype="section" n="268" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>make your child happy: he hints that she has died, or he says it clearly; and Hecuba neither groaned nor was relieved. For whether she knows how to pity her daughter or not, she must ask and find out.</p>
+</div>
+<div type="textpart" subtype="section" n="275" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but I to the one nearby: to whom was I allotted as a slave, the three-stepped one needing a staff for her aged head; for the staff is a third foot.</p>
+</div>
+<div type="textpart" subtype="section" n="285" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>who all from there: the things he distributes there he places here as opposites, and again he places warlike things there, it is clear that it is here. For this he omits.</p>
+</div>
+<div type="textpart" subtype="section" n="296" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>then the selected ones: I will give those who have been allotted and selected to the others.</p>
+</div>
+<div type="textpart" subtype="section" n="301" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>they burn themselves: they set fire to themselves, he says, about to leave their houses. Otherwise: because they are not accustomed to be slaves they burn themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="303" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>dyslophos: from a metaphor concerning pack animals.</p>
+</div>
+<div type="textpart" subtype="section" n="304" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not the [thing] to these: not because of the thing at hand are they killing themselves and will they grieve the Greeks, and I am the cause.</p>
+</div>
+<div type="textpart" subtype="section" n="308" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>aneche, pareche: as if she is addressing someone leading a torch; move back, she says, and give way. But she is able to speak to herself instead of aneche and phere.</p>
+</div>
+<div type="textpart" subtype="section" n="310" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O Hymen, Hymenaios: she addresses Hymenaios because she is about to marry. I profane, she says, the sanctuary, not because she was in a sanctuary, but because, being mad, she believed herself to be in a sanctuary.</p>
+</div>
+<div type="textpart" subtype="section" n="315" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>since you, mother: since you, mother, concerning your own husband, and my father, become one groaning for him and do not do the things of mothers (for it is lawful for the mother to lead a torch in the weddings of her daughters), I shall do this for myself.</p>
+</div>
+<div type="textpart" subtype="section" n="321" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>into augan: so as to make brightness and radiance for you, O Hymenaios; or you, O Hekate, giving light, as is the law for virgins; for it was the custom to kindle fire for the wedding.</p>
+</div>
+<div type="textpart" subtype="section" n="323" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O Hekate: he mixed in Hekate because she is about to die shortly after; for the goddess is chthonic. Or because Hekate is a goddess of marriage.</p>
+</div>
+<div type="textpart" subtype="section" n="325" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>palle pod aitherion: dance into the ether. And she says Bacchic exclamations.</p>
+</div>
+<div type="textpart" subtype="section" n="326" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>euan euoi: the euan euoi are Bacchic exclamations. And they are utterances of a thiasos. Distinguish them. Those of the thiasos, for example, eu oi eu an.</p>
+</div>
+<div type="textpart" subtype="section" n="330" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>anaktoron thuepolo: as if being in the sanctuary, so I lead the torch. Or thus, you lead the torch.</p>
+</div>
+<div type="textpart" subtype="section" n="341" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>basileia: some allot these to Talthybius, and some to the chorus.</p>
+</div>
+<div type="textpart" subtype="section" n="343" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Hephaestus, you lead torches: she speaks contrary to the whole; even if you lead torches in weddings, but now you do not appear to be in a state of prosperity.</p>
+</div>
+<div type="textpart" subtype="section" n="350" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>esophronēkas: they have made themselves temperate, they have not taught you the bad things.</p>
+</div>
+<div type="textpart" subtype="section" n="351" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>dakrysi t' antallassete: exchange, she says, tears instead of the wedding dances. For with the wedding songs of this woman, exchange tears.</p>
+</div>
+<div type="textpart" subtype="section" n="357" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Helen marries me: she foreshadows that because of her Agamemnon will die, and she rejoices thinking she is avenging him.</p>
+</div>
+<div type="textpart" subtype="section" n="361" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>allat' easo: I shall leave some, she says. And the reason why she seems to be silent, she speaks because of these things.</p>
+</div>
+<div type="textpart" subtype="section" n="366" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>entheos men: "I am indeed possessed by a god and frenzied, yet because of the truth I shall seem to be outside of folly and Bacchic revels, since it is not possible for one who is frenzied to speak the truth." Therefore, she says, I shall be outside of frenzy to such an extent as to be believed.</p>
+</div>
+<div type="textpart" subtype="section" n="372" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>teknōn adelphō: having spoken concerning Iphigenia, he speaks in the plural teknon instead of the singular, and adelphō concerning Menelaus.</p>
+</div>
+<div type="textpart" subtype="section" n="379" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>ta d' oikoi: to which I resembled; for indeed those in the houses were dying, not seeing their kinsmen.</p>
+</div>
+<div type="textpart" subtype="section" n="381" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>oude pros taphous: for the children of those who have died honor those who have died.</p>
+</div>
+<div type="textpart" subtype="section" n="393" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Achaois hōn apēsan: hōn, these, that they die in the interval between the houses, the pleasures have departed from the Greeks; thus they were deprived of these.</p>
+</div>
+<div type="textpart" subtype="section" n="396" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>hixis exergazetai: presence, arrival. He has shown him to be manly. It is also written as herxis, so that there may be both the starting and the action.</p>
+</div>
+<div type="textpart" subtype="section" n="397" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>ei d' ēsan oikoi, chrēstos: Hector, having been born good, would have remained silent, if they had not campaigned against Ilium.</p>
+</div>
+<div type="textpart" subtype="section" n="398" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Paris t' egēme: it is of a different kind; for he possessed fame for an evil thing, just as Helen. Homer [says] "as we also are stretched back from men, unsung."</p>
+</div>
+<div type="textpart" subtype="section" n="401" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>ei d' es tod' elthoi: if indeed he came into war, it is not shameful for him to die for his city.</p>
+</div>
+<div type="textpart" subtype="section" n="407" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>melpeis th' ha: and these things, she says, which you have spoken well, you will not show them clearly as beautiful and true.</p>
+</div>
+<div type="textpart" subtype="section" n="408" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>ei mē s' Apollōn: Talthybius is striking and saying in vain, if you were not frenzied, you would have been ridiculed; for everyone behaves in a certain way toward those who are frenzied.</p>
+</div>
+<div type="textpart" subtype="section" n="411" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>kai dokēmasin sopha: the things that seem wise. And she speaks concerning Agamemnon, that he has come into love because of this woman. The wise things, she says, that seem [to be so], are not better than the lowly things; for example, Agamemnon the wise does not differ from some of the lowly.</p>
+</div>
+<div type="textpart" subtype="section" n="418" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>kai Phrygōn epaineseis: that the outrages against the Greeks and the praises for Troy spoken by you are carried by the eastern wind.</p>
+</div>
+<div type="textpart" subtype="section" n="420" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>kallon numpheuma: she says these things in irony.</p>
+</div>
+<div type="textpart" subtype="section" n="424" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>why do they have this name: why is it that they have this name, so that they are hated in common by all. And there are also other heralds, those who serve concerning the dinners. Homer [says] "and the heralds poured water upon their hands." Otherwise. Why do they all have the same name, which is advantageous for hatred? Otherwise. Why is it that their name is such as to be hated by all?</p>
+</div>
+<div type="textpart" subtype="section" n="430" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the other things not shamefully: the remaining things; for in Thrace, having become a dog, she died.</p>
+</div>
+<div type="textpart" subtype="section" n="432" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>as gold to him: he will perhaps consider my misfortunes and those of the Trojans to be gold and precious, contrary to the Homeric "thrice-blessed Danaans."</p>
+</div>
+<div type="textpart" subtype="section" n="435" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>where indeed is the narrow channel: the speech, but he will come into the narrow channel of the rock, where Charybdis was dwelling, clearly upon the rock. And he calls a channel a diaulos; for the rocks were near one another, that of Scylla and that of Charybdis.</p>
+</div>
+<div type="textpart" subtype="section" n="440" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>which have fastened flesh: and Homer [says] "flesh has been fastened around spits."</p>
+</div>
+<div type="textpart" subtype="section" n="446" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>by night, not by day: she speaks to Agamemnon; for he died in the night.</p>
+</div>
+<div type="textpart" subtype="section" n="448" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and you, ravines, [bring] me dead: flowing with the winter water, carrying me down from the mountains, they will bring me near the tomb of Agamemnon; for having murdered Agamemnon, she threw Cassandra upon a mountain. And Cassandra is not handed over by anyone, having been cast out unburied. Otherwise. Because she relates having seen that Cassandra was cast out unburied upon a mountain.</p>
+</div>
+<div type="textpart" subtype="section" n="451" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O crowns: O crowns of Apollo, which are ornaments to me; but she casts away the crowns.</p>
+</div>
+<div type="textpart" subtype="section" n="453" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>by tearings: being torn apart, she says, the crowns go away from me. But she had already been violated by Ajax, and how does she call herself a virgin? We say therefore that, as far as it depended on her, she was a virgin; for she was violated by force.</p>
+</div>
+<div type="textpart" subtype="section" n="456" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you would no longer reach: she says in the form of a question, will you no longer reach me? And are you taking this upon the ship, hastening forward? Or demonstratively, if he does not lead me now, there will no longer be a favorable wind.</p>
+</div>
+<div type="textpart" subtype="section" n="457" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>of the three Erinyes: for the Erinyes are three, Alecto, Tisiphone, Megaera. And the names have been composed.</p>
+</div>
+<div type="textpart" subtype="section" n="460" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not far: she omits the [preposition] eis; not into a distance, which means after a short time.</p>
+</div>
+<div type="textpart" subtype="section" n="463" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>mistress as one without a rudder: as if some person is taking care of her, toward whom the speech is directed.</p>
+</div>
+<div type="textpart" subtype="section" n="466" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not at all dear: things that are not dear will never be dear; therefore I do not rejoice at the rising up; for it is not dear.</p>
+</div>
+<div type="textpart" subtype="section" n="467" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>to lie fallen: the following, let me lie fallen.</p>
+</div>
+<div type="textpart" subtype="section" n="470" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>yet it happens: but it is a customary thing for those who are unfortunate to call upon the gods.</p>
+</div>
+<div type="textpart" subtype="section" n="472" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>first then for me: it is sweet for me, she says, first to hymn the good things; for when first I shall remember the beautiful things, then I stir up a greater pity for the evil things.</p>
+</div>
+<div type="textpart" subtype="section" n="487" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>nor from those: and neither do those hope to see me nor do I those.</p>
+</div>
+<div type="textpart" subtype="section" n="489" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the most wretched is the coping stone: the most wretched of all evils is to be a slave, which is as it were the end, metaphorically from buildings; for after the building the coping stone is placed, which is the capping layer.</p>
+</div>
+<div type="textpart" subtype="section" n="496" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the following, rough allotments of robes, that is, rents.</p>
+</div>
+<div type="textpart" subtype="section" n="501" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you dissolved by misfortunes: that is, in misfortunes you dissolved your virginity, not in good fortunes.</p>
+</div>
+<div type="textpart" subtype="section" n="506" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>lead now the soft one: my foot, having been formerly soft, but now a slave, lead it into the rough ground and into the stony slopes and surroundings.</p>
+</div>
+<div type="textpart" subtype="section" n="511" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>around me Ilium: compose for me a funeral song for Ilium, which is, compose for me to lament about Ilium.</p>
+</div>
+<div type="textpart" subtype="section" n="516" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>four-footed: allegorically the wooden horse, having four bases; for she calls the horse a thing of wood.</p>
+</div>
+<div type="textpart" subtype="section" n="525" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>this sacred object: and the Trojans, she says, were urging one another, let us bring this sacred image, the horse, to Athena.</p>
+</div>
+<div type="textpart" subtype="section" n="532" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>in mountain pine: in the mountain pine; for the horse is wooden.</p>
+</div>
+<div type="textpart" subtype="section" n="535" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>beholding: and Priam went out to behold the damage.</p>
+</div>
+<div type="textpart" subtype="section" n="536" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and pleasure unpaired: and pleasure instead of delight, beholding the horse with delight.</p>
+<p>immortal: as horse-like, so that it may be of an immortal flank.</p>
+</div>
+<div type="textpart" subtype="section" n="537" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>of twisted [linen]: just as a ship's hull is bound with twisted linen by amphiboloi, which is ropes, so they cast [the ropes] upon the horse.</p>
+</div>
+<div type="textpart" subtype="section" n="539" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and blood-red to the fatherland: instead of bloodily, already having been bloodied. And she says this from what happened.</p>
+</div>
+<div type="textpart" subtype="section" n="541" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and in pain: in pain because of having been exhausted in the dragging, in joy because of hoping to have attained something good.</p>
+</div>
+<div type="textpart" subtype="section" n="547" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"in the houses a bright radiance": and the radiance of the fire gave the black brilliance to sleep, which is the black condition for sleep. The fire gave instead of the night having received the fire; for after it was extinguished they slept; as if they slept while the torches were burning. Specifically, he called the light of the night a brilliance.</p>
+</div>
+<div type="textpart" subtype="section" n="562" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"slaughters and loud wailings": and from the slaughtering desolation followed, which brought a crown to Greece and mourning to Troy.</p>
+</div>
+<div type="textpart" subtype="section" n="568" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"Hecuba, you shall see": those in the chorus behold Andromache passing by upon a Greek vehicle and Astyanax following her.</p>
+</div>
+<div type="textpart" subtype="section" n="570" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"in the yoke": in the coupling. From a metaphor of those who row.</p>
+</div>
+<div type="textpart" subtype="section" n="573" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"and the dogs of the Phrygians": why does she sit beside the dogs, as if dogs were also with her, among which is also the armor of Hector.</p>
+</div>
+<div type="textpart" subtype="section" n="577" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"why my paean": since "alas" has come, he says, why do you wail my lament? And he says "paean" by antiphrasis, as in "the people all uttered with a wailing voice."</p>
+</div>
+<div type="textpart" subtype="section" n="590" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"and the longings are great": the things you long for are great, she for Hector, and she for Priam.</p>
+</div>
+<div type="textpart" subtype="section" n="592" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"by evil intentions": by malicious designs. And Paris, having been fashioned by the malicious designs of the gods, did not perish.</p>
+</div>
+<div type="textpart" subtype="section" n="601" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"tears from tears": the house itself, he says, from succession both weeps and laments.</p>
+</div>
+<div type="textpart" subtype="section" n="614" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"another Ajax": there appears a second Ajax for your daughter, since at that time also this man pursued her.</p>
+</div>
+<div type="textpart" subtype="section" n="646" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"he has perished as he has perished": he perished more fortunately than while I am living; for it is better to die than to serve as a captive.</p>
+</div>
+<div type="textpart" subtype="section" n="628" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"not the same thing, O child, is the seeing": it is a habit of Euripides to use "the seeing" instead of "the living," as also elsewhere "the body has died, but this again sees."</p>
+</div>
+<div type="textpart" subtype="section" n="630" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"O mother, O you who gave birth": he does not consider the underlying persons. For now Andromache philosophizes the same things as Cassandra did before.</p>
+</div>
+<div type="textpart" subtype="section" n="636" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"she likewise": but Polyxena has died as if not having seen the light and not perceiving.</p>
+</div>
+<div type="textpart" subtype="section" n="638" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"I, however, having shot": he says metaphorically, "I, however, having shot and having cast […] I missed the mark of happiness according to the greatest part of fortune." Or thus, "I, however, having cast toward good reputation and with fortune coinciding," as also in Homer the missing of the mark is placed upon the coinciding.</p>
+</div>
+<div type="textpart" subtype="section" n="642" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"firstly there": whether or not there be first a censure of women, nevertheless they must be heard of badly when they do not remain at home.</p>
+</div>
+<div type="textpart" subtype="section" n="645" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"I yielded to this longing": instead of not going out, she aroused the desire for this thing, which is to go out from the houses.</p>
+</div>
+<div type="textpart" subtype="section" n="650" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"I knew it was necessary for me": the things toward which it was necessary, and that he who had need of them should be allowed the victory.</p>
+</div>
+<div type="textpart" subtype="section" n="652" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"and the key of these": the key of these works and of propriety, having come to the Greeks, destroyed me.</p>
+</div>
+<div type="textpart" subtype="section" n="653" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"I was taken": for Neoptolemus himself judged her to be the best to take.</p>
+</div>
+<div type="textpart" subtype="section" n="655" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"houses of murderers": to the houses of the killers; for they call those who commit voluntary murder "authents," and they call those who do it with their own hand "autoents."</p>
+</div>
+<div type="textpart" subtype="section" n="681" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"she herself has not yet been a ship": I myself never entered into a ship, but I know by writing alone and by hearing. She wishes to imagine the things according to the ship by means of her own misfortunes; for just as those in a ship, when the pains are moderate, have hope of being saved, but if violence happens they despair of life, so also I have despaired.</p>
+</div>
+<div type="textpart" subtype="section" n="703" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"best of the Phrygians": perhaps it is not Talthybius, but some other person who says these things. For he was accustomed to call him by name Talthybius, and not a servant.</p>
+</div>
+<div type="textpart" subtype="section" n="781" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"and such things as these": such commands as these must be performed by those who are shameless and fond of shamelessness.</p>
+</div>
+<div type="textpart" subtype="section" n="798" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"sacred banks": from the banks to the city, in which city Athena showed the branch of the grey olive, the heavenly crown.</p>
+</div>
+<div type="textpart" subtype="section" n="803" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"he went, he went": O King Telamon, he went when first Heracles led the flower of the Greeks through the seas, grieving.</p>
+</div>
+<div type="textpart" subtype="section" n="814" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>"fortifications": the equipment, the walls.</p>
+</div>
+<div type="textpart" subtype="section" n="821" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>child of Laomedon: Ganymede, being a Trojan child of Laomedon according to Homer, he has now spoken this following the one who composed the Lesser Iliad, whom some call Thestorides the Phocian, and some Cinaithon the Laconian, as Hellanicus does, and some Diosdoros the Erythraean. And he says thus: "a vine, the son of Cronus sent, therefore as a ransom for the child, with bright leaves adorning it and clusters, which Hephaestus, having fashioned, gave to Zeus his father, and he sent it to Laomedon in place of Ganymede." And Antiphanes says that Ganymede, the child of Laomedon, [is] through these houses, therefore those which you see here, in one of which the tyrant of the Phrygians happens to be dwelling, an old man, called from the beginning Laomedon.</p>
+</div>
+<div type="textpart" subtype="section" n="828" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>sea-birds: he speaks of the Alcyone. Thus, he says, the shores cried out like a bird, namely the Alcyone, on behalf of her children.</p>
+</div>
+<div type="textpart" subtype="section" n="840" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Eros, Eros: Eros, you then increased Troy greatly because of the loving of the gods.</p>
+</div>
+<div type="textpart" subtype="section" n="850" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whole light: and the light of the day, which is this Day, how it encircled this whole destruction, which had fallen upon this land and the citadels, although having in this [land] a procreator of children, as indeed it has children, Memnon.</p>
+</div>
+<div type="textpart" subtype="section" n="855" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whom the four-horsed of the stars: he speaks of Tithonus, whom Day possesses. But according to Hesiod, Eos and Day are not the same. He says that Theia begot Helios and bright Selene. Otherwise: whom Tithonus the four-horsed, the choir of the stars, which is the shining star, providing great hope to the ancestral land.</p>
+</div>
+<div type="textpart" subtype="section" n="863" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>I am Menelaus: the "I am Menelaus" is superfluous; for "I will take my woman in my hand" is self-sufficient.</p>
+</div>
+<div type="textpart" subtype="section" n="884" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O vehicle of the earth: carrying the earth and being carried upon the earth. But he speaks of the air; O you who hold the earth; for there is indeed air both above and below, as the earth is suspended. O vehicle of the earth whoever you are, whether Zeus or something else, listen, or you who have placed mind in human beings. It is also possible thus: the mind that has permeated through all things. And perhaps it is better; for some say, our mind is the god; and this is seen from the discourses of Anaxagoras. Otherwise. Some thus: he who placed mind in human beings, or the mind that has permeated over all, which is also better, whether Zeus such an anthropomorphic one or natural necessity, or such a mind as human beings have, or indeed nothing of such a sort, but the god is a remodeling of our intellect.</p>
+</div>
+<div type="textpart" subtype="section" n="890" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Menelaus: why does he boldly address him as Menelaus and not in the vocative? Because he is led out with fear, he says the beginning of this speech is worthy of fear, to address him as Menelaus himself and not in the vocative.</p>
+</div>
+<div type="textpart" subtype="section" n="901" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not to a precise [amount]: that which is not come to the precise [amount] so that in the counting of the votes it comes to a short [amount] and reaches an equality of votes.</p>
+</div>
+<div type="textpart" subtype="section" n="906" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>listen to her: it will be brought under the disease of contradictions; for she who previously said "see that she does not seize you" now says "listen to her."</p>
+</div>
+<div type="textpart" subtype="section" n="911" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the gift of leisure: there is, he says, need for the purpose of granting her permission to speak; however, for the sake of your words, O Hecuba, I give her the freedom to speak, not for the sake of her.</p>
+</div>
+<div type="textpart" subtype="section" n="916" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>what I think you: those things which I think you will accuse [me] of through words, these I shall overturn by contradictions.</p>
+</div>
+<div type="textpart" subtype="section" n="928" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>if Paris were to judge them: if Paris judges her to be better. And she reasons these things, saying that, if Alexander had not seized [her], Greece would have served the Trojans; for Athena had promised him the kingdom of Greece.</p>
+</div>
+<div type="textpart" subtype="section" n="932" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>woe, marriages: my marriages sold Greece, as he prevailed over the barbarians; for if he had been persuaded by the promise of Athena, the Greeks would have been destined to be conquered by the barbarians.</p>
+</div>
+<div type="textpart" subtype="section" n="934" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>neither toward the spear: neither having been stationed for battle nor in tyranny, as if they had not been tyrannized. For instance, if Hera had prevailed, he would say that she set up Alexander as a tyrant, but Athena for battle.</p>
+</div>
+<div type="textpart" subtype="section" n="938" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you will not yet say to me: but you will say, he says, that I do not speak the necessary things. And what are the necessary things? That how I departed from your houses.</p>
+</div>
+<div type="textpart" subtype="section" n="941" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>this man is the destroyer: this is the defense; the destroyer of this [woman] was Alexander, who came bringing with himself no small goddess, Aphrodite.</p>
+</div>
+<div type="textpart" subtype="section" n="943" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>in your houses: and he says these things contrary to the account; for Alexander did not arrive while he was present, but while he was away.</p>
+</div>
+<div type="textpart" subtype="section" n="951" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>from there you might have: this is to be read by itself; for he wishes to speak from those things which are about to be spoken; here you have a fitting argument against me, why, after the death of Alexander, you did not come to me.</p>
+</div>
+<div type="textpart" subtype="section" n="966" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>queen, defend: as if he were saying; it became more beautiful [...] that they were murdered by you and Troy was destroyed.</p>
+</div>
+<div type="textpart" subtype="section" n="975" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>who came to Ida for the sake of children and the adornment of beauty: this is inconsistent with the underlying matter. For she ought to have omitted it and not said that they came into the rivalry of beauty while playing. For this reason also they reject the lines in the Iliad "who would cause goddesses to quarrel." But it can also be heard through the acting as an interrogative, did they not come to Ida for the sake of children and luxury, did they not? so as to be a negation of all the aforementioned. For, handling the opposing argument, she ought to negate those things.</p>
+</div>
+<div type="textpart" subtype="section" n="983" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you spoke of the Cyprian: but you spoke of the Cyprian coming into the houses of Menelaus with my child, which would be a laughingstock.</p>
+</div>
+<div type="textpart" subtype="section" n="988" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and your [son] having seen her: you, according to a confused mind, are reshaping [the story] making her the Cyprian. But the mind is thus, that your mind, having seen Alexander, was made a Cyprian, as if he were infatuated and turned toward licentiousness; for Aphrodite is taken as a sign of debauchery.</p>
+</div>
+<div type="textpart" subtype="section" n="989" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for the foolish things: Euripides continuously calls those things foolish which are licentious and base. And now he says this, that she attributes her own licentiousness to the goddess; for all licentious things are said to be Aphrodite.</p>
+</div>
+<div type="textpart" subtype="section" n="990" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the name correctly: some derive Aphrodite from the foam in sexual intercourse, and others from the foam in the sea, as Hesiod does in the Theogony; and others [say it is] from something that cannot be carried, as he himself says "for Cyprus is not portable, if much of it flows"; and others [say it is] Habrodite, being someone of delicate diet; for she alone does not know warlike works.</p>
+</div>
+<div type="textpart" subtype="section" n="995" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>flowing with gold: you hoped that Troy, flowing with gold in its expenses, would be filled to the brim.</p>
+</div>
+<div type="textpart" subtype="section" n="1006" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>a great rival: a counter-lover; for those who love are pained when the counter-lovers are praised.</p>
+</div>
+<div type="textpart" subtype="section" n="1008" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>looking toward fortune: he brought it toward the fortune of each and you praise the one who is fortunate.</p>
+</div>
+<div type="textpart" subtype="section" n="1010" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and then with woven [words]: now Hecuba justifies herself generally contrary to what is proper, as the poet says "the victor." And such attempts are unevidenced proofs.</p>
+</div>
+<div type="textpart" subtype="section" n="1030" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>crown Greece: Hecuba is simple. For from the thrust of the sword it was necessary to recognize the disposition of the man, as in the Andromache "you did not kill a woman having taken her by the hand."</p>
+</div>
+<div type="textpart" subtype="section" n="1034" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>removing from Greece: removing the female, that is, lest you be feminized, and having removed this woman you will rid yourself of blame.</p>
+</div>
+<div type="textpart" subtype="section" n="1036" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you have coincided with me: he says to Hecuba: you agree with me saying such things, to have departed voluntarily from my houses and to expose the Cyprian in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="1037" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>voluntarily this one from houses: she sailed voluntarily, and for the sake of the plot Aphrodite has been inserted into her words.</p>
+</div>
+<div type="textpart" subtype="section" n="1049" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not now: and this is ridiculous, and more ridiculous is the one who opposes.</p>
+</div>
+<div type="textpart" subtype="section" n="1051" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>it is not: this line is carried in proverbs.</p>
+</div>
+<div type="textpart" subtype="section" n="1057" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>this is not easy: Euripides presents his own hatred toward women and through these [things]; for, he says, it is not easy ever to make a woman prudent.</p>
+</div>
+<div type="textpart" subtype="section" n="1059" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and even if they are thus more hateful: and even if they are entirely licentious.</p>
+</div>
+<div type="textpart" subtype="section" n="1064" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>of ethereal Smyrna: either reaching into the ether or of the smoking acropolis. You have anticipated this according to common usage.</p>
+</div>
+<div type="textpart" subtype="section" n="1068" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the boundary: he now calls the boundary the summit of Mount Ida because it terminates, and first-rising because the sun rising first enters into it.</p>
+</div>
+<div type="textpart" subtype="section" n="1070" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the shimmering dwelling: where the divine is served. But now he calls the dwelling the habitation of Zeus, since Zeus dwells in Ida.</p>
+</div>
+<div type="textpart" subtype="section" n="1075" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and of the Phrygians very divine: it is uncertain whether per year because the year is twelve-monthly, or throughout the whole year by the month. And some say also the offerings are months because they are white and round; and months [they] ... are established; one can therefore say a sacrifice from twelve offerings.</p>
+</div>
+<div type="textpart" subtype="section" n="1079" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the ether of the city: and having ascended into the ether. Didymus [says] the combustion, from the word to burn.</p>
+</div>
+<div type="textpart" subtype="section" n="1084" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for the wretched who are wasting away: you spend time among the dead.</p>
+</div>
+<div type="textpart" subtype="section" n="1090" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>kataora: covered, thickened by tears. kataora by the cry. Or he cries, so that there may be a word.</p>
+</div>
+<div type="textpart" subtype="section" n="1100" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>there unstopped: where the ship of Menelaus, while sailing, is in the middle of the Aegean sea. The double-folded sacred fire, which is the thunderbolt, shall strike with thunder in the middle the plank, which is the ship; for they pray to be struck by thunder in the middle of the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="1107" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and golden bracelets: he seems to have forgotten what he has previously said; for he has stated concerning the ships that it will be shattered. Therefore he introduces her having forgotten, and as she is guessing, that she has long had the bracelets and is adorning herself.</p>
+</div>
+<div type="textpart" subtype="section" n="1112" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and the bronze-gated: some [say] a part of the city. Or it must be heard from outside. And there is a temple of bronze-housed Athena in Sparta.</p>
+</div>
+<div type="textpart" subtype="section" n="1118" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>new of news: the fortunes are preparing for Troy. And the following [passage], "you spouses of Trojans, plunder the spoils."</p>
+</div>
+<div type="textpart" subtype="section" n="1121" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whom the towers' discus: instead of they stretched him out having thrown and having made him a discus from the walls.</p>
+</div>
+<div type="textpart" subtype="section" n="1123" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>indeed a pine-ship: instead of one ship; for the rowing is a pine-ship, as Andromache requested him to be buried with the shield. For this reason Talthybius says that one ship was left behind for this very thing.</p>
+</div>
+<div type="textpart" subtype="section" n="1126" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>he himself has ascended: the departure from the harbor into the sea is called an ascent; for the sea seems to be higher than the land.</p>
+</div>
+<div type="textpart" subtype="section" n="1128" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>Akastos has cast out: Euripides says that Peleus was cast out by Akastos, but there are those who say that he was driven out by his two sons, Archandros and Architelos, at the time when the Greeks were about to return from Ilium, and having come to meet Neoptolemus, he came through winter to the island of Kos and, having been hosted by a certain Molon son of Abantos, there ended his life.</p>
+</div>
+<div type="textpart" subtype="section" n="1129" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>where they buried: he departed as was necessary and did not assign anyone to the guard for the sake of the stay. For neither did he consider it to be a favor to himself to remain, but he departed. This, however, has been devised for the dramatic plot, so that the episode may bring this onto the stage, both the shield and Astyanax. For toward the rapid departure, he found it to be the cause for Neoptolemus that Peleus had been cast out by Akastos; and concerning the shield, that Andromache requested him to leave the shield with her, so that the shield of Hektor might not be in the same chamber. He has done all these things elegantly, and he avoided the tragic construction. For if Andromache had been present, the suffering of her mourning her own child would have become more piteous. The introduction of the shield has been substituted for such a suffering.</p>
+</div>
+<div type="textpart" subtype="section" n="1133" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and he requested it: she urged him to bury also the shield, which had prepared fear for the Greeks.</p>
+</div>
+<div type="textpart" subtype="section" n="1138" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>not to take it: she urged him not to take the shield to the house of Peleus, so that she might not be grieved upon seeing it.</p>
+</div>
+<div type="textpart" subtype="section" n="1141" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but instead of cedar: instead of a bier; for biers are from cedar. To bury the shield with him.</p>
+</div>
+<div type="textpart" subtype="section" n="1143" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>as you wrap a dead body: so that you may wrap it, since Andromache has departed; for the speed of Neoptolemus deprived her of the opportunity to bury the dead body by herself.</p>
+</div>
+<div type="textpart" subtype="section" n="1152" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>having washed a dead body: and I have washed both entirely and partially cleansed.</p>
+</div>
+<div type="textpart" subtype="section" n="1153" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but I am at the digging: but I go for the purpose of digging a grave.</p>
+</div>
+<div type="textpart" subtype="section" n="1154" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>as it is short for us: so that these things, having been done briefly through me and through you, may prepare us to sail.</p>
+</div>
+<div type="textpart" subtype="section" n="1158" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O greater bulk of the spear: O Achaians, boasting more in words than in war, if you feared this.</p>
+</div>
+<div type="textpart" subtype="section" n="1161" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>nothing was then: you achieve nothing, because while Hektor was living you besieged the city, and now you fear this.</p>
+</div>
+<div type="textpart" subtype="section" n="1166" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whoever fears: whoever fears without reason.</p>
+</div>
+<div type="textpart" subtype="section" n="1175" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>whom he sheared much: a type of shearer's comb, which those using it passed through, leaving behind the hairs around the edges outside of the head. Euripides, therefore, does not use metaphors, but the type of the comb is alluded to. Eratosthenes says this; for it is not worthy of being a metaphor. He says, therefore, whom he sheared with a cluster-comb. And they call such a comb a garden. Otherwise: he granted certain cares, he attended to him, so that there may be a metaphor. But the garden is also a type of comb, which those using it passed through, leaving behind the hairs outside of the head. Now Euripides refers to the type of the comb, as Eratosthenes also says.</p>
+</div>
+<div type="textpart" subtype="section" n="1176" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>from which he laughs: from there, from the clusters of the bones having been broken, the slaughter breaks through; and by slaughter he means the brain.</p>
+</div>
+<div type="textpart" subtype="section" n="1177" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>lest I speak shameful things: so that I may not speak the things that are customary; for it is shameful to speak of the brain.</p>
+</div>
+<div type="textpart" subtype="section" n="1178" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O hands, as is fitting: you have acquired something of the likeness and the semblance of the father, for example, you are like the father, but you are presented as slack in the joints.</p>
+</div>
+<div type="textpart" subtype="section" n="1182" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>O mother, you promised: you used to say such things, he says, that, when she has died, "I shall shear your lock," and you used to say this, that "I shall hymn you together with those of my own age."</p>
+</div>
+<div type="textpart" subtype="section" n="1189" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>if one were to write of you: they are accustomed in the tombs of those who die to write the manly deeds. And how, then, will he write of you? Perhaps as you were murdered by the Hellenes, a shame to the Hellenes, because of which he says that they feared one boy.</p>
+</div>
+<div type="textpart" subtype="section" n="1196" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>your image lies: this […] image of Hektor has happened to be from the sweat, or simply the sweat lies, which Hektor dripped from the forehead onto the rims of the shield.</p>
+</div>
+<div type="textpart" subtype="section" n="1201" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for the spirit does not give chances toward beauty: instead, it is not fitting nor at all […].</p>
+</div>
+<div type="textpart" subtype="section" n="1204" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for the chances are according to the ways: for the chances leap, which is to say they occur according to the ways of a highly changeable man who leaps now in one way and now in another; for the highly changeable is entangled.</p>
+</div>
+<div type="textpart" subtype="section" n="1207" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and indeed before the hands: other Trojan women bring spoils to the dead Phrygian.</p>
+</div>
+<div type="textpart" subtype="section" n="1223" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>for she may die not dying: however, being buried together with the dead, she will not die.</p>
+</div>
+<div type="textpart" subtype="section" n="1230" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>the cry of the dead: I groan the cry of the dead, the lament for Iacchus, whom they say is the son of Persephone.</p>
+</div>
+<div type="textpart" subtype="section" n="1233" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>a skilled physician: and I, he says, thinking myself a physician, but not knowing the works of physicians, will fill your wounds with rags.</p>
+</div>
+<div type="textpart" subtype="section" n="1240" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>it was not then among the gods: nothing was among the gods, he says, if not Troy and my labors; as if the gods cared for no one if not for me and my labors and for Troy which is greatly hated.</p>
+</div>
+<div type="textpart" subtype="section" n="1244" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>being invisible: now, he says, we have become renowned; but if as it happened we were captured, we would not even be sung of. Third, the "if" took the necessity once. The custom is Attic.</p>
+</div>
+<div type="textpart" subtype="section" n="1248" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but I seem to those who die: but I seem that it makes no difference to the dead whether one is buried with great luxury or with little.</p>
+</div>
+<div type="textpart" subtype="section" n="1250" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but it is empty boasting: for to be buried richly is a toil only for the living, and nothing differs for those who have died.</p>
+</div>
+<div type="textpart" subtype="section" n="1254" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>having been greatly fortunate: and having been thought to be happy, and indeed being of good parents, now you have fallen into a terrible misfortune.</p>
+</div>
+<div type="textpart" subtype="section" n="1257" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>I see the flaming ones: I see the Greeks capturing Ilion, so that they may quickly sail away. And touching the flaming ones.</p>
+</div>
+<div type="textpart" subtype="section" n="1260" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>I say to the captains: I say, he says, to you, those who have been appointed to burn Ilion, not to be idle.</p>
+</div>
+<div type="textpart" subtype="section" n="1266" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>depart, children of the Trojans: and you also depart, O Trojan women. So that the speech may have two orders, both to advise those who are burning and to send you out. They are accustomed to call the orders "forms", so that, he says, the speech may have two orders, so that through one speech two things may happen.</p>
+</div>
+<div type="textpart" subtype="section" n="1275" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>but O old foot: for the speech is addressed to him, as if he were saying, I shall be burned up with her.</p>
+</div>
+<div type="textpart" subtype="section" n="1295" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>it was shining: Ilion was shining with the fire, and likewise also the Pergamum and the fortifications of the Pergamum.</p>
+</div>
+<div type="textpart" subtype="section" n="1299" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>falling from the heavenly: and the earth falling from the heavenly, which is the high, by its own wing, which is the acropolis, perishes and wastes away by the fire like smoke.</p>
+<p>the earth perishes: and the earth, he says, under the spear perishes and the smoke as if using a wing is thus lifted up.</p>
+</div>
+<div type="textpart" subtype="section" n="1304" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>with a wail the dead: you call back the dead with a funeral song, not as others do with libations. In another way: I call them back, she says, adding the mournful songs to the earth and striking the earth with both hands.</p>
+</div>
+<div type="textpart" subtype="section" n="1307" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>a successor to you: therefore, she says, I shall be a successor to you, and in mourning I place my knee upon the earth.</p>
+</div>
+<div type="textpart" subtype="section" n="1310" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>we are led: we [..] are led as slaves under a blow.</p>
+</div>
+<div type="textpart" subtype="section" n="1315" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>a holy death: because the slaughter is at the enclosure of Zeus. But some say that the same thing is holy, but the slaughter is unholy.</p>
+</div>
+<div type="textpart" subtype="section" n="1316" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>oh altars of the gods: specifically the altars, or altars of the gods because the city is god-built.</p>
+</div>
+<div type="textpart" subtype="section" n="1320" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>and dust equal: and the dust and the ash, similarly to the smoke as if using a wing, render my house invisible and vanished. And the ash, she says, as if smoke shall rise toward the ether of my houses having been destroyed by fire.</p>
+</div>
+<div type="textpart" subtype="section" n="1325" xml:base="urn:cts:greekLit:tlg5023.tlg012.kit-eng1:2">
+<p>you have learned: you perceive, she says, the falling of Troy, as the Greeks are casting down the ruins.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

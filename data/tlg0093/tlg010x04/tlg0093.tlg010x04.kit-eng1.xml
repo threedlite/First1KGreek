@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>16 works (development)</title>
+<author>Theophrastus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 196,804 source words in 777 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="196804"/><measure type="passages" quantity="777"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author>Theophrastus</author>
+<title xml:lang="lat">Theophrasti Eresii Opera, Quae Supersunt, Omnia.</title>
+<editor>
+<persName><name>Friedrich Wimmer</name></persName>
+</editor>
+<imprint>
+<pubPlace>Paris</pubPlace>
+<publisher>A.F. Didot</publisher>
+<date type="printing">1866</date>
+</imprint>
+<biblScope unit="volume" />
+</monogr>
+ <ref target="https://hdl.handle.net/2027/uiug.30112023840660?urlappend=%3Bseq=434">HathiTrust</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0093.tlg010x04.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0093.tlg010x04.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ab029ce5fdcd3cc1a0cfbd5b754a4814d4252fd58c80c6278fe5b3e5af4f09a5, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+ <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+       <p>This pointer pattern extracts chapter and section</p>
+</cRefPattern>
+  <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts chapter</p>
+ </cRefPattern>
+</refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 7640f2a8c0b278f4, chunks 25fc88f72305fa6d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1">
+<div n="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>In what exactly does fatigue exist, or in what as a primary thing, whether as Epigenes supposed in vein and nerve or only in nerve, for its movement is also this, or by an excess of fusion through movement, or simply where pain is present in this way and fatigue, which is why the one fatiguing is always weighed down; for if the nerve is not receptive of moisture, fatigue would not exist there according to nature; but if fatigue is some kind of alteration, it is absurd unless it is through those things by which movement and pain are in these things and fatigue, but from the movement by a flow of fusion into these things and the joints which are most heavily weighed down and fatigue.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>And they say that both the fleshes and the whole body fatigue, whence they also call those who suffer bone-fatigue "osteokopoi" and "ostagras." But if fatigue is in bones, whether as they move or while moving or as receiving a flow? Or nothing prevents some manner of both, and somehow moving and receiving the flow. For when it has reached the interior through the abundance of pain, this fatigue is in the bones; since both in the flesh and in whole bodies, which they say is to be exhausted; the pain having been transmitted happens to reach all parts and most especially those which one activates as in the upper and lower parts, and in certain portions of these as also in the hard-beds.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>As to speak simply, it is most especially in the bending parts and the most nerve-like ones when a fusion comes upon the nerves and the joints; and the heaviness is from this. Which is why no one has ever fatigued the belly nor the head. But then when moisture flows in some other way, is it always fatigue? For it would no longer be through movement. Or this is not necessary * but rather some pain follows; for they say that those sitting and standing and lying down fatigue even in the same posture; and pressure is fatiguing, as for example a crushing and certain blows.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>But sometimes indeed they say that one fatigues also from surfeit and from sleeplessness and from catarrh; and all these, it seems, are also an abundance of moisture. For both surfeit, when the body is not strong, and sleeplessness hinder digestion, and catarrh is a certain evident fusion or, to speak simply, moisture. Whether then these things are fatigue or rawness or a disposition, as it also happens from sleeps? For they become heavy because of the fusion.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Or nothing prevents fatigue from occurring through more causes. Since sometimes even when the body is dried out and no moisture exists anywhere they fatigue, and most especially, so to speak, these people. Unless someone * should say that the fusion exists in these parts; since whenever simply some inflow of moisture has occurred it is not always fatigue, as in those with dropsy who are on chairs whose knees and feet swell. Nor indeed whenever the body is moistened and becomes heavy; for this happens to almost everyone in the southern regions.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>These things, therefore, are very difficult to distinguish, and the treatments might seem to be somehow opposite both to the sufferings and to themselves, such as that which moistens through baths and drinks if the suffering is in moisture and fusion, and that which relieves fatigue by fatigue according to the proverb. They are not opposite; for the dried-out and fused part needs softening, and he who suffers has made a distinction through more types both according to the flesh and according to the bladder; both movement and exertion have dried out the fusion and digested it. Not for all people nor in every way are such treatments [effective], but for those whose beginnings are not great nor from great things.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Those that are opposite and more hard cause fatigue more both in walking and in running and in reclining and in sitting, because they cause more striking and pressure. Perhaps they also cause greater tension; such things would seem to be more fatiguing. But indeed in the seats and the couches, that which is yielding and gives way, once it takes the weight, it no longer yields; so that this too ought to be pressed out in the same way.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>But this is not true. For such things always have a kind of giving way as being pressable by nature; since it is also evident that over a longer time it makes the underlying part such. Those that are not pressable and give way nothing to the pressure cause fatigue. Furthermore, according to the movement and the turn, the others give way and cause some change, but those that do not.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>For these reasons perhaps also the flat parts of the hollows are more fatiguing and the curved parts than the flat; for the pressure makes the pain more intense and greater when the weight is gathered upon one spot. The curved, therefore, [is so] than the straight, and this more than the hollow.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Why, however, do they fatigue the thighs or the calves more? Because the pain is most [intense] by the continuous distance; and the thigh is more continuous and more compact, while also the distance of the nerves is in this, and closer to the place having the excretion. Therefore it exceeds in heat because of the movement, and the thighs are strained more and more. That the suspension causes sympathy of the nerves and veins is evident also from the groins; for when those below have been struck, the groins [are affected] there.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Why, however, when descending, do they suffer most in the thighs, and when ascending, in the calves? Because during the ascent the pain is due to the lifting of the body; for it becomes a considerable load; therefore, that upon which the whole weight rests and with which we lift this, there is most the pain, and the calf is such; for it has the final length and is not as wide as the foot, whereby it is shaken. Just as therefore under the weight they suffer most in the shoulder * so that they have the weight upon this similarly and the calves.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>In the descending, however, the pain is due to the falling of the body and the pushing forward contrary to nature, so that that upon which it most falls and shakes, this most also causes the pain. Just as therefore the calf suffers more in the ascending, so the thigh in the descending by lifting the whole body. Simply, weights are carried downward so that ascending is more difficult than descending. The places around the chest are more difficult than those below, because they are closer to the pneumatic place; it happens therefore to be quickly inflamed, and this is the fever; but the inflammation from the legs is distant because of the faster wasting away.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>For the arm it is more fatiguing to throw a stone or some other weight through empty space because it is more spasmodic and more laborious. For it is not smoothed out as the one throwing toward the bulk in the hand, and as the pentathlete toward the dumbbells, and the one running shaking the hands and the wrists. Therefore, the one is moved more than the one not having [them], and the other runs faster than the one not shaking, and the other is less strained precipitously because of the weight.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Short walks are more fatiguing than long ones, and smooth ones than uneven ones, because it happens that one must stand still often; and this in the same form is difficult and fatiguing. Nor is that contrary, as they both tire more in smooth places and walk faster than in uneven ones. For the movement in the same form is more fatiguing, but the walking is faster in the equal time having less ascent. Such is that in the smooth. And that which happens in each single journey becomes much when there are many.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Why is it that while being long, walks in smooth places are more fatiguing than uneven ones, but short ones are less fatiguing? Or is it because both much motion and strong motion cause fatigue; and such is the spasmodic; but the continuous and uniform is much. In the uneven, therefore, if the changes have length, they produce rest, but in the smooth, the uniformity of form does not allow this but cooperates toward the motion being continuous. When they are short, because of the quantity of motion fatigue does not occur, but because the change is strong and opposite, from the below and above, it causes fatigue. Such is that in the uneven; but in the plains the opposite.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Why are those who fatigue prone to dreaming? Because the bodies are both warm and moist because of the melting, and such a disposition is seminal. They lie on their backs because of the relaxation; for in this form it is most uneven and cooperates toward the dreaming. It happens that they sleep more but digest the equal food less—although sleep is digestive—because together with the food they have an abundance of excrement; which itself, being moderate, is harder to digest than much food. Therefore, when mixed, it prevents the food from being digested. And sleep occurs more from the greater amount of moist and warm, just as for those who are intoxicated.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Some command that winter fatigues be treated with an unguent, and summer fatigues with a bath, so that those [suffering] because of the changes and shivers, and those because of the dryness of the season, may be moistened; which is why [this is] more so for the drinks of summer. Now scarcity of food is common, but more characteristic of summer; for because of the season, one is warmed by the foods.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0093.tlg010x04.kit-eng1:1">
+<p>Why then are the moist bodies more prone to fatigue than those that are not moist? For they are weaker; whereas the hard [body] is stronger but more impassive, not toward every impassivity, such as toward fracturing or breaking or crushing or tearing, but toward the more slippery [things], some of which are soft and moist in nature. Now fatigue [arises] from spasmodic and from striking motion; for in the change of gait it has everything, including the continuity according to the parts; and in the position of the parts it strikes because of the moistness of the bodies. And indeed [...] more so, and it is struck less because of [...] but the hard [bodies] the opposite.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

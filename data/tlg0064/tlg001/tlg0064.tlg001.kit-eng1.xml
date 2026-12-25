@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Periplus Hannonis (development)</title>
+<author>Hanno</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0064.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 649 source words in 3 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="649"/><measure type="passages" quantity="3"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+                    <biblStruct>
+                        <monogr>
+
+                            <title xml:lang="lat">Geographi Graeci Minores</title>
+                            <editor>
+                                <persName>
+                                    <name xml:lang="lat">Carolus Müller</name>
+                                    <addName xml:lang="deu">Karl Müller</addName>
+                                </persName>
+                            </editor>
+                            <author ref="urn:cts:greekLit:tlg0064">Hanno</author>
+
+                            <imprint>
+                                <publisher>Ambroise-Firmin Didot</publisher>
+                                <pubPlace>Paris</pubPlace>
+                                <date>1855</date>
+                            </imprint>
+
+                            <biblScope unit="volume">1</biblScope>
+
+                        </monogr>
+                        <ref target="https://archive.org/details/geographigraeci00philgoog">The Internet Archive</ref>
+                    </biblStruct>
+                </listBibl>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0064.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0064.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 7f6d230b1fd8d12f249528c8c07804a26f347365723cd37c15e01d190835c92e, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+
+                <cRefPattern n="paragraph" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts paragraphs</p>
+
+                </cRefPattern>
+          
+            </refsDecl>
+
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 0173d94ed831d59a, chunks a14e5fda1e60deb8, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0064.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="paragraph" n="1" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<head>PERIPLUS OF HANNO KING OF THE CARTHAGINIANS OF THE PARTS OF THE LIBYAN LAND BEYOND THE PILLARS OF HERACLES, which he also dedicated in the sanctuary of Cronus, declaring these things.</head>
+<p>It seemed right to the Carthaginians that Hanno should sail beyond the Pillars of Heracles and found cities of Liby-Phoenicians. And he sailed leading sixty fifty-oared ships, and a multitude of men and women in the number of thirty thousand, and grain and other equipment.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="2" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>When we had set out and passed the Pillars and sailed for two days' voyage further, we founded the first city, which we named Thymiaterion; a great plain was there.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="3" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>And afterwards, having set out toward the west, we arrived at Soloen, a Libyan promontory wooded with trees.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="4" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>There, having established a sanctuary of Poseidon, we sailed again toward the rising sun for half a day, until we were brought into a lagoon lying not far from the sea, full of much and large reed; and there were also elephants and many other grazing beasts.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="5" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having bypassed that lagoon by a voyage of one day, we settled cities by the sea called Carico Wall and Gyttin and Acran and Melittan and Arambun.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="6" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>And from there, having set out, we came to a great river Lixus, flowing from Libya. Beside it nomadic people, the Lixians, grazed livestock, among whom we remained for some time, having become friends.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="7" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>But above these dwelt strangers, Ethiopians, inhabiting a wild land, intersected by great mountains, from which they say the Lixus flows, and that around the mountains dwell people of a different form, Troglodytes; whom the Lixians described as faster than horses in running.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="8" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having taken interpreters from them, we sailed along the deserted coast toward the south for two days; from there again for a day's voyage toward the rising sun. There we found in the depths of some gulf a small island, having a circumference of five stadia; which we settled, naming it Cerne. We conjectured that it lay directly from the periplous from Carthage; for the voyage was similar both from Carthage to the Pillars and from there to Cerne.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="9" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>From there we arrived at a lagoon, having sailed through a certain great river, which is named Chretes; and the lagoon had three islands larger than Cerne. Having sailed from these for a day's voyage, we came to the innermost part of the lagoon, beyond which very great mountains extended, full of wild people, clothed in skins of beasts, who, throwing stones, drove us away, preventing us from landing.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="10" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Sailing from there, we came to another river, great and wide, full of crocodiles and river-horses. From where, indeed, having turned back again, we returned to Cerne.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="11" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>From there we sailed toward the south for twelve days, passing along the land, which was entirely inhabited by Ethiopians fleeing from us and not remaining; and they spoke unintelligibly to the Lixians who were with us.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="12" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>On the final day, therefore, we moored at great wooded mountains. And the wood of the trees was both fragrant and variegated.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="13" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having sailed around these for two days, we found ourselves in an immeasurable chasm of sea, where on the other side there was a plain adjacent to the land; from where at night we saw fire being raised everywhere at intervals, some more, some less.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="14" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having watered there, we sailed forward for five days along the land, until we came to a great gulf, which the interpreters said is called the Horn of the West. And in this was a large island, and on the island a sea-like lagoon, and in this another island, upon which, having landed, during the day we saw nothing but forest, but at night we saw many fires burning, and we heard the sound of flutes and of cymbals and the beat of drums and a myriad of shouting. Fear therefore seized us, and the diviners ordered us to leave the island.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="15" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having sailed away quickly, we passed by a land full of burning incense; and from it very great fiery streams flowed into the sea. The land was impassable because of the heat.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="16" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Therefore, fearing there too, we sailed away quickly. Being carried for four days, at night we saw the land full of flame; and in the midst was a certain inextinguishable fire, greater than the others, which seemed to be touching the stars. This by day appeared as a very great mountain, called the Chariot of the Gods.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="17" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>Having sailed past three fiery streams from there, we arrived at a gulf of the South called Kerax.</p>
+</div>
+<div type="textpart" subtype="paragraph" n="18" xml:base="urn:cts:greekLit:tlg0064.tlg001.kit-eng1">
+<p>In the innermost part there was an island, resembling the first one, having a lagoon; and in this lagoon there was another island, full of wild people. The women were far more numerous, hairy in their bodies; whom the interpreters called Gorillai. While pursuing, we were not able to seize men, but all fled, being cliff-jumpers and defending themselves by the rocks, but three women, who, biting and tearing those who led them, were not willing to follow. However, having killed them, we flayed them and carried the skins to Carthage. For we sailed no further, the provisions having failed us.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

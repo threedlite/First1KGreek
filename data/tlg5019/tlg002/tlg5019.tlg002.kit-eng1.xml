@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>2 works (development)</title>
+<author>Scholia in Dionysium Periegetam</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg5019.tlg002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 18,759 source words in 74 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="18759"/><measure type="passages" quantity="74"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<title xml:lang="deu">Aristarchs Homerische Textkritik nach den Fragmenten des Didymos</title>
+<editor>Arthur Ludwich</editor>
+<imprint>
+<pubPlace>Leipzig</pubPlace>
+<publisher>Teubner</publisher>
+<date>1885</date>
+</imprint>
+<biblScope unit="volume">2</biblScope>
+</monogr>
+<ref target="https://archive.org/details/aristarchshomer00gramgoog/page/n586/mode/2up">Internet Archive</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg5019.tlg002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg5019.tlg002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 690a3d54d8421d7e3ab05e4db88c8882244acba51b3811394967e00ec1fcd8bb, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+<cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+<p rend="indent">This pointer pattern extracts sections.</p>
+</cRefPattern>
+</refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 6cdc7c5b0cbe727c, chunks 25e737a77708fdd1, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<div n="urn:cts:greekLit:tlg5019.tlg002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="vita" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>Life of Dionysius the Periegetes. Dionysius the Periegetes was the son of Dionysius, an Alexandrian. ABLV. And he existed during the Roman times after Augustus Caesar or during his time. ALV. (being during the Roman scepters after Augustus Caesar or during his time. B.) Other writings of his are also reported: Lithiaka, Ornithiaka, Bassarika. ABLV. And this is said to be his genuine poem, and the Lithiaka. LV. (and this and the Lithiaka are said to be his genuine works. B.)</p>
+<p>Geography differs from chorography; for in geography the general things are spoken of, no longer the particular things; for example, he speaks about Egypt, but no longer mentions the places according to part, such as every city and every river; but in chorography he mentions all the cities and the rivers.</p>
+<p>This Dionysius, therefore, existed during Nero, the king of the Romans. From where he came and of what parents is unknown.</p>
+<p>The winds are twelve: from the east the Apheliotes, and from the west the Zephyrus, from the north the Aparctias; and from the south the Notus, and between the east and south the Eurus and Euronotus, from the east toward the north the Caecias and Borras, from the north toward the west the Thrascias and Iapyx, and from the south toward the west the Libonotus and Lips. BV. (It should be known that there are twelve winds, and they arise from the four extremities, east, west, north and south; first Apheliotes, second Caecias, third Borras who is also Thrax, fourth Aparctias, fifth Thrascias, sixth Iapyx, seventh Zephyrus, eighth Lips, ninth Libonotus, tenth Notus, eleventh Euronotus, twelfth Eurus. L.)</p>
+<p>An Explanation of the Description of the Oikoumene by Dionysius, written skillfully.</p>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>beginning: (the ancient author, taking care of virtue and diligence) he has now eschewed the invocation of a poetic god, hastening to depart with the discourse. (in the prologue however he demonstrates his own virtue summarily through brevity, and teaching his objective, and through these things making the listener more eager.) after proceeding not much further, he includes the Muses, drawing their goodwill to the art; for he says: "you, O Muses, composed winding paths." for having placed the sea and rivers first, he appropriately places the ocean, which is the genesis of the elements; for according to Heraclitus all things are from flow and stasis. ABCV. the order of the periegesis, or concerning definitions, concerning the ocean, concerning Europe, concerning gulfs, concerning islands, concerning Libya, concerning Asia.</p>
+<p>beginning and the earth: the earth contains cities, but the ocean contains the rivers and seas. it seemed reasonable therefore to him to make the beginning from that which contains the earth, that is, the ocean. ABCV. and they divide the oikoumene into two, into Asia and Europe, and they subdivide Europe into Libya, as Dionysius does. ABCV. (having therefore named the earth, first concerning the ocean as containing) the earth he takes up, then concerning the seas, then having taken up concerning the earth he begins from Libya, then concerning Europe, since it is also its position; even if previously he divided the whole earth into Asia and Europe, attaching Libya to Europe. then having mentioned the islands he describes Asia over all.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>the writing of polias is threefold: commonly with iota; in Ionic with eta; and according to the ancient Ionic dialect, with an acute accent on the last syllable.</p>
+<p>indiscriminately] those things which, because of their number, are unable to be judged, that is, separated.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>of the ocean] of that which contains all things. A il.</p>
+<p>for in that] by that or through that.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>all the earth: either the earth is crowned by the ocean, or it is crowned under the ocean; for according to Ptolemy and Hipparchus the ocean flowing down through both of the southern ones ceases by both.</p>
+<p>"all the earth is crowned as an infinite island": it is not to be heard as including the uninhabited part; for the composition is ecumenical. ABC. But being a follower of Eratosthenes, he says that the earth is enclosed in a circle by the ocean. BC. as if it were crowned as an island.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>not all: not all the earth is entirely circular, but according to some part, and more acute toward each way, both western and eastern. ABCV. And those who write "wider" do so so that the breadth may be wider instead of toward the south and north. ACV. and toward the path of the sun it is similar to a sling, so that we may take the legs of the sling to be the east and west, and the middle and sides of the sling to be the southern and northern parts. And some say entirely circular; for they say the earth to be spherical.</p>
+<p>diapron] entirely. A il. peridromos] round.</p>
+<p>diapron peridromos: not around a whole circuit, but being wide on both sides, namely toward north and south, it is more acute toward east and west, similar to a sling.</p>
+<p>diamphis] on both sides.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>as on each side from the easts and wests it ends in a sharp cone-like manner.</p>
+<p>more acute: the prevailing writing, and that which is found almost everywhere in the copies, is "wider," which is completely opposite and (is) similar to the sling. ACV. more acute is a firm term instead of "proceeding" and "going forward."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>similar to a sling] cone-shaped.</p>
+<p>he] this one.</p>
+<p>although one being he: he divides it threefold and locally, assigning to it the naming of three continents.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>continents] lands.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>but indeed Libya: Libya, he says, has its boundary from Europe, both Gadeira and the mouth of the Nile, but according to Gadeira it is demarcated by Europe, and according to the mouth of the Nile by Asia. And he says "from Europe" because of the demarcating of the seas in the middle, which we shall know in the following.</p>
+<p>has a boundary from Europe: from Europe, not connecting in any part to Europe.</p>
+<p>from Europe] from afar; but he speaks of the things in the middle sea.</p>
+<p>has a boundary] a limit, an oblique separation.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>oblique] curved, winding. A il. oblique, however, because the shape of Libya is trapezoidal. BCV. because the Nile separates Libya from Europe, beginning indeed from those Gaderians, and ending by the Heracleian mouth. Libya, however, was called so because of the dryness, being as it were a kind of *liphye* and *libye*; Europe because of the *euros*, that is, the width; Asia because of the moisture; for moisture is called *asis*.</p>
+<p>lines] descriptions.</p>
+<p>oblique on lines: Libya, he says, has its boundary from Europe, both Gadeira and the mouth of the Nile. Oblique on the lines, instead of having the side taken between the two extremities as being oblique, that is, the one from Gadeira until the Nile. Oblique, however, because in many parts it is as if it were indented and appears curved and is wound about in shape. A proverb: to describe the sky with a fingernail and to dig through the sky with a shell. V.</p>
+<p>both Gadeira and the mouth of the Nile: when Heracles returned bringing the golden apples, he traversed Libya in a straight line, so that he might see both it and all of Asia. And he came to the temple of Ammon and there he sacrificed magnificently to the deity. And from there he passed into Egypt, from where the mouth is called Heracleian.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>there the northernmost: the furthest part of Egypt. It is also written and southernmost; but it means the same; for in summer the sun passes through the northern parts, so that by the southernmost the northernmost is also signified.</p>
+<p>northernmost] northern.</p>
+<p>recess] the furthest parts. A il. for he says here by recess the outlet and the mouth of the Nile. And it is not absurd; for the same thing toward different relations might be understood now one way, now another, so that this also is toward the south.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>precinct] grain-bearing land.</p>
+<p>well-known] widely heard of.</p>
+<p>of Amyclaeum] from the city of Amycle</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>Europe from Asia: having shown the boundaries of Libya, he proceeds to the others, dividing Asia from Europe. And he says the cause of this is the Tanais, which is called Silis by those who dwell there. It is also said to be Tanais because it flows steadily. Artemidorus says that the two mouths of the Tanais are separated by seven hundred stadia. BCV. For one of its mouths flows into the Maeotian lake, and the other into Scythia. And the southern part as a boundary is the Hellespont; and the final boundary of Europe and of the Pontus is the sea that delimits Europe finally toward the Nile.</p>
+<p>Tanais] because it flows steadily.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>who perhaps winding: he is referred to Scythia toward the north, as not delimiting the northern parts as far as the Hellespont.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>for one part toward the north or toward the northern parts of Europe, of which the river posits the Hellespont as a boundary, and the Nile is said to lie further south; for the rivers are opposite to one another. For the Tanais, being carried from the north, pours into the lake, while the Nile from the south preserves for the land the trust of the current.</p>
+<p>southern middle-boundary: and the more southern part as a boundary is the Hellespont; and the final boundary of Europe and of the Pontus is the sea that delimits Europe finally toward the Nile. Otherwise: the middle boundary, as it were the separation. B. Vgl. Zeile 7 ff.</p>
+<p>middle-boundary] the middle boundary of Europe is the Hellespont; the Heracleian mouth.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>sign] a mark. A il. extends] stretches out.</p>
+<p>to the mouth of the Nile] and the Nile as well. so A il.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>they steal] they separate.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>isthmus] narrow land between two seas. A il. some say the isthmus is the Caucasus, and others eastern Iberia; but it is better to hear it as that which, dividing between the Colchians and Albania, separates the Euxine and the Hyrcanian sea. He says that this isthmus between the Caspian sea and the Euxine sea divides Asia from Europe, extending toward Arabia and toward Egypt.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>that one] that one. A. dared] said.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>another] it omits the isthmus.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>otherwise; for either the Locrian: there are three Locrides; that of the Epiknymidians, from where Ajax was, that of the Ozolans, and that of the Epizephyrians being a part of the land of Italy. Now therefore he took it by way of attribution according to the wind from the edge of the Italian [territory]; for in Italy there are the Epizephyrian Locrians, between the west wind and the river of the Longobards.</p>
+<p>either the Locrian: because he says that the sea toward the west is called the Atlantic ocean. Just as therefore the Thracian [wind] is to be called the north wind, so also the Locrian is to be called the west wind.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>otherwise; regarding the phrase "having been fixed and [being] Cronian": they call the gulf toward the north the Cronian; and perhaps because Cronus is associated with the cold, or because of the coldness; for the cold is attributed to Cronus. It is called Cronian, however, because the genitals of Cronus were cast there. But it is better because of the extreme cold; for those who are result-oriented say that Cronus is cold. Rightly the hyperborean ocean has been frozen, not being seduced by the proximity of the zodiacal circle. And the Cronian sea in Apollonius is about the innermost part of the Ionian gulf, from a Cronian gulf or rather an island so called. For the bulge of the sphere is great, and in winter there is a circle underground in between. BV. And the day is then short. And in summer the air is cloudy and the arctic circle is far from the zodiacal [circle], which is our term, which is in the middle of all western [regions] as well as the eastern ones; for it begins from the west. Because it does not produce life because of the great cold.</p>
+<p>the seas are together: Atlantic, Ligurian, Tyrrhenian, Libyan, Myrtian, Egyptian, Pamphylian, Icarian, Aegean, Hellespontine, Black Gulf, Euxine Sea, Caspian, Erythraean; all together thirteen. BLOV.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>Others again called it dead because of the lack of life; both for the reason of the coldness of the places, for it freezes. And it is called the Cronian sea, as some say, because Cronus is allegorized as the cold; and dead because of the distance of the sun and its having leaned toward the southern parts; for in the absence of the warm, that which is brought to life ceases; or he says, because the sun strikes there weakly. For for a long time it happens over that sea, that is, it approaches. For it shines upon each continuously for the greatest part of the time.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>Nearby also the Erythraean: perhaps because the climate is more scorched by the sun. Nevertheless, Ethiopians inhabit it, because the part toward the south is erythraean. And through this Ethiopian nation, as a long stretch of the uninhabited lies beside it. BV. And he speaks of the scorched [zone].</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>A channel is extended: the extension and the spreading out of the scorched zone; for it receives [the sun] immediately toward the south.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>Otherwise; gulfs there: from this it is clear that the shape is ambiguous; for the fact that here and there it lets off gulfs toward various directions I do not consider foreign to the circle; and that there are many smaller ones, but some are exceptional and exceeding. Of which the first, starting from the west, leads to the land and ends at Pamphylia; and second the Hyrcanian, being filled from the Cronian gulf. And regarding this also the opinion is again ambiguous; for Ptolemy, enclosing the Caspian, defined its nature as an island contrary to its nature as a continent. And perhaps the rivers flowing in there become sea-like because of the forest, having by necessity transformed the drinkable [water] into a place of inhospitability. Or perhaps through the unknown places the Cronian, sending itself forth, gives rise far off to the Hyrcanian. BV. And that it has two southern ones, smaller in the origin of the sea of India, but named Persian and Arabian.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>stretching from Libya: because beginning from Gades it ends at the gulf facing Cilicia. BV. stretching through Libya as far as Pamphylia. But he speaks according to the direct [line]. For it is also bent and makes the Ionian gulf and the Aegean sea as far as the Euxine sea.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>otherwise: he says that although it is small, stretching, yet it is superior to the others. But he speaks according to the strength of the current of the others, as he also says in the discourse concerning it: "so great is the relentless passage." BV. otherwise: as it is said to be smaller in comparison to Gades, but greater in comparison to the Persian and Arabian gulfs. And there is also the Hyrcanian, being filled from the Cronian gulf. BV. perhaps through unknown passages the Caspian ought to have been placed toward the north in Scythia, as Apollonius also says concerning Media "he was caught in the Caspian whirlpool." But Ptolemy says that it is enclosed by land like an island.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>of the others: he speaks concerning the Persian gulf and the Iberian, since both are southern; one, the Persian, is more easterly, while the Arabian and Erythraean is said to be more southerly in comparison to the Persian.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>another is the Arabian: the Erythraean is said to be more southerly in comparison to the Persian and the Caspian, which are opposite to themselves and situated correctly; in which way it is likely that the Erythraean is southern toward the north and the Euxine more southerly. Therefore, the Arabian, which is also called the Erythraean, is more southerly than both of these; for it lies in the south toward the intervening land.</p>
+<p>nearby gulf: or rather toward the west. It is carried between the Arabian mountain, as by way of a passage. There the water comes in throughout all time, and being beaten back by the ebb it returns again, as Herodotus says. Whence it is called Clysma.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>more southerly than the Euxine sea: instead of the part toward the south opposite the Euxine sea. For we have said that the western sea, turning toward the north, reaches as far as the Euxine sea, as he himself says. The Arabian therefore, being more southerly, lies opposite the Euxine.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>concerning the sea from Gades to Pamphylia; for it has, flowing immediately from the western parts, Libya on the one side and Europe on the other, then Asia follows as far as the Ionian gulf. concerning seas; for the seas that were previously written are together.</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>they stand as a great marvel: outside the Pillars of Hercules is the island of Gades. But he says that the Heraclean pillars themselves are a great marvel u. s. w. V.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg5019.tlg002.kit-eng1">
+<p>and "it leaped up" is poetic, as in "and it has long columns, which have both earth and heaven around them." CLOV.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>3 works (development)</title>
+<author>Alexander of Aphrodisias</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0732.tlg003.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 354,286 source words in 1,418 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="354286"/><measure type="passages" quantity="1418"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Physici et medici Graeci minores.</title>
+                        <editor>
+                            <persName><name>Julius Ludwig Ideler</name></persName>
+                        </editor>
+                        <imprint>
+                            <pubPlace>Berlin</pubPlace>
+                            <publisher>Reimeri</publisher>
+                            <date type="printing">1841</date>
+                        </imprint>
+                        <biblScope unit="volume">1</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/physicietmedicig01ideluoft/page/n89/mode/2up">The Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0732.tlg003.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0732.tlg003.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 576579610f625c7d9d4d254355bb75a175883ed5b9b29c8f115c68d19acdb423, fetched 2026-11-14; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+            <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+                <p>This pointer pattern extracts section</p>
+            </cRefPattern>
+            <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                <p>This pointer pattern extracts chapter</p>
+            </cRefPattern>
+                </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cdc2c54785ef75a9, chunks 5b83ee7a7199b831, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div n="urn:cts:greekLit:tlg0732.tlg003.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>You requested of us, best of the Asclepiads, Apollonius, to deliver to you through writing so many things concerning fevers as we have almost clearly demonstrated by tongue to you while attending with us, so that it might be for you like a reminder of our teaching, should you wish to examine concerning fevers, and especially now, when we also have decided to depart and to be far from you, and you will perhaps no longer have one who will so eagerly clarify for you the mysteries of medicine.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>As for me, it is easy to follow you in the things which you yourself command. And not only concerning fevers, but concerning any other medical examination I would have been ready, for your sake, to make a teaching both by tongue and by letters, if not now, when we are hurrying toward other things, being forced by the departure, not allowing the diligence concerning such things, but before the opportune time, when it was clearly possible for us to have time after the request for the composition of the examination, you appeared asking concerning these things.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>For the examination concerning fevers is, as you know, manifold and difficult to examine and requiring much time for both apprehension and composition; and you yourself would likely say that it would be worthy of both yourself and us, the thing being studied, if we did not choose for me to write in vain and for you to read.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>And I would have completely avoided the undertaking because of these things, if a discourse of ancient men and one who is well-off had not come upon me persuading me that it is necessary to yield to friendships, even if it be necessary to compromise the art, and certainly not to spare even this.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>Therefore, it seemed to me to compose the present treatise as if in the manner of an introduction, and promising another concerning the whole examination of fevers at a seemingly fitting time, now to issue this to you as in a preliminary discourse, a reminder of an exact friendship.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:1">
+<p>And so we say to you, being persuaded, whatever the occasion allows, not by the breadth of the art, nor by our facility regarding speaking, if there is any, but rather making use of the brevity of the time. And for both there shall be forgiveness from both: for you, having requested long ago, when it was easier to have received not only an introduction but a long book on fevers; and for me, not to oppose friends in any manner whatsoever.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>Fever, therefore, so that I may begin the discourse from here, others have defined in various ways, but Empedocles and Zeno and the majority of the Hippocratics said it to be a heat beyond nature, beginning from the heart, and proceeding from it through arteries and veins throughout the whole body, and harming the natural activities. And this is reasonable.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>For the heat that opposes the natural activities must be beyond nature, and must begin from the heart, from where the natural warm [fluid] gushes forth, and proceed throughout the whole body through those [channels] through which that [fluid] proceeds, performing the natural activities; for if not through those by which the proceeding natural [fluid] acts, from where would it have the passages so as to be spread throughout the whole body? Thus, those who defined fever in this way spoke well. In order that the discourse may be even clearer for us, it would be just to set forth the definition itself, as it is, by parts, and to resolve any difficulties that are present.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>A heat beyond nature is therefore the genus of fever, by which fever is a disease, being not in the structure but in the mixture a certain hot dyscrasia, with which dryness also coincides. For the essence of fevers is in the genus of heat beyond nature, and all other things are differences, by which it is composed and by which it differs from other heats; for if there is any heat beyond nature, that is fever; fever is indeed always a heat beyond nature.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>Immediately, a heat beyond nature occurring in the spirits from the sun's heat or fire or another of these primary causes, which has not yet reached the heart, and has not yet seized and ignited either the body itself, or the humors contained within the cavities, or the airy substance, is not a fever, nor is it called such; for much more is required.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>For it is necessary that it begin from the heart, and through spirits and blood go from there throughout the whole body as a fever; which was not present in the aforementioned heat; this is precisely what is attached to the definition, that which begins from the heart.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>For even if the fever of the whole body is a disease, yet it is first of the heart, and subsequently of the whole body; for how could the heat beyond nature be able to go into the whole body, not having first ignited the heart? Or what other part, being heated beyond nature, is capable of heating the whole body, and of communicating to the whole the disposition which it has, as the heart alone is able among the others, without doing this through the medium of the heart, first igniting that one, and then the whole body through it? The cause of this is in any case that it provides for and governs the whole body more than the others by its own effluxes; so it is clear from this that the heat beyond nature first ignited in the heart is the true beginning of a fever.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:2">
+<p>And by beginning I mean that which is like a magnitude, and not the indivisible part of this, but that which is able to be distributed throughout the whole magnitude; for truly, in reality, the heat beyond nature ignited in the heart is a fever, even if it has not yet been communicated to the whole, differing from that in the whole only in quantity, since the heart alone, and no other of the parts, is able to [affect] the whole.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:3">
+<p>But it is worthy of perplexity why also the beyond-nature is a genus of fever; for it seems somehow to be a difference, by which fever differs from that which is warm according to nature, while warmth alone is a genus. Therefore, regarding the account of those things which are homonymous, it is necessary first to define those about which it is for him to speak, so that it may become clear, as we define when speaking about the sea-dog and the land-dog.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:3">
+<p>Since therefore also warmth is spoken of in many ways—for one is said to be [warmth], and the other is the constitutive [warmth] of the animal, which is also according to nature corruptible, which is also spoken of as beyond nature, and the being of both is in the beyond-nature or in the according-to-nature—it is necessary first to distinguish the account regarding this as to which kind the goal is directed.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:3">
+<p>But the homonymous are signified by the account of their essence, and the account of the essence is the general [account] of each, it is his genus; it is therefore reasonable that also the beyond-nature is a genus of fever, as it exists as a general account of its essence, by which it is signified and has being, and not warmth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:4">
+<p>And it rightly adheres to the limit and what [it is], and proceeding from this through arteries and veins over the whole body. For the parts heated beyond nature are able by touch to heat the parts nearest to them, and these others, and those yet others.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:4">
+<p>Since however everything warm from the heart, being sent to the whole body, goes by means of the spirit and the blood, it is accessible to every part of the body, coming from the same heart; it is reasonable that we say the beyond-nature heat, beginning from the heart, goes through arteries and veins into the whole body. For by the same [means] by which the heart distributes the natural warm to every part of the body, it will also send the beyond-nature warm, and especially when fever also seems to be the natural warm toward the feverish.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:5">
+<p>For one thing, the fact that it perceptibly harms the natural activities, which is the last part of the definition, distinguishes fever from both anger and similar states; for anger does not harm the activities by some perceptible harm, such that fever would result.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:5">
+<p>We wish therefore to say that fever is not all beyond-nature heat, even if it is transmitted from the heart to the whole body through arteries and veins, but only that which is a disease; for a beyond-nature disposition of the activities is a disease.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:6">
+<p>By natural activities we mean the activities of the power of the natural soul, which are most harmed by beyond-nature heat because the coming-into-being and completion of other things happen rather as if through the instrument of the natural warm; for the instrument of the natural powers is the mixture of the homoeomeries, just as again that of the vital powers is their own specific configuration.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:6">
+<p>And who entirely ignores that the natural warm is not of simple things, but of mixed things? Even if it is to be said that all the activities of the soul are natural activities because they are completed and come-into-being by nature, and because neither sensing, nor moving, nor indeed nourishing and growing and generating are able to come-into-being without the natural and innate warm; for the mixture of the homoeomeries is the basis of the configuration and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:7">
+<p>We see all these activities of the soul being harmed by beyond-nature heat, and especially those which the pupils of physicians call natural; from which it is clear that of all other diseases fever is the more terrible and more severe, since it begins from the most principle-like principle, the heart, and proceeds to the whole body and harms all the activities in it.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:7">
+<p>Thus then, and for these reasons, fever is a beyond-nature heat, beginning from the heart, and proceeding from it through arteries and veins over the whole body and perceptibly harming the natural activities, as has been said.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:7">
+<p>Since we call it a beyond-nature heat, it would be just to say, first, what is natural and what is beyond-nature heat; for since the genus has become clear, perhaps that of which it is the genus is not</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:8">
+<p>Natural heat, then, is that which I also call innate warmth, by which the principle of the animal is nature; for it grows together with the animal, and for this reason it is called natural, being an instrument overall of the powers of the soul; for it is not possible for the soul to produce any occurring activity without such warmth.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:8">
+<p>Indeed, every instrument must be proportional to that of which it is an instrument, and preserve the appropriate ratio toward the work and the result. For otherwise both the instrument and that of which it is an instrument, and that through which the instrument [works], would be in vain, and thus something would surely be introduced in vain among things that are in themselves.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:8">
+<p>Therefore the innate warmth, being an instrument of the soul, as has been said, must not have a mixture that is either depleted or simple, but must be referred both to the powers of the soul and to the works of these, and be proportional to those, and because of these be mixed with cold and wet and dry, and be well-mixed and symmetrical. And because of these things one would rightly call the mixture natural and innate; rather, from this the natural and innate mixture would be called warm, this first, because in the mixture of the ratios the warm overcomes the others and exceeds them in quality; for animals are surely warm because of the warmth exceeding in them and overcoming the remaining qualities; and this is because the warm is the most active of all other qualities; for no quality neighboring it changes quality as the warm does.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:8">
+<p>Such, then, is the natural and innate warmth; but that which is contrary to nature is that resulting from some external cause, whatever it may be, which is neither proper to nature nor has taken its origin from it, coming upon the body, being not a proportional instrument of the natural powers, nor preserving the ratio fitting for the works, this because it is introduced and foreign, and this again because by its own dyscrasia it does not preserve the proportion toward the powers and the works; and such a mixture contrary to nature would be called warm, deviating toward the warmer according to the same ratio as innate warmth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:9">
+<p>It must be known, however, that just as we call warmth innate, so also we call it introduced; but not just as we call cold introduced, so also do we call it innate; the cause of this is in any case that cold does not penetrate the work of nature simply and in itself, as warmth does; for cold is foreign to and destructive of the nature of animate beings, and especially of animals, and is a cause of motionlessness rather than of motion. For if indeed it happens to be accompanying by nature, it is not in itself, but according to</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:10">
+<p>It is evident, therefore, from the things said, that natural and innate warmth differs from warmth contrary to nature first in the causes, then in being eucratic and dyscratic, and overall as the extreme differs from the middle; for just as virtue does toward vice, so does eucrasia toward dyscrasia; and from this, consequently, in both form and shape, just as the healthy differs from the diseased body, though both are about the same underlying subject, as they are accustomed to become opposites in terms of manner, whether it be pneuma, or humor, or a particle of whatever it may be, in which they act and are acted upon toward one another.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:10">
+<p>For the innate warm or eucratic stands opposed to the warmth contrary to nature as the middle to the extreme, and innate warmth is opposite to warmth contrary to nature as virtue to vice, as we have mentioned a little while ago. Such, therefore, is both the warmth according to nature and that contrary to nature, and such are their differences from one another, if we speak of a few things out of many.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:11">
+<p>Since fever seems and is said to be the natural warm changing toward the pyretic, let us consider whether it seems and is said well; for in some way the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>I say, however, that of two opposites acting and being acted upon toward one another in the same matter, it is necessary that either one be cast out and destroyed, or the other be introduced. For it is not possible for both to be present in actuality in the same underlying subject, nor for the same underlying subject to be left empty, but rather when one comes upon it, the other must yield the matter, and when one yields, the other again enters and gives form to the matter.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For never, not even in the now of time which is indivisible, is it possible for the matter and substance receptive of opposites to be a form under neither of them, by the nature of opposites, nor again for those most distant from one another, even if they are under the same genus, to bear the same diet in the same, otherwise being ordered and opposed one under another; for this is not even according to reason, even if some of the opposites were intermediate and others remote.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For the same account fits concerning both, as far as it pertains to the matter and the change; and furthermore, how are the middle things the same as the extremes?</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>Since every natural action or passion, being a motion having the being in the becoming, and motion is in time, and of time there is the beginning, the middle, the end and last, and further also the opposites, in which the motion is, in the middle, many being between the two both in forms and substances, it is necessary that neither at the beginning of the motion should one of the opposites be destroyed and the other be introduced, nor indeed in the middle; for the motion from the beginning until the middle and last, and from the middle again to the last, would have been in vain.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>It remains therefore only at the end and last of the motion that one of the opposites should be entirely destroyed and no longer be, and the other be introduced according to the same now of time, which is also the limit of the motion, the "to which"; and between the two limits, the "from which" and the "to which", it is necessary, evidently, for many of the middle forms to come into being, some preceding the "to which", and some following the "from which", which are neither of the extremes nor are they called such, such as brown, pale, red and the others of the middle things, into which first changes that which changes from black to white, which is neither white nor black simply, unless perhaps being compared to the two extremes, it would be called black toward the one and white toward the other, but simply it is not, unless someone wished to confuse the forms.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>One could say the same things also concerning the distances of the same and of the extremes, except that those of the extremes differ in form, while the distances of the same differ by the more and the less and by the precision of the cut. All these same things, if one considers them with regard to the fever, one would not err.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For the spirit in us, or humor, or part, which is well-tempered by the temperament of the warm, if we say that it is being warmed and altered by an introduced and foreign warm, it is necessary for each to become warmer than itself, as if it had changed from cold or chilled into warm; but since that which is being warmed has not yet been warmed, and to have been warmed is the limit toward which the warming tends, it is necessary in every way for that which is being warmed from a well-tempered state to go through a plurality of forms and distances of unnatural heat until it has been warmed, none of which is entirely similar to the extreme, nor is it a habit, nor is it so called.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>And such a middle, namely that of the alterations of the body, whether it be warming or cooling, or even some other of those which are called by the same name as those from the primary qualities, is called dyscrasia by physicians because the battle of opposites is inherent in it; it is dyscrasia because it is not proportional to the natural activities, and it differs in its relation toward the natural.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>In such a middle, therefore, we say that the parts of the body are, when the body is feverish, being ignited by the fever which has occurred from putrefied spirits or humors, as it is to be seen from those things said before.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>When the alteration has already reached the end, and the battle of the opposites toward one another has ceased, the resulting temperament is called equal, one of the opposites having been entirely destroyed, and we say that the parts are under such a temperament and under the state of having been warmed.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>When the alteration has ceased and that temperament called equal has resulted, since sensing occurs by some alteration of the senses, there will be no sensing of that equal one, just as there is no sensation of any natural temperament, nor pain distressing the sensation.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For there has become, as it were, a certain natural disposition and temperament of the parts, of which there is no sensation for the one who possesses it, since there is no action of anything happening to himself within himself, and as if it were a certain habit innate to the parts, from which it also happened to receive the name, being called hectic fever by physicians.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>Now that these things have been thus distinguished, it is from here to see that just as it is not possible strictly to call that which is being whitened black, nor to call it the same when it is still under motion and is in the interval of the motion, namely that it has changed into white, since that which is being whitened is not yet whitened; just as one would not say that that which has been whitened and is in the end of the motion is no longer black, since the blackness has been entirely destroyed; so it is not right to call the fever breaking out upon putrefying spirits and humors a natural warmth changing into the fiery.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For that which is changing has not changed, unless someone wishes to call every interval form and every distance fiery and warmth, and only in potency and not in actuality; for that which is moved is in potency toward that toward which it is moved, not in actuality; for it would not be moved, but would remain still, being such in actuality, as that toward which it is moved; otherwise the same thing would be moving and not moving according to the same and in the same, which is a contradiction; whereas hectic fever is indeed as that which is naturally warm changing into the fiery, and it is as if it is not.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For if the warm were to be conceived and taken instead of the quality, it is not so; for that fiery thing is by no means the naturally warm; nor if instead of the subject, and very much so; for that which is changing in the hectic fever is a "what-kind-of", but not a quality, and such a thing is not heat, although it is called warm, nor again a fever, but rather a fevering; and physicians use such words in this way, and likely not without cause and reason.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:12">
+<p>For since in the interval of such alteration there are apparently infinite forms, as has been demonstrated in the physics, not having happened upon a name, it was necessary for the physician, when speaking about those things, to call them by the name of the extreme toward which the motion is, speaking simply about any fever, that the naturally warm is changing toward the fiery. But he speaks more truthfully if someone wishes to say such a thing about the hectic, as has been said,</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:13">
+<p>It is worthy of consideration that fever is not of nothing, nor of those things of the body alone which are also strictly and are called animate; for neither the pneuma in us is strictly [animate], nor the humors, but rather the parts of the body alone are fevering, which are also, reasonably, the organs of the activities that are in us.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:13">
+<p>For just as health, being a certain natural disposition of the human body through which the human being perfectly performs his own appropriate activities, is in the parts of the body whose the activities are—while humors and pneuma are causes productive of this, the former as a general and universal organ of the soul, and the latter as the matter of the parts from which it grows and is nourished—so also disease, of which fever is a kind, being a disposition contrary to nature of the human body, under which there comes to be a harm in the activities per se and first perceptible, will be in the same parts of the body whose the activities are; for opposites are by nature produced in the same.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:13">
+<p>Pneuma and humors are rather productive, but not material, causes of disease and fevers. Moreover, disease and health, being affections of the animate, insofar as they are animate, must be as if in the animate subjects; but of the things that are in us, only the parts are animate; for pneuma and humors are inanimate, neither being nourished nor having any other natural activity; so that every fever, whether ephemeral, or one breaking out upon decaying humors, or even hectic, is in the parts of the body, even if some are still coming to be and have being in the process of coming to be, while the hectic, having already come to be, is no longer coming to be, nor does it have being in the process of coming to be.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:13">
+<p>Therefore we say that these things, namely the parts, are fevering, and are being heated and have been heated; for that which is fevering is always either being heated or has been heated; but not always does that which is being heated or has been heated, this part, fever, for which humor or pneuma are causes of fevers, indeed as</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:14">
+<p>From these things it is evident that of the fevers some are coming to be and some have come to be, just as of the diseases some have come to be and some are coming to be, of which some have happened and some will happen; and I do not yet say that some are not yet being, but will be, from the disposition according to the body. But these things, however, will be said in other works, and perhaps moderately for your sake in the following sections.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:14">
+<p>Thus, then, it has been distinguished concerning this. It would be appropriate now to turn the discourse to the following things. And first it must be spoken concerning those things in us; for these are liquids and pneumata and solids; since we have mentioned these above; then also concerning causes in general, according to a certain sequence of the discourse.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:15">
+<p>Since there are three things in us, solids, liquids, and the airy substance, and since some parts of our body are the solids, and the humors are the liquids, and the natural pneuma is of the airy substance, it happens that the unnatural heat begins sometimes from one of the mentioned things, and distributes itself to and co-exists with the other two kinds in that which has suffered it, unless it should happen to be dissolved first and separated; and from this, three differences of fevers appear to us according to the matter.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:15">
+<p>One, according to which the airy substance alone has been heated sufficiently, while the liquids and the solids are being heated but have not yet been heated; for there is a difference between being heated slightly and having been heated: for the former is coming to be, and is always combined in potency and does not yet have being in actuality, while the latter has already happened, and is no longer combined in potency, and is in activity; another, according to which the substance of the liquids has been heated, but neither the airy substance nor the solids have yet been heated; they are indeed still being heated and have not yet been heated; a third and last, according to which the solids have already been heated, while the others are being heated but have not been heated.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:15">
+<p>The first of the differences, therefore, indicated the ephemeral ones, and the second those who are ignited when the humors are putrefying, and the third the hectic ones.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>Now the things said might become clear to you, if we should provide examples for the clarification of these things, in which we are speaking about the difference of fevers, and the present example, which is being recounted, having been found in Hippocrates and Aretaeus, is no less most appropriate to those things just said.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>For let a bathhouse be set before us for consideration, and let us consider how many natures differing from one another it has, out of which it is composed, and how it has or is able to have a relation to heatings.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>Are there not then three differing substances constituting the bathhouse: walls, water, and the air enclosed within and contained by the walls? And the walls correspond to the solids in us, the water to the humors, and the air to the spirits; and let the air contained by the bathhouse be heated, with none other of these mentioned being heated together with it. Such a thing is possible not only in thought, but also in the happening of the matter: for indeed, when the air has been heated, the water in the bathhouse is first heated; for this is of a finer substance and more susceptible than the wall; then the wall.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>And this would be the example of the first of the differences of fevers, according to which we say that the ephemeral ones appear feverish, when the airy substance has been ignited and already heated by the heat contrary to nature—to say the same of the spirit—while the humors and the solids are still being heated.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>Again, let the water in the bathhouse be first heated; for when that has been heated, the air is immediately heated, and then also the wall containing it; but let it not yet have been heated, but still be being heated. And this would be the example of the second of the differences of fevers, according to which we say that those with putrefying humors are ignited as feverish, when the liquids have been heated, while the others are still being heated.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:16">
+<p>Furthermore, let the wall of the bathhouse be first heated, and after this let the air and the water be heated along with it; and from this the third and final difference of fevers will be represented to you, according to which the hectic fevers, when the solids have already been heated, while the others are still being heated,</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:17">
+<p>It is evident then through these things also that there are only three elements in us, in which there is the heat contrary to nature: particles, humors, spirits; the same were also with Hippocrates, being called holding, held, and rushing; the particles are called holding, which are also referred to as solids, while the humors are held, and the spirits indeed rushing, each having received the designation fitting to its own power.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:17">
+<p>For the solids hold and possess, and the liquids and flowing things are held and contained by these; to say the same of the humors; but the spirits in us rush, being of the finest substance and the hottest, and passing most easily through all the particles of the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:18">
+<p>It is evident also that there are only three kinds of fevers, neither more nor fewer: namely, the ephemeral ones and those ignited by putrefying humors, and further still those called hectic fevers. Indeed these also admit of more differences: both that according to the more and the less of the heat contrary to nature, which we shall indeed call a substantial difference of fevers, according to which we name fevers as great and small; and that according to the manner of movement, according to which fevers are called slow and fast, and intermittent and not; and further still that according to the symptoms of the heat contrary to nature, from which, as from signs, the diagnosis of whatever kind the fever may be is accustomed to happen for physicians, according to which we are accustomed to say that some of the fevers are red, others pale, others sallow, and others otherwise. But these things will be said more clearly in the [work] concerning the difference of fevers; but let a little be said now for your sake, even if the discourse is more digressive.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:19">
+<p>It is therefore evident from the things said that, of all, the pneuma is most easily ignited and most quickly dissolved, less so the humors, and even less so the particles. These, indeed, could become ephemeral fevers from almost any trivial and obscure cause, and they cease easily, once the pneuma, having been ignited, is most easily differentiated.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:19">
+<p>But those who are ignited upon the humors when they are putrefying do not become feverish from some trivial cause; for the nature of the humors is firmer and more resisting than the pneumata, and one has a nature firmer and more resisting than another, as we shall soon learn very well, and they cease with difficulty by the same arguments, and more so those who are ignited upon a firmer humor.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:19">
+<p>Those who are hectic, indeed, both become feverish with the greatest difficulty and cease with the greatest difficulty; for the particles, happening to be of a firmer nature, are not easily ignited, nor, once they have been heated, do they easily cast off the heat; for the firm is both simultaneously hard to mold and very preservative of the form and quality imprinted upon it, unless it leans more toward the opposite quality. Therefore these are also called hectic fevers, as being habits and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:20">
+<p>It is worthy to understand that, there being three in the genus of fevers, as we have said, the ephemeral one is subdivided again according to the difference of the causes, which first produce such a contrary-to-nature heat in the pneuma, and not according to the difference in essence in the pneuma; for the pneuma is homogeneous in every way, and is not of the same kind of heterogeneity as the humor.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:20">
+<p>But the fever ignited upon the humors is not divided according to the causes; for there is one cause, namely that which is joined together and produces such a fever, the change and putrefaction in the humors; but according to the heterogeneity and difference of the humors, the differing matter of the putrefaction comes to be.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:20">
+<p>But the hectic fever, according to the causes, admits no difference. For it is throughout the same fever, even if it arises from differences; but according to the moisture of the parts, being destroyed and consumed and wasting away because of the persistence of this, it admits many differences, as we shall say in the discourse concerning this.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:20">
+<p>Thus then there are three of the most principal fevers, by which the contrary-to-nature heat is ignited from the matter first existing in us, differing, and neither more nor fewer; now however we shall speak more precisely about each of these. But first it is necessary to speak about causes in genus, then about them according to the promise of the discourse.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:21">
+<p>A cause, therefore, for physicians is that which is first, from which there comes to be some disposition or persistence of a disposition in the human body.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:21">
+<p>It is said to be first because the cause is more principle-like than its own caused, and in time it is when, but by nature it always exists prior to that; and from which some disposition comes to be in the human body, it is attached to and also to the persistence of a disposition, signifying either the productive or the preservative, or the cause of disease or of neither disposition.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:21">
+<p>For the causes for physicians are two, the productive and the preservative; not clearly of one body, but of many, healthy, diseased, and neither, and of these again, those simply and in the now, just as those simply, always and for the most part; for the cause in the respect</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:22">
+<p>But how is the preservative cause that which is first? For the preserved health is prior to this preservative cause; for health must be, then to be preserved; and furthermore, these are said in relation to others; for that which is preservative of health is the preservative of preserved health, and vice versa; such things are together by nature; therefore the preservative cause is not that which is first.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:22">
+<p>Health, in the way it is such, is prior to the cause that preserves it; but health, in the way it is preserved, is posterior. And those which are in relation to others are by nature of the same, and not prior. Not all things are together by nature, but certainly all things are together by nature according to the intellect; for without one, the other is not</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:23">
+<p>But again, how is the preservative cause a cause of health or disease? For it is not material; for the matter of the whole is a part, and it preserves not in the way it is matter, but rather the form of that of which it is the form.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:23">
+<p>And as for the accidental, how will the material cause, that from which, be? For that in which it is a part and is neither a preservative cause nor a productive one, since the productive is distinguished from the preservative, is certainly not formal; for the preservative cause, about which the discussion is concerning physicians, is both alien and outside that of which it is, in any case preservative; and the form is both its own and, of that of which it is the form, is at least an essential part, and it is not the form of the form; for thus we would fall into infinity; but it is not either final, because neither the end of health nor of disease is the preservative cause, but rather these are the end of that, and through these</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:24">
+<p>The preservative is led back to the productive, clearly, and in some way has participated in the nature of the formal. For the productive and preservative can be, while the efflux of that is continuous to the receptive; for light makes by power the colors into colors in actuality, and having come to be, it preserves them; and juice also, flowing upon some part, warms that or cools it by its own quality, and having been warmed or cooled, it preserves it still as such, unless it should be separated from that; and again, flowing upon some part, it blocks the pores and the passages of that, and once they have been blocked, it preserves them, by remaining in the place and not departing, or having departed either automatically or with some assistance.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:24">
+<p>To this also leads what is customary for physicians to say, that diseased causes produce disease in the body and still preserve the same.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:24">
+<p>It is indeed true and entirely so concerning the productive cause of disease, that, if it were not separated from the suffering thing, it would become from a productive one also a preservative one; for the continuity of the activity of this and the struggle of the opposing thing are in any case the cause; whence also, without being partaker of the specific nature, it preserves the disease, as that form of which it is a form.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:24">
+<p>But it is not entirely true to say the same concerning the productive cause of health, that it produces health in the body and would then change into a preservative one. For if the continuity of its activity were to occur, the body already having become healthy would be placed into the opposing disposition away from the state by which it had been restored; and the cause is that the productive cause of health belongs rather to disease than to health, since it departs from health by as much from the one side as disease again from the other side of the same, of which no one would say either concerning the preservative cause of health.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:24">
+<p>The cause that is both productive and preservative of disease would then be, as we say, and for this reason the preservative of health at least will be referred to that, even if it is not a productive cause of the same in the same thing, yet it is referred to the productive one; for the preservative causes have happened to be by nature restorative, as also Aretaeus in the work concerning preservatives</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>It is also worthy of perplexity how that which is worthy among physicians—that the productive and the preservative of health and disease are only the material, the formal, the productive, and the final, from which for us the coming-into-being of health and disease occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Strictly speaking, these do not have the material cause as that out of which they come, since they are things that have happened, for which it is not the case that they come to be from matter. For matter is that out of which something comes to be as being inherent in it, and it is an essential part of that which is produced from it; these, indeed, and the material cause strictly speaking belong only to a composed and composite substance, not to some thing that has happened; it has, however, the material cause as that in which it is, and this is the subject, in which health and disease are, being both closer and further away; the part is closer, the humor is further, and the element is still furthest away.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Therefore, those physicians who say that a certain disease comes to be from matter speak wrongly, as for example the fever occurring from putrefying humors from a humor; such as the tertian from yellow, and the quartan from black bile, as if it strictly comes to be from matter; for the humor of such things is not material, but rather a productive cause, and from it such things come to be, not as being inherent in it, but as having the principle of motion.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>And we have learned from the physicists that the productive does not coincide even in form with the material cause; so that such things could perhaps be only productive causes of such things, but not material ones.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>If, however, it were said among physicians that a disease comes to be from matter, it is said figuratively; and they divide, in saying this, the ailment from a humor between those who have no cause at all, or those who have indeed a dyscrasia, or a faulty constitution; neither of which is called matter, not because humor is matter, from whose inherence the fever comes to be, but because some material thing and subject possesses extension.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Furthermore, it is irrational to think that both health and disease are in the underlying humor, so that the humor, still remaining as humor and not yet having changed into an organ, would be the underlying subject of both disease and health according to its own existence, just as the organ is; for since no activity, whether complete or incomplete, could come to be in it, how could health and disease come to be in it?</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>But it is not the case that humor participates in no psychic activity, as some doubt. In potency, however, the humor is the underlying subject of health and disease, just as the organs into which it changes are also in potency, becoming nourishment for them through alteration, or as that from which the organs have come to be, as from a second element.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>It might still be said that disease is in humor and health, as in the productive cause of these things, and not as in the receptive subject, according to which the results are in the producer, and the statue is in the statuary.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>And the temperaments and the configurations and the powers, which some of the physicians say are specific causes of health and disease, are called specific causes of those things by way of misuse; for a form is not a form of a form, as we have mentioned a short while ago; temperaments and configurations, however, are in a way material forms that are causes of health and disease; for the temperament or the configuration is not health and disease, but the eucrasia or dyscrasia and symmetry or asymmetry in them, so that health and disease are forms added to forms.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>And the powers of the soul, working usefully or badly in the body along with both health and disease, seem in a way to be specific causes of those things; for that which results seems to be a form of that which it results from.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Therefore, first are temperaments and configurations, then health and disease, and thirdly the powers, all of which are forms; health and disease, the things between these two, are, as has been said, causes that are specific to the former and in a way material to the latter.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>And indeed, there is no one who ignores that the activities are final causes of health and disease; for because of the incomplete activity there is disease, just as because of the complete and well-functioning activity there is health.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Having therefore encountered the difficulty, we say that even if such things were both material and specific and final causes of health and disease, there is certainly no account of knowledge nor demonstration concerning these things for the physician, nor does he make an account in the manner of a physician; for he takes these things without demonstration from the natural philosopher, and posits them as undesignated principles of his own art.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:25">
+<p>Concerning however the productive and preservative causes of health and disease, an account is made most frequently, and through demonstration from the proper principles he both traces and reasons concerning these things, and finds what kind of causes they are and how many there are. For these are the causes according to physicians: only the productive and the preservative of health and disease and of the neutral disposition.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:26">
+<p>It must be known, however, that the cause according to physicians is divided threefold, into the productive, the preservative, and the preventative. And the productive corresponds to the three dispositions, namely to health and disease and the neutral disposition; while the preservative corresponds to the two, health and disease; and the preventative to the neutral alone.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:26">
+<p>It differs in that the one makes corrections by small degrees, before the harm meets him in abundance, while the other [acts] after the harm has met him, although somehow imperceptibly. For the preservative things are not preventatives of a future evil and of disease, the being of which is in its own cause, which somehow disposes the body. But they are preservatives of present health and of the healthy body, in which there is in no way either simply [nothing] or anything concerning the disease.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:26">
+<p>These therefore, the ones preservative of health and of the present constitution, and the others preventative of a future evil and of disease, are so named by the physicians.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:26">
+<p>From all these things it has become evident that the first cause according to the physicians is that from which there comes to be some disposition or persistence of disposition in the human body; next it would be a matter to say how many and what again are the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>Of the causes, whether healthy, or diseased, or neutral, or again whether productive, or preservative, or preventative, some are called by the physicians as preceding and primary, some as prior, and some as conjoined.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>And those that are primary are the things that are according to the essence of the body, falling upon it from without and altering the body greatly and changing it, of which some alter the body and change it by necessity, which it is impossible for the body not to be close to, and some not by necessity; these are by necessity, being according to their genus: one is air and everything that surrounds it in any way, another is stillness and motion of the whole body and by parts, a third is sleep and wakefulness, a fourth is foods and drinks and in general the things brought in, a fifth are the things excreted and retained and simply fullness and emptying, a sixth are the passions of the soul, such as anger, joy, grief and as many as are like these.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>For these are according to the essence of the body, since the soul of the body is also something else. But those not by necessity are as many as are by chance and spontaneously, and as many as are according to choice, such as a sword or a beast or a stone or dust or a cliff and other things of this sort, which it is not necessary to encounter, but by chance and spontaneously and by choice they often happen to occur and do not occur.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>For indeed those from necessity are unavoidable, and it is necessary always to encounter these, if the body is to live. For the human being, if he is to live, must spend as many hours as there are in air, and move in part, and be at rest either entirely or in parts, and likewise sleep, and be awake, and eat, and drink, and be filled, and be emptied, and rejoice or be grieved, and be angered or be afraid, and suffer all other things that are passions of the soul.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>Therefore, such causes are preliminary, both those coming by necessity and those not by necessity, as has been said; but those according to the same body are prior and linked, such as obstructions, humors and mixtures and structures.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>But they differ from one another in that those which are linked produce the disposition immediately, as putrefaction produces fever; whereas those which are prior do so mediately, as dryness or even obstruction produces fever through the medium of putrefaction.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>For indeed the prior among the causes sometimes produces immediately the disposition which they produce, and this also happens with the linked causes, such as the heat of the surrounding environment or some excessive motion. There are times when, without anything intervening as the means, they have raised and produced fever by themselves, as is to be seen in some cases of fevers occurring most rarely; but there are times when it is mediately, or when only the linked cause intervenes, in which it also holds the place of the prior, as is to be seen in most ephemeral fevers and in a few of the fevers from humors, or even when both the prior and the linked intervene, as in some ephemeral fevers and as happens in most of the fevers from humors.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>An example of the prior, in the case of ephemeral fevers, is when the heat of the sun or motion or something else of this sort immediately excites the spirit within us, and with this intervening, it produces the ephemeral disposition; and in the case of fevers from humors, when the heat of the sun or excessive motion or foul food and such things alters and corrupts the humor, simply either the mixture or the structure, and with one of these intervening, it then excites and produces the fever from humors.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>An example of the second, in the case of ephemeral fevers, is when some cooling of the surrounding environment thickens the skin, and through this thickening it excites the spirit, and through this excitation again it completes the ephemeral disposition; and in the case of fevers from humors, that which was said regarding the ephemeral fever is also applicable precisely, if through the thickening of the skin and the excitation of the humor the cooling of the surrounding environment produces some such fevers; and it is also applicable in those cases in which one does not take only one, but more than the preceding causes. For in such fevers, for the most part, many such prior causes occur.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>There are those who say that the physicians call the cause that produces the disease through the medium of other prior causes to be both a pre-initial and a preparatory cause; but they say that the cause that is linked alone, whether it be some internal thing or whether it falls from without upon the body, is a prior but not a preparatory cause, just as the linked cause which immediately produces the disease is always so, differing however from the strictly prior and linked cause in that the former is within the body, while the latter falls upon the body from without.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>It would be well if both had happened, since some distinguished the causes while considering the nature of the causes in relation to one another, and others while considering their relation and distance toward the disease.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>These then are the causes, and such are they, being both preparatory and prior and linked, as we have mentioned. And you should also consider that of these, some are causes of those things of which they are causes in themselves, and some by accident; in themselves, those which have the productive power within themselves, whether in potency or in act, and according to that always produce the same disposition in the body in themselves; for example, if you wish, pepper and opium, the former always heating according to the heat it has in potency, the latter cooling by the coldness it has both in potency and in act; but by accident, those which do not produce dispositions according to the power they have, however they may have it, but according to something else of the things happening to the activities, just as cold water heats the body, but not in itself; for heating is not of coldness in itself, but by accident; and by accident, because it thickens the pores and the passages of the body, as it were by being cold, through which the body breathes and the heat that is within us is evacuated, it hindered the flight and the carriage of the heat toward the outside, and from this the body became hotter than itself.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:27">
+<p>Similarly, also hot water cools, but not in itself; since cooling is not of heat in itself, but by accident, because it thinned the pores and the passages of the body, as it were by being hot, through which the innate heat within us is evacuated and breathes, it made the carriage of that toward the outside easier, and from this the body became colder than itself by the evacuation of the heat.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:28">
+<p>It is worthy to note that not only do those things which have been said become causes of diseases, but the diseases themselves are diseases of other diseases whenever they should happen to be causes. For from the ephemeral fever, as if from some cause, there is a fever when it occurs, and immediately putrid and hectic; and from the putrid again, for the most part, the hectic. Whether from the hectic it is possible ever to become in reverse both putrid and ephemeral, and from the putrid again ephemeral, we shall perhaps examine hereafter.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:28">
+<p>Thus far, then, in the present [section], concerning the causes in general and overall. Hereafter it is necessary to speak concerning the causes through which the fevers occur; for if the causes from which the fevers should come are unknown, no one would know precisely what the fever before the eyes is, nor the accompanying drugs; and those things which produce health, and destroy the fever and its causes, one would be able neither to find nor to introduce by any art and method, which is indeed the most prominent goal of the therapeutic method and</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>We say, therefore, that all fevers, both the ephemeral ones and those ignited by putrid humors, and previously also the heptadic ones, are completed and come into being by the preparatory causes, whether some immediately and others mediately, and more or less, as it will be shown, they come into being.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>For the ephemeral ones are indeed more immediately produced by the primary causes, as when, for instance, having only a preceding factor occupying the place, such as solar heat or motion or passion or another of these things, the spirit ignited within us first transmits that unnatural heat through the middle of the heart to every part of the body according to the continuous.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>For first is the solar heat or motion occupying the preceding place, then the ignited spirit is the linked cause of the ephemeral fever, and third is the ephemeral fever itself the result of the causes; but there are times when, between the primary causes and the linked one, a preceding intervening cause occurs, when the surrounding cold thickens the skin, and the thickening of the skin ignites the spirit, because the naturally warm airy substance that animates and sprinkles is not drawn inward; for during whatever hours the bodies of animals are breathed through, with the steamy and moist exhalations being poured out to the exterior, while the airy substance enters and sprinkles the innate heat. But when the skin is thickened by the coldness of the surrounding environment and by other things that are accustomed to thicken, it is necessary for the spirit to be ignited according to the account we have given, and from this to become an ephemeral fever.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>For in this way first the cause will be the coldness of the water or of the air being the preparatory cause, second the thickening of the skin the preceding cause, third the ignited spirit the cause of the ephemeral disposition, and fourth the ephemeral fever itself the result of the causes.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>It makes no difference whether, the dryness and thickening being bad and most easily dissolved, the ephemeral disposition alone should come to be and not become a fever, without any other disposition having arisen in the body; or whether, even if not dissolved, either first or also after the spirit, the humors within us or even the particles should be ignited, and should make the putrid or even the hectic fevers; for this is nothing to the account, which says that the ephemeral fever is from the surrounding environment when it comes to be through the medium of the dryness or thickening of the skin.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>Those who are ignited because of humors becoming putrid do indeed always come to be by the preparatory causes, but never as the preceding causes of those which are primary, as is the case with some ephemeral fevers, but rather through some or certain of the causes that are both preceding and conjoined; for they always come to be by proximate and conjoined causes, namely the humors and the putrefactions within them, and never as by the preparatory causes as preceding.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:29">
+<p>And in this way the ephemeral fevers differ from those on the humors, in as much as they differ in the causes, since the ephemeral ones come to be even by the primary causes as preceding; whereas those on the humors [come to be] always by the same [causes], but never as preceding, but through the medium of some or certain of the preceding causes.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:30">
+<p>I set aside here Aretaeus and others, having given a particular diagnosis of the fevers on the humors and having thought that nothing of the preparatory causes is inseparable from such fevers, because this exists in neither of the other kinds, since all ephemeral fevers consist upon the preparatory causes, while the hectic ones, when they are generated without these, do not enter from the beginning, for indeed, when nothing of any kind is present, not only a fever, but no disease whatsoever begins without some of the primary [causes].</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:30">
+<p>But these things perhaps we shall consider more precisely hereafter. Now, since we speak not about one kind, but about many and differing fevers, it would be just to speak first about their difference, and then likewise about the other things, proceeding according to a certain sequence of the</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:31">
+<p>The difference of fevers, therefore, is either essential or accidental; and the essential is that which comes about from the essence itself of the fevers, and the accidental is that which comes about from the things happening to their essence, being taken both closely and remotely.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:31">
+<p>For the essence of fevers is the unnatural heat, as has been said; for the essence of these admits it more or less. And it is also something having happened in a subject, and not able to be by itself or even in the cause of this.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:31">
+<p>Moreover, it has a manner of motion according to the nature and quality of that in which it is, whether it be a subject or a cause. And if it also produces certain symptoms.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:31">
+<p>It is reasonable that the essential differences are both so and are called so, not being taken according to the more and less of the unnatural heat, according to which we name fevers small and large, not bringing a name of quality strictly upon a many-faceted thing, yet however having become accustomed to doing this not only upon fevers, but also upon other parts, which have their existence in quality, but are named large and small; but the accidental are all the remaining differences, both those according to the matter and the subject in which the unnatural heat is, and those according to the manner of the motion, and still further according to the symptoms of the unnatural heat; for these, both the matter, and the manner of the motion, and the symptoms, have happened to the unnatural heat, and do not exist in it according to essence.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0732.tlg003.kit-eng1:31">
+<p>For this reason also we say that the differences of fevers taken from these are accidental and not according to essence, the first difference being according to essence or because it is taken and spoken of according to the more and the less of the unnatural heat, according to which we call fevers large and small, as has been said; and someone before us has demonstrated all these differences of the fevers both precisely and clearly at once, saying.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

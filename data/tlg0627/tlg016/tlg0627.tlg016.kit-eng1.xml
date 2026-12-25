@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>33 works (development)</title>
+<author>Hippocrates</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0627.tlg016.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 233,054 source words in 983 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="233054"/><measure type="passages" quantity="983"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="fre">Oeuvres complètes d'Hippocrate</title>
+                        <author>Hippocrates</author>
+                        <editor>Émile Littré</editor>
+                        <imprint>
+                            <publisher>Baillière</publisher>
+                            <pubPlace>Paris</pubPlace>
+                            <biblScope unit="volume">5</biblScope>
+                            <biblScope unit="pp" from="510" to="572">510-572</biblScope>
+                            <biblScope unit="volume">9</biblScope>
+                            <biblScope unit="pp" from="6" to="74">6-74</biblScope>
+                            <date>1846</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://hdl.handle.net/2027/ucm.5321352158?urlappend=%3Bseq=518">HathiTrust</ref>
+                    <ref target="https://hdl.handle.net/2027/pst.000022913487?urlappend=%3Bseq=17">HathiTrust</ref>           
+                    </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0627.tlg016.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0627.tlg016.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 5c60349eed8cdf9df3663a9699e29c2abf1232513986ea9f5b7ed9f0e3bf1b4d, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern n="chapter" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" matchPattern="(.+).(.+)" />
+                <cRefPattern n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" matchPattern="(.+)" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 3e0a800b82aba3af, chunks 5a9bd0cb2329fb99, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1">
+<div n="urn:cts:greekLit:tlg0627.tlg016.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<head>PROGNOSTICS A.</head>
+<p>Those who become comatose in the beginnings, with pain of the head, loin, hypochondrium, and neck, being sleepless, are they perhaps phrenitic? The nose dripping a lethal substance in these is [a sign], both otherwise and when they are beginning to have quartan fevers.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Redness of the circumference of the abdomen is bad in all, and not least in those previously mentioned.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Hairy tongues and those with a hairy coating are phrenitic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The urine of those who are restless and sleepless, being colorless, black, thickened, and frothing, is phrenitic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Dreams in phrenitic patients are vivid.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Frequent indigestion, if indeed some other sign is added, is phrenitic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The lingering heat in the hypochondrium, after the fever has been cooled, is bad, both otherwise and if they are frothing.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The deliriums of those who have become excessively weak are worst, as was the case for Thrasynus.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Phrenitic cases end with tremors in a youthful manner.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with headaches, vomitus that is purulent, with deafness and sleeplessness, passes away quickly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with acute conditions, small painful things in the throat, choking, when they gape and do not easily close, in a lean person, are precursors to delirium; from these, phrenitic patients are lethal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In phrenitic patients in the beginnings, the moderate [course], but frequently shifting, such a thing is bad; and spitting is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In phrenitic patients, white discharge is bad, as was the case for Archecrates; does there perhaps also occur in these a sluggishness? A chill in these is worst.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who emerge melancholically, to whom tremors occur, are ill-prognostic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who have emerged and acutely suffered a fever with sweat become phrenitic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Phrenitic patients, being short-drinkers, perceiving sound, are tremulous.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those from vomiting that is without scent, a clanging voice, having eyes that are clouded, are manic, as was the case for Hermozygus, who, having passed away acutely, became voiceless and died.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In a burning fever, having had additions with dullness, and when heaviness has come through the noses, they emerge melancholically.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The deliriums with a clanging voice, tremulous spasms of the tongue, and these having become tremulous, they emerge; rigidity in these is lethal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Tremulous tongues are a sign of an unsettled mind.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with biliary discharges, the frothy efflorescence is bad, both otherwise and for one whose loin has been previously pained and then shifted.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The slight pains along the side in these signify delirium.</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The voicelessness after a stroke is worst.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The voicelessness after a collapse is worst.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In voicelessness, breath, such as is present in those who are choking, is evil; is such a thing perhaps also a precursor to delirium?</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Deliriums that are bold for a short time are beastly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those following a cooling, in one not without fever, who sweat on the upper parts, are phrenitic distresses, as was the case for Aristagoras, and indeed lethal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those in phrenitis that fall away frequently are spasmodic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who urinate, if they have not been reminded, are lethal; does it happen for these to be urinary, as if one were to disturb the substance?</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are pulsatile throughout, do they perhaps end voiceless?</p>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with phrenitis, after a cooling, those who retch vomit black matter.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Deafness and urine that is reddened, unstable, and suspended, are signs of collapse; for these, to become jaundiced is bad; and dullness upon jaundice is bad; these happen to become voiceless but sensing; and I think that abdomens also burst in these, as happened to Hermippus, and he died.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Deafness following in acute and turbulent cases is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those that are tremulous, indistinct, and groping are signs of collapse, very phrenitic, as was the case for Didymarchus in Cos.</p>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The sluggishnesses from chill are not entirely within themselves.</p>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pains around the navel that are pulsatile have indeed some diverted judgment, and regarding prognosis for these, a salty spirit passes through with a tone, and the pains in the gastrocnemius in these are diverted in judgment.</p>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pains in the thigh in fever have something indicative of collapse, both otherwise and if something is suspended in the urine, and whatever other signs of collapse occur according to it, and such things regarding sound.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In one with a moist abdomen, exhausted, with headache, thirsty, sleepless, indistinct, weak, those who have such things, there is hope of recovery.</p>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who sweat, and especially the head, in acute cases, are slightly distressed, which is bad, both otherwise and upon black urines, and the turbid spirit in these is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Weaknesses that are beyond reason for a voiding of vessels, when there is no voiding of vessels, are bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Abdomens that have been wasted, and by necessity discharge small black spiral-shaped things, and the nose in these being ruptured, is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who have pain of the loins for a long time after an unhealing heat, and these sweat, it is bad; does it happen for these to become tremulous? And the voice, as if in a chill?</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Extremities on both sides falling away quickly is bad, and thirst of such a kind is evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="44" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A bold answer from a quiet person is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="45" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The voice is sharp, and the hypochondria in these are stretched within.</p>
+</div>
+<div type="textpart" subtype="chapter" n="46" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>An eye becoming dimmed, flaccid, and that which is fixed and cloudy, is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="47" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A sharp voice that is clanging is evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="48" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Grinding of teeth is destructive, for those to whom it is not habitual and who are healthy; suffocation in these is very bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="49" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A fair complexion of the face, and the appearance being gloomy, is evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="50" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The final discharges being frothy, irrepressible, are exacerbating.</p>
+</div>
+<div type="textpart" subtype="chapter" n="51" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The seizures in acute urines resulting from cooling are the worst.</p>
+</div>
+<div type="textpart" subtype="chapter" n="52" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Destructive things having groaned without a voice signify death.</p>
+</div>
+<div type="textpart" subtype="chapter" n="53" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In acute biliary cases, discharges that are blood-streaked, frothy, and bile-colored, are bad; and urines of such a kind are also bad; do these have a painful liver?</p>
+</div>
+<div type="textpart" subtype="chapter" n="54" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The aphonia in those with fever appearing in a spasmodic manner with silence is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="55" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Aphonia resulting from pain are difficult to kill.</p>
+</div>
+<div type="textpart" subtype="chapter" n="56" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those with fever from hypochondriac pain are ill-prognostic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="57" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Thirst being relieved irrationally in acute cases is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="58" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Much sweat, occurring together with acute fevers, is worthless.</p>
+</div>
+<div type="textpart" subtype="chapter" n="59" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>And urines that have become painful are evil; and the red reappearances from these, when retained, and the purulent ones, are evil; and the appearing of small things, as if drops.</p>
+</div>
+<div type="textpart" subtype="chapter" n="60" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>And vomits with variegation are bad, whether in other ways or those going near one another.</p>
+</div>
+<div type="textpart" subtype="chapter" n="61" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Whatever in critical moments is cooled without sweat and without a shake is bad; and the things that have flowed from these are bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="62" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Vomits that are irrepressible and not healthy are evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="63" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Is the fleshy appearance perhaps everywhere bad?</p>
+</div>
+<div type="textpart" subtype="chapter" n="64" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Ignorance after a chill is bad; and forgetfulness is also bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="65" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The coolings resulting from chill, not being rewarmed, are evil.</p>
+</div>
+<div type="textpart" subtype="chapter" n="66" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are sweaty from cooling, while being rewarmed, are bad; in these, a painful burning in the side, and the flowing, is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="67" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Chills that are burning are for some reason destructive, and the flaming appearance in the face with sweat in these is bad, and upon these the cooling of the back brings on a spasm.</p>
+</div>
+<div type="textpart" subtype="chapter" n="68" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are sweating, sleepless, and being rewarmed, are bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="69" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A rush from the loins, a blurring of the eyes, is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="70" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pain established in the chest together with sluggishness is bad; these, having become feverish, burning acutely, die.</p>
+</div>
+<div type="textpart" subtype="chapter" n="71" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who vomit black, being fasted, passing away, with small painful things according to the groin, the eye bold and closed, these one should not treat with drugs, for it is destructive; nor those who are staring, gloomy, failing while wandering, fasted, without color; nor those who have collapsed in a comatose fever, for it is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="72" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pain of the heart together with hypochondriac distress and headache is ill-prognostic, and something wheezing; do these perhaps die suddenly, as did Lysis in Odessos? In this man, the urines also became violently fermented, and a rheum.</p>
+</div>
+<div type="textpart" subtype="chapter" n="73" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pain of the neck is bad in every fever, and worst for those who have hope of recovering.</p>
+</div>
+<div type="textpart" subtype="chapter" n="74" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are comatose, exhausted, clouded, sleepless, and sweating in fever are ill-prognostic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="75" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Frequent chills from the back, occurring acutely, are hard to bear and signify a painful suppression of urine.</p>
+</div>
+<div type="textpart" subtype="chapter" n="76" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are without color, becoming acutely ill without a breath, are bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="77" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Cooling together with hardening is a destructive sign.</p>
+</div>
+<div type="textpart" subtype="chapter" n="78" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For one who is conscious and in his right mind, the passing of thin things from the belly is bad, as it is for the hepatic patient.</p>
+</div>
+<div type="textpart" subtype="chapter" n="79" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Small bilious vomits are bad, both otherwise and if they are sleepless; a dripping nose in these is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="80" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>White discharges from childbirth, while fever persists simultaneously, deafness, and acute pain in the side, end destructively.</p>
+</div>
+<div type="textpart" subtype="chapter" n="81" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In burning fevers, those who experience cooling, watery-bilious discharges, and frequent occurrences, with an oozing of the eyes, is a bad sign, both otherwise and if they become suppressed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="82" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Sudden strokes for one who has been feverish for a long time in a relaxed state are destructive, as something similar happened to the son of Noumenios.</p>
+</div>
+<div type="textpart" subtype="chapter" n="83" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From pain in the loins there are recurrences to the heart, feverish, chilly, vomiting watery, thin, and more abundant things; having been brought forward, they become voiceless and end by vomiting black.</p>
+</div>
+<div type="textpart" subtype="chapter" n="84" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Closing of the eye, in acute cases, is bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="85" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For those who are without color, breathless, and with loin-pain, if they recover boldly, is there hope that they will pass through the black?</p>
+</div>
+<div type="textpart" subtype="chapter" n="86" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A painful throat, thin, together with distress, suffocating, is acutely destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="87" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those whose breath is drawn up, and the voice is suffocating, and the vertebra is depressed, in these at the end, as if something were contracting, the breath becomes so.</p>
+</div>
+<div type="textpart" subtype="chapter" n="88" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who have had head-pain and recover in a suppressed state, with the belly having failed, making the eye bold, dull, they become like those with tendon-disease of the back.</p>
+</div>
+<div type="textpart" subtype="chapter" n="89" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A distortion of the eyes, feverish, exhausted, is a destructive chill; and those who are comatose among these are bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="90" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In fevers, pains toward the hypochondria, without voice, being relieved by sweat, are ill-prognostic; for these, pains in the hips together with burning fever, and if the belly is ruptured, is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="91" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For those whose voices fail simultaneously with fevers after the crisis, these end trembling and comatose.</p>
+</div>
+<div type="textpart" subtype="chapter" n="92" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For those who have burning, confused, suppressed, and variegated hypochondria, and having a distended belly, having failed of food, they sweat; does the turbid breath in these, and the coming of the seed-like [breath], signify a collapse? And a frothy bilious discharge comes through the belly; the bright [urine] excreted in these is beneficial, but the belly in these is disturbed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="93" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For those who become comatose, after a frothy discharge has come through, the fever becomes acute.</p>
+</div>
+<div type="textpart" subtype="chapter" n="94" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The voicelessness from head-pain together with sweat, feverish, failing under the throat, returning, for a longer time; if these are chilled, it is not bad.</p>
+</div>
+<div type="textpart" subtype="chapter" n="95" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Trembling hands, head-pains, pains of the neck, being hard of hearing, urinating thick black [urine]; for those who have these, to expect black [urine] to come is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="96" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The voicelessness that occurs after a collapse is destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="97" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pain of the side during bilious expectorations, having disappeared irrationally, they result in death.</p>
+</div>
+<div type="textpart" subtype="chapter" n="98" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>With pain in the neck, comatose, sweaty, the belly having become distended, if it should discharge some fluid out of necessity, with bile having been further mixed from these, they result in death; such cases, when they are saved, suffer for a longer time. By Hera, are those with circulating biles more easily recovered, and does the distended bulk provide an advantage?</p>
+</div>
+<div type="textpart" subtype="chapter" n="99" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A twisting of the belly, discharging fluid out of necessity, quickly becoming curved, has something spasmodic, as also happened to the son of Aspasius; the irrigation of these is destructive; having become spasmodic from these, and having become distended, having suffered for a longer time, a greenish putrefaction occurred in the mouth.</p>
+</div>
+<div type="textpart" subtype="chapter" n="100" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Chronic pains in the lower back, extending toward the hypochondrium, together with abstinence from food and fever, for these, a sudden pain coming to the head kills in an acute spasmodic manner.</p>
+</div>
+<div type="textpart" subtype="chapter" n="101" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are irrigated and are more acutely aggravated during the night, sleepless, like phlegm, are in the sleeps when, discharging urine upon themselves, they end in spasms, comatose.</p>
+</div>
+<div type="textpart" subtype="chapter" n="102" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who sweat from the beginning, having drunk urine, caustic, cooling indiscriminately, burning through quickly, sluggish, comatose, spasmodic, are destructive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="103" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>For those with accompanying head-pains, becoming like the heart with heaviness, feeble, perhaps these also ought to suffer something spasmodic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="104" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pains in the thin pharynx, having something suffocating and spasmodic, and otherwise starting from the head, as also happened to the daughter of Thrasynon.</p>
+</div>
+<div type="textpart" subtype="chapter" n="105" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who have become trembling and spasmodic, sweat in turns, for these the crisis is when they are irrigated; these are irrigated, having been provoked by burning around the belly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="106" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pain of the lower back, and with head-pain and heart-pain, with violent indigestion, has something spasmodic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="107" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The under-fever together with a crisis of chill.</p>
+</div>
+<div type="textpart" subtype="chapter" n="108" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From the belly, under-pains, disturbed, and urine thin and watery, are suspicious.</p>
+</div>
+<div type="textpart" subtype="chapter" n="109" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pharynx having become rough for a short time, and belly rumbling with empty movements, and pains of the forehead, feeling-like, wearying, painful in beds and clothes, those increasing from these are difficult; sleep in these is much and spasmodic, and the pains toward the forehead are heavy, and urination is difficult.</p>
+</div>
+<div type="textpart" subtype="chapter" n="110" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>And stoppage of urine, for those who have chills during the spasmodic [states], as when she herself, having shuddered, sweated.</p>
+</div>
+<div type="textpart" subtype="chapter" n="111" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The purgings that end in incontinence are exacerbating in all cases, and in these very much so; from such things also those [pains] near the ears arise.</p>
+</div>
+<div type="textpart" subtype="chapter" n="112" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those of a disturbed nature are most bold in their onset, spasmodic, and in other ways also with sweat.</p>
+</div>
+<div type="textpart" subtype="chapter" n="113" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>And the chillings of the neck and the upper chest, appearing to be of the whole body, and in these also frothy ones of the urine, together with breathlessness and blurring of the eyes, signify a nearby spasm.</p>
+</div>
+<div type="textpart" subtype="chapter" n="114" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Pains of the forearms together with the neck, spasmodic, and these from the face, and along the pharynx, frequent sounds, whistling; in these those sweats during sleep are good; is it not also not bad for the most part to be relieved by the sweat? The pains toward the lower parts are easy to bear for these.</p>
+</div>
+<div type="textpart" subtype="chapter" n="115" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who sweat during fevers, having head-pain, with a failed belly, are spasmodic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="116" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The moist discharges of the lower abdomen, cooling not without fever, are weak; the chills upon these, seizing [the bladder and the belly], are painful; does the comatose state in these have something spasmodic? I would not be surprised.</p>
+</div>
+<div type="textpart" subtype="chapter" n="117" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those which are drawn out in acute states as vomiting are weak, and the white discharges are difficult; those having emerged from these unpleasantly, emerge with much burning; do there arise from these comatose, sluggish [states]? Those from such things suffer disease for a longer time; are these also coughing and short of breath about the crisis?</p>
+</div>
+<div type="textpart" subtype="chapter" n="118" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those which ascend from the loins to the neck and head, having paralyzed in a stroke-like manner, are spasmodic, causing collapse; is such a thing also relieved by spasm? From such things they suffer disease in various ways, passing through the same [channels].</p>
+</div>
+<div type="textpart" subtype="chapter" n="119" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The spasms in uterine cases without fever are easy, as for example in Dorcas.</p>
+</div>
+<div type="textpart" subtype="chapter" n="120" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Bladder having been seized; in other ways also with head-pain, it has something spasmodic; those things which are loosened in these in a numb way are difficult, though not destructive; is such a thing also causing collapse?</p>
+</div>
+<div type="textpart" subtype="chapter" n="121" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Do interruptions of the temple bones also call forth spasm? Or to be struck while intoxicated, or to flow much in the beginnings?</p>
+</div>
+<div type="textpart" subtype="chapter" n="122" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Spasmodic [cases], with phlegm flowing by in sweat while being feverish, are easy to treat; do the bellies of these become moist for some days? I think that for these there will be an abscess in a joint.</p>
+</div>
+<div type="textpart" subtype="chapter" n="123" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those which for a short time deviate with boldness are melancholic; but if they are also from the female organs, they are beast-like; these things happen more often; are these perhaps also spasmodic? Are perhaps also the aphoniae after a stroke spasmodic? As in the daughter of the basket-maker; she began with the female organs being present.</p>
+</div>
+<div type="textpart" subtype="chapter" n="124" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those in spasmodic states, the eyes shine; is it tensely? They are not in their right minds, and they suffer the disease for a longer time.</p>
+</div>
+<div type="textpart" subtype="chapter" n="125" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those that bleed again are bad, as for example when it flows from the right side in a large spleen, and those in the hypochondrium likewise; but when sweating occurs, it is worse.</p>
+</div>
+<div type="textpart" subtype="chapter" n="126" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those from the noses are small. When they are chilled with sweat, they are ill-natured.</p>
+</div>
+<div type="textpart" subtype="chapter" n="127" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>After hemorrhage, the passage of black [stools] is bad; and those that are reddish are also evil; do these bleed in quartan cases? They are comatose, and from such things they end in spasm, if black [stools] have passed before and the belly has been added.</p>
+</div>
+<div type="textpart" subtype="chapter" n="128" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Do those that bleed while sweating through wounds be ill-natured? These, while conversing, end secretly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="129" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>After a short hemorrhage and the passage of black [stools], in acute cases, deafness is bad; the passage of blood in these is destructive, but it relieves the deafness.</p>
+</div>
+<div type="textpart" subtype="chapter" n="130" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those that are cardiac-painful coming on in the loins are signs of hemorrhage, and I think they are also preexistent.</p>
+</div>
+<div type="textpart" subtype="chapter" n="131" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those that bleed at fixed times, being thirsty, being flushed, not having bled, end as epileptic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="132" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those immediately disturbed are sleepless; having dripped away in the sixth [day], having been light-headed by night, having pained into the morning, having sweated, having been brought down, deviating, they will bleed profusely; does the watery urine signify something of this sort?</p>
+</div>
+<div type="textpart" subtype="chapter" n="133" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where hemorrhages are more numerous, after a long time has passed, the bellies become evil, unless the urines have been thickened.</p>
+</div>
+<div type="textpart" subtype="chapter" n="134" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In the most critical chillings of the hemorrhaging ones, the youthful ones are worst.</p>
+</div>
+<div type="textpart" subtype="chapter" n="135" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those with heavy heads, painful at the vertex, sleepless, hemorrhagic, and also if something is strained in the neck.</p>
+</div>
+<div type="textpart" subtype="chapter" n="136" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those that have been sleepless bleed suddenly with a sudden onset, and also if something has flowed before; do they perhaps also shiver?</p>
+</div>
+<div type="textpart" subtype="chapter" n="137" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Downcast, head-painful, painful of the neck, eyes reddened, hemorrhagic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="138" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where the belly is stopped, it bleeds, and it flows again; is the belly smooth-intestined and hard, or are there ascarides, or both?</p>
+</div>
+<div type="textpart" subtype="chapter" n="139" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where there is a rush from the loins to the head, and the hands are numb, they are cardiac-painful, ichorous, they bleed profusely, and the belly is ruptured; for these, the minds are disturbed as for the most part.</p>
+</div>
+<div type="textpart" subtype="chapter" n="140" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where there are frequent hemorrhagic flows with a frequent passage of black stools, and when these have stopped they bleed, these have painful bellies, and at the same time are easy in their evacuations; do such people perhaps suffer from many cold attacks? The urine that is disturbed in these is not foul, nor is that which settles sediment-like; and after a cold attack these urinate watery urine.</p>
+</div>
+<div type="textpart" subtype="chapter" n="141" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where there is a small dripping from the noses accompanied by deafness and sluggishness, something is difficult; vomiting is beneficial to these, as is a disturbance of the belly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="142" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Some have exhausting fevers from a chill, and the menses run down; the neck in these is painful, hemorrhagic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="143" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those things that shake the head and those that are ringing cause bleeding, or bring down the menses, and also if a heat follows along the spine; perhaps it is also dysenteric.</p>
+</div>
+<div type="textpart" subtype="chapter" n="144" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The pulsations in the belly, with a long, bulky tension of the hypochondrium, are hemorrhagic; these are shivering.</p>
+</div>
+<div type="textpart" subtype="chapter" n="145" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The flows from the noses, having been seized by force, are in those to whom spasms are added; phlebotomy relieves.</p>
+</div>
+<div type="textpart" subtype="chapter" n="146" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The frequent and small recurrences are yellowish, slimy, having small fecal-like stools with pain of the hypochondrium and side, icteric; do they perhaps, when these have stopped, pass green stools? I think also that these bleed; for the pains in the loins in these are hemorrhagic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="147" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Tension of the hypochondrium with heaviness of the head and deafness, and those things troubling the cheeks, are hemorrhagic.</p>
+</div>
+<div type="textpart" subtype="chapter" n="148" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The eleven-day drippings are difficult, and also if it drips.</p>
+</div>
+<div type="textpart" subtype="chapter" n="149" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are simultaneously sweating during shivers in a critical manner, and having shivered until the next day, and sleepless in an irrational manner, I think they will bleed.</p>
+</div>
+<div type="textpart" subtype="chapter" n="150" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those where there are hemorrhagic flows from the beginning, a chill stops them.</p>
+</div>
+<div type="textpart" subtype="chapter" n="151" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From bleeding come chills, long ones.</p>
+</div>
+<div type="textpart" subtype="chapter" n="152" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those who have head-pains and pains of the neck, and a trembling instability of the whole body, hemorrhagic flows relieve; but it is relieved in this way over time.</p>
+</div>
+<div type="textpart" subtype="chapter" n="153" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The urine in those who are near the ears is quickly and for a short time yellowed, thin; and to be cooled thus is foul.</p>
+</div>
+<div type="textpart" subtype="chapter" n="154" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Those who are under-yellowed and icteric and not fully sensing, who have lumbago, the belly is ruptured; perhaps also when it has stopped, these pass green stools; do these also have the condition near the ears?</p>
+</div>
+<div type="textpart" subtype="chapter" n="155" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The urine that is withheld with a chill is foul, and also if it was preceded; as for those near the ears, is there hope for these?</p>
+</div>
+<div type="textpart" subtype="chapter" n="156" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From those with twisting movements the sediment is muddy, like the bottom of a pond, bad; does the hypochondrium perhaps ache in such people? I think the right side; do such people perhaps also have a greenish hue, and are the areas near the ears painful for them for a short time? A ruptured belly in such people is fatal.</p>
+</div>
+<div type="textpart" subtype="chapter" n="157" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with insomnia, the areas near the ears are most affected.</p>
+</div>
+<div type="textpart" subtype="chapter" n="158" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those with foul-smelling ileus, acute fever, and more chronic distended hypochondrium, the recurrence of the condition near the ears kills.</p>
+</div>
+<div type="textpart" subtype="chapter" n="159" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From deafness, moderately the areas near the ears, both otherwise and if something sleepless arises, and in those with coma-like states more so regarding this.</p>
+</div>
+<div type="textpart" subtype="chapter" n="160" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The areas near the ears are weak in those who have suffered a stroke.</p>
+</div>
+<div type="textpart" subtype="chapter" n="161" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Spasmodic conditions, when they are exacerbated in a certain way, bring up the areas near the ears in a similar way.</p>
+</div>
+<div type="textpart" subtype="chapter" n="162" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The spasmodic, the trembling, the sleepless, in a similar way, bring up the areas near the ears slightly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="163" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Do those who have the condition near the ears perhaps have head-pains? Do they perhaps also sweat above, or does something flow down? Does the belly perhaps also rupture? And is there something coma-like? Is there perhaps also white suspended watery urine, and do the areas near the ears make it variegated, foul-smelling? Do those with such urine perhaps have frequent drops? Is the tongue perhaps smooth in these people?</p>
+</div>
+<div type="textpart" subtype="chapter" n="164" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>In those who are winded and are icteric and acute fevers arise with hard hypochondria after they have been chilled, the areas near the ears arise greatly.</p>
+</div>
+<div type="textpart" subtype="chapter" n="165" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Coma-like states, sleeplessness, painful hypochondria, slight vomiting, in these the areas near the ears recur, and previously also the areas around the face.</p>
+</div>
+<div type="textpart" subtype="chapter" n="166" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Passing black fecal matter from the belly, a manifest coma brings up the areas near the ears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="167" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>Slight coughing with spitting strikes the areas near the ears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="168" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>From head-pain, coma and deafness bring out something near the ears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="169" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>A composition of the hypochondrium together with sleepless coma and head-pain raises the areas near the ears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="170" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:1">
+<p>The painful areas near the ears, when they have been indiscriminately corrupted, are weak.</p>
+</div>
+</div>
+<div type="textpart" subtype="book" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<head>PROGNOSTICS. SECOND BOOK.</head>
+<p>Frequent, beautiful, and marvelous prognostications of physicians are reported, such as I have neither predicted myself nor heard another predict. Some of them are of this sort: to consider a man to be doomed, both for the physician who is treating him and for others, and for another physician coming in to say that the man will not perish, but will be blind in the eyes; and for another, upon entering a man who seems to be in a very bad state, to predict that the man will recover, but will have a lame hand, and for another who considers him not to survive to say that he will be healthy, but the toes of the feet, having turned black, will rot away; and other prognostications of this kind are spoken of in such a manner. Another way of prognosis is to predict for those who are buying or selling, some to be doomed, some to suffer manias, and some other diseases, and to prophesy all these and those of previous times and for everything to be true. Still another form of prognostications is said to be this: to know the athletes and those exercising and struggling for the sake of diseases, if they should omit anything of the food, or eat something different, or use more drink, or omit the walk, or do anything of sexual intercourse; nothing of all these escapes him, even if a man having disobeyed should do something small. Thus it is said that all these ways of prognostications are precisely determined. I, however, will not divine such things, but I write signs by which it is necessary to infer both those men who will be healthy and those who will die, and those who will be healthy or perish in a short time or in a long time; and it has been written for me also concerning distances, how one must examine each.</p>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>I think also that those who predict concerning both the blindings and other such things, if they had sense, would far more likely predict when the disease is already receding, and it is clear that the recession will not reverse, than before the recession begins to occur. I hope also to have predicted other things more humanly than as is predicted for those who buy and sell, concerning deaths and diseases and manias. It seems to me that these things happen in such a way, and nothing seems difficult to predict for the one wishing to compete in such matters. For first, who would not recognize those who are dropsical and those who are wasting away? Next, it is not difficult to escape missing those who will become insane, if one knew to which things this disease is related, or whether they have been insane before; for if these men were wine-drinkers, or meat-eaters, or sleepless, or if they associated unreasonably with cold or warmth, there are many hopes from these dietary habits that they would become insane. And concerning those having hemorrhoids, if one saw them in winter drinking much and being easy of stool, it is possible to predict concerning these; for there are many hopes that the blood will break out in the spring, so that they will be constricted of stool and watery of stool under the harvest. But it is necessary to predict while learning all these things, whoever desires such competitions; for it is possible from the written records to predict both death and mania and health. I could have said many other such things, but it seemed to me to write the most well-known; I advise to be as most prudent as possible both in the other art and in such predictions, knowing that if one succeeds in the prediction he would be wondered at by the associating sufferer, but if one errs, besides being hated, he would quickly seem to have been insane. For this reason I urge to make predictions and all these other things prudently; yet I hear and see that they neither judge men correctly in the things said and done in the art nor in reporting them.</p>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for those who exercise and suffer hardships, I do not think that the reported mishaps are as they say they are, nor, if anyone thinks so, do I prevent them from thinking so; for a conjecture of either good or evil is not harmed by any sign, which, having believed it, one must know whether it has been reported correctly or not; otherwise, I leave it to the one wishing to believe, for I do not stand in the way. But I think that if anything true is said, either of these things concerning those who exercise, or of those things written previously, it is first from the signs which I say to be evidence that one knows this, and then by predicting intuitively and humanly, while at the same time those reporting describe things more monstrously than how they happened. Since even in diseases it is not easy to recognize the errors; and indeed men lie down and use meager diets, so that not very many things must be observed when examining the one who is wasting away. For some drink only, and others, along with drinking, bring in a very small amount of beverage or food; it is therefore necessary in such a case that those who have used more drink become more short of breath, and appear to cough more, and those who have increased in beverage or food thirst more and suffer from fever; but if anyone were to use both immoderately, both drink and the things concerning food, along with suffering from fever, he would also be short of breath and have the belly more distended and larger. It is possible moreover to examine all these things most excellently and other things by the tests, which we both possess and use well in all things. For first, by judgment and by the eyes, it is easy to know a man lying down in the same way and dieting incorrectly, whether he is failing, or one traveling about and eating very many things; then, having touched the belly and the veins with the hands, it is less likely to be deceived than not having touched them. And the noses in those suffering from fever signify many things and clearly; for the breaths differ greatly; but in those who are strong and dieting correctly, I do not know what I would use, nor in this test.</p>
+<p>Afterwards, having heard with the ears the voice and the breath, it is possible to discern things which in those who are strong are not similarly clear. But nevertheless, beforehand, if the physician does not learn the habits of the diseases and of those suffering, he ought not to predict anything; for a man might become more dyspnoeic, while the disease is still wandering, and he might be feverish with a sharper fire, and the belly might become distended; so that because of these things it is not safe to predict beforehand before the disease has reached a stable state; but after this time, whatever irrational thing happens, it is necessary to speak. But the evils occurring because of disobedience are clear; for both the dyspnoeas and these other things are stopped by the day after, if they happened through an error; therefore, if anyone, seeing this judgment beforehand, speaks, he will not err.</p>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>I now introduce this method of visitations, both concerning those staying at home, in what ways they commit errors, and concerning those exercising and all others; and those precise claims I both hear and mock from those who report them; for regarding the small errors of men, I do not know how I might prove them; but if the errors were greater, I write in what manner they ought to be visited. It is necessary first that the man in whom one intends to discover the disobediences be observed the whole day in the same place and at the same hour, most especially when our sun has recently shone upon him; for at this time he would be emptied, and he would still be fasting, and having labored at nothing except the morning walks, in which he least disobeys, if being awakened he has set out on the circuit, so that it is necessary for the man dieting rightly to have the condition of the color and of the whole body most smooth at this hour, which is why the one taking care would be most acute both in mind and in eyes at this time. It is also necessary to keep in mind the habits of the man's character and the strength of the body; for others perform the things commanded more easily than others, and with difficulty. First then, if the one suffering from limage eats more and drinks, this will be evident in these; and his body will appear more swollen, and it will be fatter and of better color, unless the things from the stomach have been distributed badly in him; and he will also be of better spirits in his labor. It is also to be examined whether he belches or is so disposed by nature; for these things are appropriate to happen to those who are thus situated in this error.</p>
+<p>If he is already being compelled to eat frequently and to labor intensely, or if he does not digest the food, or if it is hindered, or if it does not pass away from frequent dining, let it be examined thus: if he digests the meal and walks as he has been taught, he would approach [his tasks] more pleasantly, and be more acute and more industrious in the gymnasia; but the one who does not eat would most likely become smaller and more contracted than this. If however, having eaten the meal, he does not walk, he would belch and be flatulent, and a no less quantity [of gas] would appear, and he would sweat more than before in his labor, and he would be short of breath and heavy; and the passages of the belly would become both wider and more foul for this person. If however he neither consumes the food nor walks, he would be more sluggish and more hesitant. If however he becomes intoxicated, he would sweat more than before, and he would be short of breath, and heavier than himself and more moist; and he would also be of better spirits, unless his head is troubled in some way. If he has used a woman once, he would be more acute and more relaxed; if however he should do this very often, he would become harder, and have a certain irritability, and be more colorless and more exhausted. Those who labor must void their bowels, whether they eat little and drink little, [and are] small and hard, every single day; but if he voids every third or fourth day, or after a longer time, there is a danger of catching either a fever or diarrhea. And those things which are moister among the voidings, or such as are stamped out in the passage, all these are worse. For those who already eat frequently and labor much, the passage, while being soft, must be dry, and the quantity of those things entering [must be] according to the proportion of the labor; and from equal foods he voids the least among those who labor the most, and a small amount among those who labor the most, if they are healthy and maintain a proper diet; other things are to be considered in addition to these.</p>
+<p>The moister of the voidings, and those occurring apart from fevers, and weekly, and those voided more rapidly, are beneficial, provided they all occur once and for all, and do not recur; but if the men should suffer recurrent fevers, or if the diarrheas should recur, or if they should become prolonged, they are in any case bad, whether they be bilious, whether phlegmatic, whether raw, and each of these depends upon specific diets, and others upon different medicinal treatments. Urine must be voided according to the quantity of that which is drunk, and always in equal amount, and as much as possible abundantly, and slightly thicker in consistency than what was desired. But if it should be watery and more than the prescribed amount to be drunk, it indicates that the man does not obey, but uses more drink, or is unable to be nourished, if such things make the urine. But if the urine trickles by little, it indicates either that the man needs medicinal treatment, or that he has some disease concerning the bladder. To void blood in the urine a few times and apart from fever and pain signifies nothing bad, but is a release of fatigue; but if one voids it many times, or if any of these things should be added, it is grave; but to say in advance, whether it is voided with pains, or whether with fever, pus will be voided, and thus the suffering ones will cease. Thick urine having a white sediment indicates either some pain and swelling about the joints or about the viscera; but a greenish one denotes a cleansing of the body or pain and swelling about the viscera and these things. The other sediments in the urines of those who exercise all arise from the diseases concerning the bladder; for they will make it clear, since they will be both with pains and difficult to eliminate. And I write concerning these things, and I say such other things. As for that which is asserted with precision regarding the previous discourses, some of them I experienced myself, others I heard from servants and pupils, and others I took from written compositions; so that, knowing well what each of them thought, and finding the precisions nowhere, I attempted to write these things.</p>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Concerning those with dropsy and those with phthisis, and those with podagra, and those seized by the sacred disease so called, I say these things, for in some respects the same regarding all; for there is something akin to these diseases, it being necessary to know them as difficult to cure; but the other things I shall write according to each.</p>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>But he who is possessed by dropsy and is about to recover must be easy of viscera, and be growing according to nature while at the same time digesting easily, and being easy of breath, be without pain, and have the whole body smoothly soft and not wasted about the extremities, but it is better to have deposits rather in the extremities, though best is neither of these, but the extremities must be both soft and lean; and the belly must be soft when touched; there must be no cough, nor thirst, nor the tongue becoming dry, both at other times and after sleep, for these things happen often; and to receive foods gladly, and not to suffer when eating sufficient quantities, and for the abdomen to be acute toward medicines, and at other times to be soft and distended; and the urine to appear consistent with the diets and the changes of wines; to bear the misery easily, and to be untiring. It is best thus for the man to be in all respects, and he would most certainly become healthy; but if not, let him have as many as possible of these, for he will be in hope of recovering; but whoever has none of these, but the opposites, it is necessary to know him as hopeless; whoever has few of these, which I say are useful to the one with dropsy, there are few hopes for him. Whoever bleeds much above and below, and a fever follows, there are many hopes for this one to be filled with water, and of those with dropsy this one is the shortest-lived and among the most inescapable; or else to show signs regarding this in another way. Those who, having developed large swellings, are wasted away, and again rise up, these recover more often than those from the bloods filling in without bursting; and these dropsics deceive the suffering ones, so that they make them perish by distrusting the physicians.</p>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Concerning those wasting away, regarding both phthisis and cough, I say the same things as I wrote concerning those with empyema. For it is necessary that the phthisis, for the one about to recover well, be easily expectorated and be white, and smooth, and of one color, and without inflammation, and that that which flows down from the head into the nostrils be turned away; and not to take a fever, or to take it only so much as to not be hindered from dinners, nor to thirst; and let the stomach evacuate every day, and let that which evacuates be hard, in quantity according to the things taken in; and let the man be as little thin as possible; and one must praise the chest being square and hairy, and let the cartilage of it be small and strongly fleshed over. For whoever has all these things becomes most likely to recover; but whoever has none of these is most doomed. Those whoever become empyemic, being young, from a rupture, or a fistula, or from some other such thing, or from a relapse of a recurrence, do not recover, unless many signs of the good ones occur to them. And these men perish into the wasting season; and strongly also from the other long diseases most of them die in this season. Of the others, the maidens and the women recover least, for whom phthisis has occurred during the menstrual periods. If however some of the maidens or the women are likely to recover, it is necessary that many of the other good signs occur and that the menstrual periods appear brilliantly and cleanly, or there is no hope. Those who become empyemic from the bloods of a non-rupture, both of the men and the women and the maidens, recover no less; but it is necessary, having calculated all the signs, both those concerning the empyemic and those concerning the wasting, to predict both the one who will recover and the one who will perish.</p>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Most often they recover from the non-ruptures of the blood those who have melancholic pains both in the back and in the chest, and after the non-rupture become less painful; for coughs do not occur strongly, and fevers do not persist as the most numerous, and they bear thirst easily; and recurrences of the non-rupture occur most often in these, unless absences occur; and the best of the absences are the most bloody. But those who have pains in the chests, and through time both become thin and cough, and become dyspneic, neither with fevers seizing them, nor with empyemas occurring, these are not to be expected to recover, whenever they cough and are dyspneic, if they cough up something twisted and small, having an odor.</p>
+<p>Concerning those with podagra, these things: as for those who are old or have callosities around the joints, or live in a non-miserable manner having dry bellies, these all are unable to become healthy by human art, as far as I know; but for these, dysenteries are best if they occur, and other fluxes also are beneficial, especially those flowing to the lower regions. But whoever is young and does not yet have callosities around the joints and his manner is careful and industrious and having good bellies obeys the prescriptions, this one indeed, having succeeded with the opinion of a physician, would become healthy.</p>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Of those seized by the sacred disease, the hardest to recover are those to whom it happened from childhood and the disease grew with them; then those to whom it happens in the prime of the body's age, which would be from twenty-five years to forty years; after these, those to whom the disease happens without any prior sign, wherever it begins in the body. For those in whom it seems to begin from the head, or from the side, or from the hand, or the foot, it is easier to cure; for these also differ; for those from the head are the hardest; then those from the side; but those from the hands and feet are most likely to be cured. The physician should attempt this for these people, knowing the method of curing, if the people are both young and industrious; except as far as the minds have some evil, or if someone has become stricken; for these melancholic ecstasies are not beneficial; but the others that are turned downward are all good; and here also the most hemorrhagic are by far the best. Those who began to be seized as old men, they most often die, and if they are not destroyed, they are most quickly relieved by spontaneity, but they are least helped by physicians.</p>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>For those children whose eyes were twisted from a sudden stroke, or suffered some greater evil, or tumors grew under the neck, or they became more thin-voiced, or chronic dry coughs attend them, or pain wanders into the belly for those who have become larger and is not expelled, or they have distortions in the sides or thick varicosity veins around the belly, or a floating-membrane descends, or a testis has become large, or a hand is thin and weak, or a foot, or the whole leg was crippled, without the pretext of another cause, all these should know that the disease preceded all these things, and most of those who nourish the children, when asked, will admit it, and for some it escapes them, and they say they do not know of any such thing having happened.</p>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for those who wish to know concerning ulcers how each will end, first it is necessary to understand the constitutions of men, which are better regarding ulcers and which are worse; then to know the ages, at which each of the ulcers becomes more difficult to cure; and to consider the places in the bodies, how much one differs from another; and to know what other accompanying circumstances occur in each, both good and bad. For if one knows all these things, he will also know how each will turn out; but not knowing these things, he will not know how the ends will be concerning the ulcers. Now the constitutions that are good are those of this kind: light and proportionate, and with healthy viscera, and neither strongly fleshy nor hard; and as for color, let it be white, or black, or red, for all these being without exception good. But if the color were mixed-yellow, or yellow, or greenish-yellow, it becomes worse. And whatever constitutions are by nature opposite to those written above, one must know them to be worse. Concerning ages, pustular tumors and those like swine-sores, these most often affect children, and most easily are they cured from them; but in those older than children and in youths, they grow less often, but more difficultly are they cured from them. In men, such tumors do not frequently occur; but wax-like ones are formidable, and the hidden cancers that are subcutaneous, and the herpes resulting from nocturnal exposures, they may frequently exceed sixty years. In the elderly, nothing of such kinds of tumors occurs; but the hidden cancers and those of the extremities occur, and they die along with them. Of the places, the armpits are more difficult to treat, and the hollows of the knees and the thighs; for stagnations and recurrences occur in them. Of those around the joints, the great toes are most dangerous, and more so those of the feet. In those in whom an ulcer occurs on the side of the tongue for a long time, if one is sharp, he will perceive the teeth according to it.</p>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for wounds, the most deadly are those in the thick veins in the neck and in the genitals, then those in the brain and in the liver, then those in the intestine and in the bladder. But all these, while being strongly destructive, are not so incurable as they seem; for the places having the same names differ greatly, and the same methods. The preparation of the body of the same man differs much; for there are times when he would neither suffer fever nor inflammation if wounded; and there are times when he would suffer fever even without a cause, and some part of the body would be inflamed in any case. But when one having an ulcer does not act rashly and bears the wound easily, it is necessary to treat the wound as something that will subside according to the reason of medicine and of the things that follow. For men die from various wounds; for there are many veins, both thin and thick, which, when bleeding, kill, if they happen to be angry, which, by cutting them at another time, they benefit the bodies. Many of the wounds, being in places that are easy and appearing as nothing terrible, the blow pained so much that one is unable to breathe; others, from the pain of the wound while nothing particularly terrible was present, have lifted the spirit, have acted rashly, and having suffered fever, died; for whoever has either a feverish body or turbulent minds, they suffer such things. But it is necessary neither to marvel at these nor to be terrified by those, knowing that the souls and the bodies of men differ most, and possess the greatest power. Therefore, as many of the wounds as have met with the time, or such a body and mind, or the body being so angry, or the size was such that the man is unable to stand in the treatment disregarding it, for some it is necessary to let them be, whatever they may be, except for ephemeral faintings; and for all others to attempt treatment, while they are newly wounded, so that men may escape the fevers and by guarding against both the hemorrhages and the suppurations. And most accurately and for the longest time the guards should always be made of the most terrible ones; for it is just thus.</p>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>The ulcers are most deadly of those whose suppurations are deepest, and blackest, and driest; and they are evil and dangerous, as many as give off black ichor; but the white and mucous-like ones of the suppurations kill less, but rather recur, and become more chronic. Herpeses are the least dangerous of all ulcers that occur, but are most difficult to cure, as is the case with hidden cancers. In all such cases it is advantageous for a fever to supervene on the first day and pus to be as whitest and thickest; for there is a resolution and gangrene of nerve, or bone, or both, especially in the deep and black suppurations; for in the gangrenes much pus flows and it resolves the suppurations.</p>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Of the wounds in the head, the most deadly are those reaching the brain, as has already been written; and all such as these are dangerous: a large bare bone, a bone that has been stripped, a bone that is fractured; and if the mouth of the ulcer should be small, but the fracture of the bone should extend far, it is more dangerous; all these become more dangerous both when they are along a suture, and in those areas always at the highest parts of the head. One must inquire regarding all wounds worthy of consideration, whether the injuries are still fresh, if they be strikes, or if a man has fallen, or if he was scraped; for if any of these things has happened, it requires greater guarding, as when the wound has reached the brain. If it should not be fresh, one must examine and deliberate regarding other signs. It is therefore best that the person having the ulcer in the head should neither have a fever at all, nor should blood break out again for him, nor should any inflammation or pain supervene; but if any of these things should appear, it is safest for them to occur at the beginning, and to remain for a short time. In the cases of pains and inflammations, it is advantageous for them to supervene upon the ulcers, and in the cases of hemorrhages, for pus to appear upon the veins; and regarding those with fevers, that which I wrote in the acute diseases to be advantageous if it should occur in these cases, these also I say here to be good, and the opposites to be bad. To begin a fever upon a head wound as a quartan, or a septan, or an undecan, is very deadly. It is decided for most people: if the fever of the ulcer begins being a quartan, it goes toward the eleventh day; if he has a fever being a septan, toward the fourteenth or seventeenth; if it begins to have fever on the eleventh, toward the twentieth, as has been written in the fevers regarding those occurring without apparent causes. At the beginnings of the fevers, if either delirium should supervene, or a stroke of some of the organs, one is to know the man is perishing, unless entirely or some of the best signs should supervene, or a virtue of the body be underlying; [but let him examine the condition of the man]; for this hope of salvation still exists, though it is necessary that the joint toward which he leaned should become lame, if indeed the man should survive.</p>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for wounds in the joints, being large and completely cutting through the connecting nerves, it is evident that they will result in lameness. If there should be uncertainty concerning the nerves, as to how they are, when the weapon that caused it was sharp, it is better to see the wound as oblique; but if the thing that wounded was heavy and blunt, it makes no difference; rather one is to consider the depth of the wound and other signs. These are as follows: if pus should arise upon the joint, it is necessary for it to become harder; and if swellings also remain accompanying it, it is necessary for this place to become hard for a long time, and for the swelling, the ulcer being healthy, to remain; and it is necessary that it be bent and extended slowly, however much it may be treated while the joint is crooked. For those in whom a nerve seems to be falling out, it is safer to predict concerning the lameness, even if the thing being loosened is among the nerves below; and one will know those whose nerve is about to fall out by white and thick pus flowing out for a long time; and pains and inflammations occur around the joint in the beginnings. These same things happen also when bone is about to fall out. But the cuts in the bends, being most often in inflammation, reach a state of suppuration and [require] both incisions and cauteries.</p>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>If the spinal marrow should be diseased, whether from a fall, or from some other cause, or spontaneously, the man becomes incontinent of the legs, so that he does not even lift them when touched, and [is incontinent] of the belly and the bladder, so that in the first times he passes neither feces nor urine, unless by necessity. When the disease has become older, both the feces and the urine pass without the man lifting [himself]; and he dies after these things not long after in time.</p>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>When the throat is filled with blood, many times of each day and night, neither having had a preceding pain in the head, nor having a cough, nor vomiting, nor taking a fever, nor having pain either of the chest or of the diaphragm, one is to look down from these into the nostrils and the throat; for he will appear to have either some ulcer in this place, or a polyp.</p>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Eyes that are affected by rheum recover best if the tear and the rheum and the swelling begin to occur together. If however the tear be mixed with the rheum and not strongly hot, and the rheum be white and soft, and the swelling be light and resolved; for if these things be thus, the eye would blend into the nights so as to be painless, and in this way it would be most safe and shortest in duration. If however the tear flows much and hot together with very little rheum and small swelling, if indeed from one of the eyes, it becomes a chronic condition, but safe; and this manner is mostly painless. As for the crisis, one is to examine the first, at twenty days; if it exceeds this time, one is to expect it at forty; if however it ceases in neither of these, it is decided at sixty. Throughout all this time one is to keep in mind the rheum, if it be mixed in the tear and becomes white and soft, especially during the critical times; for if it is about to cease, it will do these things. If however both eyes should suffer these things, they become more endangered to be ulcerated; and the crisis will be of a shorter time. Rheums that are dry and painful are chronic, and they are decided quickly, unless the eye takes an ulcer. If however the swelling be great, and painless and dry, it is safe; if however it be with pain, it is bad being dry and endangered to ulcerate the eye and to fuse; and it is terrible also being with tear and pain; for if a tear flows hot and salty, there is danger both to the pupil to be ulcerated and to the eyelids. If however the swelling subsides, but much tear is poured out for a long time, and there are rheums, for men this foretells ectropion of the eyelids, and for women and children ulceration and ectropion of the eyelids. If however rheums be greenish or yellowish within, and much and hot tear, and there be heat in the head, and through the temple pains fix themselves into the eye and sleeplessness ensues for these, an ulcer must necessarily arise in the eye; and there is hope also that such a thing will rupture. And it is helpful if a fever ensues or pain fixing itself toward the loin. One must foretell for these the things that will happen, observing both the time and the things flowing from the eye, and the surrounding pains and sleeplessness.</p>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>When the eye is able to be examined, if it be found both ruptured and the sight excessive through the rupture, it is evil and difficult to settle; but if also a suppuration should come to such a person, the eye becomes completely useless. As for the other types of ulcers in the areas, observing them allows one to foretell, and both the suppurations and the depths; for it is necessary that scars occur according to the strength of the ulcers. For those whose eyes rupture, and who exceed greatly so that the sight of the area is outside, they are unable to be helped by time or by art toward seeing; but the small displacements of the sights are able to be settled, if nothing evil happens subsequently, and if the person be young.</p>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>The scars from the ulcers, for those to whom nothing else evil is added, are all able to be helped both by the passage of time and by the art, especially those that are most recent and in the most recent of bodies. Of the areas, most of all the sights are harmed when ulcerated, then the area above the eyebrows, then also whatever is closest to these places. The pupils becoming glaucous, or becoming silver-like, or cyanic, are not useful at all; slightly better than these are those that appear either smaller, or wider, or having angles, whether they became such from causes, or spontaneously. Achlyes, and clouds, and aegides are cleared and disappear, if no wound happens subsequently in this area, or if he did not previously happen to have a scar in this area, or a pterygion. If however a paralampsis should occur and a part of the black should whiten, if it remains for a long time, and should be both rough and thick, it is able also to leave a remembrance.</p>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>The critical days, as I have written in the cases of the fevers, are likewise here. But having learned the signs, it is necessary to predict the differences of the eyes as has been written for each one, and the long-term ones of the eyes when the worst of the signs have appeared, and the short-term ones when the signs appear as the best; then it is necessary to predict that weeks will cease, or something near these, and otherwise it is possible to believe safely; and to expect the relapses in those for whom they are likely to happen, neither on the most critical days, nor when good signs have appeared. Of all things, it is necessary above all to consider the condition of the urine in the cases concerning the eyes; for the critical moments are acute.</p>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Dysenteries, however, are all bad if they come on with fever, or with diverse discharges, or with inflammation of the liver, or of the hypochondrium, or of the belly, or whichever are painful, or whichever of the foods they consume produce thirst. And whoever has the most of these evils will perish most quickly; whereas whoever has the fewest of such things has the greatest hopes. They die from this disease mostly children of five years, and older up to ten years; the other ages less so. Those dysenteries which are curable do not produce these evils, but they cease after discharging blood and mucus on the seventh, or fourteenth, or twentieth, or fortieth day, or within these times. For such discharges, while existing previously in the bodies, heal diseases; the older ones in a longer time, whereas the newer ones it is possible to rid in fewer days. Since those who are pregnant also experience these, they more so toward the births and from the births, and they save the embryos while blood and mucus are discharging for many months, provided that no pain is added to them, or any other of the bad signs which I have written to be in dysenteries occurs; but if any of those should appear, it signifies destruction for the embryo and danger for the woman who is pregnant, unless the dysentery ceases on the same day with the escape of the embryo and the release of the uterus; or after a short time.</p>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>But the dysenteries that are continuous and of long duration and disturb every season both with sounds and without sounds, and similarly attend both by night and by day, and where the discharge flows either strongly or raw, or is black and smooth and foul-smelling, all these are bad. For they also produce thirst, and they do not turn the drink into the bladder so as to be urinated, and they ulcerate the mouth, and they make a broken eruption upon the face and freckles having various colors; at the same time also the bellies; they prove them to be both wasted and filthy and wrinkled. From such conditions men become unable both to eat, and to use the passages, and to do the other things that are performed. This disease is most terrible for the older ones, it becomes strong also for the men, but for the other ages it is much less so. Whoever is neither in those ages which I say to be badly affected by this disease, and possesses the fewest of the bad signs which I wrote to be, he fares most safely. This disease requires treatment, whether the urine may be discharged from that which is drunk according to proportion, and the bulk of the entering foods be increased, and he be freed from the bad colors. The other diarrheas, however, as many as are without fevers, and are of short duration and easy to cure; for they will either cease having been cleansed, or of their own accord. One must predict the stopping of the discharge when, to the hand touching the belly, no movement is felt and wind passes at the end of the discharge. But seats are diverted, for men whom diarrhea seizes having hemorrhoids, for children both those with stones and in the dysenteries which are both long and uncontrollable, and for the very old in whom there is a mixture of deposits.</p>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for women, those who are more or less disposed to conceive in the womb, they are to be examined thus: first, the appearances; for small women are better at conceiving than larger ones, thin ones than thick ones, white ones than red ones, black ones than sallow ones, and those who have visible veins are better than those in whom they are not apparent; and as for flesh, it is bad for it to be overly nourished in the elderly, but it is good for the breasts to be full and large. These things are evident at first sight. One must also inquire about the menses, whether they appear every month, and whether they are of sufficient quantity, and whether they are of good color and equal in each of the periods, and on the same days of the months; for it is best for these things to happen thus. And the place in which conception occurs, which we call the uterus, must be healthy and dry and soft, and let it be neither stretched nor protruding, nor let its mouth be turned, nor closed, nor twisted; for it is impossible, whatever such obstacles may be, for conception to take place. Therefore, those women who are unable to conceive in the womb, and appear pale, while neither fever nor the viscera are the causes, these will say that the head aches, and that the menses occur badly and irregularly for them. And if for those in this state the menses occur for a short or long time, or are entirely absent, the uteri of these women require cleansing. Those who are of good color and have much and soft flesh, and hidden veins, and are without pain, and for whom the menses either do not appear at all, or occur sparingly and irregularly, this type among them is the most difficult to compel to conceive in the womb. But if the menses appear without cause, and the woman's body is thus disposed and she does not conceive, the place [in which the uterus is] is the cause, so that she is unable to produce offspring; for it is either stretched or twisted; for other evils occurring there happen together with pains and discoloration and melting.</p>
+</div>
+<div type="textpart" subtype="chapter" n="25" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Whenever an ulcer should arise in the uteri, whether from childbirth, or from a tumor, or from some other cause, it is necessary for fevers and foul-smelling discharges to follow for these women, and pains in these places. If also the lochia should be taken away, the existing evils for these are in every way more indistinguishable and more chronic; and along with these, pains of the hypochondria and of the head. When an ulcer has occurred and has been healed, it is necessary for this place to become smoother and harder, and less able to conceive in the womb. If however an ulcer should occur only in those things on the left, and the woman should conceive in the womb, whether still having the ulcer or already being healthy thereafter, there is hope that she will bear a male more likely; but if the ulcer should occur in those things on the right, and the woman should have [a child] in the womb, the offspring should be thought to be female more likely.</p>
+<p>Whenever fevers should occur in one not able to conceive in the womb, and the woman being thin, it is necessary to inquire whether the uteri have an ulcer, or something else of the evil things which I have written; for if in this place no superior evil should appear as the cause of both the thinness and the inability to conceive, the woman should be expected to vomit blood; and the menses for such a woman are necessarily to have disappeared; but if the fever is released by the rupture of the blood, and the menses should appear, she will conceive in the womb; but if the things of the womb should become fluid in an evil manner before the blood is ruptured, there is danger that the woman will perish before the blood is vomited.</p>
+</div>
+<div type="textpart" subtype="chapter" n="26" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who seem to have in the womb, but do not have, and are deceived for many months, the menses not appearing, and they see the bellies increasing and moving, these suffer pain in the head and the neck and the hypochondria; and in the breasts milk does not come to them, unless a little and watery. After the swelling of the belly is released, and they become thin, these will conceive in the womb, if no other obstacle should happen to them; since this disease is good for making a change in the uterus, so that after this time they conceive in the womb. For those having in the womb these pains do not occur, unless they are accustomed to them, and milk comes in the breasts.</p>
+</div>
+<div type="textpart" subtype="chapter" n="27" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who are afflicted by long-term flows, to ask if they suffer pain in the head and the loins and the lower part of the belly; and to be asked also about bloodiness, and abortion, and ringing in the ears.</p>
+</div>
+<div type="textpart" subtype="chapter" n="28" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who being fasting vomit from the stomach for many days, neither having in the womb nor fevering, to inquire if they co-vomit roundworms; for if they do not admit it, to tell them that this will be the case; this disease happens most of all to women, then also to virgins, and to other human beings less so.</p>
+</div>
+<div type="textpart" subtype="chapter" n="29" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who suffer pains without fevers, these do not work deaths, but the majority are long-term and have many shifts and returns.</p>
+</div>
+<div type="textpart" subtype="chapter" n="30" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>The types, first of all regarding the pains about the head, some are easy, and others are much more difficult. It is necessary to examine both of them thus: those of them who have a dullness and some redness upon the eyes, and the forehead has an itching, for these it is beneficial to let blood, flowing spontaneously and by necessity; this type is simple. For those in whom pains about the head and the forehead come about both from the great winds and from the cold when they are strongly warmed, for these colds deliver them most completely, and sneezings are beneficial, and mucus occurring in the nostrils, more so spontaneously, but if not, by necessity. But the colds having occurred completely, so that coughs also arise, and the sneezings having arisen, if they do not stop the pains, it is necessary for ulcers and discolorations to arise for these. For those in whom pains occur without cause and are long-term and appear in the whole head as thin and intermittent, it is to be foreseen for these that the disease is much more difficult than the former; and if the pain descends into the neck and into the back leaving the head, and again returns to the head, it becomes still more difficult; of all these, it is most terrible if it extends from the head into the neck and the back. The benefits for these are to be expected to be from crises, whether they cough up pus, or have hemorrhoids, or eruptions in the bodies; and it is highly beneficial if the head is scaly. Numbnesses and pricklings for those who pass through the head, sometimes through the whole, and sometimes through some part, and often also something cold seems to them to pass through the head, these are to be asked again, if the prickling reaches even the tip of the tongue; for if they do this, the disease becomes complete, and more difficult to deliver, but easy without this. The types of benefits from crises are as has been written before; however, crises occur less in these than in those.</p>
+</div>
+<div type="textpart" subtype="chapter" n="31" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who are seized by diseases along with pains and darkness are difficult to cure and manic; this manner occurs most often in old people. The other diseases concerning the heads are certainly strongest and more long-lasting in men and women; they also occur in youths and in maidens in their prime, and most of all those whose menses are advancing. In women, regarding the headaches, some things are different, but everything else occurs as it does for men; but the urtications and the melancholic things occur in these less than in men, unless the menses be completely vanished.</p>
+<p>Those whose complexions are like those of the young are evil for a long time, and continuously not in an icteric manner, these both among men and women suffer pain in the head, and they gnaw stones and earth, and have hemorrhoids. As for the greenish complexions that are chronic, and are not strong icters, it happens that they do the other things the same, but instead of the gnawing of stones and earth, the hypochondria pain them more than the others.</p>
+</div>
+<div type="textpart" subtype="chapter" n="32" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who appear pale for a long time, and have the faces puffed up, one must know these to be suffering pain in the head, or having pains around the viscera, or some evil appearing to them in the seat. For most of such people not one thing of these evils appears, but there are times when many or even all do.</p>
+</div>
+<div type="textpart" subtype="chapter" n="33" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who see by night, whom indeed we call nyctalopes, these are afflicted by the disease young, either as children or youths; and they are relieved spontaneously, some in forty days, and some in seven months, while for some it remained a whole year. One must signify regarding the time, looking both toward the strength of the disease and toward the age of the patient. The apostasies benefit these when they appear and flow downwards, but they do not occur often because of the youth. Women are not afflicted by this disease, nor do the maidens if the menses appear.</p>
+</div>
+<div type="textpart" subtype="chapter" n="34" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who have long-standing discharges of tears or become nyctalopes, these should be questioned whether they had some prior pain in the head before these apostasies.</p>
+</div>
+<div type="textpart" subtype="chapter" n="35" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Those who, neither having had a fever nor being pale, frequently suffer pain in both the crown and the temples, if they do not have some other manifest apostasy in the face, or if they speak heavily, or suffer pain in the teeth, these should be expected to undergo bloodletting through the nostrils. Those from whose nostrils blood flows, and who seem otherwise healthy, these you will find having either a congested spleen, or the head suffering pain and something shimmering appearing before their eyes. For most of such people, both the things from the head and the things from the spleen appear thus together.</p>
+</div>
+<div type="textpart" subtype="chapter" n="36" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Ulcers are evil and mouths are foul-smelling in those whose spleens are large. Those who have large spleens, and neither undergo bloodletting nor have a foul-smelling mouth, these have evil ulcers and black scars on their shins.</p>
+</div>
+<div type="textpart" subtype="chapter" n="37" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>In those where the areas under the eyes are strongly swollen, you will find them having large spleens; if in some of them edema also occurs, they will appear to have water, but one must examine the belly and the loins.</p>
+</div>
+<div type="textpart" subtype="chapter" n="38" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>The distortions in the faces, if they do not communicate with anything else of the body, cease quickly, both spontaneously and by necessity; others are struck.</p>
+</div>
+<div type="textpart" subtype="chapter" n="39" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>In those who are unable to move, the part of the body that has fallen ill becomes thin, these are too weak to be placed in the same position; those in whom convulsions do not occur, these indeed will be healthy. Regarding the time when they will be so, one must predict looking toward the strength of the disease, and toward the time, and toward the age of the man, and toward the season, knowing that the oldest of the diseases are the worst and most rolling and obey most heavily, and those in the oldest of bodies; and it is also so that autumn and winter are less favorable for letting go these diseases than spring and summer.</p>
+</div>
+<div type="textpart" subtype="chapter" n="40" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>But the pains that occur in the shoulders, those which descending into the hands provide numbness and pains, for these recoveries do not ensue, but they recover by vomiting black biles; but those which remain there in the shoulders, or even reach into the back, these they escape from by vomiting pus, or black bile. To predict concerning these things [is] thus: for if they are easy-breathing and thin, there is more hope that they vomit black bile; but if on the other hand they are more difficult-breathing, and some color runs upon the face for them which previously did not ensue, whether reddish or black, for these there is more hope to expect pus. And to examine in these also whether swellings are present in some parts; for this sign is consistent for these. This disease comes to men most strongly from forty years to sixty; and this age most especially the sciatica attack.</p>
+</div>
+<div type="textpart" subtype="chapter" n="41" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>Concerning sciatica it is necessary to examine thus: for those of the elder people for whom both the numbnesses are strongest and the chillings of the loins and of the legs, and they are unable to lift the genitals, and the belly does not discharge unless by necessity, and much coprostic mucus goes out, for these the disease will be most chronic, and to predict at least one year from the time when the disease began to occur, and to expect the benefits in the spring and the summer. For the young men the sciatica are no less painful, but shorter; for they are relieved in forty days; but neither do the numbnesses occur strongly, nor the chillings of the legs and of the loins. For those in whom this disease is indeed in the loins and in the leg, but does not force them so as to collapse, one should examine for a scraping sensation if anywhere in the hip, and inquire whether the pain reaches into the groin; for if they have both these things, the disease becomes chronic; and to inquire also if numbnesses occur in the thigh, and reach into the groin; and if he says so, to ask again, and if through the leg, onto the instep of the foot. Whoever of these agrees to most of these things, to say to them whether the leg for them becomes at times warm and at times cold. And this disease, for those in whom it turns from the loins downward, is encouraging. For those in whom it turns upward, not leaving the hips and the loins, it is necessary to predict that it is severe.</p>
+</div>
+<div type="textpart" subtype="chapter" n="42" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>But in those for whom pains occur around the joints and are intermittent and cease, not in the podagric manner, you will find both the viscera large and a white sediment in the urine; and the temples, if questioned, they will say that they often ache; and they will also say that nocturnal sweats occur to them. But if neither this sediment appears under the urine, nor the sweats occur, there is a danger either that the joints may be crippled, or that that which they call melikherida may occur among them. This disease occurs in those in whom, while in childhood and youth, the flowing of blood from the nose having been customary has ceased. Therefore, to inquire again about the rupture of the blood, whether it happened in youth; and whether the urtications are present both in the chest and in the back; and in those whose bellies provide strong pains without disturbances; and in those for whom hemorrhoids occur; for this is the beginning of these diseases. If these men appear ill-colored, to inquire again whether the head also aches; for they will say so. And of these, in those whose bellies are painful specifically on the right side, the pains become stronger, and especially when the remainder of the pain is by the hypochondrium according to the liver. A sound occurring immediately in the belly benefits these pains; and when the pain has ceased, they urinate urine that is thick and yellow. Now this manner is in no way deadly, but it is indeed chronic; and when the disease is already old, the men become dull because of it. But to inquire again about the blood, whether it flowed while they were young, and about the dullness, and about the urine regarding the emptiness and the yellowness, and about the sounds whether they both occur and benefit upon occurring; for they will say all these things.</p>
+</div>
+<div type="textpart" subtype="chapter" n="43" xml:base="urn:cts:greekLit:tlg0627.tlg016.kit-eng1:2">
+<p>As for lichens and leprae and leukae, for those to whom some of these things happened while they were young or children, or if it having appeared little by little increases over a long time, for these the eruption is not to be considered a sudden onset, but a disease; but for those to whom some of these things happened suddenly and in great amount, this would be a sudden onset. Now leukae occur from the most deadly diseases, such as also the disease called phoenikie. The leprae and the lichens [occur] from the melancholic [conditions]. To be cured of these things is easiest in those cases which happen to the very youngest and are very recent, and grow in the softest and most fleshy parts of the body.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

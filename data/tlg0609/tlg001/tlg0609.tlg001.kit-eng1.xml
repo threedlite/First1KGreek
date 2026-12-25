@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>De tropis (development)</title>
+<author>Tryphon I Grammaticus</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0609.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 2,871 source words in 39 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="2871"/><measure type="passages" quantity="39"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Rhetores Graeci</title>
+                        <editor>Leonhard von Spengel</editor>
+                        <imprint>
+                            <pubPlace>Leipzig</pubPlace>
+                            <publisher>Teubner</publisher>
+                            <date>1856</date>
+                        </imprint>
+                        <biblScope unit="volume">3</biblScope>
+                    </monogr>
+                    <ref target="https://archive.org/details/rhetoresgraeci01spengoog/page/n232/mode/2up">The
+                        Internet Archive</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0609.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0609.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 746fc271111126d4f4e62bd7083db51e893aaa880978ac5e6b5969036ab7fb18, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+                    <p>This pointer pattern extracts sections.</p>
+                </cRefPattern>
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units df667e64e153020c, chunks 90e6bd08b7964aed, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0609.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="p" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<p>Phrasis is a constructed discourse, or a discourse brought forth according to some greater clarity; and the types of phrasis are two, namely kyriologia and tropos. Kyriologia, therefore, is that which signifies things through the primary position of names, for example “I won the boxing match against Clytomedes, son of Phainopos; and the wrestling match against Angaios the Pleuronian, who stood against me. I outran with my feet Iphiclus, who was excellent; and with the spear I surpassed both Phyleas and Polydoros.” Tropos, however, is a discourse spoken according to a diversion from the primary meaning, according to some more ornamental clarity according to necessity. And the tropoi appearing in the most general position are fourteen: metaphor, catachresis, allegory, enigma, metalepsis, metonymy, synecdoche, onomatopoeia, periphrasis, anastrophe, hyperbaton, pleonasm, ellipsis, parapleroma. These, however, they call poetic, since for the most part the use of these is among poets, and because the grammarians use these when explaining things spoken by the poets either primarily or tropically.</p>
+</div>
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>α'. CONCERNING METAPHOR.</head>
+<p>Metaphor is a word transferred from the primary to the non-primary for the sake of emphasis or similarity; for emphasis, for example, "and a point was piercing, maiming." For the word "maiming," which is an active participle, being specifically assigned to a living thing, is now assigned to the lifeless spear; and for similarity, "all the feet of many-peaked Ida were shaking," and "on the peaks of the mountain." For feet and peaks would be spoken of concerning humans, but concerning a mountain they are slopes and summits. Now metaphor occurs in four ways: from living things to living things, for example, a shepherd of a people, for both are living. From lifeless things to lifeless things, for example, saving the seed of fire. From living things to lifeless things, for example, "on the earth there stood a woman of pale skin, fainting," and "the shameless stone was rolling." From lifeless things to living things, for example, "and unquenchable laughter arose among the blessed gods."</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>β'. CONCERNING CATACHRESIS.</head>
+<p>Catachresis is a word transferred from that which was first named properly and accurately to another thing not named according to its own nature, such as the knee of a reed, and the eye of a vine, and the lip of a pottery vessel and the neck of a mountain; for these are spoken of properly concerning a human, and again a box is called so properly when it is constructed from boxwood, but by catachresis also that which is bronze and that which has been made from whatever other material. In the same form, statues are properly the likeness of a man, but by catachresis also of a woman, and a manslayer is properly he who has slain a man, but by catachresis also he who has slain a woman. Further, a trierarch is properly the ruler of a trireme, but by catachresis also the ruler of a penterene and a hexeres, and to vote is properly to count by pebbles, but by catachresis also to count by fingers. Metaphor and catachresis differ in that metaphor is said to be from that which is named to that which is named, whereas catachresis is from that which is named to that which is not named, whence it is also called catachresis.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>3. ON ALLEGORY.</head>
+<p>Allegory is a discourse signifying one thing properly, but presenting the meaning of another according to likeness in the majority of respects, for example "of which the greatest reed copper would pour upon the earth."</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<p>4. ON ENIGMA.</p>
+<p>Enigma is a phrasing intentionally constructed clumsily to conceal the intended meaning through obscurity, or presenting something impossible and impracticable; it differs from allegory in that the latter is obscured either in wording or in thought, whereas the former is in both, for example "the lesser one, having suffered, nourished the child from Thetis"; for the lesser is Chiron, having suffered meaning having labored; and the meaning is that Chiron the Centaur nourished Achilles. And again, "he died of the earth's bond when he missed the vessels"; instead of saying that Ajax son of Telamon perished when he failed in his arms. For Ajax becomes the earth, the bond Telamon, and the vessels the arms. And "there are two siblings, of whom one gives birth to the other; and she herself, having given birth, is born by this one." For it speaks of day and night. Enigma occurs according to six modes: according to the similar, according to the opposite, according to the customary, according to history, according to homonymy, according to language. According to the similar, for example as Androcydes the Pythagorean used to say, "not to cross the yoke" instead of not to transgress what is just, "not to feed curved-nails" instead of to avoid robbers, "not to eat black-stringed" instead of not to utter a false word; for falsehood in its final part is blackened and obscured. "Not to sit upon a choenix," that is, not to be content with ephemeral food, but to provide in advance. "Not to carve fire with a sword," that is, not to provoke the angry man with words. And the Hesiodic "nor to eat having taken away from pot-footed ones who are not forbidden"; that is, not to be intemperate nor a cheat. And in life certain things happen enigmatically according to the similar mode, for example concerning those marrying that they cut sesame or barley as an omen, since they are many-seeded. According to the opposite, for example as "both a man and not a man, a bird and not a bird, having seen and not having seen, sitting upon wood and not wood, sitting and not sitting, throwing with a stone and not a stone, throwing and not throwing."</p>
+<p>These things are said concerning a eunuch who has thrown a pebble in the night and, because of not seeing accurately, has erred; for the eunuch is a man and not a man, the bat is a bird and not a bird, for it is wingless and flying; and to see and not to see is to not see well, for he is dim-sighted; sitting and not sitting because of hanging awkwardly; wood and not wood is the reed; stone and not stone is the pebble; to throw and not to throw is the failure to hit the mark. According to chance, as "I have two companions, the two alone; so that while they live, they shall not see the sun, but when they die and the hands of men reach them, they shall see the sun and fight with one another." Concerning the knucklebones, I think, he speaks. According to history, such as Tritogeneia. According to homonymy, as it is in the given oracle to Alexander the Molossian, to guard the "KEROENTAS." For he thought it was the river in Italy, but it was another thing; for since a waxed tablet had been expected by him, while reading this, he was treacherously murdered. According to language, when he calls the sea wide-bellied, and the Athenian marble-faced, and the ox long-horned.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ε'. CONCERNING METALEPSIS.</head>
+<p>Metalepsis is a word denoting the homonym out of synonymy, for example "and from there again it has advanced toward the swift islands." For the swift and the sharp are synonyms. For he called the islands, which are called sharp nominally because of their shape, swift by way of metalepsis. Thus also "flow, evil glance," and "And Teukros, using a slender bow, stopped the Phrygians leaping over the trench." For it has been said slender instead of precise.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>Ϛ'. CONCERNING METONYMY.</head>
+<p>Metonymy is a word denoting the synonym from the homonym, for example "and having torn out the entrails they held them over Hephaestus"; for Hephaestus is the one who found the fire; and when we say Demeter for the grain. Or from those who find the findings, but also from the finding the one who finds, for example "wine persuaded me, most high of spirits."</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>7. CONCERNING SYNECDOCHE.</head>
+<p>Synecdoche is an expression not having been extended to the full, but expecting some accompaniment from without. And of synecdoches there are many differences; for some denote the whole from a part, as silver-footed Thetis and white-armed Hera; or the part from the whole, such as a bronze spear; for not the whole, but a part; and the hides of fat oxen; or the result from the material, such as "and he himself clothed himself in gold for color," instead of golden panoply. Or the accompaniment from the preceding, such as "many strong souls;" or the preceding from the accompaniment, such as "washing with white water with clean sponges."</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ON ONOMATOPOEIA.</head>
+<p>Onomatopoeia is a word extended by derivation from that which is spoken of; and it is said to be onomatopoeia in seven ways: according to etymology, according to analogy, according to paronomasia, according to composition, according to alternation, according to division, and according to the coined. According to etymology, "eulabē" for the easily-grasped stone. According to analogy, as in Sophocles, "I lead old men and I educate again"; for it has been taken analogously, the leading of children being customary. According to paronomasia, *chrysō* from *chrysos*; thus it is also named in Aeschylus, *mellō*: "for we tarry here for the sake of that which is about to happen." According to composition, as the swift-footed divine Achilles and cloud-gathering Zeus. According to alternation, as when someone alternates the thing spoken of upon compound names, as in Sophocles, "for the woman-men, and those having practiced speaking," instead of the man-women. According to division, as if someone divides that which is compound, as in the poet, the acropolis as the city on the height. Coined, as *tetrigōtas* and *kelaryzei*, and "having caught with tongues."</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>9. CONCERNING PERIPHRASIS.</head>
+<p>Periphrasis is a way of speaking that presents the underlying thing with more words and with increase, such as "the strength of Poseidāōn," instead of "of Poseidon," and "strength of Heracleīē," and "the strength of Priāmoio," and "the vigor of Atreīdāo," and "the force of Telemāchoio," and "the soft hair of Patroklēos."</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ι'. ON ANASTROPHE.</head>
+<p>Anastrophe is a word which ought to have been placed first, having a second order; and it occurs either as a displacement of a noun or of a preposition or of an adverb. In the case of a noun, for example "because Chryses he dishonored the warrior Atreides." For the following [order is] the warrior Chryses; and in the case of a preposition, for example "by which for many [times] I grieved" instead of for which. And in Ithaca [is] instead of in Ithaca. And in the case of an adverb, for example birds as, oxen as.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ια'. ON HYPERBATON.</head>
+<p>Hyperbaton is a word shifted from its own order; and hyperbaton occurs in two forms: either in a phrase, or in a word; in a word, for example "according to the bull having-been-spoken" instead of "having-been-spoken-accordingly"; and in a phrase, for example “as he spoke. But the Argives gave a great shout, and around the ships they made a tumultuous noise, having been amazed by the word of Diomedes the tamer of horses spoken by the Achaeans.” And it differs from anastrophe, because the latter connects the last things to the first, while the former leads the last things back upon the first.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ιβ'. ON PLEONASM.</head>
+<p>Pleonasm is a word exceeding either entirely or in some parts, and the types of pleonasm are three: paragogē, ekstasis, parapleroma. Paragogē, then, is a word having within itself that which exceeds, for example "cloud-black blood"; for the cloud does not enter. Similarly also "the wide-wayed earth" is added; for the way does not enter. Ekstasis, however, is a word extended beyond the customary, for example *kalēsi*, *thelēsi*, *dōsi*. Parapleroma, however, is a word taken from an excess, for example "Pandarus, to whom also Apollo himself gave the bow"; for the conjunction "also" exceeds here; and "I shall speak again of the leaders of the ships, and of the ships having gone before," the "before" exceeds.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ιγ'. CONCERNING ELLIPSIS.</head>
+<p>Ellipsis is a word not having been extended according to the full; and it occurs at the beginning, in the middle, at the end, such as aphairesis, sygkopē and apokopē. At the beginning, for example leibein eibein, in the middle, for example mononychas monychas, and at the end, dōma dō.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<p>These ways, therefore, violate the common habit of grammar, but the remaining ones of phrasing are twenty-seven: hyperbolē, emphasis, energeia, parasiopeis, homoiosis, eikōn, paradeigma, parabolē, charakterismos, eikasmos, syntomia, brachytes, syllēpsis, epanalēpsis, proanaphōnēsis, parekbasis, amphibolia, antiphrasis, metatyposis, antonomasia, eironeia, sarkasmos, asteismos, myktirismos, charientismos, epikertomēsis, paroimia.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>α'. CONCERNING HYPERBOLE.</head>
+<p>Hyperbole is a phrasing that exceeds the truth for the sake of increase or decrease; of increase, for example "the sound of both reached the ether and the brightness of Zeus"; and "whiter than snow, and like the divine winds"; and "blacker as if pitch"; and "the maiden of Agamemnon son of Atreus I do not marry, even if her beauty were to rival that of golden Aphrodite"; and those that follow. Of decrease, for example Diphilos says concerning an ugly woman, whom "her father never loved; from whom the dog does not even take the bread, and so black as to even make darkness."</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>β'. CONCERNING EMPHASIS.</head>
+<p>Emphasis is a word which, through implication, increases the thing being indicated, for example "but when we descend from the horse"; for in the [word] "descend" the size of the horse is indicated; and again "having poured forth from the horse." For he signified the crowded impulse of the multitude through a single word.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>III. CONCERNING ENERGIA.</head>
+<p>Energia is a phrasing that brings the thing being thought into view, for example "ten thousand, not resembling men, but Giants"; and the parables of Homer also make use of energia.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>IV. CONCERNING PARASIOPESIS.</head>
+<p>Parasiopesis is a discourse in which, of two things that ought to be spoken of in full, there is a promise of one and a parasiopesis of the other understood according to the analogy, for example "but Diogenes indeed left his spear." For as to how he placed it, he spoke, but as to how he took it up, he did not.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>V. CONCERNING HOMOIOSIS.</head>
+<p>Homiosis is a speech by which we compare one thing to another, and its types are three: eikon, paradeigma, parabolē. Eikon is a statement attempting to make a vivid likeness through that which is taken as a reference, toward that to which it is referred, for example "as a bull stands out great above a herd." Size, shape, color are attributed to the eikon. And it is likened either whole to whole, for example the prudent Penelope, like Artemis; or part to part, for example "the belt to Ares, and the breast to Poseidon"; or shape to shape, for example "as the swarms of gentle bees are"; or color to color, for example "as when some woman dyes an elephant's tooth with purple"; or size to size, for example "for the Cyclops had a great club lying beside his bed like a mast of a twenty-oared ship." Paradeigma is the insertion of a previously occurred matter according to the similarity of the subjects for the sake of an exhortation of encouragement or deterrence; of encouragement, for example "do you not see what fame divine Orestes gained, above all men, since he slew the father-slayer, Aegisthus the deceitful, who slew his renowned father?"; and of deterrence, "nor indeed was Lycuergus, the strong son of Dryas, evident, who contended with the heavenly gods." And paradeigma differs from parabolē in that the former is taken from occurred matters, while the latter is from indefinite things and those that might happen.</p>
+<p>Parabolē is a statement which, through the juxtaposition of a similar matter, presents the subject with effect, for example "the assembly was stirred, as the long waves of the Icarian sea." And parabolai are made in four ways, either passion to passion, disposition to disposition, or nature to nature, or action to action. Passion to passion, then, "as when with longing"; and disposition to disposition, "as when one, having seen a dragon, withdrew in terror, so again he entered the crowd of the raging Trojans." Nature to nature, for example "as the generation of leaves is, so is that of men." And action to action, "and they are like orphans opposed to one another."</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>Ϛ'. ON CHARACTERIZATION.</head>
+<p>Characterization is a statement reporting the attributes concerning the body, which some also call portraiture, for example "bent in the shoulders, dark-skinned, hollow-eyed."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ζ'. ON CARICATURE.</head>
+<p>Caricature is a similarity of form, drawing the imagination toward that which is more ridiculous, which indeed is called a mockery by some; but it differs from the image, as a species from a genus; for the image is not immediately a caricature, but the caricature is always an image.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>η'. ON BREVITY.</head>
+<p>Brevity is a phrasing having only the necessary things of that which is being made clear, for example "Patroclus lies; indeed they fight around a corpse naked; but the crested Hector has the armor," and "then he threw a royal sphere with an attendant, he missed the attendant, but it fell into a deep whirlpool; and they wailed for a long time; and the divine Odysseus awoke."</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>θ'. ON BREVITY.</head>
+<p>Brevity is a phrasing having a meaning something more than that which is heard, such as are the Delphic maxims, "know yourself; spare time; nothing in excess." And brevity is also possessed by the [response of] the Lacedaemonians to Philip, "Dionysius is in Corinth"; for they wish to say, do not be haughty looking toward Dionysius now teaching letters in Corinth, who previously tyrannized.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ι'. ON SYLLIPSIS.</head>
+<p>Syllipsis is a phrasing that places that which happened to a certain individual according to two, for example "Boreas and Zephyrus both blew from Thrace." and "and the two diving split the walker;" and "they said they were sons of Zeus and of renowned-wealth Poseidon."</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ια'. ON REPETITION.</head>
+<p>Repetition is a phrasing placed twice or even many times one after another; twice, for instance, "but one crossed over to the Ethiopians while they were far away, the Ethiopians, who have flown twofold to the furthest limits of men." and many times, "Nireus from Aisymnes brought three ships having sailed, Nireus, son of Aglaia, and of the lord Charopous, Nireus, who was the most beautiful man who came to Ilium." And repetition occurs when that which has been said once is divided up by part.</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ιβ'. ON PROLEPSIS.</head>
+<p>Prolepsis is a word concerning future things spoken beforehand in the midst of the continuous narrative, "and soon he addressed Patroclus, his companion, having spoken from beside the ship; but he, having heard from the hut, came out equal to Ares; for this was therefore the beginning of evil for them."</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>13. CONCERNING PAREKBASIS.</head>
+<p>Parekbasis is a discourse taken aside for the sake of a narrative or a genealogy, just as those things which Phoinix says concerning the Kouretes.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>14. ON AMBIGUITY.</head>
+<p>Ambiguity is a word or a phrase signifying two or more things; for "word" has been said because homonyms are ambiguous, such as Ajax, for it is unclear which of the Ajaxes it signifies. And "phrase," since there are ambiguities in a phrase also, such as "chariots inclined toward shields shining for all"; and "give me both to seize the man, and to come to the onset of the battle."</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>15. ON ANTIPHRASIS.</head>
+<p>Antiphrasis is a word which, through the opposite or through the adjacent, presents the opposite without hypocrisy; and it is applied without hypocrisy because of irony. Through the opposite, the opposite is spoken by antiphrasis thus, "since he did not cast him as the most wretched of the Achaians"; but he is clearly the best. And "nor then will Achilles be delighted seeing this"; but he was agitated and grieved. Sometimes also that which is from the opposite is itself put forward, for example, not the worst, but the best. But through the adjacent are those things spoken according to euphemism and concealing wickedness, as when we call bile pleasant, and the Erinyes the daughters of Cyma, and the ungraceful the poet of grief, and the unsightly ape the most beautiful, and the left-handed the well-named, and the salts sweeter.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>16. ON METATYPOSIS.</head>
+<p>Metatyposis is a word having interchanged elements, for example *hypai poda* instead of *hypo poda*, and *Boreēs* for *Boreas*, and *Heōs* for *Ēōs*.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ιη'. ON ANTONOMASIA.</head>
+<p>Antonomasia is a word or a phrase that, by means of synonymous names, brings the primary name to presence; as for a word, Phoebus instead of Apollo, and Ennosigaios instead of Poseidon, and "lest the grey-eyed one see, when he fights with the father" instead of Athena. As for a phrase, the son of Leto and Zeus, instead of Apollo. Some, however, subordinate ellipsis and antonomasia to synekdoche.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>ιθ'. CONCERNING EIRONEIA.</head>
+<p>Eironeia is a discourse that, by means of the opposite, declares the opposite with some ethical hypocrisy, as in Euripides where Medea says that Jason, who had wronged her much, had made her happy; similarly also Telemachus says to one of the suitors, "Antinous, you care for me as a father cares for a son in a beautiful way." For Antinous did not care for him as a father. On the contrary, he even wished to kill him. And when Orestes says to Tyndareus, "the father who begat the most excellent daughters," [he means] the one who begat the worst. Now, of eironeia, some is said to be directed at others, and some at ourselves; that which is directed at others is called mockery and derision, and that which is directed at ourselves is wit.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>20. ON SARCASM.</head>
+<p>Sarcasm is to the point of baring the teeth, which it was fitting for Achilles to do saying: "for some lie on the ground, but he alone from among the Achaeans has taken mine."</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>21. ON MYKTHIRISMOS.</head>
+<p>Mykthirismos is that which happens after a movement and a drawing together of the nostrils, just as Menander also says, "and some again sneered," and some have thus understood the term "to have sneered."</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>22. ON WITTICISM.</head>
+<p>Witticism is a nimble discourse, in which both the speaker and the listener are amused, "ah, certainly some Cyprus, having sent the Achaean descendants to fall together with the Trojans, loved those now stripped of their armor, while she was urging some of the Achaean descendants well-clad, and dipped a slender hand into a golden brooch."</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>κγ'. ON EPICERTOMESIS.</head>
+<p>Epicertomesis is an allegory brought forth with mockery for the pleasure of those who are targeted by it, for example "and to the one being mocked Patroclus the horseman said: oh alas, you are indeed a very light man, who tumbles easily; or perhaps in Troy there are also tumblers."</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>64. ON ASTEISMOS.</head>
+<p>Asteismos is a discourse which, by itself, has become mocking, as if some wealthy man says, "but I am the poorest of all," and he who overcomes everyone in wrestling says that he falls under everyone. And in Callimachus, the olive tree, being treated with asteismos, says, "I am the most worthless of all the trees." And this is also called prospoiesis.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0609.tlg001.kit-eng1">
+<head>25. ON PAROIMIA.</head>
+<p>Paroimia is a saying uttered in the beginning to another, but spoken by us by way of recurrence toward someone of those who are similar, as in Sappho, "neither for me honey, nor a bee."</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

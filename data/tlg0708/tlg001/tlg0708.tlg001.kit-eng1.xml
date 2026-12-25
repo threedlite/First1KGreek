@@ -1,0 +1,1713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>περὶ ὁμοίων καὶ διαφόρων λέξεων (development)</title>
+<author>Ammonius Grammaticus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0708.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 16,462 source words in 69 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="16462"/><measure type="passages" quantity="69"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title xml:lang="lat">Ammonii qui dicitur liber de adfinium vocabulorum differentia</title>
+  <editor>
+	<persName>
+	 <name>Klaus Nickau</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0708">Ammonius Gramaticus</author>
+  <imprint>
+	<publisher xml:lang="lat">Teubner</publisher>
+	<pubPlace xml:lang="lat">Leipzig</pubPlace>
+	<date>1966</date>
+  </imprint>
+ </monogr>
+  <ref target="http://digital.slub-dresden.de/id403945682">SLUB</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0708.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0708.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 ae6f5004307605c5a6012b4e113aefb7cad5e7bf0ccea9540e2c9bc6414aa2c8, fetched 2026-11-12; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+  <cRefPattern n="section" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+  <cRefPattern n="chapter" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+ </refsDecl>
+
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 25e83559b5a505cf, chunks a8b97ef4cf97b843, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0708.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<head>AMMONIUS ON SIMILAR AND DIFFERENT WORDS</head>
+<head>A</head>
+<p>abax and abakion differ. For abax is that upon which things are laid out, and abakion is that upon which they calculate.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>abebela and bebela differ, both being taken in a positive sense. For abebela are the things sacred and untouchable and not to be trodden upon; but bebela are the things pious but not sacred, such as those being trodden upon. And this is so, as has been said, if both were taken in a positive sense; for the common use of bebēlos has the most opposite difference and from abebēlos.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>angelos and exangelos and autangelos differ. For angelos is anyone who announces things from without. Exangelos is he who announces things from within to those without, whom Thucydides has called diangelos: "for there were some who were messengers to Nicias." Autangelos is he who announces things from himself and not by another.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agein and pherein differ. For animate things are agein; but inanimate things are pheretai. Homer says, "they were leading apples, and carrying noble wine."</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anchisteis and syngenéis and oikeioi differ. For anchisteis are those for whom, when someone from the clan dies, the law permits them to claim the rights of that person; but syngenéis are those being from the same clan, but not called by the laws to the anchistic rights; and oikeioi are those mixed into the house by marriage.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agroikos and ágroikos differ. With the accent on the penult, it is he who dwells in the country; with the accent on the antepenult, it is he who is awkward in his manners.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agrios and agreios differ. For agrios is the raw, but agreios is the rustic.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agnoein and amphignoein differ. For agnoein is to know nothing at all, but amphignoein is to be uncertain in certain things.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agonothetai are said of those over the theatrical contests, but athlothetai over those over the gymnastic contests.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agronomos, if we accent on the penult, will be he who pastures in the fields; if we accent on the antepenult, it will be he who is pastured in the fields. For those accented on the antepenult please to be resolved into passions.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>agoraios and agoraíos differ. Agoraios, if it signifies with the accent on the antepenult, is the wicked man nurtured in the marketplace; if with the accent on the penult, the man honored in the marketplace.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>adeēs and adaēs differ. For by means of the epsilon it is the fearless man, but by means of the alpha it is the ignorant man.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aella and thyella differ. Aella is wind twisted, but thyella is wind rushing and surging.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>athlos and athlon differ. For the former denotes the contest manfully, while the latter denotes the prize in no particular way. "This indeed is an unblemished prize [athlos] completed," and regarding the prizes "how many prizes [aethlia] they carried off."</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Athēnai and Attikē differ. For Athēnai is the city, but Attikē is both the city and the territory.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aitō and aitoumai differ. For aitō is for receiving something once and for all and not returning it, but aitoumai is for using with a view to return. Menander in the Hymn distinguishes "for I do not ask [aitō] for fire nor do I request [aitoumai] a ladle."</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aidōs and aiskhynē differ, because aidōs is a turning away toward each person whom one holds in reverence, but aiskhynē is over those things for which each person, having sinned, feels shame as having done something that was not proper. And someone is reverent toward his father, but feels shame because he is drunken. And Aristoxenos the musician also distinguishes the difference in the first book of Educational Laws. For he says that this difference is to be considered between aidōs and aiskhynē, that aidōs is toward age, toward virtue, toward experience, toward good reputation. For the one who knows how to be reverent approaches each of the mentioned excellences thus being distinguished not because he has sinned in something, but because he reveres and honors the mentioned excellences. Aiskhynē, however, is first toward every human being, and second over those things considered shameful.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>ainos and paroimia differ. For the former, ainos, is a discourse according to a mythical narrative spoken from irrational animals or plants toward humans, as Lucius Tarreus says in the first book of On Proverbs, for example from irrational animals as in Archilochus "this is a certain fable of humans, as if a fox {and} an eagle had plotted together," and the following. And again when he says "I will tell you a certain fable, O Kerykides, a grieving shuttle," then he brings forward "a monkey, having answered alone from the furthest point, was said to be the wisest of beasts. And a fox was often accompanied by a mustard-seed, having a dense mind." And Hesiod "I will tell a fable to the kings who are mindful and to them; thus a crane spoke to a nightingale of variegated plumage." And from plants, as in Callimachus "hear then the fable. At Tmolus the ancient Lydians say it is likely that one may see a laurel and an olive," and the following. And there is ainos which is an expanded proverb with a narrative, distinguishing the thing meant for the sake of both a story and the benefit of humans; but paroimia is that which has a reference from a heading toward the worse, lacking the ainos, and awaiting a transition from without. For example "stay, ox, once at the fodder" and "without a coin after the Anthesteria."</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aithe and ophelon differ. For the one is an impersonal expression of faces; but ophelon manifests faces, for example: I would have, you would have, he would have. Therefore aithe is an adverb, but ophelon is a verb.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aikiai and hybreis differ. For aikiai are the blows without prior intimidation, as Demosthenes the rhetor also says: "I have been outraged, but this body has been intimidated."</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aipolos and poimen differ. For aipolos is the herdsman appointed over goats, but poimen is the one over sheep.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aktai and thineis differ. For aktai are the rocky places of the sea, but thineis are the sandy ones.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>akontion differs from doratos. For akontion is that which is thrown, smaller than a doratos, but dory is the larger one which they used by hand. But in Homer also the dory is thrown.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>akairia and ascholia were distinguished. For akairia is the lack of an opportune time, but ascholia is the preoccupation with something else.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>akares with the s and akare without the s differ. For akare without the s signifies that which is short, as in "I do not know even how short a thing chance is." But akares signifies that which is slightly short, "they fell slightly short of the gap."</p>
+</div>
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>alethes and alēthes differ. For alethes is with an acute accent as the opposite of falsehood, but alēthes is with a proparoxytone accent as that which is said in response to a question.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aloan and aloian differ. For aloan is, in a rough sense, to tread and rub the ears of corn upon the threshing floor, but aloian is simply to strike. Aristophanes says "the mother threshed the father's good," from which we also call [one] a metraloia and a patraloia.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>allioisis differs from heteroiosis. For allioisis is not only a change of character, but also a different opinion from the previous assumption; heteroiosis, however, is when one changes from one color to another.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>halipaston and halisparton differ. For they called meat or fish salted in the sea halipaston, but halisparton is the land sown by the sea, as if some envious people were doing this. Hence also life calls those who have been struck and have bodies that are difficult to cure halispartoi.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>allos and heteros differ. For heteros is used of two, but allos is used of more.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>allo and alloion differ. For allo is used of person, but alloion is used of nature.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>hamatrochia and harmatrochia differ. For hamatrochia is the running together of chariots; "and Menelaus had hamatrochias of the most beautiful." Harmatrochia, however, is the mark and the engraving of the wheel upon the earth; "the harmatrochia of the most beautiful below does not become very great."</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>amygdale and amygdalo differ. For amygdale signifies, with a circumflex, the tree, but amygdalo signifies, with a paroxytone, the fruit, as Eupolis also says in Taxiarchoi: "give me Naxian amygdalos to chew."</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>hama and homou differ. For hama is a temporal adverb, but homou is a local one. For Solon was hama to Anacharsis the Scythian, if they flourished at the same time, but not homou; for they were not born in the same place, but the one in Athens, and the other in Scythia. And Homer distinguishes "where hama there was both wailing and prayer of men destroying and being destroyed," according to the same time. And "and when each had been adorned hama with leaders," "and hama all of them reached for horse-whips." By trope, however, "by the homou she was nourished," and again "elsewhere homou both tablets of ships and bodies of lights," instead of in the place itself. And "of this indeed two children took the stronger Agamemnon being in one chariot, and homou they had swift horses." There are times when the poet places homou also upon a temporal adverb, as Asclepiades says: "if indeed homou both war and plague subdue Achaeans," unless someone should say also now that homou is in the same place, such as "in Troy both the plague and the war subdues the Achaeans."</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>amphoteroi and hekateroi differ. For we shall say amphoteroi when in the same [manner] according to the same they do the thing "amphoteroi carrying the beam being one." Hekateroi, however, when each separately does his own thing, such as "hekateros of them carrying a beam," or when hekateros of them carries one according to his own.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>amynesthai and amynein differ. For amynesthai is to punish those who have previously wronged, but amynein is to help.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>hamartanei the one who is careless, but diamartanei the one who fails.</p>
+</div>
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>amietos and ametos differ. For ametos with a proparoxytone signifies the harvests themselves, that is to say the fruit, and with an oxytone the time of the harvest, just as trygetos is of the vintage.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>amathos and psamathos differ. For amathos is the dust in a plain, but psamathos is the sand by the sea.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anakeisthai and katakeisthai differ. For the statue and the image anakeitai, this according to honor, but the one who is being prayed to katakeitai.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>andragathema and andria differ. For andragathema is, even if it has the psychic virtue testifying to it, but andria is a praised power.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anoche and epikerykeia differ. For anoche is the postponement ⌞of the battle⌟ in war for some need according to a common agreement ⌞not⌟ to attack one another; epikerykeia is when the others send those requesting anochas or spondas or peace.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anamnesis and hypomnesis differ. For anamnesis is when someone comes into the memory of things past, but hypomnesis is when one is brought to this by another.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>antirrhesis and anaskeuē differ. For antirrhesis is said to be the cutting that is face-to-face and regarding small points, but anaskeuē as that which is brought forward not face-to-face and is an overturning of the whole.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anaballesthai and hypertithesthai differ. For anaballesthai is to let pass and bypass the favorable time for actions, but hypertithesthai is to remain in one's own time for actions.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anakoche and anokoche differ. For anakoche is the withdrawal upon the ships, and that through the o is anokoche, a long postponement of war; diokoche and akoche are a certain lapse and relaxation.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>analgetos and analges differ. For analgetos is the one who is not turned back from what is proper, but analges is the one who does not feel pain.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>antikrys and antikry differ. For antikry is that which is in a straight line and from the opposite side, without the s as in katantikry; antikrys is that which is openly and clearly, and that which is seen in a straight line.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anabates and epibates differ. For anabates is upon a horse, but epibates is upon a ship.</p>
+</div>
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anastēnai and egerthēnai differ. Anastēnai is for a task, but egerthēnai is from sleep.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anagomenoi and ⌞anachthentes⌟ differ. For those sailing were anēgonto, and ships are anagomena; not anachtheisai, some were anēchthēsan into the general's tent.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anepsioi and exanepsioi differ. For anepsioi are the children of brothers, but exanepsioi are the children of the anepsion.</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>anagazein and biazesthai differ. For anagazein is regarding a living being; biazesthai is also regarding a non-living thing, such as "to force the ship."</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Anarchon and anaition differ, because the anaition is said with reference to another, whereas the anarchon is said with reference to itself.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Antron denotes a naturally formed cavity, whereas spēlaion denotes one that is man‑made.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Anoia and aphrosynē differ. For anoētos is one who knows nothing at all, whereas aphrōn is one who knows something but does not govern it prudently.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Axes (axones) and kyrbeis differ. The axes were square in shape, while the kyrbeis were triangular. Moreover, the axes bore their private laws inscribed upon them, whereas the kyrbeis displayed the public sacred dedications and any other similar things.</p>
+</div>
+<div type="textpart" subtype="section" n="58" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Axiochreōs is he who is capable of accomplishing something, whereas axiopistos is he who is worthy of being trusted.</p>
+</div>
+<div type="textpart" subtype="section" n="59" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>An axiom (axiōma) is that which excels by excess, whereas axia is the favorable outcome that results from testing.</p>
+</div>
+<div type="textpart" subtype="section" n="60" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Apostasios differs from aprostasios. In the case of apostasios a freedman was judged as having departed from his master; in the case of aprostasios a metoikos was accused of lacking a guardian.</p>
+</div>
+<div type="textpart" subtype="section" n="61" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Apokēryktos and ekpoiētos differ. Apokēryktos is one who has been expelled from the household by his father on account of wrongdoing, whereas ekpoiētos is one who has been given over by his father for adoption to another, which they call “having become eispoitos.”</p>
+</div>
+<div type="textpart" subtype="section" n="62" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Apologeisthai and apologizesthai differ. Apologeisthai is the act of dismantling an accusation by means of argument, whereas apologizesthai is the act of rendering an account of expenditures. Indeed, even the simple logizesthai and its agents, the logistai, are those who count.</p>
+</div>
+<div type="textpart" subtype="section" n="63" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Apodranai and apophugein differ. Apodranai is to withdraw so as to be unknown where one is, whereas apophugein is to be known where one is but to be unable to be apprehended. Xenophon expresses the distinction in the Anabasis: “Neither have they fled— for I know where they have gone — nor have they escaped.”</p>
+</div>
+<div type="textpart" subtype="section" n="64" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>Apo and para differ. The preposition apo is used with reference to inanimate things, as “apo Athenōn”; whereas para is used with reference to animate beings, as “para Sokratous.” Those who interchange them err, or they employ a change of arrangement, as Homer writes “para nēȋȋn anionte” instead of “apo tōn nēȋȋn.” He also says elsewhere correctly: “ou te pote protreponto mel†e†naōn apo nēȋȋn.”</p>
+</div>
+<div type="textpart" subtype="section" n="65" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apeleutheros and exeleutheros differ. For apeleutheros is indeed the one who has been set free from a slave; but exeleutheros is the one who, having served as a slave because of a debt or for some other reason, was then set free. Already, however, they use the names interchangeably.</p>
+</div>
+<div type="textpart" subtype="section" n="66" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apophora and eisphora differ. For apophora is indeed the money provided by slaves to their masters, which they also call anaphora; but eisphora is that provided by the citizens.</p>
+</div>
+<div type="textpart" subtype="section" n="67" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apokrithenai and apokrinasthai differ. For apokrithenai is indeed to be separated; but apokrinasthai is to give an answer to that which has been asked.</p>
+</div>
+<div type="textpart" subtype="section" n="68" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>aponipsasthai and to ask for water at hand differ. For aponepsasthai is indeed after having eaten; but to ask for water at hand is both before having eaten and after having eaten.</p>
+</div>
+<div type="textpart" subtype="section" n="69" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apophora and anaphora differ. For apophora is indeed that which is now called phoros; but anaphora is the vapor carried up from fragrant or malodorous things.</p>
+</div>
+<div type="textpart" subtype="section" n="70" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apethane and tethneke differ. Apethane is now; but tethneke is long ago. As "the terrible man walked around today, but he has walked around long ago."</p>
+</div>
+<div type="textpart" subtype="section" n="71" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>apodosis is said of an inanimate thing, but apokatastasis of an animate and led thing.</p>
+</div>
+<div type="textpart" subtype="section" n="72" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>archein and kratein differ. For archein is indeed to be in charge of some for their benefit; but kratein is to lead some by force to obey in servitude. Just as it is said that one rules over beasts, but does not govern them.</p>
+</div>
+<div type="textpart" subtype="section" n="73" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>harpage and harpage differ according to the ancient Attics, as Tryphon says in the third book On Attic Dialect. For if we pronounce it with an acute accent as is customary, it will denote a sudden and violent seizure; but if with a grave accent, harpagen, as in the case of the buckets which they draw out from the wells. And in Menander we read: "a cup, a table, a bucket, a second bucket." And in Heniochos: "we do not give the child, but we prepare a bucket for him."</p>
+</div>
+<div type="textpart" subtype="section" n="74" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>ara and ara differ. For the connective spoken with a hiatus is interrogative, when we say in perplexity "will the matter ara have an end?". But that with a contraction is syllogistic: "if it is day, there is light; but indeed it is day. There is ara light." "If this is advantageous to do, it is ara for us to do it."</p>
+</div>
+<div type="textpart" subtype="section" n="75" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arti and artios differ. For arti is a temporal adverb, but artios is used for the work that has been completed, in the sense of completely. Thus Sappho errs saying "artios indeed the gold-sandaled one again; as" instead of a temporal adverb. But among the Athenians, artios signifies the very hour. And arti is used extendedly and for that which is past.</p>
+</div>
+<div type="textpart" subtype="section" n="76" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arachne and arachnion differ. For arachne in the feminine is the web—and neither is arachnion—while in the masculine arachnes is the animal.</p>
+</div>
+<div type="textpart" subtype="section" n="77" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arnes and arneioi differ. For arnes are said to be the newborns: "as wolves they were attacking the arnes," but arneioi are those more advanced in age: "to an arneios I surely know how to give a fleece-shaking one who has a great wool of sheep [...]".</p>
+</div>
+<div type="textpart" subtype="section" n="78" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arrōstos and arrōstōn differ. For arrōstos is the one who is ill; but arrōstōn is the one who is unable to accomplish things according to his desires, as Aristophanes says.</p>
+</div>
+<div type="textpart" subtype="section" n="79" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arrōstein and nosein differ. For the one who is cachectic in body arrōstei, but the one who is bedridden nosei.</p>
+</div>
+<div type="textpart" subtype="section" n="80" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>arrōdein and orrōdein differ. For that which is through the o signifies to be cautious; for thus they explain the word: orros is said to be the place around the buttocks which some call the bull; whence also this place of the birds is called orropygion, not, as some ignorantly say, orthopygion. It is correctly spoken, being the boundary of the buttock and as it were the oropygion. And those who are cautious about something are accustomed to draw back the private part, and often also the irrational animals are accustomed to pull back their tail when they are cautious. It is therefore reasonable from the following that orrōdein is spoken of being cautious. And Euripides introduces Perseus saying "for the misfortunes of those who have acted badly never hubris," he himself orrōhōn to suffer. And orrōdein is of this sort. But arrōdein is as if by privation, that is, not to be cautious but to despise and to have become bold.</p>
+</div>
+<div type="textpart" subtype="section" n="81" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>asphodelos and asphodelos differ. For the plant is proparoxytone; but the place is oxytone "through an asphodel meadow".</p>
+</div>
+<div type="textpart" subtype="section" n="82" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>asteios and astikos differ. For asteios is the one who is persuasive and graceful or generally acceptable in civic conversation; but astikos is the one spending time in the city.</p>
+</div>
+<div type="textpart" subtype="section" n="83" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>astron and aster differ. For astron is the constellation formed from many stars, such as Orion, the Bear. But aster is the single one.</p>
+</div>
+<div type="textpart" subtype="section" n="84" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>atechnōs (paroxytone) and atechnōs (perispōmenon) differ. For the paroxytone signifies that which is without art and ignorantly; but the perispōmenon is placed instead of simply, and without guile, and absolutely, and generally, directly.</p>
+</div>
+<div type="textpart" subtype="section" n="85" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>atimoutai and atimazetai differ. For someone is atimoutai by the laws with total loss of civic rights, but atimazetai is the one being hubristically treated in some matter.</p>
+</div>
+<div type="textpart" subtype="section" n="86" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>atta psiloumenon and dasynomenon differ. For psiloumenon signifies "someone," but dasynomenon "those who."</p>
+</div>
+<div type="textpart" subtype="section" n="87" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>ateles and ateleston differ. For ateles is that which has not yet been completed, but ateleston that which is impossible to be completed. Therefore those who interchange these speak incorrectly.</p>
+</div>
+<div type="textpart" subtype="section" n="88" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>auchēn and derē differ. For auchēn is called the back part of the neck, but derē the front part where the pharynx is.</p>
+</div>
+<div type="textpart" subtype="section" n="89" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>authis and authi without the s differ. For authis is again or after these things, but authi is in the same place. Therefore Callimachus says badly "authi then I might strip off ⌞, this weight of mine⌟ instead of after these things.</p>
+</div>
+<div type="textpart" subtype="section" n="90" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>autis through the t signifies again, but through the th the latter.</p>
+</div>
+<div type="textpart" subtype="section" n="91" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:1">
+<p>achri without the s is a temporal adverb, but achris with the s instead of precisely. Homer: "achris he cut off," as if "precisely he cut off."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="92" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<head>B</head>
+<p>basileus, koiranos and hegemon differ. For basileus is he who has received authority from his father or from his lineage, but koiranos is he who performs the work of the king for a time, such as Achilles was before the wrath. "Thus he who was koiranos passed through the army." Hegemon is he who leads in military order, as the poet says "and when they were arranged together each with hegemoness."</p>
+</div>
+<div type="textpart" subtype="section" n="93" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>barbaron and barbarikon differ. For barbaron is a name for that which is not Greek, but barbarikon is that of the barbarians.</p>
+</div>
+<div type="textpart" subtype="section" n="94" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>barathros and barathron differ. For barathros is a man worthy of the barathron, but barathron is a certain pit in Athens into which they threw the evildoers, just as the Lacedaemonians threw those being condemned into the keaton.</p>
+</div>
+<div type="textpart" subtype="section" n="95" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>basileia and basileia differ. For with the accent on the penult it is the authority of the king, and with the accent on the antepenult the wife of the king.</p>
+</div>
+<div type="textpart" subtype="section" n="96" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>baris is an Egyptian ship, but it is also called a large house, as by Philip.</p>
+</div>
+<div type="textpart" subtype="section" n="97" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>basanos is both the test and that through blows.</p>
+</div>
+<div type="textpart" subtype="section" n="98" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>baskainein is not only to envy but also to sycophant, as Demosthenes in On the Crown "if anything difficult happens, they baskainein this."</p>
+</div>
+<div type="textpart" subtype="section" n="99" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>beblēathai and outhasthai differ. For beblēsthai is to be wounded from a missile and from opponents, but outhasthai is to be wounded by hand; bebolōathai is to have been struck by a missile ⌞and as it were to have been struck by depression⌟.</p>
+</div>
+<div type="textpart" subtype="section" n="100" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>bioun and zēn differ. For bioun is said of humans only, but zēn of humans and irrational animals, and already perhaps also of plants. For zōē is said to be the use of a soul, but bios a short life.</p>
+</div>
+<div type="textpart" subtype="section" n="101" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>bios and zōē differ. Bios is assigned to rational animals, that is, humans alone, but zōē both to humans and to irrational animals. From this Aristotle defined bios thus: "bios is rational zōē." Therefore he who assigns bios to beasts speaks incorrectly.</p>
+</div>
+<div type="textpart" subtype="section" n="102" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>biōnai is to live, but bioteuein is to provide the things for life. {We shall say humans bioun, but also the irrational animal zēn}</p>
+</div>
+<div type="textpart" subtype="section" n="103" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>blepein and theasthai differ. For blepein is strictly to see something in some way, but theasthai is to see something of those things that occur technically, such as wrestling, pankration, writing.</p>
+</div>
+<div type="textpart" subtype="section" n="104" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>blephara and blepharides differ. For blephara are the closing skins themselves, but blepharides are the hairs upon the blephara.</p>
+</div>
+<div type="textpart" subtype="section" n="105" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>boos and boieios differ. For boos is a foot upon a living being, but boieios is that of a dead one.</p>
+</div>
+<div type="textpart" subtype="section" n="106" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>boulei and boulē differ. For boulei is definitive, such as "boulei to have leisure for me", but boulē is dubitative, such as "if boulē, we shall journey".</p>
+</div>
+<div type="textpart" subtype="section" n="107" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>boethei is the one who is present, epikourei is the one who has come from outside to help, summachei is the one from the same place, hypermachei is the one who uses his strength for the powerless, and amynei is the one who avenges on behalf of the perished.</p>
+</div>
+<div type="textpart" subtype="section" n="108" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>boukolein and exapatan differ. For boukolein is to reason falsely for the most part and always, but exapatan is to deceive concerning one thing.</p>
+</div>
+<div type="textpart" subtype="section" n="109" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>bouleusasthai and bouleusai differ. For bouleusasthai is the same as to consider, but bouleusai is to conceive something and to arrange an evil. Such as to bouleusai a murder or sacrilege.</p>
+</div>
+<div type="textpart" subtype="section" n="110" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>boulesthai is to be said of the rational being alone, but ethelein also of an irrational animal.</p>
+</div>
+<div type="textpart" subtype="section" n="111" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>bryei and blyei differ. For bryei is used of that which sprouts, 32 Va. but blyei is used of that which throws up.</p>
+</div>
+<div type="textpart" subtype="section" n="112" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>brykein and brychein differ. For brykein is through the tau, to saw for those who travel, but brychein is through the chi, as in the brychesthai of the lion.</p>
+</div>
+<div type="textpart" subtype="section" n="113" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:2">
+<p>bomos and hestia and eschara and megaron differ, just as also Ammonius the Lamprieus in the first [work] On Sacrifices: ‘for bomoi are those having approaches, but eschara is that which becomes for domestic use upon the ground; and the many-ritualed are hestiai; and the megaron is a hearth surrounded by buildings, where the mysteries of Demeter are’. In Homer the eschara is called the same thing as hestia, and the bomos also signifies the base ‘and golden statues of the inhabitants upon bomoi’, instead of upon bases; and the hestia signifies also the house ‘and the hestia of blameless Odysseus’, and the homeless man is anestios. In Hesiod also the body-like god is Hestia, whom [he calls] also ‘Demeter and Hera of the golden sandal’. Specifically Neanthe the Cyzicene in the third of the [works] According to Cities says bomoi of gods, but escharas of heroes. In Euripides eschara lies instead of bomos in Pleisthenes ‘apple-slaughter for demons upon escharai’. And Sophocles in Chrysa.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="114" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<head>Γ</head>
+<p>gamēlios and epithalamion differ. For an epithalamion is the poem written upon the bridal chamber of the woman being married; but the gamēlios is not limited by time, for it may be placed even according to the gift given at a wedding.</p>
+</div>
+<div type="textpart" subtype="section" n="115" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>we shall say gegenhēsthai of that which is as if born, but gegonenai of the lifeless thing.</p>
+</div>
+<div type="textpart" subtype="section" n="116" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>genethlia and genesia differ. For genethlia are assigned to the living, and the day on which each was born, this is called a genethlios day. Genesia, however, are for the dead; on the day on which each has passed away, on that day his genesia are celebrated. Therefore, he who says genesia concerning the living speaks incorrectly.</p>
+</div>
+<div type="textpart" subtype="section" n="117" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gerōn and presbytēs and probebehkōs differ, as Alexion makes clear in the epitome of Didymus Symmiktos saying thus: ‘from the best [works] On the birth and growth of man until old age. For a brephos is that which has been born immediately, a paidion that which is being nourished by the nursing woman, a paidarion that which already walks and holds to speech, a paidiskos the one in the following age, and a pais the one able to go through the circular studies. The age following this some call pallēka, some boupaida, some antipaida, and some mellephēbon. And after these is the ephēbos; in Cyrene they call the ephēboi triakataioi, and in Crete apodromoi because they do not yet participate in the common races. And after this a meirakion, then a meirax, then a neaniskos, then a neanias, then an anēr mesos, then a probebehkōs—whom they also call omogeronta—, then a gerōn, then a presbytēs, then eskatogērōs.’</p>
+</div>
+<div type="textpart" subtype="section" n="118" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>geloion and eutrapelon differ. For geloion is that which is to the laughter of the listeners without some hubris, but eutrapelon is that which is spoken gracefully with dignity; it is said because the discourse turns well.</p>
+</div>
+<div type="textpart" subtype="section" n="119" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>geloios and geloios differ. Geloios is the one who is laughed at, but geloios is the one who makes others laugh.</p>
+</div>
+<div type="textpart" subtype="section" n="120" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gēmai differs from gēmasthai, because the man gamei, but the woman gameitai. And Homer has observed the difference between them, saying regarding the act of marrying "having been married to which son; but he whom the father had chosen he married", and Anyteiron, mocking someone on account of femininity, "and in chambers in which that one did not marry but was married", and Aeschylus in Amymone "for to you it is fated to be married, but not to marry".</p>
+</div>
+<div type="textpart" subtype="section" n="121" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gēras is the final age, but gērasis is the progression through it. Therefore, by this, gērān differs from gēráskein.</p>
+</div>
+<div type="textpart" subtype="section" n="122" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gramma differs from stoicheion. For stoicheion is the pronunciation itself and the sound, of which the gramma is the sign, imprint, or shape; as in "the Delta is triangular, but the Omicron is round", only the imprint is called. The whole stoicheion however is like alpha, beta, and the remaining stoicheia. Indeed, the stoicheia are called grammata by misuse; already the ancients used to call the syngrammata grammata; Callimachus says somewhere "nor did I roll away secret letters", that is, the syngrammata, and again "but having read a letter in Plato's work on the soul". And in common usage we say many things knowing these grammata; for not the twenty-four, but the experience of many syngrammata.</p>
+</div>
+<div type="textpart" subtype="section" n="123" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gymnasthēnai differs from gymnasthai. For gymnasthēnai is that which is under another, but gymnasthai is that which is under oneself.</p>
+</div>
+<div type="textpart" subtype="section" n="124" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:3">
+<p>gymnasia is called the exercise of those who have been trained, but askēsis is that of those who speak and of the stage-players.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="125" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<head>Δ</head>
+<p>damalēs and damalis differ. For damalēs is the male calf, but damalis is the female. Moschos, however, is used commonly for both.</p>
+</div>
+<div type="textpart" subtype="section" n="126" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dai: an interrogative connective extended, as in "who dai is the crowd" and "how dai of the other Trojans". The connective dei, however, is contracted.</p>
+</div>
+<div type="textpart" subtype="section" n="127" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>despotes and kyrios differ. For despotes is he of the silver-earners {and} kyrios, but kyrios is also a father of a son and someone of himself.</p>
+</div>
+<div type="textpart" subtype="section" n="128" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>deos and phobos differ. For deos is a long-term apprehension of evil, but phobos is an immediate terror. Because of this, Herodotus in the fourth [book] says: "fear and apprehension hold us".</p>
+</div>
+<div type="textpart" subtype="section" n="129" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>demios and demokoinos differ. For demios is he who executes the condemned, but demokoinos is he who tortures.</p>
+</div>
+<div type="textpart" subtype="section" n="130" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>"Demeter and Damater differ among the Athenians," says Tryphon. "For Demeter," he says, "is used for the goddess, but Damater for admiration."</p>
+</div>
+<div type="textpart" subtype="section" n="131" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dēmos and demos differ. Dēmos, with a grave accent, is the multitude of the city, but demos, with an acute accent, is the fat.</p>
+</div>
+<div type="textpart" subtype="section" n="132" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diskos and solos differ. For diskos is a perforated stone, as Tryphon says in the fifth [book] of On Hellenism, but solos is the bronze hollow-cast object. Homer says "a solos of self-pouring", and in other places "take a diskos", then he brings "the stone hummed"; and Pindar "if ever with stony disks".</p>
+</div>
+<div type="textpart" subtype="section" n="133" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dikastes and diaitētēs differ. For dikastes is the judge chosen according to law, but diaitētēs is he chosen according to agreement for the sake of reconciliation. Menander in Paidion: "if some dikastes or diaitētēs of the gods".</p>
+</div>
+<div type="textpart" subtype="section" n="134" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diephthartai and diephthore differ. For diephthartai is [to be] ruined by another, but diephthore is [to have] ruined another. Aristophanes in Korais: "you ruined our oath". Menander in Adelphoi: "if this [man] has ruined the girl". Homer: "you ruined, O pity, the mind", meaning you ruined your own mind.</p>
+</div>
+<div type="textpart" subtype="section" n="135" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diabōētos and epibōētos differ. For diabōētos is he known for virtue, but epibōētos is he having a wicked reputation. Anacreon in the second [poem]: "and you will make me epibōētos among the neighbors". Some of the poets call this episphaton.</p>
+</div>
+<div type="textpart" subtype="section" n="136" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diabōētos and peribōētos differ. For diabōētos is he who is much-rumored for virtue, but peribōētos [is he] for wickedness. "and the incontinent man makes himself peribōētos to all men; and this is indeed that which is said 'inferior to himself' he has thus surrendered to a thrice-miserable prostitute."</p>
+</div>
+<div type="textpart" subtype="section" n="137" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diploun and diplasion differ. For diploun is according to size, but diplasion according to number, as triplasion and tetraplasion; for example "he has diplasia money". But regarding things that are doubled, diploun, as regarding garments that are folded "the garment is diploun", no longer "diplasion".</p>
+</div>
+<div type="textpart" subtype="section" n="138" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dichotomos and dichotomos differ. For the one divided into two is proparoxytone, but the one dividing into two is paroxytone. And the one is passive, while the other is active.</p>
+</div>
+<div type="textpart" subtype="section" n="139" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diēgēsis and diēgēma differ. For diēgēsis, and poiēsis, is that which has perfection in length; diēgēma, and poiēma, is the shorter.</p>
+</div>
+<div type="textpart" subtype="section" n="140" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>didaxō and didaxomai differ. For "didaxō" is by oneself, but "didaxomai" is by another; as "oikodomēsō" is by oneself, but oikodomēsasthai is by another.</p>
+</div>
+<div type="textpart" subtype="section" n="141" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diphthera and mēlōtē differ. For diphthera is of goats, but mēlōtē of sheep.</p>
+</div>
+<div type="textpart" subtype="section" n="142" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diorthoun and epanorthoun differ. For diorthoun is both regarding spears and regarding obelisks and regarding words, but epanorthoun regarding words alone.</p>
+</div>
+<div type="textpart" subtype="section" n="143" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>diapoliteuesthai and antipoliteuesthai differ. For they say diapoliteuesthai for those from the same city, but antipoliteuesthai for those from different cities opposing one another. Theopompos, however, said that those in one city competing for honor against one another antipoliteuesthai.</p>
+</div>
+<div type="textpart" subtype="section" n="144" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>didaskalos and epistatēs differ. For didaskalos is of words, but epistatēs of works.</p>
+</div>
+<div type="textpart" subtype="section" n="145" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dialegestai is he giving speech and receiving; lalei is he not speaking seriously; legei is also the matter coming forth according to a sequence; phaskei is he who is brief in speech.</p>
+</div>
+<div type="textpart" subtype="section" n="146" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dikē: both the judgment and the punishment and that which is just.</p>
+</div>
+<div type="textpart" subtype="section" n="147" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>doassato and doiassato differ. For doassato signifies that which seemed right, but doiassato that which hesitated.</p>
+</div>
+<div type="textpart" subtype="section" n="148" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>douloi and oiketai differ. For douloi are both those of pleasures and all those appointed under a king, but oiketai [are those] of masters.</p>
+</div>
+<div type="textpart" subtype="section" n="149" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>doksa and kleos differ. For doksa is the praise from the many, but kleos [is] that from the distinguished.</p>
+</div>
+<div type="textpart" subtype="section" n="150" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dynamis and iskhus differ, as Plato says in Protagoras. For it is not the same thing both dynamis and iskhus. For dynamis comes both from knowledge and madness and passion, but iskhus [comes] from nature and the good nourishment of bodies.</p>
+</div>
+<div type="textpart" subtype="section" n="151" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dyspeithēs and apeithēs differ. For dyspeithēs is he who accepts the trustworthy word with difficulty, but apeithēs [is] he who rejects it and is not able to be persuaded.</p>
+</div>
+<div type="textpart" subtype="section" n="152" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dōma and dōmation differ. For we commonly call dōmata the house-buildings, but dōmation the chamber.</p>
+</div>
+<div type="textpart" subtype="section" n="153" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:4">
+<p>dorodokia: both the giving of gifts and the receiving.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="154" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<head>Ε</head>
+<p>engchrisai and enaleipsai differ. For engchrisai they say in the case of a scorpion or some such wasps, but enaleipsai in the case of the eyes.</p>
+</div>
+<div type="textpart" subtype="section" n="155" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>engguai and engguatai differ. For engguai is the one who gives, but engguatai is the one who receives.</p>
+</div>
+<div type="textpart" subtype="section" n="156" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>edidaxe and edidaxato differ. For edidaxe is the instructor, but edidaxato is the father having arranged it. Aristophanes says in Clouds "I have certainly taught you, by Zeus, O you wretch".</p>
+</div>
+<div type="textpart" subtype="section" n="157" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>eikon and protome differ. For eikon is of a human being, but protome of a lion and a horse and others.</p>
+</div>
+<div type="textpart" subtype="section" n="158" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ekklesia and kataklesis differ. For the Athenians called ekklesia the assembly of those according to the city, but kataklesis when they also summoned together those from the fields for the inspection of greater matters.</p>
+</div>
+<div type="textpart" subtype="section" n="159" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ekei and ekeise differ. For ekei denotes that in a place, but ekeise toward a place. Thus we shall say "there I seized him" and "to that place I shall go".</p>
+</div>
+<div type="textpart" subtype="section" n="160" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ekpolemosai and ekpolemesai differ. For ekpolemosai is to enter into war, but ekpolemesai is to eliminate the wars.</p>
+</div>
+<div type="textpart" subtype="section" n="161" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ekgonos and apogonos differ. For ekgonos is the son. For Homer says "if indeed you are the offspring of that man, amazement holds me as I look upon you", and he has maintained this throughout the poetry. Apogonos is the one who is already a son but still from afar. They use them thus when the historians use apogonos instead of son.</p>
+</div>
+<div type="textpart" subtype="section" n="162" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>hekateros and hekastos differ. For hekateros is applied to two, for example "two became necessary, both Arkas and the Samian; each of these was taken by you". But hekastos is applied to many, for example "seven were those who campaigned against Thebes; each of these held one gate".</p>
+</div>
+<div type="textpart" subtype="section" n="163" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ekmartyria differs from martyria in some case, as Menarchus denotes saying in Against Cleomedon "the testimonies of those residing in the city shall be read, and the ekmartyriai of those residing abroad".</p>
+</div>
+<div type="textpart" subtype="section" n="164" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>helkos and oteile differ. For helkos is a chronic affliction alone resulting from iron; it is also sometimes from a tool; and it is said because of the tearing of the flesh. Oteile is the wound from iron by one who is close by.</p>
+</div>
+<div type="textpart" subtype="section" n="165" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>eleatros and edeatros differ. For eleatros is the cook according to the Eleans; tables are culinary. Homer says "and if they were pouring for the Eleans". Edeatros, however, is the taster, according to the edesmata.</p>
+</div>
+<div type="textpart" subtype="section" n="166" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>embades and embatai differ. For embades are the comic shoes, and embatai are the tragic ones.</p>
+</div>
+<div type="textpart" subtype="section" n="167" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>emeio and emoio differ. For emeio is unarticulated, as Homer says "and of my myth with the god". But emoio is articulated; "of my child". And "remember the father of yours, O Achilles, who is mild toward the gods", instead of "of your father".</p>
+</div>
+<div type="textpart" subtype="section" n="168" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>empeiria differs from peira. For peira is knowledge being tested concerning one or two things, but empeiria is the firm apprehension concerning many. Again, techne differs from empeiria; for the one, empeiria, is in the rules, but the grammatical techne is unfailing, as is also episteme.</p>
+</div>
+<div type="textpart" subtype="section" n="169" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>endon and esō differ. For endon signifies that which is in a place, but esō that which is into a place. For the child is endon, but I enter esō. Therefore he errs who says "I enter endon" or "the child is esō". Sophocles confuses the difference; for he says in Trachiniae "women, those who are esō the house and those who are outside", where it is necessary to say "those who are endon". And Euripides in Heracleides "and the old man and the esō old woman of the houses" instead of endon. Eubulus, the poet of middle comedy, in Calathephoroi "so that you may hurry because some old man is esō", where it is necessary to say endon.</p>
+</div>
+<div type="textpart" subtype="section" n="170" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>entauthoi and entautha and enthade differ. For entauthoi denotes the signification of being in a place, but entautha denotes both that which is in a place and that which is into a place; likewise also enthade. Or as for entautha and enthade, they denote both that which is in a place and that which is into a place, and instead of the temporal adverb tote. Regarding entauthoi, "now you would be entauthoi driving away dogs", but regarding entautha, Sophocles in Electra has "to send [him] entautha, where perhaps the light of the sun shall not behold [him]", for he has both the signification of into a place and in a place. Likewise also regarding enthade, Kalypho says "if you would remain here again enthade guarding this house with me". Hektor says "and you are given food enthade". For these denote the signification of being in a place. Those which are into a place are thus: {of the same let the knees be loosened and the friendly heart}; "as soon as the same has howled, Odysseus will come enthyd". From entha, in a place: "where indeed Ajax lies valiant, where indeed Achilles", into a place: "where we sailed down, and some god was guiding", and instead of the temporal adverb tote: "where again Pallas Athena [was] with Diomedes son of Tydeus".</p>
+</div>
+<div type="textpart" subtype="section" n="171" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>enthymema and enthymion differ. For enthymema is the form of a certain speech, but enthymion was placed upon the prostropaios by the Attics; thus Antiphon in the Phoenicians says "having died, this man will become an enthymion to you".</p>
+</div>
+<div type="textpart" subtype="section" n="172" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>endoxos and epidoxos differ. For endoxos is the one who is distinguished, but epidoxos is the one who is expected and hoped for.</p>
+</div>
+<div type="textpart" subtype="section" n="173" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>heneka and charin differ. For heneka denotes the simple cause, for example "heneka Alexander and heneka Helen Menelaus marched"; but charin denotes both the cause and the favor, for example "charin Menelaus Achilles marched", that is, showing favor to Menelaus.</p>
+</div>
+<div type="textpart" subtype="section" n="174" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>ennoein and ennoeisthai differ. For one ennoei when he is not aware, not knowing; but one ennoieitai when he reasons from a distance.</p>
+</div>
+<div type="textpart" subtype="section" n="175" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>exousou and ex outinos differ. For exousou is of time, but exoutou is that which is ex outinos.</p>
+</div>
+<div type="textpart" subtype="section" n="176" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>exanepsioi and {ex}anepsioi differ. For Tryphon says in the second [book] On Attic Accentuation that "exanepsioi as amerimnoi, with the acute accent being withdrawn from the oxytone name anepsioi." Now the anepsioi are the children of the siblings, as we also expect; but the exanepsioi are the children of the anepsioi.</p>
+</div>
+<div type="textpart" subtype="section" n="177" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>eoikota and eikoton differ. For those having the character of belief are eikota, but those that are similar are eoikota.</p>
+</div>
+<div type="textpart" subtype="section" n="178" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epikedion and threnos differ. For an epikedion is that which is at the burial, but a threnos is that which is in [the time of] song; so says Tryphon. Aristokles the Rhodian says the same in [his work] On Poetics; for he says "a threnos is a song of misfortune having a proper name; for it has lamentation together with an enkōmion of the one who has died. Some, therefore, commonly called everything threnoi, while others distinguish between threnos and epikedion: the threnos is sung at the misfortune itself before the burial and after the burial and during the annual time of the burial, being sung by the handmaidens and those with them, while the epikedion is a certain praise of the one who has died with a certain moderate lamentation."</p>
+</div>
+<div type="textpart" subtype="section" n="179" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epistraphes and eustraphes differ. Epistraphes is the one who is commanding and attentive, but eustraphes is the one who is skillful in changes.</p>
+</div>
+<div type="textpart" subtype="section" n="180" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epikouroi and symmachoi differ. For epikouroi are those helping and joining with those who are fighting, but symmachoi are those of the ones fighting. Homer throughout his entire poetry preserved the difference; therefore it is not possible to [find] with him the Greeks being called epikouroi, but the Trojans.</p>
+</div>
+<div type="textpart" subtype="section" n="181" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>episteilai and episkepsai differ. Episteilai is by letters, but episkepsai is by words.</p>
+</div>
+<div type="textpart" subtype="section" n="182" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epangellei and epangelletai differ. Epangellei is that which commands, but epangelletai is that which promises. Now he promises who has agreed to give to the one requesting, but he epangelletai who has agreed to give of his own accord.</p>
+</div>
+<div type="textpart" subtype="section" n="183" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epitimion and epitimon differ. For epitimion is the fine, but epitimon is that which participates in honor. Thus it is not necessary to say "he fined the epitimon," but "he fined the epitimion."</p>
+</div>
+<div type="textpart" subtype="section" n="184" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epikeryxai and epikerykeuasthai differ. For epikeryxai, they said, is to promise to give money to the one who captures and brings alive or kills someone among those who have been condemned; the Athenians epikeryxan that if anyone should bring Diagoras the Melian alive, they would give a talent, but if he brought him dead, half. But epikerykeusasthai, they said, is for the heralds of cities to be sent to one another concerning coexistence and truces.</p>
+</div>
+<div type="textpart" subtype="section" n="185" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epitimos and epitimios differ. For epitimos is the one who is held in honor, but epitimios is the one who is penalized and struck; from which we call the striking epitimesin and "epitimeson him" instead of "I struck him."</p>
+</div>
+<div type="textpart" subtype="section" n="186" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epichairein and syngchairein differ. For epichairein is to laugh along with others at the misfortunes of strangers, but syngchairein is to rejoice in the good fortunes of someone.</p>
+</div>
+<div type="textpart" subtype="section" n="187" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>epidotikos is the one who gives to those in need, but metadotikos is the one who gives to friends.</p>
+</div>
+<div type="textpart" subtype="section" n="188" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>erōtan differs from punthanesthai. For punthanesthai is to hear by hearing in a detailed manner the things being said by someone, without asking him; but erōtan is the desire of someone to obtain a summary decision concerning the underlying matter. Thus Telemachus says to Nestor "ask whence I come and I will tell you", and Achilles says "but go now, Patroclus dear to Zeus, O woolly Nestor, [to see] whom this man leads". That punthanesthai is assigned to simple hearing is evident from Telemachus saying "now when indeed I am great and hearing the ⌞tale⌟ of others I learn and surely my spirit will grow within"; and Odysseus says "I was inquiring whether in Troy also he might be found of Ithaca". According to the philosophers, however, an erōtēsis is a phrase seeking a symbolic answer, such as a new, ambiguous, clear, or unknown thing; for these five decisions are called symbolic. There are indeed times when we do not answer questions thus but otherwise, such as: "is the day tomorrow?" - "tomorrow", and thus: "is the day tomorrow?" — "the day", and thus: "it is the day". A peusis is a word to which there is no way to answer symbolically, such as: "where does Ariston dwell?", for he says "in this place"; and "where did Andromache go?", and she answers that "she went to a great tower of Ilium, where she heard the Trojans were to depart". For it was not permissible here to say symbolically "yes" or "no". In a certain respect, therefore, the philosophers are also carried in agreement with those previously mentioned concerning this difference. Potamon says thus concerning the difference: "erōtēsis differs from peusis ⌞and⌟ anakrisis. For erōtēsis is a short answer, peusis is the report of a long action, and anakrisis is a more detailed explanation".</p>
+</div>
+<div type="textpart" subtype="section" n="189" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>erōs differs from pothos. For erōs is of those present, but pothos is of those absent.</p>
+</div>
+<div type="textpart" subtype="section" n="190" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>To love and to long for differ. For to love is of those in sight, but to long for is of those absent. Homer also distinguishes them: "as I love you now, and a sweet longing carries me away", Zeus says to Hera who is present. But concerning the one who is absent: "but longing for you, O Odysseus, has shaken me, and your noble-mindedness has lifted my honey-sweet spirit". For the poet guards such differences extremely carefully.</p>
+</div>
+<div type="textpart" subtype="section" n="191" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>To ask is to wish to receive a summary answer, yes or no, but to inquire is to request a matter according to its course, for example "how did you fight?".</p>
+</div>
+<div type="textpart" subtype="section" n="192" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Love is an impulse making one affectionate, longing is of the absent, and desire is love that makes scarce the need for the one loved.</p>
+</div>
+<div type="textpart" subtype="section" n="193" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>"will be" (estai) differs from "will become" (genesetai). For "will be" is for things that are also now, but "will become" is for things to be fashioned by coming-into-being, for example "the youth will be an elder, and children will become for the childless". Otherwise, "will be" is for the underlying subject, for example "the boy will be a man", but "will become" is for the indefinite.</p>
+</div>
+<div type="textpart" subtype="section" n="194" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Host and guest differ. For host is the one who receives, but guests are those who are hosted.</p>
+</div>
+<div type="textpart" subtype="section" n="195" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Evening and late differ. For evening is when the sun is setting, but late is slowly and after a certain time. For this reason they also add "late in the day".</p>
+</div>
+<div type="textpart" subtype="section" n="196" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Companion and friend differ. For the friend is also a companion, but the companion is not always a friend. Therefore concerning the wind Homer says "the nearest noble companion". And otherwise: friends are called commonly all those who have the rights of friendship toward one another, but companions are specifically those who also are nearly equal in age and have been for a long time in habit and in cooperation.</p>
+</div>
+<div type="textpart" subtype="section" n="197" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Heterophthalmos and monophthalmos differ. For heterophthalmos is the one who by chance has had the other of the eyes blinded, but monophthalmos is the one having only one eye, such as the Cyclops.</p>
+</div>
+<div type="textpart" subtype="section" n="198" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Other (heteros) and another (allos) differ. Other is applied to two, as Homer "he was lame, and lame in the other foot", but another is for many, as the same Homer "to Zeus we shall bring another".</p>
+</div>
+<div type="textpart" subtype="section" n="199" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Euphys and eumathes differ. For euphys is called by the Athenians the one who is perceptive, but eumathes the one who is quick in learning.</p>
+</div>
+<div type="textpart" subtype="section" n="200" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Heurein and heuresthai differ. For heurein is that which is also in habit, but heuresthai is as it were to be found out. Menander in Dyskolos "I have found a trick for this one too". Diphyloi in Pyrrhus "a gift found for myself from the gods".</p>
+</div>
+<div type="textpart" subtype="section" n="201" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Eumorphos and eueides differ. For eumorphos is the one having the form well, such as one who is fair-faced; for we also say to shape the appearance in some way is to morphazein. Eueides however is the one having the figure well, such as the whole body.</p>
+</div>
+<div type="textpart" subtype="section" n="202" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Euthys and euthy and eutheos differ. For euthys is the rule; euthy is the gymnasium; instead of along the straight line of the gymnasium, euthy is the rule; and eutheos is instead of the temporal adverb. Therefore the one who interchanges them errs, as Menander in Dyskolos "What do you say? Having seen that everyone here has gone away free euthys as quickly". Some indeed of the ancients say that also euthys is placed instead of a temporal. They say therefore according to the word: "some say that the speaking well is upon something eutheos such as, if the noun be feminine, 'the straight road, the straight staff', if masculine, 'euthys the rule', if neither, 'euthy the wood'". The ancients sometimes placed euthy as that on the path of the stretching toward some place: "euthy of the stoa", (Eupolis com. II M. = fr. 304, 2 K.) "euthy of the perfumes". That which is according to times is not said, but euthys, such as "having heard him euthys I shall be free" and "as soon as he saw this, euthys he was upside down".</p>
+</div>
+<div type="textpart" subtype="section" n="203" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Euphrainesthai and hedesthai differ. Plato in Protagoras: "for to be gladdened is while learning something and attaining wisdom by the intellect itself, but to be delighted is while eating something or suffering some other sweet thing by the body itself".</p>
+</div>
+<div type="textpart" subtype="section" n="204" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>Euthys and euthy differ. For the one euthys is a temporal adverb, and the other euthy denotes that which is opposite.</p>
+</div>
+<div type="textpart" subtype="section" n="205" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>euergesia and charis differ. For euergesia is the great charis, but charis is the lesser, as when one gives a tunic or a dog as a charis, but does not euergete.</p>
+</div>
+<div type="textpart" subtype="section" n="206" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>euthy and orthon differ. For the euthy is opposite to the streblos, while the orthon is opposite to the plagios.</p>
+</div>
+<div type="textpart" subtype="section" n="207" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>eu of the kalos differs. For eu signifies the orthos, but kalos the chresimon. Therefore, the eu and kalos having been joined together indicates orthos and chresimos.</p>
+</div>
+<div type="textpart" subtype="section" n="208" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:5">
+<p>echthros differs from polemios and dysmeneus. For echthros is the one who was previously a friend, polemios is the one who dwells nearby with arms, and dysmeneus is the one who maintains the enmity toward the one who was once a friend for a long time and possesses it irreconcilably.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="209" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<head>Z</head>
+<p>zelos and zēlotypia differ. For zēlotypia is the passion itself, that is, to exist in hatred; but zelos is the imitation of something beautiful, as when a child emulates his teacher. "And neighbor emulates neighbor," Hesiod says regarding something beautiful. But the terrible person zēlotypei this one.</p>
+</div>
+<div type="textpart" subtype="section" n="210" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>zēlosai differs from erisai. For to zēloun is to imitate together with desire, but to erizein is to contend together with strife.</p>
+</div>
+<div type="textpart" subtype="section" n="211" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>zelos differs from phthonos. For zelos is the imitation occurring through desire of something appearing beautiful, but phthonos is a kind of evil eye regarding goods that belong to others but not to us.</p>
+</div>
+<div type="textpart" subtype="section" n="212" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>zelos is grief over the goods of others, such as someone desires to acquire for himself.</p>
+</div>
+<div type="textpart" subtype="section" n="213" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>There are three kinds of zelos. For one is happiness, according to which someone says the terrible person is zēloton regarding this; a second, according to which one is said to be a zēlotēs of someone, as Theseus was of Heracles; and a third is that which is similar to phthonos.</p>
+</div>
+<div type="textpart" subtype="section" n="214" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>zygos is used in a masculine sense regarding oxen, but in no particular sense regarding the balance.</p>
+</div>
+<div type="textpart" subtype="section" n="215" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:6">
+<p>zōnē and zōnion differ. For zōnē is that of the man, but zōnion is that of the woman.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="216" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<head>H</head>
+<p>"was awakened" and "stood up" differ. It must be said that "was awakened" is from sleep, but "stood up" is from a bed.</p>
+</div>
+<div type="textpart" subtype="section" n="217" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<p>"character" is the beginning of a disposition, but "manner" is the arrangement of actions according to judgment and conduct.</p>
+</div>
+<div type="textpart" subtype="section" n="218" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<p>"hoped" and "inspired hope" differ. For some hoped themselves, having hopes about something; but others inspired hope in others, having brought them into hope.</p>
+</div>
+<div type="textpart" subtype="section" n="219" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<p>"day" and "dawn" differ. For "day" is the incorporeal station alone, which Hesiod genealogizes from Night: "And from Night again Aether and Day were born". "Dawn" however is both together, which Hesiod again posits as being born from Theia: "Theia again bore the great and bright Sun, the Moon, and Eos, who shines for all earthly beings", and regarding the corporeal form "but indeed golden-throned Eos snatched".</p>
+</div>
+<div type="textpart" subtype="section" n="220" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<p>"may you be" and "you were" and "he said" differ. For "you were" denotes time that has passed, while "may you be" denotes that which is to come. Homer: "Deiphobus was to me in the past most dear you were"; and regarding "may you be", Menander in Pseudo-Heracles: "not for wine nor a grain, girl, say, but let the rest be that you may be blameless until the sixth of ten Boedromion you will certainly be". And in general it is always spoken of thus regarding the future and according to our custom, such as "if you may think; if you may speak; so that you may speak; if you may be good". Thus the one saying to someone "you said once rich" will be ignorant of the difference, needing to say "you were". But "he said" is placed by Homer instead of "he said": "he said and with the dark-blue ones". The verbs differ in this way, that the one is placed only in the third person, while "he said" is in the three, as "I said", "you said", "he said".</p>
+</div>
+<div type="textpart" subtype="section" n="221" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:7">
+<p>"quietness" sometimes signifies silence, and sometimes moderation, when we say "we spent much quietness".</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="222" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<head>Θ</head>
+<p>Thalamias as good things and thalamas as large things differs, says Tryphon, among the Athenians, in the second [book] On Attic Accentuation. For if we accent it with the acute, it will denote the sanctuary of the Dioscuri; but if we accent it with the grave, it announces the descents.</p>
+</div>
+<div type="textpart" subtype="section" n="223" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thaumazo when constructed with the genitive signifies to recognize and to accuse, as in "I marvel at those having this opinion"; but with the accusative it signifies to praise, as in "I marvel at those thinking thus".</p>
+</div>
+<div type="textpart" subtype="section" n="224" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>To thaumazein is to be at a loss because of something being the cause of some irrationality, but to teratousthai is to marvel at some teras; for a teras is something signifying that which is contrary to nature.</p>
+</div>
+<div type="textpart" subtype="section" n="225" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>theemachia and theomachia differ. For theemachia is the fight against god, but theomachia is the fight of the gods themselves against one another.</p>
+</div>
+<div type="textpart" subtype="section" n="226" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>theoros and theatēs differ. For a theoros is one sent to the gods, but a theatēs is one who contests and [visits] theaters. Euripides in Ion "whether as a theatēs or for the sake of oracles", that is to say, as a theoros; and Aeschylus "you cry out being a theoros of such a matter". Therefore those who say "I must theorein the contest" err, needing to say "theasasthai". Lysimachides distinguishes this carefully in the [work] addressed to Kekilios On the Orators among the Athenians, and makes many citations. And the act of theasasthai is, as is presented, according to the thean; but the act of theorein, he says, is nothing other than to observe the gods, and this is the act of caring. Therefore they named all those sent for the sake of spectacles, together with sacrifices and piety, theoroi; and the theorikon given to the Athenians is not for the sake of the theas, as Kekilios supposed, but because of the fact that in the festivals they should be pious toward the gods and offer [sacrifices] and rejoice.</p>
+</div>
+<div type="textpart" subtype="section" n="227" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>therapontes and oiketai differ. For therapontes are the subordinate friends, by whom those who are appropriate are served; but oiketai are of masters.</p>
+</div>
+<div type="textpart" subtype="section" n="228" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thesthai and hypothesthai differ. For thesthai is to take a mortgage, but hypotheathai is to give a mortgage.</p>
+</div>
+<div type="textpart" subtype="section" n="229" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>If someone says thelein and boulesthai, he will denote that he desires something both voluntarily and reasonably.</p>
+</div>
+<div type="textpart" subtype="section" n="230" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>therizein [means] both to spend the time of summer, as is the case with cheimazein, and to gather the Demetrian fruits.</p>
+</div>
+<div type="textpart" subtype="section" n="231" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>Thebaioi and Thebageneis differ, as Didymus says in the first Hypomnema of the Pindaric paeans: "and from this one the Thebageneis send the golden tripod first to Ismenion." What is the difference between Thebageneis and Thebaioi, Ephorus says in the second: "these indeed were arrayed into Boeotia. But those who dwelt separately near the Athenians as neighbors were called Thebaioi for many years later, who were mixed from many places, but inhabited the land under the Cithaeron mountains and the remote part of Euboea; and they were called Thebageneis, because they had come to the other Boeotians through the Thebaioi."</p>
+</div>
+<div type="textpart" subtype="section" n="232" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thes, latris, amphipolos and atmenos differ. For a thes is one who serves for wages: "both thetes and dmōes." A latris is one captured in a military situation and brought into slavery. An amphipolos is a common name of the masculine and feminine for a slave. An atmenos is not only the slave, but also the subordinate free man.</p>
+</div>
+<div type="textpart" subtype="section" n="233" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thrasos and tharsos differ. For thrasos is an irrational impulse, but tharsos is a rational impulse.</p>
+</div>
+<div type="textpart" subtype="section" n="234" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thyra and thyraia differ. For thyra is that which is made from the beginning: Menander in Parakatatheke "open the door." Thyraia is the size intended for the cutting out of a door.</p>
+</div>
+<div type="textpart" subtype="section" n="235" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thyesthai and sphatteisthai differ. For thyesthai is for the honor of a god; and we say that the act of divining through entrails is to be sacrificed {for honor}. Sphatteisthai is to be killed for whatever reason. And the one is assigned to the irrational, while the other also to a human being.</p>
+</div>
+<div type="textpart" subtype="section" n="236" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thyousi and thyontai differ. For those who slaughter the sacrificial animals thyousi, but those who are divined through the entrails thyontai.</p>
+</div>
+<div type="textpart" subtype="section" n="237" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thyra and thyrai differ. For thyra is the covering made from planks, but thyrai is the opening itself and the frames of the door.</p>
+</div>
+<div type="textpart" subtype="section" n="238" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:8">
+<p>thymos is a temporary anger, but orge is long-term grudge.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="239" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<head>Ι</head>
+<p>hiereusai and kathiereusai are said concerning priests who are sacrificed; but hierousai and kathierousai concerning things that are dedicated.</p>
+</div>
+<div type="textpart" subtype="section" n="240" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>hiereion and chrēstērion differ. For hiereion is commonly the place where slaughtering is done for every sacrifice, but chrēstērion is the sanctuary which they use when consulting an oracle. Herodotus, as even now, when they sacrifice for oracles in the sanctuary.</p>
+</div>
+<div type="textpart" subtype="section" n="241" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>hiera are both the enclosures of the temples and the slaughtered animals and the bones of humans, as Hyperides in the Against Archistratus, and the cult images, as Theopompus in the twenty-sixth.</p>
+</div>
+<div type="textpart" subtype="section" n="242" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>hikesthai and aphikesthai differ, as Heracleides says. For hikesthai is to arrive, but aphikesthai is to return. Homer states the difference: "nor again did he return to his fatherland earth" and "and he arrived at Marathon and wide-wayed Athens".</p>
+</div>
+<div type="textpart" subtype="section" n="243" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>Ioudaioi and Idoumaioi differ, as Ptolemy says in the first On Herod the King. For the Ioudaioi are those who are natural from the beginning; but the Idoumaioi were not originally "Idoumaioi" but Phoenicians and Syrians, and having been captured by them and forced to be circumcised and to merge into the nation and to consider the same laws as valid, they were called Idoumaioi.</p>
+</div>
+<div type="textpart" subtype="section" n="244" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>ipes and thripes and kies and ikes differ. For ipes are called the small animals that gnaw horns; Homer "lest ipes should gnaw the horn". Thripes are those that eat wood; and thripēdesta are the woods gnawed by thripes which they also used instead of seals, because they were difficult to counterfeit. Kies are the small animals in the wheats and in the barleys. Ikes are those that eat the eyes of the vines; Alkman "and the variegated ika, the destroyer of the eyes of the vines".</p>
+</div>
+<div type="textpart" subtype="section" n="245" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>hippeus and hippotēs differ. For hippeus is the one who makes use of the horse, but hippotēs is the one who is mounted.</p>
+</div>
+<div type="textpart" subtype="section" n="246" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>iaoi and koinoi differ. Plato in Protagoras: "for it is necessary for those attending these discussions to be common listeners to both the interlocutors, but not equal. For it is not the same thing; for it is necessary to hear both "commonly", but not to "distribute" equally to each, but rather more to the wiser and less to the more ignorant".</p>
+</div>
+<div type="textpart" subtype="section" n="247" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>isotelēs and metoikos differ. For isotelēs is the resident alien who has been honored in the same rank as the citizens, and does not pay the metoikion, but possesses all the same things as the citizens except for ruling. Metoikos, however, is the one who has settled in another city from his own, possessing more than the foreigner, but less than the citizen. The metoikos paid ten drachmae per year, and in the procession of the Athenians he carried a bowl containing wax tapers. From this also they called the metoikoi skaphephoroi. Often they also campaigned with the Athenians.</p>
+</div>
+<div type="textpart" subtype="section" n="248" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>isthmos and porthmos differ. For isthmos is a passage of narrow land, enclosed by the sea on both sides, while porthmos is a narrow passage of the sea, enclosed by land on both sides.</p>
+</div>
+<div type="textpart" subtype="section" n="249" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>iathi and ginou differ. For isthi is arranged in place of ginōske: "she herself thinks, iathi" instead of ginōske. And the plural is isthe instead of ginōskete. And Menander in Hero: "be well, and I shall concede this". Yet they also arrange iathi in place of ginou: Sophocles in Palamedes: "be of good report, departing alone", instead of ginou.</p>
+</div>
+<div type="textpart" subtype="section" n="250" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>historiographos differs from syggrapheus. For historiographos is the one who writes about things that happened before him, such as Herodotus, while syggrapheus is the one who writes about things concerning himself, such as Thucydides.</p>
+</div>
+<div type="textpart" subtype="section" n="251" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>iatodoke and histopedē differ. For histodoke is that upon which the mast leans. Homer: "they brought the mast to the iatodoke". Histopedē, however, is the hollow place in the middle of the ship, which some call lēnida, into which the mast is placed: "but they bound me with a bond in painful toil, so that I might remain fixed there, upright in the iatopedē".</p>
+</div>
+<div type="textpart" subtype="section" n="252" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:9">
+<p>Italoi and Italioi differ. For Italoi are those who inhabited the land from the beginning, while Italioi are as many of the Greeks as settled there after this. The same applies to the Sikeloi and Sikelioi.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="253" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<head>K</head>
+<p>katoikisis and katoikesis differ, as Apollonides of Nicomedia says in the third [book] On Fabricated Histories. For katoikisis is the establishment occurring by others; katoikesis is when certain people themselves inhabit a place, having seized some city. For example, the Athenians inhabited (katōkēsan) near the acropolis, but they established (katōkisan) the Ionians. And there is, on the one hand, katoikesis alongside inhabiting (to katoikein), and on the other hand, katoikisis alongside establishing (to katoikizein).</p>
+</div>
+<div type="textpart" subtype="section" n="254" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>katabolē and eisbolē differ. For katabolē is the founding and depositing of silver being brought in, while eisbolē is the circuit of the fever.</p>
+</div>
+<div type="textpart" subtype="section" n="255" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>katamma and katagma differ. Katamma is that which is broken and crushed extensively, while katagma is the short pulling apart of wool.</p>
+</div>
+<div type="textpart" subtype="section" n="256" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>katachymata and katachysmata differ. For katachymata, without the sigma, are the waters pouring down upon a basin and the like. Katachysmata, with the sigma, are the chamber pots and the other vessels of the young slaves which they pour out. Aristophanes: "will you not then receive the katachysmata?"; and Demosthenes: "but he himself did not hesitate to marry the mistress who then poured out his katachysmata, when he was bought".</p>
+</div>
+<div type="textpart" subtype="section" n="257" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kados and kadiskos differ. For kados is called that with which they draw water from the well, while kadiskos is a certain vessel into which the jurors cast the ballots.</p>
+</div>
+<div type="textpart" subtype="section" n="258" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>katharsia and katharmata differ. For katharsia are called the sacred things and the others with which they purify, while katharmata are the things cast away after having been purified.</p>
+</div>
+<div type="textpart" subtype="section" n="259" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kantharizein and tonthorizein differ. For the Athenians say kantharizein to mean trembling, and tonthorizein to mean whispering and grumbling.</p>
+</div>
+<div type="textpart" subtype="section" n="260" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kairos and chronos differ. For kairos is a part of time, for example a system of measured days, while chronos is the extent and collection of many kairoi. Furthermore, kairos denotes a quality of time, for example when there was war, while chronos denotes quantity, for example ten years ago or after ten years.</p>
+</div>
+<div type="textpart" subtype="section" n="261" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kallaia and kallē differ. For kallaia are the beards of the roosters, while kallē are the flowers of the legumes.</p>
+</div>
+<div type="textpart" subtype="section" n="262" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kathesō and kathison differ. For we shall say kathesō to someone commanding him concerning himself, but kathison concerning another: "kathison him."</p>
+</div>
+<div type="textpart" subtype="section" n="263" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kakos differs from poneros just as akakos from agathos. For kakos is the knavish person, while poneros is the one active in evil.</p>
+</div>
+<div type="textpart" subtype="section" n="264" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kakoētheia is a judged wickedness, while kakotropia is a varied and manifold knavery.</p>
+</div>
+<div type="textpart" subtype="section" n="265" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kelēs and epaktrokelēs differ. For kelēs is a certain small vessel, while epaktrokelēs is a criminal and pirate vessel between an epaktris and a kelēs. Aeschines in Against Timarchus: "but the pleasures preceding the body and the fact that nothing is sufficient; these things the pirate-raids fulfill, these things he puts into the epaktrokelētēs." Epaktēres, however, are called hunters.</p>
+</div>
+<div type="textpart" subtype="section" n="266" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kelyphos, kelyphanon, and elytron differ. For kelyphos is said of shell-skinned things such as shells, kelyphanon of pods and legumes, and elytron is the moist covering.</p>
+</div>
+<div type="textpart" subtype="section" n="267" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kedros is feminine as the tree, but indifferent as the fruit: "but burn the kedroi."</p>
+</div>
+<div type="textpart" subtype="section" n="268" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kēryxai, apokēryxai, and epikēryxai differ. For they use kēryxai and apokēryxai for something being given over by a herald. Menander "he apokēryxen her having brought her," meaning he sold her by herald. Epikēryxai is the promising of money to the one who catches and brings back and kills someone among those condemned.</p>
+</div>
+<div type="textpart" subtype="section" n="269" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kibōtos and kistē differ. For kibōtos is the wooden one, which is why it is also called antipēx, while kistē is the woven one.</p>
+</div>
+<div type="textpart" subtype="section" n="270" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kinēsis differs from periphora. For kinēsis is strictly the transition from place to place, while periphora is the turning around the same place.</p>
+</div>
+<div type="textpart" subtype="section" n="271" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kitharin and kitharan differ, Aristoxenus says in On the Instrument. For kitharin is the lyre and those using it are kitharistas, whom we call lyrodous, while kitharan is that which the kitharōdos uses. Aeschines in Against Timarchus distinguishes and says thus: "around him he had kitharistas and kitharōdoi." A kitharistēs is the one only plucking, while a kitharōdos is the one also singing.</p>
+</div>
+<div type="textpart" subtype="section" n="272" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>klēsis and prosklesis differ. For klēsis is that which occurs for any of the courts, while prosklesis is that for the Areopagus.</p>
+</div>
+<div type="textpart" subtype="section" n="273" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>klēma differs from klima. For klēma is a type of vine, while klima is a certain part of the world.</p>
+</div>
+<div type="textpart" subtype="section" n="274" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>klysai is said of a cup or vessel, nypsai of a face or foot, and plynai of a garment.</p>
+</div>
+<div type="textpart" subtype="section" n="275" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kordax and kardax differ. For kordax is a type of dance, while kardax was called a soldier, and the word is barbarian. The tragic dance is called emmeleia, the satyric is sikinis, and the comic is kordax.</p>
+</div>
+<div type="textpart" subtype="section" n="276" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>komidē with a circumflex and komidē with an acute differ. For komidē with a circumflex is an adverb and signifies completely, while komidē with an acute ⌞is a noun and signifies care⌟, as in "not without komidē." And the taking of something is also called komidē, from the act of carrying away and receiving.</p>
+</div>
+<div type="textpart" subtype="section" n="277" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>koptei and psophei differ. For the one outside koptei the door, while the one exiting from within psophei.</p>
+</div>
+<div type="textpart" subtype="section" n="278" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>koman and kourieran differ. For koman is 84Va. to pride oneself on something that has been well done and to maintain hair, while kourieran is to be accustomed to cutting and to keep hair short.</p>
+</div>
+<div type="textpart" subtype="section" n="279" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>korydos and Korydalos differ. For korydos is the bird, it is said of a sanctuary of the Earth; Korydalos however is a deme of the Athenians in the sanctuary of Soteira Kore.</p>
+</div>
+<div type="textpart" subtype="section" n="280" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>konis with an acute and konis with a grave differ. For the finest part of the earth is acute, while that which occurs on the head is grave.</p>
+</div>
+<div type="textpart" subtype="section" n="281" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kosmos differs from oikoumenē. The one contains the oikoumenē and stars, while the other contains only the visible earth.</p>
+</div>
+<div type="textpart" subtype="section" n="282" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>ktēmata and epiktēmata differ. For ktēmata are the things in one's own home, while epiktēmata are those in another's.</p>
+</div>
+<div type="textpart" subtype="section" n="283" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>ktēsis is the whole estate, while ktēma is a single thing.</p>
+</div>
+<div type="textpart" subtype="section" n="284" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kraipalē differs from methē. For kraipalē is the drunkenness of yesterday, while methē is the intoxication occurring on the same day.</p>
+</div>
+<div type="textpart" subtype="section" n="285" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kyptein and kyptazein differ. For kyptein is to bend the body, while kyptazein is to be crouched. Aristophanes in Clouds: "move away, why are you kyptazein having stayed around the door?"</p>
+</div>
+<div type="textpart" subtype="section" n="286" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kybeuein and pesseuein differ. For kybeuein is to play by means of astragaloi dice, while pesseuein is by means of pessa dice.</p>
+</div>
+<div type="textpart" subtype="section" n="287" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>krinein differs from diakrinein. For krinein is to test in the strict sense, while diakrinein is to separate and divide one thing from another.</p>
+</div>
+<div type="textpart" subtype="section" n="288" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kyein and tiktein differ. For kyein is to be pregnant, while tiktein is to be released from being pregnant. Euripides in Antiope said, "pregnant I give birth, when I was brought back again."</p>
+</div>
+<div type="textpart" subtype="section" n="289" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kyrios and despotes differ. For the kyrios is the husband in the case of the wife and the father in the case of the sons, while despotes is some others who are owners of silver.</p>
+</div>
+<div type="textpart" subtype="section" n="290" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>kophos and eneos was said to be the same by the ancients, the one not speaking. Homer "by a kophos wave," that which does not produce sound. And the Pythia (Parke-Wormell, The Delphic Oracle, II no. 52) arranged in parallel "and I understand the kophos and I hear the one not speaking." Now however kophos is the one whose hearing has been damaged.</p>
+</div>
+<div type="textpart" subtype="section" n="291" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:10">
+<p>komoidos and tragoidos is called the chorus-dancer and actor, while komoidopoios and tragoidopoios are the poets. Sometimes however they confuse the difference.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="292" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<head>Λ</head>
+<p>lachein and klerosasthai differ. One lachenai, for whom the lot may fall; Homer "now by lot it has been fallen, as far as one may lachenai". But all those who enter into the lot klerountai. And to lachein is to happen upon the preferred one from among those being allotted, while to klerosasthai is to make use of the lot.</p>
+</div>
+<div type="textpart" subtype="section" n="293" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lalein and legein and dialegesthai differ. For to lalein is to bring forth disorderly the words that fall in, to legein is to utter the discourse in an ordered manner, and to dialegesthai is to exchange and to give back word for word toward the person with whom one converses; Plato in Sophist. The other philosophers divide it thus: those who bring forth discourse disorderly lalein, while those who speak with care both dialegesthai and legein; but they say there is a difference between these two, and they say that to lead a discourse through is legein, while to dialegesthai is to make the exchanged words according to question and answer.</p>
+</div>
+<div type="textpart" subtype="section" n="294" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>labein and dexasthai differ. For to labein is to take up something lying there, while to dexasthai is that which is given from the hand.</p>
+</div>
+<div type="textpart" subtype="section" n="295" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lepas and lepas differ. For lepas is a fragment of a mountain in a deep tone, while lepas is some small pebble occurring in the rocks in an acute tone.</p>
+</div>
+<div type="textpart" subtype="section" n="296" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lembos and lemphos differ. For lembos is a kind of small boat, while lemphoi among the Athenians were said to be those who are coryza-like and mucus-like. Menander in Hypobolimaioi "an old man, unmixed, wretched lemphos".</p>
+</div>
+<div type="textpart" subtype="section" n="297" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lechos and eune differ. For lechos is the couch, while eune is the bedding spread upon it. Thus Penelope says "where those who were set out threw a thick lechos, bedding, blankets and cloaks".</p>
+</div>
+<div type="textpart" subtype="section" n="298" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>leian and lian differ. For leia, through a diphthong, signifies the driving away of quadrupeds; "from the plain we drove them away". But the adverb written through the i denotes an extension, whether it be stretched out or contracted; as with Anacreon "and indeed you liazis the lian".</p>
+</div>
+<div type="textpart" subtype="section" n="299" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lema and lemma differ. For lema, through one m, is the state of the soul, while lemma, through two mm, is that which is taken.</p>
+</div>
+<div type="textpart" subtype="section" n="300" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>to perform a liturgy through the eta and to perform a liturgy through the iota differ, says Didymus in the Commentary on the second book of the Iliad. For the former, to perform a liturgy through the eta, is to serve the people, for they say the public service is a leton; "they were fleeing from the public service". But the latter, to perform a liturgy through the iota, is to speak evil things.</p>
+</div>
+<div type="textpart" subtype="section" n="301" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>libanos and libanotos differ. For libanos commonly signifies both the tree and that which is burned as incense, while libanotos signifies only that which is burned as incense.</p>
+</div>
+<div type="textpart" subtype="section" n="302" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>logographos and logopoios differ. For a logographos is one who writes legal speeches, while a logopoios is one who composes certain speeches and stories.</p>
+</div>
+<div type="textpart" subtype="section" n="303" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>logos and poiesis differ. For logos is the arrangement of meter in two parts, while poiesis is the composition adorned by meter.</p>
+</div>
+<div type="textpart" subtype="section" n="304" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>they say that a lychnouchos and a lamptēr is the ⌞now phanos⌟, and phanon is the torch, and some of the comic poets through the phi, and others of the tragic poets through the pi, of the whole. And they called the lychnia a lychneion.</p>
+</div>
+<div type="textpart" subtype="section" n="305" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:11">
+<p>lychnion and lychnouchos differ. For lychnion is the lamp as Antiphanes says in the Daughters of Aphrodite, while lychnouchos is the torch-bearer. Menander in the Nomothetai "one a torch-bearer, another a lekythos".</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="306" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<head>Μ</head>
+<p>machaira and machiris differ. For the Attics say to us machaira in the same way, but they call those of the barbers machirides.</p>
+</div>
+<div type="textpart" subtype="section" n="307" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>macrologos and polylogos differ. For a macrologos is one who says many things about few things, but a polylogos is one who says many things about many things.</p>
+</div>
+<div type="textpart" subtype="section" n="308" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>masthos differs from mazos. For masthos is the female one, strictly speaking, as if it were filled with milk. Mazos is the male one, as also the poet says "he brought a sinew near to the breast, and iron to the bow".</p>
+</div>
+<div type="textpart" subtype="section" n="309" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>martys differs from elenchos. For a martys is taken for the good, but an elenchos for the bad.</p>
+</div>
+<div type="textpart" subtype="section" n="310" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>machē differs from polemos. For machē is the activity in wars, but polemos is the time and the preparation for the battle.</p>
+</div>
+<div type="textpart" subtype="section" n="311" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>martyria differs from ekmartyria. For martyria is that of those residing in the city, but ekmartyria is that of those residing abroad, as Deinarchus clarifies in the Against Cleomenes, saying "many and good things, O men of the jury, may happen to you and to the one who made the law | that those residing abroad should provide ekmartyrias".</p>
+</div>
+<div type="textpart" subtype="section" n="312" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>magos is both the pharmacist, as Aeschines in the Against Ktesiphon, and the ritualist concerning the gods, as Herodotus.</p>
+</div>
+<div type="textpart" subtype="section" n="313" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mania is a displacement of reason, lyssa is an intensified mania, and oistros is a manic desire.</p>
+</div>
+<div type="textpart" subtype="section" n="314" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mantikē is the art, but manteia is the oracle.</p>
+</div>
+<div type="textpart" subtype="section" n="315" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>metoikos differs from isotelēs. For a metoikos is one who pays a tax, but an isotelēs is one who does not pay anything or hold office.</p>
+</div>
+<div type="textpart" subtype="section" n="316" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>metaballesthai and metamorphousthai and alloiousthai and heteroiousthai differ. For metaballesthai is a common passion; for there are indeed metabolai of times and of actions and of desires. Thus Euripides in the Oreiad, presenting the power of the word, says "a change of all things is sweet". Metamorphousthai is a change of character and a reshaping of the body into another character. Alloiōsis is not only a change of form of characters, as in "you appeared to me changed, stranger, either young or previously", but also the making of a different previous conception. Heteroiōsis is when one changes from one body into another, such as Niobe into a stone.</p>
+</div>
+<div type="textpart" subtype="section" n="317" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>meirax and meirakion and meirakiskos differ. For meirakion and meirakiskos are the male, but meirax is the female.</p>
+</div>
+<div type="textpart" subtype="section" n="318" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>metreisthai and histasthai differ. For the ancients said that metreisthai is to take by measure some such amount of pyron in a loan, so that it may be repaid. Hesiod says "to measure well", "and to repay well", not silver or gold, for coins did not yet exist. Histasthai is as Homer says "I fear lest the Achaeans will not stand the cost of the earth-digging", meaning that they will not satisfy the deficiency that occurred to them in the fighting and will not stand against it as if it were a loan owed. And they said chrasthai in reference to a garment or a vessel.</p>
+</div>
+<div type="textpart" subtype="section" n="319" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>metabole and alloiōsis differ. For metabole is the change from the bad toward the better, and alloiōsis is the change from the beautiful toward the worse.</p>
+</div>
+<div type="textpart" subtype="section" n="320" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mempsasthai, enkalein and pseg ein differ. Mempsis is an accusation of one who is negligent [...], but psogos is of one who is shameful.</p>
+</div>
+<div type="textpart" subtype="section" n="321" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>minyrizein and minyresthai differ. For minyrizein is to complain quietly, but minyresthai is to lament; they say that kinyresiai is the same thing.</p>
+</div>
+<div type="textpart" subtype="section" n="322" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mishete and misēte differ according to the Athenians, as Tryphon says in the second [work] On Attic Prosody. For if we use an acute tone, it signifies the worthiness of hatred, just as we also speak in the habit; but if we use a grave tone, it carries it toward coexistence. They say that the difference of the things signified is preserved also by the Dorians and by the Ionians.</p>
+</div>
+<div type="textpart" subtype="section" n="323" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>misthos and misthōma differ. Misthos is the just wage, but misthōma is the most shameful.</p>
+</div>
+<div type="textpart" subtype="section" n="324" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mnēmē and mneia differ. For if something is mnēmē, this is not always also mneia; but if something is mneia, this is immediately also mnēmē. Mnēmē is a general impression of the soul, but mneia is a discourse spoken according to renewal; for the one who is remembering is not always also having remembered, but the one who has remembered always also remembers. And otherwise, mnēmē is that which is always accompanying the memory, but mneia is a reminder of something that has previously happened, so that he who uses these interchangeably will err.</p>
+</div>
+<div type="textpart" subtype="section" n="325" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mnēmeia and mnēmata differ. For they said that mnēmeia are the memorials, but mnēmata are the tombs. {mnēmē happens to a dead person, but mneia to a living person.}</p>
+</div>
+<div type="textpart" subtype="section" n="326" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mochthēros, mochthēros and ponēros differ. For mochthēros is the one who is sharp in his character as being ponēros; but they say simply that the bad and mochthēra things are ponēra, as Thucydides: "ponēra are the affairs of the Athenians", instead of phaula. Mochthēros however is the one who is over-toiling, as also ponēros.</p>
+</div>
+<div type="textpart" subtype="section" n="327" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>myrioi with respect to number, but myrioi are the many.</p>
+</div>
+<div type="textpart" subtype="section" n="328" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:12">
+<p>mythos and historia differ. For historia contains things that have happened as facts, but mythos contains things that are fashioned and false. Therefore the one saying "well has been made the historia concerning the Cyclops" or anything else of this sort does not speak very correctly; for it is more fitting to say "well has been made the mythos concerning the Cyclops".</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="329" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<head>Ν</head>
+<p>naos and sekos differ. For the naos is of gods, but the sekos is of heroes.</p>
+</div>
+<div type="textpart" subtype="section" n="330" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>naukleiroi and naukraroi differ. For naukleiroi are those who have acquired ships, but naukraroi are those who have collected public estates. And naukraria are the places in which the estates were deposited. Similarly, those who leased the neighborhoods were also called naukleiroi.</p>
+</div>
+<div type="textpart" subtype="section" n="331" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nauagia and nauagion differ. Nauagia is the destruction of the ship itself, but nauagion is that which has been cast out from it.</p>
+</div>
+<div type="textpart" subtype="section" n="332" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nearon differs in the sense of nealous and prosphatou. For nearon is the water brought recently; for the word implies drawing water. Prosphaton is the meat; for it comes from phasai, which is to kill; whence also phasganon. Neales is that which has been caught recently, such as a fish; but it can also be that which has been cast into the sea recently.</p>
+</div>
+<div type="textpart" subtype="section" n="333" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>Nereides differs from the daughters of Nereus. Didymos says similarly in a commentary of Bacchylides and Pindar; for he says according to the word "there are therefore those who say that the Nereides differ from the daughters of Nereus, and that the former are considered his genuine daughters from Doris, while the latter are called Nereides more commonly from others; and that the genuine ones are fewer in number, but the others more." He says that Mnaseon in the On Europa says this in such a manner. Then he sets forth at length the word and brings it forward plausibly, that the daughters of Nereus from Doris alone are said to be more genuine than the others, while those mixed with him are only Nereides.</p>
+</div>
+<div type="textpart" subtype="section" n="334" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nees differ from ploia. Didymos says thus in the eleventh of the rhetorical commentaries: that the nees differ from the ploia. For the former are round, while the latter are oared and military. Aristotle however records in the Justifications of the Wars thus: "Alexander the Molottos about the same time, the Tarentines having sent him for the war against the barbarians, sailed out with fifteen naus, and with frequent horse-carrying and military ploia."</p>
+</div>
+<div type="textpart" subtype="section" n="335" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nous is a hidden calculation, but phrenes are the good intellects.</p>
+</div>
+<div type="textpart" subtype="section" n="336" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nun and nyni differ, Heracleides says in some respects in the first On General Prosody. For the nun as a temporal adverb is arranged over the three times, present, past and future, such as that there is a contest now, or there will be now; but nyni is for the present alone.</p>
+</div>
+<div type="textpart" subtype="section" n="337" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:13">
+<p>nothesteros is the dullard, but nōchelesteros is the weaker.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="338" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:14">
+<head>Ξ</head>
+<p>xoanon, bretas, agalma differ. For xoanon is that which has been carved from stone or ivory, whereas bretas is that which is like a mortal, either made of bronze or from the imported material, and agalma is that which is constructed from porous stone or from some other stone.</p>
+</div>
+<div type="textpart" subtype="section" n="339" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:14">
+<p>xenizein {indeed} is not only to receive a guest, but also to converse as a stranger, as Demosthenes in the [speech] To the Boeotians.</p>
+</div>
+<div type="textpart" subtype="section" n="340" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:14">
+<p>xuaton is both the javelin as is with Hesiod in the first [work], and the building as is with Xenophon in the Oeconomicus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="341" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<head>Ο</head>
+<p>obelos differs from obolos. For obelos is that with which meats intended to be roasted are pierced, whereas obolos is a part of a drachma.</p>
+</div>
+<div type="textpart" subtype="section" n="342" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>hode differs from hodi. For hode is both referentially and demonstratively, whereas hodi is demonstratively only by extension.</p>
+</div>
+<div type="textpart" subtype="section" n="343" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>they say that oikeas and oikeious differ. For oikeious are also those belonging by marriage, whereas oikeas are all those who happen to be in the same house, whether they be servants or free. Thus Hector says: "let us see the oikeas, the dear wife and the infant son"; and "wailing from sleep she awakens the dear oikeas." And in the Odyssey "he cared for the oikeon whom divine Odysseus acquired."</p>
+</div>
+<div type="textpart" subtype="section" n="344" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oikizetai differs from synoikizetai. For a city is oikizetai by the first gathering and establishment of the synoiketoron, whereas it is synoikizetai when it is brought together from many cities into one city in order to possess greater power. It is dioikizetai, however, when it is divided into many by enemies from one city that is strong in size, so that it may become weak, as the Lacedaemonians dioikisan the Great City in Arcadia.</p>
+</div>
+<div type="textpart" subtype="section" n="345" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oikotrips differs from oiketes. For oikotrips is the one nourished in the house whom we call threpton, whereas oiketes is also the slave who is purchased. But with Solon in the [poems] azosin, the oikotrips is called oikeus.</p>
+</div>
+<div type="textpart" subtype="section" n="346" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oimos differs from oimes. For oimos is the road in the masculine, whereas oimes is the song.</p>
+</div>
+<div type="textpart" subtype="section" n="347" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oiktos differs from oiktismos. For oiktos is the pity of the one being pitied, whereas oiktismos is the speech of the one pitying.</p>
+</div>
+<div type="textpart" subtype="section" n="348" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oine differs from oinanthe. For oine is the vine, and oinanthe is the first blossoming of the clusters; whereas oinara are the leaves.</p>
+</div>
+<div type="textpart" subtype="section" n="349" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oikade differs from eis oikon. For oikade is to walk to one's own house, whereas eis oikon is also to another.</p>
+</div>
+<div type="textpart" subtype="section" n="350" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oikos, oikia, synoikia, oikema, oikiskos and doma differ. For oikos is said to be the whole estate, oikia that which is inhabited by one or two, synoikia that which is for many and is rented, oikema the shelter or the prison, oikiskos the small room, and doma the so-called bedroom.</p>
+</div>
+<div type="textpart" subtype="section" n="351" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>olbios differs from eutychēs. For olbios is the one possessing perfect happiness, whereas eutychēs is the one living pleasantly and without pain.</p>
+</div>
+<div type="textpart" subtype="section" n="352" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oligon differs from mikron. For oligon is arranged according to number, whereas mikron according to size. Aristonicos in a memorandum called "a small island of Calypso" using stoicheion. But they say thus oligon and mikron interchangeably. Therefore, oligon is arranged according to number, whereas mikron according to size; and Homer [indifferently] "having placed an everlasting throne and a small table," meaning the small one.</p>
+</div>
+<div type="textpart" subtype="section" n="353" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>olmos differs from hormos. For olmos is a perfumer's vessel in which the perfumer's ingredients are crushed, whereas hormos is a harbor.</p>
+</div>
+<div type="textpart" subtype="section" n="354" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>orthros differs from prōi. For orthros is the hour before the rising of the sun at which, having risen from sleep, we become upright; whereas prōi is before the proper time. Homer: "early at dawn with armor." And Hesiod says that someone died "very early," that is, before the early hour. And prōimon is the thing that is before the early hour.</p>
+</div>
+<div type="textpart" subtype="section" n="355" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>horan differs from hyperoran. For horan is to observe, whereas hyperoran is to despise.</p>
+</div>
+<div type="textpart" subtype="section" n="356" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>ornith eutēs differs from ornithoskopos. For ornith eutēs is the one hunting birds, whereas ornithoskopos is the augur.</p>
+</div>
+<div type="textpart" subtype="section" n="357" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>orophē differs from tegos. For orophē is the roof, whereas tegos is the ceiling.</p>
+</div>
+<div type="textpart" subtype="section" n="358" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>hosion differs from hieron. For those things which are hosia are private things which are left alone and it is permissible to touch, whereas those which are hiera are the things of the gods which it is not permissible to touch. Demosthenes in the Against Timocrates says: "so that he establishes this law through which he deprives the gods of the sacred properties, and the city of the private ones."</p>
+</div>
+<div type="textpart" subtype="section" n="359" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>hoti differs from dioti. For hoti sometimes indicates a cause, and sometimes confirms; whereas dioti indicates a cause. Therefore, we all know that the moon disappears, but why it no longer does so, only the experienced know.</p>
+</div>
+<div type="textpart" subtype="section" n="360" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oukoun is, in the assertive sense, equal to ouchioun, as in "therefore not to believe." But in the syllogistic sense, it is a connective and signifies a negation.</p>
+</div>
+<div type="textpart" subtype="section" n="361" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>ouden via the delta and outhen via the theta differ. For ouden is that which is in the general, as we say "nothing in the world is empty" for the whole nature of the void is supported. Outhen, however, when resolved into its own corresponding part, signifies the removal of one and the imposition of another principle "neither one nor two." That via the delta completes the sense, which is why the poet says: "earth nourishes for men nothing more sharp." Therefore he who interchanges them errs, which is why they hold Zenodotus accountable for writing "outhen more sharp."</p>
+</div>
+<div type="textpart" subtype="section" n="362" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>houneka and eineka differ. Houneka signifies that, whereas eineka signifies for the sake of. Homer distinguishes: "houneka he dishonored Chryses the priest," instead of that, [and] "eineka of rosy-fingered Helen." Callimachus therefore erred in saying "eineken not one song," which is absurd; for it was necessary to say houneka, so that it becomes "that not one song."</p>
+</div>
+<div type="textpart" subtype="section" n="363" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>houtos and houtoi differ. For the latter is only demonstrative, while houtos is demonstrative and anaphoric. Demonstrative as in "this you are, Diomedes," and anaphoric as in "this one is most excellent, who will understand all things by himself." The same reasoning applies to touton and toutoni.</p>
+</div>
+<div type="textpart" subtype="section" n="364" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>oule and oteile differ. Oule is the healed flesh from an old wound, whereas oteile is the recent wound, despite the fact of being wounded. And Homer has maintained the difference, saying regarding the oule "once a boar gored her with a white tooth," and regarding the oteile "immediately blood flowed from the wounded oteile."</p>
+</div>
+<div type="textpart" subtype="section" n="365" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>souros and ouros differ. Souros is the wind, whereas ouros is the place, namely the ship's prow: "and they cleared the ourous."</p>
+</div>
+<div type="textpart" subtype="section" n="366" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>ophlein and opheilein differ. Apollonides of Nicaea in a commentary on the On the Embassy of Demosthenes says, "one ophlein indeed, upon conviction, but one opheilein as we expect."</p>
+</div>
+<div type="textpart" subtype="section" n="367" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>holon differs from pantos. Pas is the difference of persons, for it consists of this. Therefore he who says "holos man" speaks of one. But "pas" speaks of more.</p>
+</div>
+<div type="textpart" subtype="section" n="368" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>ophlema and chreos differ. For ophlema indeed, and opheilema, is that which is owed to the public upon conviction, but chreos is the private loan.</p>
+</div>
+<div type="textpart" subtype="section" n="369" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>ochthai and ochthoi differ. For ochthai indeed are the banks of rivers, but ochthoi are elevations of earth.</p>
+</div>
+<div type="textpart" subtype="section" n="370" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:15">
+<p>opse and hespera differ. For hespera indeed is the hour after the setting of the sun, when the hour of hespera comes as the sun sets. Opse however is after much of the setting and generally after much time, as Homer: "and indeed he spoke late," and "late plowing equals early plowing." For opsarotes is the one plowing after much of the proper time.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="371" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<head>Π</head>
+<p>parechein and parechesthai differ. For parechein indeed is said of things given by hand, such as pledges or deposits, but parechesthai is said regarding the dispositions of the soul, such as desire, goodwill. Thucydides: "and providing all that is eager." Demosthenes in the Philippics: "we provide the same eagerness."</p>
+</div>
+<div type="textpart" subtype="section" n="372" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pareiai and pareiai differ. For pareiai indeed are those of man, with an acute accent, but pareiai are some snakes that are elevated having pareia, with a circumflex accent: "as a snake being like pareiai."</p>
+</div>
+<div type="textpart" subtype="section" n="373" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pasasthai, while the alpha is short, denotes to taste, but in the extension of this, it denotes to acquire.</p>
+</div>
+<div type="textpart" subtype="section" n="374" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>parabolē and paradeigma differ. For parabolē indeed is that which is made as a comparison regarding a matter, such as "as when someone having seen a dragon." Paradeigma however is the juxtaposition of a matter that has happened: "wine and the Centaur destroyed."</p>
+</div>
+<div type="textpart" subtype="section" n="375" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>palton and peltē differ. For palton indeed is the spear, but peltē is the shield not having a shaft.</p>
+</div>
+<div type="textpart" subtype="section" n="376" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>parakekroustai and parakekroutai differ. For that with the sigma is active and signifies "he deceived," while that without the sigma is passive and signifies "he is deceived."</p>
+</div>
+<div type="textpart" subtype="section" n="377" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pais and antipais differ. For pais indeed is the one in childhood age, but antipais is the one who has stepped out of the age of a child and has already entered adolescence. Boupais however is the large child.</p>
+</div>
+<div type="textpart" subtype="section" n="378" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paidiskē and theraipaina differ. For paidiskē indeed is any female having childhood age, as also paidiskos; theraipaina however is the female slave.</p>
+</div>
+<div type="textpart" subtype="section" n="379" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paideusis and paideia differ, as Plato says in the Horoi. For paideia indeed is a therapeutic power of the soul; paideusis however is the transmission of paideia and virtue, and a leading from childhood guiding toward virtue.</p>
+</div>
+<div type="textpart" subtype="section" n="380" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paidiskē and pais differ. For paidiskē indeed is the free woman according to the Athenians, but pais is the female slave. Menander in the Dactylion regarding the Dau: "what sort of wretched man was he born, who would not marry off his daughter if he had fifty such paidiskai?"</p>
+</div>
+<div type="textpart" subtype="section" n="381" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>parthenia and sōphrosynē differ, and a parthenos sōphron, since while the parthenos is always sōphron, the sōphron is not always a parthenos.</p>
+</div>
+<div type="textpart" subtype="section" n="382" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paschein and sympaschein differ, as one who suffers (paschon) differs from one who suffers with another (sympaschon). For the one who suffers indeed is in pain, but the one who suffers with another is grieved on account of the suffering of the one who suffers, yet the one who suffers with another does not feel pain as the one who suffers does. For example, if one of our friends is feverish severely, and we suffer with this person who is feverish, we do not nonetheless also be feverish.</p>
+</div>
+<div type="textpart" subtype="section" n="383" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>patria, patrapatroion, and patrikon differ. For patroia are the things passing from fathers to sons; patrikoi are either friends or strangers; and patria are the customs of the city.</p>
+</div>
+<div type="textpart" subtype="section" n="384" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paidiske and paidiskarion differ. For we call a paidiske the free woman, and a paidiskarion the slave.</p>
+</div>
+<div type="textpart" subtype="section" n="385" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>paidas refers not only to the son but also to the slave, as Demosthenes in the speech To Pantainetos.</p>
+</div>
+<div type="textpart" subtype="section" n="386" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pelastes and Penestes differ. For a pelastes is the refugee, while a Penestes among the Thessalians is one who has been enslaved by war, as are the Helots among the Laconians.</p>
+</div>
+<div type="textpart" subtype="section" n="387" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>penes and ptochos differ. For a penes is one who procures his living from working and toiling; a ptochos however is the beggar who has fallen from possessing, from the act of falling (ptossein), as Homer: "a poor, wretched man, a cleanser of tables", and the etymologists say "but falling, he wishes, blaming the people, to feed a stomach that is void".</p>
+</div>
+<div type="textpart" subtype="section" n="388" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>perimaxai and ekmaxai are used to pretend to release those who think they have been bewitched by spells and purifications.</p>
+</div>
+<div type="textpart" subtype="section" n="389" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>peirastes and peirates differ. For a peirastes is the one who tests, while a peirates is the sea-robber. And Neilos, leaving the shattered planks to the pirates.</p>
+</div>
+<div type="textpart" subtype="section" n="390" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>peira and phera differ. For peira is both the knowledge and the experience. Phera however is the medical handbook, and a certain leather skin for carrying bread which shepherds carry on their shoulders.</p>
+</div>
+<div type="textpart" subtype="section" n="391" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pedalion and plethrion differ. For a pedalion is of a ship, while a plethrion is of a raft.</p>
+</div>
+<div type="textpart" subtype="section" n="392" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pe, poi, and pou differ. For pe and poi refer to place, for example "where did Andromache go". But pou refers to a point within a place, for example: "where now, having come here, did you leave Hector?". Thus those who say "pou aperche?" err, when it is necessary to say "pe aperche?".</p>
+</div>
+<div type="textpart" subtype="section" n="393" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>plein differs from apoplein and paraplein and periplein. For plein is to sail in a straight line; apoplein is to depart from a certain place; paraplein is to pass through a certain place by ship; and periplein is to cruise about in a vessel around the same place.</p>
+</div>
+<div type="textpart" subtype="section" n="394" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>plousios differs from euporos, aphneios, olbios and eutychos. For plousios is the one who possesses many assets, the one having much substance; euporos is the one who is not lacking for the expenses that fall upon him; aphneios is the one gathering food from year to year—for eniautos is one year; olbios is the one having complete happiness, such as holobios; and eutychos is the one living pleasantly and without distress.</p>
+</div>
+<div type="textpart" subtype="section" n="395" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>plemai and plemnai differ. For plemai are the floodings of the rivers, and plemnai are the pipes of the wheels.</p>
+</div>
+<div type="textpart" subtype="section" n="396" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>plethos and ochlos differ. For plethos is a composition of certain things, and ochlos is properly the disturbance.</p>
+</div>
+<div type="textpart" subtype="section" n="397" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>ploutos and euporia differ. For the wealthy are not entirely well-provided, but because of some circumstance they sometimes lack some other thing of money. But those who are well-provided, even if they are not wealthy, possess what they need. And some consider euporia to be moderate wealth, and ploutos to be great euporia.</p>
+</div>
+<div type="textpart" subtype="section" n="398" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>polemikos and aichmetes differ. For polemikos is the one experienced in warring, and aichmetes is the one experienced in using the weapons of war.</p>
+</div>
+<div type="textpart" subtype="section" n="399" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>poma and poma they say in two ways for the simple; but in compounds only through the large omega, such as galaktopotein and hydropotein.</p>
+</div>
+<div type="textpart" subtype="section" n="400" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pompe and pompeia differ. For pompe is that which they send to the gods, and pompeia is the mockery. Demosthenes: "of this pompeia later".</p>
+</div>
+<div type="textpart" subtype="section" n="401" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>parresia and parousia differ. For parresia is the becoming acquainted with someone through words, and parousia is the arrival.</p>
+</div>
+<div type="textpart" subtype="section" n="402" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>polites and patriotes differ. For polites is the one from the same city, a free man to a free man, but patriotes is the one from the same land, a slave to a slave. For the fatherland is also assigned to the land, as in "for to those war became sweeter than to return [...] to the beloved fatherland earth". For not all were from one fatherland, but from one land.</p>
+</div>
+<div type="textpart" subtype="section" n="403" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>polis and asty differ. For polis is both the place and those inhabiting it, that is, both together. Asty however is only the place. | "tell now how you may save both the polis and the asty".</p>
+</div>
+<div type="textpart" subtype="section" n="404" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>poiein differs from peripoiein. For poiein is to construct something, but peripoiein is to acquire or to adorn.</p>
+</div>
+<div type="textpart" subtype="section" n="405" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>poneron when pronounced with a grave accent, as soloikon, and poneron when pronounced with an acute accent, as kydoimon, they say differ among the Athenians; likewise mochtheron and mochtheron. For poneros, they say, with an acute accent is the wicked one, but poneros with a grave accent is the one who labors hard. Tryphon says, "it is strange for we also call bad things mochthera. According to acuteness", he says, "both for animate and inanimate beings; for we say the product of a mochtheras art to be so. If indeed it has shared in the things of the type, it ought both to share in the same accents, because the word requires an acute accent by force of necessity. For every paroxytone ending in ros, being shaped according to the cases, is accented with an acute, such as kamatos kamateros, olisthos olistheros, meli meliteros, tolma tolmeros, nosos noseros. If indeed ponos and mochthos are the prototypes, poneros and mochtheros ought to be spoken with an acute accent. If however the Athenians use a grave accent, it is not surprising; for they delight in gravity. Therefore they say adelphe with an acute accent on the first syllable as apelthen, says Tryphon citing Philemon the steersman, "as Thettalen as Myrtalen and charien, pronouncing the first syllable with an acute accent. So that not for a distinction", he says, "of the thing signified did they find the gravity, but fulfilling a custom they have proceeded thus."</p>
+</div>
+<div type="textpart" subtype="section" n="406" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pou and poi among you Dorians denote the indication toward a place, pe the indication at a place, and po the indication from a place.</p>
+</div>
+<div type="textpart" subtype="section" n="407" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>ponein and algein differ. For ponein is to exert oneself, while algein is to suffer pain.</p>
+</div>
+<div type="textpart" subtype="section" n="408" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>potos with a grave accent and potos with an acute accent differ. For potos with a grave accent is the drinking party, as Menander "potoi synecheis kyboi". With an acute accent, however, potos is the drink itself, as Demosthenes in the Against Androtion: "brōtou kai potou metalabein".</p>
+</div>
+<div type="textpart" subtype="section" n="409" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>polytimos and polytimetos differ. For polytimos is the man bought for a high price; polytimetos, however, is the one worthy of high honor, as we say the gods are polytimetous.</p>
+</div>
+<div type="textpart" subtype="section" n="410" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>presbeuesthai and presbeuein differ. For presbeuesthai is to send ambassadors, while presbeuein, the Athenians say, is to send an ambassador.</p>
+</div>
+<div type="textpart" subtype="section" n="411" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>proxenos and idioxenos and doryxenos differ. Proxenos is of a city and a nation, as in Thucydides. Xenos is the one toward a single person; and the same is also idioxenos. Therefore Euripides in Telephus did not speak correctly when he called the idioxenos a proxenos: "kakos tis esti proxenō soi chrōmenos". Doryxenos, however, is the one who became a friend during war; for having crossed the sea and having received hospitality, he was released upon the enemy having paid the ransom, and the fixed amount was a mina. Having brought and having guarded the trust, he became a friend and was called doryxenos.</p>
+</div>
+<div type="textpart" subtype="section" n="412" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>protera and proteraia differ. For protera is regarding order, while proteraia is regarding a single day.</p>
+</div>
+<div type="textpart" subtype="section" n="413" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>prōtos and proteros differ. For prōtos is among many, while proteros is between two. And accompanying the prōtos is the hystatos, while accompanying the proteros is the hysteros. And proteros is regarding order, while prōtos is regarding quality, as when we say of a statue that it is prōtōs in its art, that is, exceptionally; for Plato, in dividing the constitutions, says that one is prōtōs and the other deuteros; clearly the one precedes and the other follows. But if someone were to say "prōtōs ēlthen eis Athēnas", he errs; for it is necessary to say "prōton".</p>
+</div>
+<div type="textpart" subtype="section" n="414" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>prytaneia are the sums deposited by those prosecuting the suit; for they were the tenths of the penalty of the suit. | But prytaneia in the feminine is the time; for among the Athenians the year was divided into ten prytaneias, as many as there were tribes, and they served as prytaneis in each tribe once per year; whence also they paid the wages and the rents according to the prytaneias, not according to the month.</p>
+</div>
+<div type="textpart" subtype="section" n="415" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pro moiras and pro horas differ. For pro moiras is he who dies violently, but pro horas is he who dies in youth.</p>
+</div>
+<div type="textpart" subtype="section" n="416" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>presbeuontai and presbeuousi differ. For presbeuontai are those electing the ambassadors, and presbeuousi are those being elected and being sent on the embassy.</p>
+</div>
+<div type="textpart" subtype="section" n="417" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>presbeis are the ambassadors. But presbis is never said; for the singular presbeutes has been read.</p>
+</div>
+<div type="textpart" subtype="section" n="418" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>proteros and prōtos differ. For proteros is arranged with regard to two, as Homer regarding Tlepolemus and Sarpedon: "and Tlepolemus also was proteros". But prōtos is with regard to many: "Agamemnon, king of men, stood far prōtos".</p>
+</div>
+<div type="textpart" subtype="section" n="419" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>prōtotokos and prōtotokos differ. For prōtotokos with the proparoxytone is he who was formed first, but prōtotokos with the paroxytone is she who gave birth first.</p>
+</div>
+<div type="textpart" subtype="section" n="420" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>prosptaiein is said of the lower parts, the foot or the shin; but proskrouein and krouein are of the upper parts and the head.</p>
+</div>
+<div type="textpart" subtype="section" n="421" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>peithesthai is to agree voluntarily, but peitharchein is to be persuaded by the one commanding.</p>
+</div>
+<div type="textpart" subtype="section" n="422" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>Pythōn in the feminine and with the oxytone is the place; but with the barytone and in the masculine it is the dragon.</p>
+</div>
+<div type="textpart" subtype="section" n="423" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:16">
+<p>pȳs and pei and poi and pō differ among the Dorians. For pȳs and poi denote the indication toward a place, while pei denotes that in the place, and pō that from the place, and similarly also this. So those who speak Dorian and say "pei poreuē" err; for it is necessary to say "pȳs poreuē", for pei denotes the relation in the place. Sophron says "pei gar ha asphaltos?"; "poios eiliskopeitai", instead of pou. When he wishes to speak toward a place, he says "pȳs es mykhon katydyē?"; that is, instead of "eis tina mykhon".</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="424" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<head>Ρ</head>
+<p>rhaphanon and rhaphanis differ. For the Athenians call rhaphanon that which among us is krambē, and rhaphanida that which among us is rhapanon.</p>
+</div>
+<div type="textpart" subtype="section" n="425" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhephanon and rhaphanon differ […] among the Ionians and the Athenians. Hephanon is that which we also say, and rhaphanon is the krambē.</p>
+</div>
+<div type="textpart" subtype="section" n="426" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>reithron differs from rheumatos. For reithron is the place through which the current is carried, but rheuma is the water itself.</p>
+</div>
+<div type="textpart" subtype="section" n="427" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhadion is that which is easy of way, the one taking the greatest care with the way; eukheres is that which is quickly completed by the hands; euptes is that which has happened by good fortune.</p>
+</div>
+<div type="textpart" subtype="section" n="428" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhis and rhynchos differ. For rhis is said of a human being, but rhynchos of an irrational animal.</p>
+</div>
+<div type="textpart" subtype="section" n="429" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhis and myktēr differ. For rhis is said to be the descent from the glabella down to the lip, but mykteres are the perforations of the noses through which the fluid of those blowing their noses exits.</p>
+</div>
+<div type="textpart" subtype="section" n="430" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>roia with the iota is the tree, but roa is the fruit.</p>
+</div>
+<div type="textpart" subtype="section" n="431" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhodon and rhodonia and rhodē differ. For rhodon is the flower, rhodonia is the place, and rhodē is the plant. Archilochus: "having a budding myrtle she was delighted by the beautiful flower of the rose."</p>
+</div>
+<div type="textpart" subtype="section" n="432" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhyesthai and herryesthai differ. Aristoxenus in the first [book] of the Tragoidopoion concerning the moderns says thus according to the word: "rhyesthai and herryesthai have a difference toward one another. For the one, rhyesthai, is to draw out from death, and the other, herryesthai, is to guard."</p>
+</div>
+<div type="textpart" subtype="section" n="433" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:17">
+<p>rhynchos and opsis differ. For rhynchos is used of four-footed birds, but opsis and prosōpon are used of human beings.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="18" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="434" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<head>Σ</head>
+<p>To be placed and to stand differ. For to be placed is that which is by another, but to stand is according to one's own impulse and choice, as the statue was placed by another, the disease was placed, but the man stood by himself.</p>
+</div>
+<div type="textpart" subtype="section" n="435" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>Ear of grain in the singular is short, in the plural extended.</p>
+</div>
+<div type="textpart" subtype="section" n="436" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>Ptolemy the Ascalonite says in the second [book] of On the Prosodies in the Odyssey that grape-cluster is to be accented with an acute as halykē and grape-cluster with a grave as Melitē. For the one accented with a grave, he says, is a name placed by architects upon the lead that has settled, and the one accented with an acute upon the roof-tile. The same man again in the second [book] of The Prosodies in the Iliad says according to the word thus: "having a grape-cluster upon her back", grape-cluster is to be accented with a grave as Niobe; for it is not like the fig. For this is divided—sykēē—, but that is not divided.</p>
+<p>Heracleides, our own, says, ‘it seems that the name accented with an acute has been mistaken among the Greeks. For none of the feminine names ending in eta, participating in the gender of the neuter, and ending in upsilon, is accented with an acute; but all those exceeding two syllables are accented with a grave according to the upsilon, not having the element accented with an acute but accented with a grave, such as kordylē, Damylē, Ph??ai??sylē—this last seems to be one of those who nursed Dionysus, whom Lycurgus "shook according to the good Nysian"—edylē, from which also staphyly is to be accented with a grave. Those who accent it with an acute say that from masculine names accented with a grave ending in omicron, the feminine names ending in eta are accented with an acute, or, if the masculine ones are accented with an acute, the feminine ones will be accented with a grave. Such as pothos pothe, nomos nome, onos onē, timos timē, phonos phonē; "in difficult voices". And likewise Danaos Danaē. Since therefore, he says, "and upon this the masculine is Staphylo—for thus was the son of Dionysus called—the feminine staphyly will be accented with an acute." To whom it must be said: behold konchos konchē, and it is not accented with an acute, philos philē, monos monē, mylos mylē; and among those accented with an acute kalos kalē, sophos sophē, and myriad others, and the feminine ones are not made grave, but the grave ones accent like the grave ones, and the acute ones like the acute ones, from which it is not paradoxical that from the name Staphylo accented with a grave, also the feminine staphyly be accented with a grave as edylē.’</p>
+<p>Others, assisting custom and wishing to accent with an acute, say that whatever is held without change in what it signifies accents the same, but whatever changes in what it signifies no longer does so. Now philos and philē, and xenos and xenē and the preceding ones are without change, therefore they accent the same; but those that differ no longer do, for as cholos cholē, and tropos tropē, nomos nomē, gonos gonē, domos domē, strophos strophē, pothos pothē—concerning this, therefore, it has been fully stated in other places that it differs. If then Staphylo is masculine, and it differs in what it signifies, the staphyly—being a fruit—is indeed accented with an acute. The argument is plausible; however, the preceding observation of Herakleides is strong, as it is commanded to accent with an acute not only because of the properties following the name but also because it consists of more than two syllables; for the preceding ones are disyllabic. Thus, the analogy does not permit even the fruit to be accented with an acute. But also the observation of Ptolemaios is rejected, according to which he says that the name differs in accents and in what it signifies.</p>
+</div>
+<div type="textpart" subtype="section" n="437" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>semeion and tekmērion differ. Antiphon in the Techne (fr. 72 Blass ═ Artium script. Β Χ fr. 8 Raderm.): "the things passing by are to be trusted by signs, and the things coming are by proofs."</p>
+</div>
+<div type="textpart" subtype="section" n="438" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>sisyra and †sisyrma† differ. For sisyra is a roof-covering made from hairy skins, but sisyrma is the hanging-cloth sewn from small pieces of leather.</p>
+</div>
+<div type="textpart" subtype="section" n="439" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>sēkos signifies two things: both a temple of the gods and enclosures for sheep.</p>
+</div>
+<div type="textpart" subtype="section" n="440" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>Sikeloi and Sikelioi differ. For a Sikelos is one who is from Sicily itself, but a Sikelios is one who is not a Sikelos, yet inhabits the same country.</p>
+</div>
+<div type="textpart" subtype="section" n="441" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>siōpē differs from sigē. For siōpē is the withholding of speech, but sigē is the cessation of speech.</p>
+</div>
+<div type="textpart" subtype="section" n="442" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>skēptesthai and skeptesthai differ. For skēptesthai is to make excuses, but skeptesthai is to deliberate.</p>
+</div>
+<div type="textpart" subtype="section" n="443" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>skōmma differs from geloion, eutrapelos, and gephyrismos. For skōmma is a sort of plot spoken for the purpose of dragging a neighbor into ridicule; geloion is that which is for the laughter of the listeners, without some insolence; eutrapelos is that which is spoken gracefully with dignity—it is said because the discourse turns well—; and gephyrismos is from the fact that the Athenians used to write upon the bridges either in meter or even without meter certain things containing ridicule.</p>
+</div>
+<div type="textpart" subtype="section" n="444" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>sophos and synetos differ, insofar as the one who is sophos is also synetos in every way, but the one who is synetos is not in every way sophos.</p>
+</div>
+<div type="textpart" subtype="section" n="445" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>soio and seio differ among the poets according to those who read accurately. For soio is a connected antonomasia, for example: "remember of a father, a father soio," for it signifies "to remember your father." But seio is unconnected, for example: "of seio perhaps if he were living and should give thrice as many penalties," instead of "of your living and should give thrice as many penalties," no longer "of your living." And these are strictly observed in Homer.</p>
+</div>
+<div type="textpart" subtype="section" n="446" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>spondai and synthēkai differ. For spondai are those which are agreed upon with one another out of war, which are inscribed upon which they are distinguished, for example agreeing not to make war nor to wrong one another. They agree on peace and friendship toward one another, and that which is done contrary to these becomes a beginning of war.</p>
+</div>
+<div type="textpart" subtype="section" n="447" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>spoudazein and speudein differ. For spoudazein is the opposite of paizein, and speudein is to assist someone and to be in agreement.</p>
+</div>
+<div type="textpart" subtype="section" n="448" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>stratopedon and stratos differ. For stratopedon is the place in which the army is, and stratos is the military multitude.</p>
+</div>
+<div type="textpart" subtype="section" n="449" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>strateia is the matter in an extended sense, but stratia is the multitude of the soldiers in a contracted sense. He interchanges them often in usage.</p>
+</div>
+<div type="textpart" subtype="section" n="450" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>stratos and strateuma and stratopedon differ. For stratos and strateuma are spoken of primarily as the multitude, but stratopedon is the place in which they are.</p>
+</div>
+<div type="textpart" subtype="section" n="451" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>symmachein and epimachein differ. For symmachein, Didymos says, they call that which is with themselves, whether enemies should attack them or they themselves should campaign against others. Epimachein is when they only defend themselves against those attacking. Thucydides has distinguished this in the first book (44, 1) saying that the Athenians did not make an alliance of symmachia with the Corcyraeans, but one of epimachia.</p>
+</div>
+<div type="textpart" subtype="section" n="452" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>synergos and synergos differ. For synergos is, in the acute sense, the one who suffers with another concerning some unsuitable work; but synergos is, in the circumacute sense, the one who shares in the same thing, such as a fellow-craftsman.</p>
+</div>
+<div type="textpart" subtype="section" n="453" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>syngramma and syntagma differ. For syngramma is discourse without measure, which is called prose; syntagma is a certain military arrangement, from which also the syntagmatarches is the ruler of his arrangement.</p>
+</div>
+<div type="textpart" subtype="section" n="454" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>synthesis differs from syntaxis. For synthesis is the discourse that is measured, and syntaxis is the discourse that is prose.</p>
+</div>
+<div type="textpart" subtype="section" n="455" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>symboule differs from parainesis. For symboule is a proposal admitting of counter-argument because of the uncertainty of the outcome; for indeed if someone should advise war, it is doubtful whether it is advantageous; therefore it also has that which opposes it. Parainesis is advice not admitting of counter-argument because that which is said from it is in every way agreed to be good, as if someone should exhort to be temperate; which is an agreed-upon good.</p>
+</div>
+<div type="textpart" subtype="section" n="456" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>sphaxai and thysai differ. For thysai is to offer incense, but sphaxai is to perform the ritual sacrifice of some animal. And Homer has observed the difference thus, regarding thysai saying: "and to the gods they offered sacrifice upon the pyre for Patroclus his companion; and he cast incense into the fire," and regarding sphaxai: "they first drove them and slaughtered them and cut them."</p>
+</div>
+<div type="textpart" subtype="section" n="457" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>styrax in the feminine is incense, and in the masculine it is the wood of the javelin.</p>
+</div>
+<div type="textpart" subtype="section" n="458" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>schistai are sandals. Eupolis to the Philoi: "these are not easy for the Argives to wear, split ones, to work in." But schistos in the masculine is a woman's tunic. Apollodorus to the Synepheboi: "you have put on a certain split little tunic."</p>
+</div>
+<div type="textpart" subtype="section" n="459" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:18">
+<p>schole is that which is calm, as we say "walking with schole," and that which is not at the proper time, from which it is said "they did not come with schole." And it is leisure and the students, because we say "brilliant schole."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="19" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="460" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<head>Τ</head>
+<p>talan through the nu is the adverb, but through the sigma it is talipworos.</p>
+</div>
+<div type="textpart" subtype="section" n="461" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tapetes and amphitapetes differ. For tapetes are those having wool on one side, but amphitapetes those on both sides.</p>
+</div>
+<div type="textpart" subtype="section" n="462" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tauroktonos is he who was killed by a bull, but tauroktonos is he who killed the bull violently.</p>
+</div>
+<div type="textpart" subtype="section" n="463" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>techne differs from epiteudeuma. For techne is that which is not able to be without logos, such as grammar, rhetoric; but epiteudeuma is that which lacks logos, such as coppersmithing, carpentry.</p>
+</div>
+<div type="textpart" subtype="section" n="464" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>technites and banausos differ. For technites is he who is established as experienced in some logical techne, but banausos he through some illogical epiteudeuma.</p>
+</div>
+<div type="textpart" subtype="section" n="465" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tetrachmon and tetradrachmon differ. For tetrachmon is the coin, but tetradrachmon is that of four drachmae.</p>
+</div>
+<div type="textpart" subtype="section" n="466" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>teras differs from semeion. For teras happens contrary to nature, but semeion contrary to custom.</p>
+</div>
+<div type="textpart" subtype="section" n="467" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>technasmata and technemata differ. For technasmata are the wicked deeds, but technemata are the works of art.</p>
+</div>
+<div type="textpart" subtype="section" n="468" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>teiche and teichia differ. For teiche are those of the cities, but teichia those of the houses.</p>
+</div>
+<div type="textpart" subtype="section" n="469" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tete and titthis differ. For tete is the nurse of the child—these some call maias and mammas—but titthis is the sister of the father or of the mother, whom some call the aunt.</p>
+</div>
+<div type="textpart" subtype="section" n="470" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>titthe and tropos and tithenos differ. For titthe is she who provides the breast, but tropos and tithenos are those providing other care for the child also after weaning.</p>
+</div>
+<div type="textpart" subtype="section" n="471" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>timoreisthai differs from timorein. For timoreisthai is to punish, but timorein is to help those being wronged.</p>
+</div>
+<div type="textpart" subtype="section" n="472" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tithesi and tithentai differ. For the lawgiver tithesi the law, but the judges and those who repeal it tithentai the law.</p>
+</div>
+<div type="textpart" subtype="section" n="473" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>touneka and houneka differ. For touneka is because of this, but houneka instead of that which is that. Callimachus therefore errs in Hekale in two ways, saying "touneken Aigeos esken", because—it was necessary to say houneka—he said touneken, and because instead of ka ken he said it without the elision.</p>
+</div>
+<div type="textpart" subtype="section" n="474" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>timorein and timoreisthai differ. For timorein is indeed to help someone and to stand by them, but timoreisthai is to punish. And they compose the former in the active with the dative case, for example "I help the friend," that is, I assist; but the latter in the passive with the accusative case, for example "I punish the enemy," instead of "I punish."</p>
+</div>
+<div type="textpart" subtype="section" n="475" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tithenai nomon and tithesthai differ. For the one who brings in the law tithesi the law, but the one who confirms it is tithetai.</p>
+</div>
+<div type="textpart" subtype="section" n="476" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tomos and tomos differ. For tomos is indeed the cut papyrus or something else, but tomos is the cutting iron.</p>
+</div>
+<div type="textpart" subtype="section" n="477" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>trietes with a grave accent and trietes with an acute accent differ, says Ptolemy of Ascalon. For if we accent it with a grave, it will be in reference to time, which is why the poet says "as three years have passed by trickery." But if we accent it with an acute, "trietes" as "well-grown," it will be in reference to age, for example "the child is three years old"; from which also "six years old" untamed. And it was necessary to read as the Ascalonite deems appropriate.</p>
+</div>
+<div type="textpart" subtype="section" n="478" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>trochoi with an acute accent and trochoi with a grave accent differ among the Athenians, says Tryphon in the second [treatise] On Attic Accentuation. For the circular wheels are pronounced by us similarly by accenting them with an acute; but they call the running tracks trochous with a grave accent. For we read, as he says, in Euripides' Alopē: "I see indeed this naked troop of men lining up as spectators having ceased from the tracks," and in Medea "but these children having ceased from the tracks." But it is more analogous to accent it with a grave. For the disyllables ending in och—the o being the final letter—are accented with a grave; for example lechos, ochos, brochos, konchos, kolchos, moschos, so also trochos. And further, those that are like verbs in omega are grave, and they themselves are accented with a grave when they have an equal number of syllables; for example pleko plokos, speiro sporos, lego logos, phero phoros, so also trecho trochos.</p>
+</div>
+<div type="textpart" subtype="section" n="479" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tragodoi and komodoi and tragodopoioi and komodopoioi differ. For tragodoi and komodoi are the actors of comedy and tragedy, but tragodopoioi and komodopoioi are the poets of the dramas.</p>
+</div>
+<div type="textpart" subtype="section" n="480" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>The ancients used tyrannon also for a king. Herodotus regarding Croesus "and of the nations a tyrant," and further "having died, Alyattes received the kingdom," and Aristophanes in the Lemniai: "here the father of Hypsipyle, Thoas, exercised tyranny, slower to run than among men." There are times when they also called the tyrant a king, as Eupolis in the Demoi regarding Peisistratus.</p>
+</div>
+<div type="textpart" subtype="section" n="481" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:19">
+<p>tethe is indeed the breast, epitethe is the fore-breast, tithis is the aunt, and titthe is the nurse.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="20" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="482" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<head>Υ</head>
+<p>hymnos differs from enkōmion. For the hymnos is of the gods, but the enkōmion is of men.</p>
+</div>
+<div type="textpart" subtype="section" n="483" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hypar differs from oneiratos. For hypar is the clear vision, but oneiron is the imagination during sleep.</p>
+</div>
+<div type="textpart" subtype="section" n="484" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hypantēsai and apantēsai differ. For hypantēsai they say regarding a road; but apantēsai is to happen upon by chance, as in "he happened upon according to chance," instead of he happened upon.</p>
+</div>
+<div type="textpart" subtype="section" n="485" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hyposchesis and epangelia differ. For he who is about to give that which was requested hypischneitai, but he who wishes to provide by way of a pledge epangelleitai.</p>
+</div>
+<div type="textpart" subtype="section" n="486" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hypopsia differs from hyphorases. For hypopsia is a certain suspicion of evil, but hyphorasis is an opinion toward the worse.</p>
+</div>
+<div type="textpart" subtype="section" n="487" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hyparxai is both to become and to begin.</p>
+</div>
+<div type="textpart" subtype="section" n="488" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:20">
+<p>hypagein and poreuesthai differ, because poreuesthai is to walk, but hypagein is to lead oxen or horses or something of that sort under a yoke. As also Homer "lead the swift horses under the yoke." Those who assist the word say that we say hypagein instead of proagein, just as hypēgētēn instead of proēgētēn and hypogrammon instead of programmon, as Aristophanes also says: "but I raise the oath" instead of proairō. Thus then we also say hypagein instead of proagein, which is to move forward. Eupolis has used the word in Baptai: "but you go forward."</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="21" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="489" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<head>Φ</head>
+<p>They say that phakous and phakēn differ; phakoi are those still raw, not cooked, but phakē is that which has been boiled. The difference has been preserved by the ancients.</p>
+</div>
+<div type="textpart" subtype="section" n="490" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phaulia and phylia differ. For phaulia is a kind of olive, but phylia is the schinos.</p>
+</div>
+<div type="textpart" subtype="section" n="491" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phakelos differs from sphakelos. For phakelos is a load of wood; Thucydides says "loads of Argive timber." sphakelos is the spasm accompanying inflammation.</p>
+</div>
+<div type="textpart" subtype="section" n="492" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phaskalos differs from phaskolios. For phaskalos is a carrier of linen; himatiophoris is a small piece of leather.</p>
+</div>
+<div type="textpart" subtype="section" n="493" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>pharmakeia differs from goēteia. For pharmakeia is strictly the harm occurring through some poisonous drug, but goēteia is that which is by means of invocation and incantation.</p>
+</div>
+<div type="textpart" subtype="section" n="494" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>pharmakeus is the pharmacist; pharmakos, however, is one who is cast out violently for the purification of the city.</p>
+</div>
+<div type="textpart" subtype="section" n="495" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phasma is that which is similar to truth, phantasma is that which is heteromorphic, eidolon is that which is similar to a shadow, teras is the distinct heteromorphic body, and bretas is the xoanon.</p>
+</div>
+<div type="textpart" subtype="section" n="496" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phagaina is said to be the polyphagia after diseases, but phagedaina is an incurable ulcer.</p>
+</div>
+<div type="textpart" subtype="section" n="497" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>pheugei and apopheugei differ. For the accused pheugei the lawsuit—for the accuser also pursues—but he who has won and been released from the accusation apopheugei.</p>
+</div>
+<div type="textpart" subtype="section" n="498" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>Phthioi and Phthiōtai differ. For the Phthioi are those under Protesilaus; for thus Homer says: "before the Phthioi and the Medones," which is not from a city nor from a region, but from a man, Phthios. The Phthiōtai are those under Achilles, from the Thessalian city of Phthia and the region of the same name "and I returned to Phthia, the far-flung." Callimachus therefore was mistaken when, speaking of the city, he said: "nor yet did it have the palace of the Phthioi."</p>
+</div>
+<div type="textpart" subtype="section" n="499" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>philein and kynein differ, because the one, kynein, is to greet with the lips, but philein is to love and to show hospitality.</p>
+</div>
+<div type="textpart" subtype="section" n="500" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>philos and hetairos differ. For philois are commonly all those who have toward one another the rights of friendship; hetairoi are specifically those who also are nearly equal in age, those who have been for a long time in habit and in cooperation.</p>
+</div>
+<div type="textpart" subtype="section" n="501" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phoros and phoros differ. For phoros is said to be that which is carried. | Likewise also phonos is the taking away, but phonos is the place of the taking away. And phoros is that which is being carried.</p>
+</div>
+<div type="textpart" subtype="section" n="502" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phrason and phrasai differ. For phrason is the having spoken, but phrasai is instead of "think upon it"; "and you think upon it, if you save me."</p>
+</div>
+<div type="textpart" subtype="section" n="503" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phrimattesthai and phryattesthai differ. For we say phrimattesthai of the goat—and phrimagmos is the sound of the goat as if it were sneezing—but phryattesthai of the horse that is snorting and prancing.</p>
+</div>
+<div type="textpart" subtype="section" n="504" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phronein and kataphronein differ. For phronein is to reckon something and to reflect, but kataphronein is to treat as trivial and to despise.</p>
+</div>
+<div type="textpart" subtype="section" n="505" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>pherne is the dowry, but phernion is the fishing-net weight.</p>
+</div>
+<div type="textpart" subtype="section" n="506" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phyllon and phylon differ. For phyllon is the leaf of a tree, but phylon is the race.</p>
+</div>
+<div type="textpart" subtype="section" n="507" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>phonein and oryesthai differ. For phonein is applied to humans, but oryesthai to wolves. It must be observed regarding the others that which is proper to each, for blechasthai is said of sheep, mekasthai of goats because of the eta, mykasthai of cows because of the upsilon, bromasthai of donkeys, brychasthai of lions, chremetizein of horses, and ararizein of dogs among the Athenians from the ar sound, whereas among us it is said to be hylaktein.</p>
+</div>
+<div type="textpart" subtype="section" n="508" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:21">
+<p>pholeos and koite differ. For pholeos is applied to reptiles, but koite to humans. So that regarding humans it is to be said koitazzein, regarding reptiles pholeuein, and regarding birds nosseuein. He therefore who says "nosseia of children" speaks incorrectly; for children are of humans, oeossoi of birds, nebroi of deer, skymnoi of lions, and skylakes of dogs.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="22" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="509" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<head>X</head>
+<p>charax is used in the feminine for those things bound to the vine; and in the masculine for those things being fenced in wars, from which they say 'charakōsantes' instead of 'periphraxantes' and 'charakōmata' for the fences.</p>
+</div>
+<div type="textpart" subtype="section" n="510" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>chara and euphrosyne and terpsis and euthymia and hedone | and apolausis differ. For chara is a recent exaltation and effusion of the soul, but euphrosyne is a chronic passion occurring with sobriety, terpsis is as it were a turning and a diversion of the soul from the worse to the better, euthymia is a brief joy of the soul, hedone is a pleasure from the soul, and apolausis is a habit generally assigned to every enjoyment, both of the good and of the base.</p>
+</div>
+<div type="textpart" subtype="section" n="511" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>cheimazein means not only to winter in a place but also to harass, as Menander in the Heniochos.</p>
+</div>
+<div type="textpart" subtype="section" n="512" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>Tryphon says in the fifth book of On Hellenism that chlainan and chlanida differ and he cites Xenophon. For he says that chlaines are said to be those which are for sleeping and thick, which is why Homer also says 'here having spread out a thick bed she cast a mattress, blankets and chlaines and soft skins'. | But chlanida are those which are worn and softer. — This conflicts with the observation 'a purple chlainan covering the eyes'. Therefore, would it not be better to say that chlaines are for those which are for sleeping and those which are worn, and chlanidas for only those which are worn — no longer for those which are for sleeping?</p>
+</div>
+<div type="textpart" subtype="section" n="513" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>chlamys and chlaina differ, as Didymus demonstrated through many examples in the second Commentary on the Iliad. For the chlaina is a garment of the heroes; but the chlamys is Macedonian, having been named six hundred years after the heroes; for Sappho remembers the chlamys. He says it also differs in shape; for the chlaina, he says, is a square garment, but the chlamys is joined together at the bottom into a circle. And those who used them are far apart from one another. Aristotle, Phylarchos, and Polemon are cited, because they differ by very much.</p>
+</div>
+<div type="textpart" subtype="section" n="514" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>chitonion and chitoniscos differ. For the chitoniscos is that of the man and the chiton; but the chitonion is the garment of the woman??, and this is thin??.</p>
+</div>
+<div type="textpart" subtype="section" n="515" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>Choas [is used] in the sense of a libation for the festival, ??and in the sense of an offering??; Aristophanes in the Acharnians: ‘hear, O people, the libations according to the ancestral customs’. But choas [is used] in the sense of a measure for the wine, ??and in the sense of an extension??.</p>
+</div>
+<div type="textpart" subtype="section" n="516" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>choregion and choregos differ. Choregion is the place of instruction—and choregos is the teacher—but choros is the system of the children and of those who sing.</p>
+</div>
+<div type="textpart" subtype="section" n="517" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>cholades and cholikes differ. For cholades are the intestines: ‘the gall-bladders are poured out upon the ground’. But cholikes are the bellies of oxen, Aristophanes in the Babylonians: ‘or some ox-driver slew a pair of oxen, desiring the bellies’.</p>
+</div>
+<div type="textpart" subtype="section" n="518" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>christas and the lenders should be said, and the debtors.</p>
+</div>
+<div type="textpart" subtype="section" n="519" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>chresterion is the place and the oracle and the sanctuary.</p>
+</div>
+<div type="textpart" subtype="section" n="520" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:22">
+<p>chytrai and chytreia differ. For chytrai are both the vessels themselves and the things sold by pot-sellers, but chytreia are the potsherds of the pots.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="23" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="521" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:23">
+<head>Ψ</head>
+<p>psalion and pselion differ. Psalion is that of the horse, but pselion is the ornament placed around the wrists. The Dorians call the extremity psilion, whence also we have called the melody said to be on the extremities of the lips ‘psile’, as Tryphon says.</p>
+</div>
+<div type="textpart" subtype="section" n="522" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:23">
+<p>Psamathos and amathos differ. For psamathon is the sand by the sea: ‘upon salty psamathoi’; but amathon is the dust: ‘for he happened upon deep amathos’.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="24" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1">
+<div type="textpart" subtype="section" n="523" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:24">
+<head>Ω</head>
+<p>hōra is of the season of the year and of the day, but phrontis is psilōs.</p>
+</div>
+<div type="textpart" subtype="section" n="524" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:24">
+<p>to purchase (ōnēsasthai) and to buy (agorasai) differ. For to purchase is to buy something of the things being sold, but to buy is also to spend time in the marketplace.</p>
+</div>
+<div type="textpart" subtype="section" n="525" xml:base="urn:cts:greekLit:tlg0708.tlg001.kit-eng1:24">
+<p>ōteilē and oulē differ. For ōteilē is the recent wound, according to the fact of being a wound, but oulē is the healed flesh from an old wound, as Homer [says]: "the scar which once the boar struck with white tooth".</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

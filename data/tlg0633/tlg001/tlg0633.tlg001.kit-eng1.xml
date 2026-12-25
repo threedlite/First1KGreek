@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Epistula ad Hipparchum (development)</title>
+<author>Lysis</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0633.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 511 source words in 2 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="511"/><measure type="passages" quantity="2"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Epistolographi Graeci</title>
+            <editor>Rudolf Hercher</editor>
+            <imprint>
+              <pubPlace>Paris</pubPlace>
+              <publisher>A. F. Didot</publisher>
+              <date>1873</date>
+            </imprint>
+          </monogr>
+          <ref target="https://www.archive.org/stream/epistolographoih00hercuoft#page/600/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0633.tlg001.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0633.tlg001.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 37a59cc4fc19b16761c2ce6a7b51acee4b9913b1348e971bbd88d052a9456022, fetched 2026-11-09; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern n="section" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts section.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units df8c30169d80a024, chunks 63b3e5e4bee04054, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0633.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<head>3. Lysis to Hipparchus.</head>
+<p>After Pythagoras had come into being among men, I had convinced myself that the assembly of the companions would never be scattered; but since, contrary to hope, as if having been loosened from a sheltered temple in a deserted sea, we were carried one away from another and dispersed, it is pious for me also to remember the divine and sacred commands of him, neither to make common the goods of wisdom for those who have not purified the soul even in a dream. For it is not lawful to offer to those who encounter them the things that have passed through so many struggles, nor indeed to betray the mysteries of the Eleusinian goddesses to profane men; for both those who do these things are equally unjust and impious.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<p>(2) It is well to calculate, having measured how long a span of time we spend, being cleansed of the stains with which we were smeared in our stations, until, after some years had passed, we became receptive to his words. For just as the dyers, having first cleansed, steeped the things to be dyed of the garments, so that the dye would not be washed away nor become faded, in the same way the divine man prepared those who had fallen in love with philosophy, so that he might not be proven false concerning any of those hoped to become beautiful and good.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<p>(3) For he did not trade in words stealthily, nor did he do anything like those of the many sophists who entangle the youth, nor did they spend their leisure time in any way, but he was knowledgeable of both divine and human matters. But those who, having made a pretense of his teaching, do many and terrible things, snare the youth not according to the proper order. Therefore they work upon the listeners harshly and prematurely; for they present theories and words to those disturbed and clouded by ingrained habits, just as if someone, pouring pure and clear water into a deep well full of mud, both stirred up the mud and vanished the water. The same way is it for those who thus teach and those who are thus taught;</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<p>(4) For those who have not been purely purified have developed thick and bushy thickets around the mind and the heart, overshadowing all that is simple and gentle and rational and preventing it from appearing as it grows. And within this bush have settled various worst things, grazing there and in no way allowing the Word to emerge. I could name first among them, having come from the mothers, both incontinence and greed; and both have proven to be very prolific.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<p>(5) Now, unlawful marriages, drunkenness and debaucheries, pleasures contrary to nature, and certain violent impulses driving even toward abysses and cliffs, have sprouted from incontinence; for already desires have compelled some neither to abstain from mothers nor daughters, and indeed, having corrupted a city and having led the courses of the law around like a tyrant, as if a captive; they have established themselves as leading by force toward the final destruction. But from greed have sprung robberies and thefts, murders, temple-robberies, poisonings, and whatever are siblings of these.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0633.tlg001.kit-eng1">
+<p>(6) It is therefore necessary first that the forests in which these passions dwell be cleared out by fire and iron and all devices, and having rescued the reason, free from so many passions, to deliver to it something beneficial to be planted here. You learned this, Hipparchus, with diligence, but you did not keep it, O noble one, having tasted the many luxuries of Sicily, which you ought not to have become a second to. (7) But while many say to you and philosophize publicly, Pythagoras would not have deemed that worthy, he who, having deposited the memoranda for Damo his own daughter, forbade them to be delivered to anyone from outside the house. And those things which were capable of being given for many sums of money, he did not wish to give for words, but he considered poverty and the excavations of the father to be more precious than gold. It is said that even Damo, dying, sent the same letter to Bistala her own daughter. We, however, being men, are not carried by it wisely, but we become transgressors of the agreement. If indeed you change, I shall be glad; but if not, you are dead to me.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

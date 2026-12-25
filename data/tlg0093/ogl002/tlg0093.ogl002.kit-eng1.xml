@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>16 works (development)</title>
+<author>Theophrastus</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0093.ogl002.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 196,804 source words in 777 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="196804"/><measure type="passages" quantity="777"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<listBibl>
+ <biblStruct>
+ <monogr>
+  <title>Theophrastus Enquiry into Plants and Minor Work On Odours and Weather Signs</title>
+  <editor>
+	<persName>
+	 <name>Arthur Hort</name>
+	</persName>
+  </editor>
+  <author ref="urn:cts:greekLit:tlg0093">Theophrastus</author>
+  <imprint>
+	<publisher>Harvard University Press</publisher>
+	<pubPlace>Cambridge, Massachusetts</pubPlace>
+	<date>1927</date>
+  </imprint>
+  <biblScope unit="volume">2</biblScope>
+ </monogr>
+  <ref target="https://archive.org/details/enquiryintoplant02theouoft">The Internet Archive</ref>
+ </biblStruct>
+</listBibl>
+
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0093.ogl002.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0093.ogl002.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 4b50893c1ee4fdd8e5595756f8456a896aadc322bcc6661749cef8ebcdf929c9, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+   <cRefPattern n="section" matchPattern="(.+).(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])" />
+   <cRefPattern n="chapter" matchPattern="(.+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+  </refsDecl>
+ 
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 7640f2a8c0b278f4, chunks 25fc88f72305fa6d, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1">
+<div n="urn:cts:greekLit:tlg0093.ogl002.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<head>ON SIGNS OF WATERS AND WINDS AND WINTERS AND FAIR WEATHER</head>
+<p>I. Signs of waters and winds and winters and fair weather we have written here as far as was possible, some things having observed ourselves and others having taken from others who are not untrustworthy.</p>
+<p>As for those things concerning the stars setting and rising, it is necessary to take them from the astronomical works.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>But settings are of two kinds; for the disappearances are settings; this is when the star sets together with the sun, and when it sets while rising. Similarly also risings are of two kinds, the dawn ones when the star rises before the sun, and the midnight ones when it rises while the sun is setting.</p>
+<p>The risings said to belong to Arcturus happen in both ways; for that of winter is a midnight one, and that of early spring is a dawn one. Of the others, most of those named dawn ones are so, such as Pleiades and Orion and Canis.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Of the remaining signs, some are specific to all regions in which there are high mountains and gorges, especially those of the high places that are toward the sea; for when the winds begin, the clouds fall against such places, and when they are shifted to the opposite side, they shift back and, becoming more moist through weight, they settle into the hollows. Therefore it is necessary to pay attention to where one is stationed. For it is always possible to find such a guide and there are clearest signs from these things.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Therefore also some astronomers have become good according to certain places, such as Matiketas in Methymna from Lepetymnus, and Cleostratus in Tenedos from Ida, and Phaeinus among the Athenians from Lycabettus, who understood the things about the solstices and equinoxes, from whom Meton, having heard, arranged the cycle of nineteen years needed for one. Now Phaeinus was a resident alien among the Athenians and Meton was an Athenian. And others have studied the stars in this manner.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Other signs are those which are taken both from animals of the house and of certain other places and from sufferings, but most authoritatively from the sun and the moon; for the moon at night is like a sun; therefore also the conjunctions of the months are wintery, because the light of the moon fails from the fourth day of waning until the fourth day of standing. Just as therefore an eclipse of the sun occurs, in a similar manner an eclipse of the moon occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>It is necessary therefore to pay attention most of all to the risings of these and to their settings, whatever they may be doing, for the person wishing to know beforehand.</p>
+<p>First then it must be taken that the bisections demarcate the hours, so that upon these one must observe both the year and the month and the day. And the Pleiades, setting and rising, bisect the year; for from setting until rising is the half of the year. So the whole time is cut in two.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Similarly also the solstices and equinoxes do this. Whatever therefore the condition of the air may be when the Pleiades are setting, it remains so for the most part until the solstices, and even if it changes, after the solstices; but if it does not change, it continues until the equinox. And from there likewise until the Pleiades, and from these until the summer solstices, and from there until the equinox, and from the equinox until the setting of the Pleiades.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>As it is thus also concerning each month; for both the full moons and the eighth days and the fourth days bisect, so that from the new moon one must observe as from the beginning. For it changes for the most part in the fourth day, and if not, in the eighth, and if not, at the full moon; and from the full moon to the eighth day of waning, and from this to the fourth day, and from the fourth day to the new moon.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>And in the same way also concerning the day the changes occur for the most part. For sunrise and morning and noon and evening and sunset, and the corresponding parts of the night, do the same as has been said concerning winds and winter and fair weather. For most especially if it is about to change, it changes at the bisections. In general, therefore, the hours must be observed thus, and concerning each of the signs according to the manner written below.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>The signs of rain, therefore, seem to be such as these. Most clear is the dawn sign, when before the rising of the sun a reddish sign appears; for it indicates either the following day or three days, for the most part. And the other signs also make this clear; for if not earlier, the reddish sign at sunset indicates most especially the third day, and less so than the dawn sign.</p>
+</div>
+<div type="textpart" subtype="section" n="11" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>And if the sun sets in winter or spring into a cloud, it indicates for three days in most cases. And if there are streaks from the south, while these same things occurring from the north are weaker. And if the rising sun holds a dark sign. And if it is cloudy from clouds, it is rainy; and if the rays of the rising sun rise before it has risen, it is a common sign of rain and wind. And if as the sun is descending a cloud rises, under which the rays are split, the sign is wintry. And when in a heatwave it sets and rises, if no wind arises, it is a sign of rain.</p>
+</div>
+<div type="textpart" subtype="section" n="12" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>The same things are indicated also by the moon when it is opposite the full moon, and more weakly by the waning moon. If it be fiery, it indicates a windy month; if it be gloomy, a rainy one; and the waning moon indicates whatever it indicates on the third day.</p>
+</div>
+<div type="textpart" subtype="section" n="13" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Many stars announce water or wind, and from wherever they announce, from there the wind or the water comes. And if thick rays obstruct the sun as it is rising or setting, it is a sign of water. And when the rays of the rising sun have a color as if it were eclipsed, it is a sign of water. And when clouds are like wool in tufts, it signifies water. Bubbles arising in greater numbers upon the rivers signify much water. As for the most part, a rainbow appearing around the light or through the light from the south signifies waters.</p>
+</div>
+<div type="textpart" subtype="section" n="14" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>And the mushrooms, if they are southern, signify water. They also signify wind according to the proportion of their number and size; but those that are small and like chaff and bright signify water and wind. And when in winter the light repels the flame, leaving it as if it were bubbles, it is a sign of water, and if the rays leap upon it, and if sparks are produced.</p>
+</div>
+<div type="textpart" subtype="section" n="15" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Birds bathing, which do not live in water, signify water or winters. And a gecko bathing, and frogs singing more, signify water. And the lizard appearing, which they call a salamander, and furthermore a green frog singing upon a tree signifies water. Swallows striking the lakes with their bellies signify water. An ox licking its front horn signifies winter or water. If, looking up toward the sky, it sniffs, it signifies water.</p>
+</div>
+<div type="textpart" subtype="section" n="16" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>A crow perching upon rocks which a wave floods signifies water; and if it dives many times and tumbles, it signifies water. The raven, being accustomed to change its voice many times, if it sounds twice quickly from these and croaks and shakes its wings, it signifies water. And if, while rains are occurring, it changes its voice many times and if it wears itself out upon an olive tree. And whether in fair weather or when water is present, if it mimics with its voice as if drippings, it signifies water. Whether ravens or rooks fly upward and hawk, they signify water. And if a raven in fair weather does not emit its accustomed voice and croaks, it signifies water.</p>
+</div>
+<div type="textpart" subtype="section" n="17" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>If a hawk, perching upon a tree and flying inward, wears itself out, it signifies water. And in summer, whenever many birds that live on an island appear in crowds, they signify water; but if they are moderate in number, it is good for goats and cattle, but if they are excessive in number, a strong drought. Generally, birds and roosters wearing themselves out are a watery sign, and whenever they mimic water as rain.</p>
+</div>
+<div type="textpart" subtype="section" n="18" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>And the duck, flying by day and fluttering its wings under the eaves, signifies water; similarly also pigeons and roosters, whether they flutter their wings upon a lake or the sea, signify water as the duck does. And the heron sounding early in the morning signifies water or wind; and if, flying over the sea, it cries out, it is more a sign of water than of wind, and generally crying out is windy.</p>
+</div>
+<div type="textpart" subtype="section" n="19" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>And the thorn-bird, if it sounds at dawn in an inhabited house, signifies water or winter. And a pot sparking all around its rim is a sign of water. And many slugs crawling toward a wall are watery. A dolphin swimming near land and surfacing frequently signifies water or winter.</p>
+</div>
+<div type="textpart" subtype="section" n="20" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Lesser Hymettus, called anhydrous, if it has a cloud in the hollow, is a sign of water; and if Greater Hymettus in summer has clouds above and from the side, it is a sign of water. And if anhydrous Hymettus has white clouds above and from the side. And if around the equinox a dry wind blows, it signifies water.</p>
+</div>
+<div type="textpart" subtype="section" n="21" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>As for thunders, those which are winterly and early in the morning signify wind rather than water; but summer thunders of midday and evening are a watery sign. Lightnings, however, if they occur from everywhere, would be a sign of water or wind, and evening ones likewise. And if at the height of the day, with the south wind blowing, it lightens from the south, it signifies water or wind. And a lightning zephyr against a north wind signifies either winter or water. And in summer the evening lightnings signify water immediately or within three days. And in autumn lightnings from the north are a watery sign.</p>
+</div>
+<div type="textpart" subtype="section" n="22" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>When Euboea is girdled in the middle, water comes quickly. And if clouds settle upon Pelion, from whichever direction they settle, it signifies water or wind from that direction. When a rainbow occurs, it is a sign; and if many rainbows occur, it signifies water for a long time. But often also the sharp suns, when from a cloud. If ants in a hollow place carry their eggs out of the anthill to a high place, they signify water, but if they carry them down, fair weather. If two parhelia occur, one from the south and the other from the north, and a halo at the same time, they signify water quickly. And black halos are a watery sign, and especially those of the evening.</p>
+</div>
+<div type="textpart" subtype="section" n="23" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>In Cancer there are two stars called the Donkeys, and that which is between them and cloudy is called the Manger. If this becomes dark, it is watery. If it does not rain upon Sirius or upon Arcturus, then for the most part near the equinox there is water or wind. And the common saying concerning flies is true; for when they bite severely, it is a sign of water. A blackthorn sounding in the morning signifies water or winter, and in the evening water.</p>
+</div>
+<div type="textpart" subtype="section" n="24" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>At night, when a white and long cloud girdles Hymettus below the peaks, water occurs for the most part for a moderate number of days. And if at Aegina a cloud settles upon the Zeus of the Hellenians, for the most part water occurs. If much winter water occurs, the spring for the most part becomes dry; but if the winter is dry, the spring is watery. When there are many snows, for the most part a fruitful year occurs.</p>
+</div>
+<div type="textpart" subtype="section" n="25" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:1">
+<p>Some also say that if bright hail-stones appear in the embers, it foretells hail for the most part; but if many small bright ones like pebbles, then fair weather if there is wind, and if there is no wind, water or wind. And it is better first for northern water to occur than southern, both for things that grow and for animals; and it must be sweet and not salty for those who taste it. And overall a northern year is better and healthier than a southern one. And when sheep or goats again move restlessly, it is a sign of a long winter.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1">
+<div type="textpart" subtype="section" n="26" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>II. These, therefore, are said to be the signs of water; but of wind and spirits these. The sun rising as a heat-wave, even if it does not shine brightly, is a sign of wind; and if the sun appears concave, it is a sign of wind or water. And if for many days there is a heat-wave, it signifies droughts and long-lasting winds. If the rays, some toward the north and some toward the south, are split while it is in the middle at dawn, it is a common sign of water and wind.</p>
+</div>
+<div type="textpart" subtype="section" n="27" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>There are also signs in the sun and moon, the black ones of water and the red ones of spirit. If moreover the crescent, being northern, stands upright, the west winds are accustomed to blow and the winter indeed continues. When the upper horn of the moon bends over, the crescent is northern; when the lower one, southern; if it is upright and not well inclined up to a quarter and is well-rounded, it is accustomed to winter until mid-month. Being dark it signifies water, and being fiery spirit.</p>
+</div>
+<div type="textpart" subtype="section" n="28" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>Swifts and swallows and wild birds and tits, when diving, signify water, but when fluttering, wind. The crows, while the weather is fair, wherever they fly, foreshadow wind. Sparrows of winter, making a noise from evening, signify either a change of wind or rainy water. A hawk flying from the sea and crying is a sign of spirit; and overall crying loudly it is windy.</p>
+</div>
+<div type="textpart" subtype="section" n="29" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>A dog rolling on the ground signifies the magnitude of the wind. Many cobwebs being carried signify spirit or winter. The ebb signifies a northern spirit, but the flood a southern one. For if the flood comes from northern directions, it changes to southern; if the ebb arises from southern directions, it changes to northern. A swelling sea and shouting shores and a resounding beach are windy. And the north wind ceasing is lesser, while the south wind beginning is greater. A parhelion, wherever it may be, signifies water or wind.</p>
+</div>
+<div type="textpart" subtype="section" n="30" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>The fifteenth day from the winter solstices is, as most often, southern. When northern winds occur, it dries everything; when southern, it moistens. But if, while southern winds exist, something of the things that have adhered makes a sound, it signifies the change toward the south; but if the feet swell, the change is southern. The same sign is also for the cloudy sky. And the sneezing of the right nostril. The land hedgehog is a sign; and it makes two burrows wherever it dwells, one toward the north and the other from the south; whichever one it blocks, it signifies wind from there, and if both, the magnitude of the wind.</p>
+</div>
+<div type="textpart" subtype="section" n="31" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>If a mountain […], it presages wind toward the north. If in the sea a calm of the wind suddenly occurs, it is a change of wind or an increase. If capes appear suspended in the air or even islands more than one, it signifies a southern change; black earth appearing beneath signifies northern, and white southern. The halos around the moon are more wind-like than around the sun; and if they are broken around either, they signify wind, and from whichever side it is broken, from there is the wind. From wherever the high clouds rise, from there is the wind. The dark clouds of summer signify wind.</p>
+</div>
+<div type="textpart" subtype="section" n="32" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>If lightning occurs from everywhere, it signifies water, and from wherever the lightnings become frequent, from there winds arise. In summer, from wherever lightnings and thunders occur, from there strong winds arise; if it flashes very strongly and powerfully, they will blow faster and more strongly, but if calmly and slowly, by a little. Of winter and autumn the opposite; for the winds cease at the lightnings; and by how much stronger the lightnings and thunders become, by that much more they cease; of spring I say these same signs occur less, as also of winter.</p>
+</div>
+<div type="textpart" subtype="section" n="33" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>If it flashes from the north while the south wind is blowing, it ceases; if it flashes in the morning, it is accustomed to cease on the third day, and others on the fifth, seventh, or eleventh, but those of the evening cease quickly. The northern winds cease as for the most part on odd days and the southern winds on even days. Winds are lifted when the sun and moon rise together. If the sun and moon rising cease, the winds intensify; and the winds beginning by day become more long-lasting and stronger than those beginning by night.</p>
+</div>
+<div type="textpart" subtype="section" n="34" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>If the seasonal winds blow for a long time and the transition to winter becomes windy, the winter becomes calm; but if the opposite occurs, the winter is also opposite. Toward the peak of a mountain from wherever clouds are lengthened, from there a wind will blow. The clouds arriving from behind and [the winds] will blow from behind. At Athos, the south wind is divided in the middle, and for the most part the mountains are girdled by south winds. The comet stars for the most part signify winds, but if they are many, also drought. After snow the south wind, and after frost the north wind is accustomed to blow. Mushrooms on a lamp signify a southern wind or water.</p>
+</div>
+<div type="textpart" subtype="section" n="35" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>The stations of the winds are thus as has been defined in the letter. Of the winds, those still blowing fall upon the others, most especially the west, the Thracian, and the Argostes. When the winds are not dissolved by one another, but wither away themselves, they shift toward those situated on the right, just as the course of the sun is. The south wind, beginning, is dry and ending is moist. And the east wind. The west wind from the equinoctial east is watery; but it carries the waters through thin channels.</p>
+</div>
+<div type="textpart" subtype="section" n="36" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>Most moist are both the northeast and the northwest; hail-bearing are the west, the Thracian, and the Argostes; snow-bearing are both the middle and the west; heat-bearing are the south, the west, and the east; some [are so] for those that fall from the open sea, and some for those that [come] through the land. They thicken the sky with clouds and cover it, most especially the northeast and the northwest. And while the other winds push the clouds away from themselves, the northeast alone, blowing, [pushes them] into itself. Most clear are the Thracian, the Argostes, and of the remaining, the west; cloud-clearing are most especially both the west and the Thracian and the Argostes.</p>
+</div>
+<div type="textpart" subtype="section" n="37" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:2">
+<p>Cloud-clearings occur when they fall upon one another while blowing, most especially in the transition to winter, and of the remaining, in spring. Lightning-bearing are the Thracian, the Argostes, the west, and the middle. If in the sea many reeds are carried which come from the thistles, they signify that a great wind will be. From wherever many stars are separated, a wind [comes] from there; but if from everywhere equally, they signify many winds.</p>
+<p>These, therefore, are the signs of the winds.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1">
+<div type="textpart" subtype="section" n="38" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>III. And these are the signs of winter. The sun setting into a non-clear sky. And however it is divided while setting, thus the days are completed; for example, if the third part should remain or the half. If the lunar [crescent] is visible until the fourth day, and even if it is perfectly circular, it will winter until the dichotomy; if cranes fly early and in crowds, it will winter early, but if late and for a long time, it will winter late. And if they turn back while flying, they signify winter.</p>
+</div>
+<div type="textpart" subtype="section" n="39" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>Geese crying more or fighting over grain are wintry. A thorn-bird chirping at dawn is wintry. The wheatear entering and setting into the hedges signifies winter, and the redstart likewise. If the crow caws quickly twice and a third time, it is wintry. And the crow and the raven and the jackdaw singing late are wintry. If a sparrow is white, or a swallow, or anything else of those not accustomed to be white, they signify a great winter, just as if many black ones appear, water.</p>
+</div>
+<div type="textpart" subtype="section" n="40" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>And if birds flee from the open sea, they signify winter. And a thorn-bird sounding in an inhabited house is wintry. Whatever water signifies, it brings winter; if not water, snow and winter. A raven changing many sounds is wintry of winter. Jackdaws flying from the south and tits are wintry. A sound in the harbor sounding as if breaking and echoing complexly is wintry. And the sea-lungs if many appear in the open sea, it is a sign of a wintry year. If sheep are driven early, they signify an early winter.</p>
+</div>
+<div type="textpart" subtype="section" n="41" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>If in autumn sheep or oxen dig and sleep in crowds close to one another having their heads [together], it signifies the wintry winter. And in the Pontus they say that when Arcturus rises more quickly, one should pasture opposite to the north wind. Oxen eating more than is accustomed and leaning toward the right are wintry. And a donkey striking ears is wintry; and sheep fighting and birds over grain beyond the custom; for they are preparing in advance; and mice scratching and dancing are wintry.</p>
+</div>
+<div type="textpart" subtype="section" n="42" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>And a dog digging at the waters and barking and howling alone in a state of agitation is wintry. Many intestines of the earth appearing signifies winter. And if fire does not wish to be lit, it is wintry; and if a lamp does not wish to be lit, it signifies winter; and ash becoming solidified is snowfall. A lamp burning quietly during fair weather signifies winter; and if, while it is winter, black molds grow, it signifies winter; and if it is as if there are many small shells floating, it will be wintry; and if they are in a circle around the bright one while there is fair weather, it is snowy.</p>
+</div>
+<div type="textpart" subtype="section" n="43" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>If the Donkey's Manger is condensed and becomes dark, it signifies winter. And if a bright lightning flash does not remain in the same place, it is wintry. When the Pleiad is divided, if it shines over Parnethus and Brilhetton and Hymettus, if it shines over all of them, it signifies a great winter; if over the two, a lesser; if over Parnethus alone, it is fair-weathered; and if, while it is winter, a long cloud is over Hymettus, it signifies an extension of winter. Athos and Olympus and in general the peaks of mountains being held by clouds is wintry. If, while fair weather is occurring, a small cloud appears stretched out and flickering in the air, winter has not yet ceased.</p>
+</div>
+<div type="textpart" subtype="section" n="44" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>If the late autumn becomes fair-weathered beyond what is likely, the spring becomes cold in most cases. If it begins to winter early, it ceases early and the spring is beautiful; but if the opposite, the spring will be late. If the winter is rainy, the spring is dry; if the winter is dry, the spring is beautiful. If the autumn becomes moderate, in most cases there is a famine for the sheep. If the spring and the summer become cold, both the autumn and the late autumn become oppressive and not windy.</p>
+</div>
+<div type="textpart" subtype="section" n="45" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>If the mastic trees bear fruit abundantly, winters become very many. If a cloud stands upright on the peak of a mountain, it signifies winter, from which Archilochus composed "Glaucus, look; for already the Pontus is disturbed by deep waves and around the headlands of Gyros a cloud stands upright, a sign of winter." If it is of the same color as a white veil, it is wintry. When, while clouds are standing, some are carried over and others are calm, they are wintry.</p>
+</div>
+<div type="textpart" subtype="section" n="46" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>If the sun, having shone through in winter, is hidden again and does this twice or thrice, a wintry day is passing. The star of Hermes, when appearing in winter, signifies cold, and in summer, heat. When bees do not fly far away but fly there in the clear weather, it signifies that winter is coming. A wolf howling signifies winter after three days. When a wolf rushes toward the cultivated lands or inward in the winter season, it signifies winter immediately.</p>
+</div>
+<div type="textpart" subtype="section" n="47" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>And it is a sign of great winters and rains when many wasps have come into being in the autumn, and when white birds approach the cultivated lands, and generally if the wild beasts approach the cultivated lands, it signifies a north wind and the magnitude of winter. If on Mount Parnethos the areas toward the west wind and those toward Phyle are covered by clouds that are northern, the sign is wintry.</p>
+</div>
+<div type="textpart" subtype="section" n="48" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>When a strong humidity occurs, as in most cases it responds, and the winter becomes strong. If many spring waters come into being, strong heats occur in the plains and hollows. It is therefore necessary to observe the beginning. If the autumn becomes very clear, the spring in most cases becomes cold; but if the spring becomes late and cold, the autumn fruit becomes late and the autumn in most cases humid.</p>
+</div>
+<div type="textpart" subtype="section" n="49" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:3">
+<p>When the mastic trees bear fruit very abundantly, in most cases they signify a strong winter, but some say that droughts also occur. And if someone, taking a piece of straw and having placed clay beneath it in a small jar, it signifies by the sounds which it emits wind and clear weather. And the public sign said to be everywhere as wintry is when mice fight and carry things around a hearth.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1">
+<div type="textpart" subtype="section" n="50" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>IV. These are the signs of clear weather. A sun rising bright and not of heat-wave and having no sign within itself signifies clear weather. Likewise the moon when full. And the sun setting in winter into a clear sky, if it has not set from clear skies into a non-clear sky in the preceding days; otherwise it is uncertain. And if while wintering the setting occurs into a clear sky, it is clear; and if the sun setting in winter is pale, it signifies clear weather.</p>
+</div>
+<div type="textpart" subtype="section" n="51" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>And the moon, if being on the third day it is bright, [it is] a sign of clear weather. And the Donkey's Manger whenever it appears clean and bright, [it is] a sign of clear weather. And a threshing floor, if it freezes and withers evenly, it signifies clear weather. The dark clouds of winter are signs of clear weather. And Olympus and Athos and in general the significant mountains, when they have clean peaks, signify clear weather. And when the clouds skirt the sea itself, [it is] a sign of clear weather. And when, while it is raining, the clouds have a brazen color toward the west; for as a rule there is clear weather on the following day.</p>
+</div>
+<div type="textpart" subtype="section" n="52" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>When fog arises, water does not occur or it is less. When cranes fly and do not turn back, it signifies clear weather; for they do not fly before they see clean [skies] while flying. An owl sounding quietly in winter foreshadows clear weather; and singing quietly by night in winter. And a sea-owl singing in winter signifies clear weather, and clear weather in winter. And a raven, both when croaking alone quietly, and if it croaks thrice and after this croaks many times, [it is] a sign of clear weather[...].</p>
+</div>
+<div type="textpart" subtype="section" n="53" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>And a crow, if it croaks thrice immediately at dawn, it signifies clear weather, and singing quietly in the evening of winter. And a linnet flying out from a hole and from enclosures and from outside a house signifies clear weather. And if, while the north wind blows in winter, a white glow arises from the north, and a bulky cloud is positioned opposite from the south, for the most part it signifies a change toward clear weather. And when the north wind, blowing strongly, moves many clouds, it signifies clear weather.</p>
+</div>
+<div type="textpart" subtype="section" n="54" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>Sheep being driven late make the sign a sign of clear weather. And an ox leaning on the left hip signifies clear weather; and a dog likewise; but on the right in winter. Many grasshoppers becoming numerous signify a sickly year. A lamp burning quietly in winter signifies clear weather. And if it has bright sparks on the rim; and if a bright line describes the wick in a circle.</p>
+</div>
+<div type="textpart" subtype="section" n="55" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>The fruit of the schinus signifies the unplowed lands; and it has three parts, and the first is a sign of the first plowing, the second of the second, the third of the third; and however the most beautiful of these turns out and becomes the thickest, so will be also the plowing according to this.</p>
+</div>
+<div type="textpart" subtype="section" n="56" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>It is said moreover that such signs occur both of the whole of the years and of the parts. If at the beginning of winter there is gloom and heat occurs and these are dissolved by winds without water, it signifies hail coming toward the spring. And if after the vernal equinox mists fall, they signify winds and gales for the seventh month, counting both. As many as fall while the moon is moon-shaped, these signify winds for that time, but as many as while the moon is gibbous signify waters. And by how much more mists fall in each of the two forms, the more it signifies the things mentioned.</p>
+</div>
+<div type="textpart" subtype="section" n="57" xml:base="urn:cts:greekLit:tlg0093.ogl002.kit-eng1:4">
+<p>Moreover, the gales occurring together with the falling mists signify; and if the gales occur from the east and south, it signifies waters; but if from the evening and from the north, gales and cold. Those which the Egyptians call Cometae signify not only the aforementioned things when they appear, but also cold; and regarding the stars, it is customary that for the most part they signify also for the equinoxes and solstices, not on them, but either before them or a little after.</p>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

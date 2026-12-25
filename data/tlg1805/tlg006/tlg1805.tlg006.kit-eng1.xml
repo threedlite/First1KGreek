@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>8 works (development)</title>
+<author>Vitae Homeri</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg1805.tlg006.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 9,082 source words in 39 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="9082"/><measure type="passages" quantity="39"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+          <monogr>
+            <title xml:lang="lat">Homeri Opera</title>
+            <editor>Thomas W. Allen</editor>
+            <imprint>
+              <pubPlace>Oxford</pubPlace>
+              <publisher>Clarendon Press</publisher>
+              <date>1912</date>
+            </imprint>
+            <biblScope unit="volume">5</biblScope>
+          </monogr>
+          <ref target="https://archive.org/details/homeriopera05home/page/250/mode/2up">Internet Archive</ref>
+        </biblStruct>
+      
+<bibl type="digital-source">Greek text: First1KGreek, file tlg1805.tlg006.1st1K-grc1.xml, edition urn:cts:greekLit:tlg1805.tlg006.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 f4a408e7a2acb029a763a1acf7caa2806c73782929a6edcba0b7b576e0d51120, fetched 2026-11-11; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+        <cRefPattern matchPattern="(\w+)" n="section" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+          <p>This pointer pattern extracts sections.</p>
+        </cRefPattern>
+      </refsDecl>
+    
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units cce8ed691408d4c3, chunks 02c5b82a90348396, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg1805.tlg006.kit-eng1">
+<div n="urn:cts:greekLit:tlg1805.tlg006.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg1805.tlg006.kit-eng1">
+<p>To speak directly, asserting that this or that is clearly the origin or city of Homer, is difficult; rather, I consider it to be impossible. It is necessary, however, to enumerate the cities that make competing claims regarding his origin, and to set forth the disputed lineage of the poet. Anaximenes, indeed, and Damastes and Pindar the lyric poet show him to be from Chios, and Theocritus in the epigrams. And Damastes says that he was born tenth in line from Musaeus; whereas Hippias and Ephorus say he is from Cyme; and Ephorus also traces his lineage back to Chariphemus, and this Chariphemus dwelt in Cyme; but Timomachus and Aristotle say he is from the island of Ios. According to Antimachus he is Colophonian, according to Stesimbrotus the Thasian he is Smyrnaean, according to Philochorus he is Argive, and according to Callicleas he is from Salamis in Cyprus. Aristodemus the Nysaean proves him to be Roman from certain customs existing only among Romans, this from the children's game of pebbles, and that from the fact that those inferior to the best willingly stand up from the benches, which are customs still preserved among Romans even now. Others have said he is Egyptian because he portrays the heroes loving one another from the mouth, which is a custom for Egyptians to do. As for his father, according to Stesimbrotus he is Maion son of Apellidorus and his mother Urnethous or Cretheis; according to Deinarchus he is of Crethon; according to Democritus he is of Alimon; and according to the most people he is of Meletus, after the river in Smyrna, which, flowing for a short distance, immediately empties into the adjacent sea. Aristotle says he investigates that Homer was born as a secret from some daemon, having danced together with the Muses. Regarding the times during which ( ) he heard, it is said thus. Heracleides, indeed, proves him to be older than Hesiod, while Pyrandrus and Hypsicrates the Amisian say he was a contemporary. Crates the Mallote says he reached his prime sixty years after the Trojan war, Eratosthenes after one hundred years of the Ionian migration, and Apollodorus after eighty.</p>
+<p>He was called from his ancestor Melesigenes or Melesagoras, and again he was called Homer according to the dialect of the Lesbians, because of the misfortune concerning the eyes, for they call the blind *homēroi*, or because, being a child, he was given as a hostage to a king, which is *enechyron*. And that he became blind they say in this way: for having come to the tomb of Achilles to pray to see the hero such as he had gone forth to battle adorned with the second set of arms; after Achilles had appeared to him, Homer was said to have been blinded by the radiance of the arms, and having been pitied by Thetis and the Muses, to have been honored in their poetic art. Others say that he suffered this same thing because of the wrath of Helen, who became angry with him because he said that she had abandoned her former husband and followed Alexander; for indeed they say that the soul of the heroine stood before him at night urging him to burn his poems […] if he would do this. And that he did not refrain from doing this. And they say that he died on the island of Ios, having fallen into helplessness since he was not able to solve the riddle of the fisher-boys; and this is it: "That which we take we leave, that which we do not take we carry." And there upon the tomb this epigram is inscribed: "Here the earth covers the sacred head of divine Homer, the adornment of heroic men."</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>

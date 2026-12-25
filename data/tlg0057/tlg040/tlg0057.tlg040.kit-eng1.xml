@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>29 works (development)</title>
+<author>Galen</author>
+<editor role="translator">translate_kit 1.3.0 (61522ed-dirty) with gemma4:31b</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-12-08">2026-12-08</date>
+<idno type="urn">urn:cts:greekLit:tlg0057.tlg040.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<notesStmt>
+<note type="quality">Quality: not reviewed. At this effort level one model drafted each passage once and only the kit's mechanical checks ran (length, numbers, citations); no reviewer read it. 397,528 source words in 1,606 passages.</note>
+<note type="quality-part" n="all" subtype="low"><measure type="source_words" quantity="397528"/><measure type="passages" quantity="1606"/><measure type="passed" quantity="0"/><measure type="open_all" quantity="0"/><measure type="open_majority" quantity="0"/><measure type="reviewers" quantity="0"/><measure type="p_max" quantity=""/><measure type="retest_words" quantity=""/><measure type="retest_passages" quantity=""/><measure type="retest_passed_first" quantity=""/><measure type="retest_passed_second" quantity=""/><measure type="retest_all_first" quantity=""/><measure type="retest_all_second" quantity=""/><measure type="retest_all_matched" quantity=""/><measure type="retest_agreed_first" quantity=""/><measure type="retest_agreed_second" quantity=""/><measure type="retest_agreed_matched" quantity=""/></note>
+</notesStmt>
+<sourceDesc>
+<biblStruct>
+                    <monogr>
+                        <title xml:lang="lat">Claudii Galeni Opera Omnia</title>
+                        <author>Galen</author>
+                        <editor>Karl Gottlob Kühn</editor>
+                        <imprint>
+                            <publisher>Knobloch</publisher>
+                            <pubPlace>Leipzig</pubPlace>
+                            <biblScope unit="vol">6</biblScope>
+                            <biblScope unit="pp" from="832" to="835">832-835</biblScope>
+                            <date>1823</date>
+                        </imprint>
+                    </monogr>
+                    <ref target="https://hdl.handle.net/2027/hvd.hxpp8m?urlappend=%3Bseq=842">HathiTrust</ref>
+                </biblStruct>
+            
+<bibl type="digital-source">Greek text: First1KGreek, file tlg0057.tlg040.1st1K-grc1.xml, edition urn:cts:greekLit:tlg0057.tlg040.1st1K-grc1, clone commit ed91552c52530c8f5a3ddf2dd767e899372a804c, SHA-256 b7b0df544cdbbfa9cdd5781024440f6b44e418a8c26d49f0dd2ef3385b80216f, fetched 2026-11-13; source licence https://creativecommons.org/licenses/by-sa/4.0/.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+                <cRefPattern matchPattern="(.+)" n="book" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])" />
+            </refsDecl>
+        
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (61522ed-dirty): effort level low: one local model made a single draft of every passage, checked only by automatic tests (a passage that failed them after retries was drafted again by a second local model); the text has not been reviewed by any model or person; see METHOD.md in the translate_kit repository.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-12-08">translate_kit 1.3.0 (61522ed-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; inputs units 06a7d4702e76d042, chunks 78172cd0df9ecf1a, glossary None; run in development mode with network available; not a release; exported 2026-12-08.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0057.tlg040.kit-eng1">
+<div n="urn:cts:greekLit:tlg0057.tlg040.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg0057.tlg040.kit-eng1">
+<head>GALEN ON THE DIAGNOSIS FROM DREAMS.</head>
+<p>A dream indicates to us a disposition of the body. One seeing a fire in a dream is disturbed by the yellow bile; but if smoke, or mist, or deep darkness, it is by the black bile; rain indicates that cold moisture prevails; and snow and ice and hail, cold phlegm. It is also necessary to pay attention to the season and to the food taken. For if one who seems to be snowing should imagine this upon a sudden onset of an attack after a chill or shivering or freezing has occurred, it is necessary to attribute this more to the season than to the disposition of the body; however, having seen such a dream during a decline, it will provide us with a more certain indication of the coldness of the prevailing humors, and even more so if he has not eaten some of the phlegmatic foods which, while contained in the stomach, allow for such a fantasy to occur, although there is no similar disposition in the whole body. Since in sleep the soul does not imagine only upon the dispositions of the body, but also from those things we usually do daily, and some from those things about which we have cared, and indeed some things are foretold by it prophetically (for this also is witnessed by experience), the diagnosis of the body from dreams originating from the body becomes difficult. For if it were necessary to distinguish it only from those things done or cared for during the day, nothing would be difficult; those things which have neither been done nor cared for seem to originate from the body; but since we also allow some things to be prophetic, how these might be distinguished from those originating from the body, it is not easy to say. Thus, someone saw one of his legs to have become stone, and many of those skilled in such matters judged this dream to tend toward the servants, but that man lost that leg, without any of us expecting this. For we have taken as a sign that the wrestler who seemed to be immersed in blood and to have a quantity of blood exceeding it by a great deal was to fear depletion. And some who were about to bathe and swim critically dreamed they were immersed in warm waters.</p>
+<p>In the same way, also the imagination of drinking occurs very often without actually drinking, just as the imagining of eating greedily occurs to those who are hungry, and that of engaging in sexual intercourse to those with a fullness of seed. For it seems that in sleep, the soul, having penetrated into the depths of the body and having departed from external sensations, perceives the disposition according to the body, and receives the imagination of all those things for which it longs as if they were already present. And if it is thus, nothing would be surprising when, on one hand, the psychic power is troubled by being weighed down by a multitude of humors, they imagine themselves moving with difficulty in a dream and carrying some burden; on the other hand, when the disposition of the body is lean and unencumbered, those in such a state see in a dream themselves either flying or running most swiftly, since the phantasms of the soul always resemble the dispositions of the body, to the extent that they seem even to endure foul or sweet smells. For those who imagine themselves spending time in dung and filth either have the humors within themselves malignant and foul-smelling and putrid, or a multitude of dung contained in the intestines; but those who are conversely in such a state and seem to spend time in fragrant places are to be considered as having an opposite disposition in the body. Therefore, that which the sick see in their dreams and seem to do will often indicate to us either a deficiency or an excess or a quality of humors.</p>
+</div>
+</div>
+</body>
+</text>
+</TEI>
